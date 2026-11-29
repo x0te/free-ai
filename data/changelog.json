@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-11-29",
+    "summary": "신규·변경 없음, 14개 항목 재확인 — 미·중·한·일 검색 40여 회, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
+    "items": [
+      {
+        "type": "check",
+        "text": "14개 항목 재확인 (Felo 이미지·Mistral Vibe·Monica·Mubert·Mureka·MusicGPT·Napkin·NightCafe·OpenAI Codex + 이벤트 5건: CodeBuddy·카카오톡 ChatGPT·Media.io·OpenCode·Qoder) — 변경 없음"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "summary": "신규·변경 없음, 15개 항목 재확인 — 미·중·한·일 검색 40여 회, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
     "items": [
