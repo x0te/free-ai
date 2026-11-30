@@ -1115,7 +1115,7 @@
         "date": "2026-07-03"
       }
     ],
-    "lastVerified": "2026-11-03",
+    "lastVerified": "2026-11-30",
     "category": "image",
     "added": "2026-09-29",
     "updated": "2026-09-30",
@@ -1238,7 +1238,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-11-03",
+    "lastVerified": "2026-11-30",
     "sources": [
       {
         "title": "Playground Pricing",
@@ -1330,7 +1330,7 @@
         "type": "official"
       }
     ],
-    "lastVerified": "2026-11-03",
+    "lastVerified": "2026-11-30",
     "category": "image",
     "added": "2026-09-29",
     "updated": "2026-09-30",
@@ -2260,7 +2260,7 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-11-29",
+    "lastVerified": "2026-11-30",
     "promo": {
       "text": "ToMoviee Lite 모델 선택 시 이미지 생성 무제한 무료 (페이지에 '기간 한정' 표기, 2026-08 말 게시)",
       "until": "불명"
