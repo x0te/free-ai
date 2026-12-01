@@ -1418,16 +1418,16 @@
       "Recraft V4.1",
       "Recraft V4"
     ],
-    "headline": "Recraft V4 → 무료 계정 스타일마다 하루 3회 생성 (개인용)",
+    "headline": "Recraft 무료 계정 → 매일 30크레딧 충전 (공식 문서 기준, 개인용·비상업)",
     "description": "벡터(SVG) 일러스트, 아이콘, 로고, 목업 생성에 특화된 디자인용 AI. 스타일 라이브러리와 직접 만든 스타일로 일관된 브랜드 그래픽을 뽑을 수 있다. 무료 플랜은 자체 Recraft 모델만 쓸 수 있다.",
     "freeTier": {
-      "quota": "스타일당 하루 3회 생성, 생성 1회에 최대 2장, 하루 이미지 업로드 3장",
+      "quota": "하루 30크레딧 (공식 문서). 모델·옵션별 차감량은 화면에서 확인. 과거 표기였던 \"스타일당 하루 3회\"는 공식 문서에서 확인되지 않음",
       "reset": "매일",
       "watermark": "불명",
       "commercialUse": "불가 (무료 플랜 이미지는 Recraft 소유, 개인용만)",
       "signup": "이메일, Google 등",
       "korea": "가능",
-      "notes": "무료 이미지는 모두 커뮤니티 갤러리에 공개되고 동시 생성이 안 된다. Nano Banana, Seedream, GPT Image, Flux 같은 외부 모델은 유료(Basic 이상) 전용이다. 3월에는 '하루 30크레딧'이라는 보고도 있었지만 현재 공식 표기는 스타일별 횟수제다."
+      "notes": "무료 이미지는 모두 커뮤니티 갤러리에 공개되고 동시 생성이 안 된다. Nano Banana, Seedream, GPT Image, Flux 같은 외부 모델은 유료(Basic 이상) 전용이다. 크레딧당 생성 장수는 확인하지 못했다."
     },
     "howTo": [
       "recraft.ai에 가입 후 프로젝트 열기",
@@ -1441,10 +1441,16 @@
       "비상업",
       "공개갤러리"
     ],
-    "confidence": "high",
+    "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-11-05",
+    "lastVerified": "2026-12-01",
     "sources": [
+      {
+        "title": "Free plan - Recraft Docs",
+        "url": "https://www.recraft.ai/docs/plans-and-billing/free-plan",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Pricing and plans - Recraft",
         "url": "https://www.recraft.ai/pricing",
@@ -1460,7 +1466,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-01",
     "flags": {
       "reset": "daily",
       "watermark": "unknown",
@@ -2260,7 +2266,7 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-01",
     "promo": {
       "text": "ToMoviee Lite 모델 선택 시 이미지 생성 무제한 무료 (페이지에 '기간 한정' 표기, 2026-08 말 게시)",
       "until": "불명"

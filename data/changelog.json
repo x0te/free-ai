@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-01",
+    "summary": "Recraft 무료 한도 정정(하루 30크레딧), 13개 항목 재확인 — 미·중·한·일 검색 40여 회, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
+    "items": [
+      {
+        "type": "update",
+        "id": "recraft-image",
+        "text": "Recraft — 공식 문서 기준 무료 계정 하루 30크레딧으로 정정 (기존 \"스타일당 하루 3회\" 표기는 공식 확인 불가)"
+      },
+      {
+        "type": "check",
+        "text": "13개 항목 재확인 (Qwen Chat 영상·remove.bg·Replit·Rodin·TopMediai·Tripo·Treblo + 이벤트 5건: CodeBuddy·카카오톡 ChatGPT·Media.io·OpenCode·Qoder) — Recraft 외 변경 없음"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "summary": "신규·변경 없음, 17개 항목 재확인 — 미·중·한·일 검색 50여 회, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
     "items": [
