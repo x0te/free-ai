@@ -1375,7 +1375,7 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-11-05",
+    "lastVerified": "2026-12-02",
     "sources": [
       {
         "title": "Qwen-Image: Crafting with Native Text Rendering (Qwen Chat에서 'Image Generation' 선택)",
@@ -2251,7 +2251,7 @@
       "commercialUse": "불명",
       "signup": "로그인 필요 (보고)",
       "korea": "가능",
-      "notes": "무료 생성물은 7일간만 보관(멤버십은 영구 보관). 페이지에 무료 편집 횟수 카운터도 보여 '무제한' 범위가 모호함. 유료 전용(추정): Nano Banana Pro·Seedream 무제한."
+      "notes": "무료 생성물은 7일간만 보관(멤버십은 영구 보관). 페이지에 무료 편집 횟수 카운터도 보여 '무제한' 범위가 모호함. 유료 전용(추정): Nano Banana Pro·Seedream 무제한. 워터마크: Media.io 홈페이지는 무료 결과물에 워터마크 포함이라 안내하나 이미지 생성 페이지는 제한 없음으로 표기해 상충(확인 필요)."
     },
     "howTo": [
       "media.io 무제한 이미지 생성기 페이지 접속 후 로그인",
@@ -2266,7 +2266,7 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2026-12-02",
     "promo": {
       "text": "ToMoviee Lite 모델 선택 시 이미지 생성 무제한 무료 (페이지에 '기간 한정' 표기, 2026-08 말 게시)",
       "until": "불명"
@@ -2280,7 +2280,7 @@
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-02",
     "flags": {
       "reset": "unlimited",
       "watermark": "unknown",
@@ -2473,7 +2473,7 @@
         "date": "2026-07-03"
       }
     ],
-    "lastVerified": "2026-11-04",
+    "lastVerified": "2026-12-02",
     "category": "image",
     "added": "2026-09-29",
     "updated": "2026-09-30",
@@ -2542,7 +2542,7 @@
         "type": "official"
       }
     ],
-    "lastVerified": "2026-11-06",
+    "lastVerified": "2026-12-02",
     "category": "image",
     "added": "2026-09-29",
     "updated": "2026-09-30",

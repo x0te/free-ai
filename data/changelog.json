@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-02",
+    "summary": "신규 없음, 13개 항목 재확인 — Media.io 워터마크 표기 상충 메모. 미·중·한·일 검색 35회+, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
+    "items": [
+      {
+        "type": "update",
+        "id": "mediaio-image",
+        "text": "Media.io — 무료 결과물 워터마크 표기가 페이지마다 상충한다는 점 메모 추가"
+      },
+      {
+        "type": "check",
+        "text": "13개 항목 재확인 (YuE2·Qwen Chat·Qwen Chat 이미지·Raphael·Trae·TTSMaker·Udio·Genspark·SeaArt 이미지/영상·Upscayl·카카오톡 ChatGPT·CodeBuddy) — Media.io 외 변경 없음"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "summary": "Recraft 무료 한도 정정(하루 30크레딧), 13개 항목 재확인 — 미·중·한·일 검색 40여 회, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
     "items": [
