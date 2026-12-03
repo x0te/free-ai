@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-03",
+    "summary": "신규 없음, 14개 항목 재확인 — Qoder 후속 스텔스 모델(HungerG) 이벤트 종료 메모. 미·중·한·일 검색 30회+, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
+    "items": [
+      {
+        "type": "update",
+        "id": "qoder-code",
+        "text": "Qoder — 후속 스텔스 모델 HungerG 무료 이벤트(11/23~11/30) 종료 메모, Qoduck 지속 여부는 미확인"
+      },
+      {
+        "type": "check",
+        "text": "14개 항목 재확인 (Typecast·v0·Venice·Viggle·Pixelbin·3D AI Studio·Firefly 2종·Vidu + 이벤트 5건: OpenCode·Qoder·카카오톡 ChatGPT·CodeBuddy·Media.io) — Qoder 외 변경 없음"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "summary": "신규 없음, 13개 항목 재확인 — Media.io 워터마크 표기 상충 메모. 미·중·한·일 검색 35회+, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
     "items": [

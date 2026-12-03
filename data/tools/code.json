@@ -1069,7 +1069,7 @@
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-11-06",
+    "lastVerified": "2026-12-03",
     "sources": [
       {
         "title": "v0 Pricing",
@@ -1150,7 +1150,7 @@
     "status": "active",
     "added": "2026-09-30",
     "updated": "2026-11-07",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "sources": [
       {
         "title": "Subscription & Limited-Time Daily Active Bonus - CodeBuddy Docs",
@@ -1201,7 +1201,7 @@
       "commercialUse": "불명 (명시적 금지 없음)",
       "signup": "이메일, Google 또는 GitHub 계정",
       "korea": "가능 (국제판 Qoder International. 중국 본토용 Qoder CN은 별도)",
-      "notes": "Qwen3.8-Flash 무료 이벤트는 종료됨. 매일 100크레딧 이벤트는 종료일 미정이었으나 11/6 이후 지속 여부를 공식 문서에서 확인하지 못함(앱에서 확인 필요). Pro 체험은 1인 1계정, 가상머신에서는 체험 불가, 중복 계정은 정지. 팀·엔터프라이즈 계정은 이벤트 제외. [11/14] 11/7(싱가포르 시간)부터 Qoder International 개인 계정(무료 포함)에 스텔스 모델 'Qoduck' 일일 무료 사용량 이벤트가 시작된 것으로 보도됨(출처: 미디어 2곳, 공식 문서는 직접 열람 못 함). 일일 수량·종료일 미공개, 팀·엔터프라이즈 제외, IDE·JetBrains 플러그인·CLI는 이벤트 미지원이라는 보도가 있어 지원 범위는 앱에서 확인 필요. Qwen4 설 등 모델 정체는 추측."
+      "notes": "Qwen3.8-Flash 무료 이벤트는 종료됨. 매일 100크레딧 이벤트는 종료일 미정이었으나 11/6 이후 지속 여부를 공식 문서에서 확인하지 못함(앱에서 확인 필요). Pro 체험은 1인 1계정, 가상머신에서는 체험 불가, 중복 계정은 정지. 팀·엔터프라이즈 계정은 이벤트 제외. [11/14] 11/7(싱가포르 시간)부터 Qoder International 개인 계정(무료 포함)에 스텔스 모델 'Qoduck' 일일 무료 사용량 이벤트가 시작된 것으로 보도됨(출처: 미디어 2곳, 공식 문서는 직접 열람 못 함). 일일 수량·종료일 미공개, 팀·엔터프라이즈 제외, IDE·JetBrains 플러그인·CLI는 이벤트 미지원이라는 보도가 있어 지원 범위는 앱에서 확인 필요. Qwen4 설 등 모델 정체는 추측. [12/3] 후속 스텔스 모델 HungerG는 개인 계정 무료 이벤트가 11/23~11/30(싱가포르 시간)로 종료된 것으로 보도됨. Qoduck 이벤트의 현재 지속 여부는 12/3 기준 확인하지 못함(앱에서 확인 필요)."
     },
     "flags": {
       "reset": "daily",
@@ -1225,8 +1225,8 @@
     "confidence": "medium",
     "status": "active",
     "added": "2026-09-30",
-    "updated": "2026-11-24",
-    "lastVerified": "2026-12-01",
+    "updated": "2026-12-03",
+    "lastVerified": "2026-12-03",
     "sources": [
       {
         "title": "Qoder Docs — Off-Peak Rate (Qwen3.8-Flash 무료 11/6 16:00 UTC 종료 명시)",
@@ -1429,7 +1429,7 @@
     "status": "active",
     "added": "2026-10-15",
     "updated": "2026-11-10",
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2026-12-03",
     "sources": [
       {
         "title": "OpenCode Zen 문서 (무료 모델 가격표·데이터 정책)",
