@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-04",
+    "summary": "신규 없음, 14개 항목 재확인 — AI Studios 무료 크레딧 표기 상충 메모. 미·중·한·일 검색 30회+, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
+    "items": [
+      {
+        "type": "update",
+        "id": "ai-studios-video",
+        "text": "AI Studios — 공식 도움말은 가입 시 12크레딧·워터마크로 안내해 요금 페이지(16크레딧)와 상충한다는 점 메모"
+      },
+      {
+        "type": "check",
+        "text": "14개 항목 재확인 (Vheer 2종·WaveSpeed·YouTube Shorts·AI Studios·AI21·AI Horde·AIVA·Atoms + 이벤트 5건: 카카오톡 ChatGPT·CodeBuddy·Media.io·OpenCode·Qoder) — AI Studios 외 변경 없음"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "summary": "신규 없음, 14개 항목 재확인 — Qoder 후속 스텔스 모델(HungerG) 이벤트 종료 메모. 미·중·한·일 검색 30회+, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
     "items": [
