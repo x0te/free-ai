@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-05",
+    "summary": "신규 없음, 12개 항목 재확인 — 외부 사이트 직접 접속 불가로 검색 스니펫 기준. 미·중·한·일 검색 31회",
+    "items": [
+      {
+        "type": "check",
+        "text": "12개 항목 재확인 (Vrew 2종·Base44·Bolt.new·Cartesia·ChatGPT·Cohere·ChatGPT for Kakao·CodeBuddy·Media.io·Qoder·OpenCode) — 변경 없음"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "summary": "신규 없음, 14개 항목 재확인 — AI Studios 무료 크레딧 표기 상충 메모. 미·중·한·일 검색 30회+, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
     "items": [
