@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-07",
+    "summary": "신규 1(Tad AI 음악), 변경 2 — Inception 현행 모델 정정·MakerWorld 체험 2회 확정, 21개 항목 재확인. 미·중·한·일 검색 53회, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
+    "items": [
+      {
+        "type": "new",
+        "id": "tad-music",
+        "text": "Tad AI — 무료 플랜 월 21크레딧(곡 최대 2개) 추가, 상업 이용은 공식·제3자 표기 상충"
+      },
+      {
+        "type": "update",
+        "id": "inception-chat",
+        "text": "Inception — 1억 토큰 무료는 그대로, Mercury 2·2.5는 신규 사용자 불가·Mercury 3가 현행 모델로 정정"
+      },
+      {
+        "type": "update",
+        "id": "makerworld-3d",
+        "text": "MakerWorld MakerLab — Image to 3D 계정당 무료 체험 2회로 수치 확정"
+      },
+      {
+        "type": "check",
+        "text": "21개 항목 재확인 (Lumo·Kilo Code·Loudly·LTX Studio 2종·Canva 2종·Magic Hour·Manus·Neural4D·ChatGPT for Kakao·CodeBuddy·Qoder·Media.io·OpenCode·Suno·ElevenLabs 3종 등) — 위 변경 외 그대로. Musicful·Perso·뤼튼은 수치 확인 못해 lastVerified 유지"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "summary": "신규 없음, 14개 항목 재확인 — 외부 사이트 직접 접속 불가로 검색 스니펫 기준. 미·중·한·일 검색 31회",
     "items": [

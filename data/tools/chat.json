@@ -123,7 +123,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2026-12-07",
     "promo": {
       "text": "만 19~34세 · ChatGPT 유료 플랜 첫 이용(또는 유료 종료 후 90일 경과) 대상 ChatGPT Plus 2개월 무료 — 결제수단 등록 불필요, 자동결제 없음, 1인 1회, 모바일로 참여",
       "until": "혜택 소진 시까지 (조기 종료 가능)"
@@ -1982,7 +1982,7 @@
     "status": "active",
     "added": "2026-10-15",
     "updated": "2026-10-15",
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "What is the current membership pricing for Manus? (Free: 300 daily credits, Manus 2.0 Lite)",
@@ -2020,11 +2020,10 @@
     "logo": "inception",
     "logoDomain": "inceptionlabs.ai",
     "models": [
-      "Mercury 2.5 (확산형 언어모델)",
-      "Mercury 2",
+      "Mercury 3 (확산형 언어모델)",
       "Mercury Voice"
     ],
-    "headline": "Inception 새 계정 1억 토큰 무료(10/8에 1천만→1억, 결제 정보 불필요) → Mercury 2.5로 입력 1천·출력 500토큰 대화 약 6만 6천 회",
+    "headline": "Inception 새 계정 1억 토큰 무료(결제 정보 불필요) → 현행 Mercury 3 API 사용 (Mercury 2·2.5는 신규 사용자 불가)",
     "description": "확산(diffusion) 방식 언어모델 Mercury를 만드는 Inception Labs의 API 플랫폼입니다. 10월 8일부터 새 계정마다 1억 토큰을 무료로 주며(기존 1천만), 결제 정보 없이 API 키를 받아 쓸 수 있습니다. 브라우저에서 써 보는 Mercury Chat도 따로 있습니다.",
     "freeTier": {
       "quota": "새 계정 1회 1억 토큰 (결제 정보 불필요). 무료 등급 속도 제한도 10배 상향(수치 미공개). 소진 후에는 결제 정보 등록 필요",
@@ -2033,7 +2032,7 @@
       "commercialUse": "불명",
       "signup": "Inception 플랫폼 계정 가입, 카드 불필요",
       "korea": "불명",
-      "notes": "API 중심 서비스라 일반 채팅 앱이 아님(코드나 OpenAI 호환 클라이언트 필요). Mercury Chat(chat.inceptionlabs.ai)은 브라우저 체험용으로 안내되지만 무료 한도는 미확인. 1억 토큰 유효기간 미공지. 참고 단가: Mercury 2.5 입력 $0.04·출력 $0.15/100만 토큰(할인가)."
+      "notes": "API 중심 서비스라 일반 채팅 앱이 아님(코드나 OpenAI 호환 클라이언트 필요). Mercury Chat(chat.inceptionlabs.ai)은 브라우저 체험용으로 안내되지만 무료 한도는 미확인. 1억 토큰 유효기간 미공지. 공식 모델 페이지 기준 Mercury 2·2.5는 신규 사용자에게 더 이상 제공되지 않고 Mercury 3가 현행 주력 모델. 1억 토큰이 계정 단위인지 API 키 단위인지는 문서마다 표현이 다름."
     },
     "flags": {
       "reset": "once",
@@ -2044,7 +2043,7 @@
     "howTo": [
       "platform.inceptionlabs.ai에서 가입 후 API 키 발급",
       "OpenAI 호환 클라이언트에 base URL https://api.inceptionlabs.ai/v1 과 키 입력",
-      "모델 mercury-2.5 선택 (브라우저 체험은 chat.inceptionlabs.ai)"
+      "모델은 현행 Mercury 3 선택 (브라우저 체험은 chat.inceptionlabs.ai)"
     ],
     "tags": [
       "가입시1회",
@@ -2056,9 +2055,15 @@
     "confidence": "medium",
     "status": "active",
     "added": "2026-10-15",
-    "updated": "2026-10-15",
-    "lastVerified": "2026-11-10",
+    "updated": "2026-12-07",
+    "lastVerified": "2026-12-07",
     "sources": [
+      {
+        "title": "Models - Inception Docs (Mercury 2·2.5 신규 사용자 불가, Mercury 3 현행)",
+        "url": "https://www.inceptionlabs.ai/models",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Mercury 2: 10x free tokens (Inception 블로그, 새 API 키마다 1억 토큰)",
         "url": "https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens",
@@ -2197,7 +2202,7 @@
     "status": "active",
     "added": "2026-10-15",
     "updated": "2026-10-15",
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "Lumo Pricing (Lumo Free / Plus)",

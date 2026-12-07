@@ -38,7 +38,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "Understanding your AI usage (Canva Help Center)",
@@ -1051,7 +1051,7 @@
     "status": "active",
     "added": "2026-10-15",
     "updated": "2026-10-15",
-    "lastVerified": "2026-11-11",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "Neural4D Pricing (무료 ≈월 20모델, 생성 10크레딧, 무료 생성물 퍼블릭 도메인)",
@@ -1156,11 +1156,11 @@
       "Meshy 6",
       "Rodin Gen-2"
     ],
-    "headline": "MakerWorld MakerLab: 계정당 기능별 무료 체험(횟수 비공개)으로 Tripo·Hunyuan 3D·Meshy 등 Image to 3D 시험, 이후 1회 24~45크레딧",
+    "headline": "MakerWorld MakerLab: 계정당 Image to 3D 무료 체험 2회(공식 가이드) → Tripo·Hunyuan 3D·Meshy 등 시험, 이후 1회 24~45크레딧",
     "description": "Bambu Lab의 3D 프린팅 모델 공유 사이트 MakerWorld 안에 있는 AI 도구 모음(MakerLab)의 이미지→3D 기능입니다. Tripo, Hitem3D, Hunyuan 3D, Meshy, Rodin 같은 외부 모델을 골라 프린트용 모델로 만듭니다. 2026년 6월 개편으로 매달 주던 무료 크레딧 대신 계정당 정해진 체험 횟수를 주는 방식으로 바뀌었습니다.",
     "freeTier": {
-      "quota": "계정당 기능별 무료 체험 횟수 (수량 비공개, 캠페인으로 추가 지급될 수 있음). 체험 소진 후 크레딧 차감: Tripo AI 3.1 24, Hitem3D 2.1 24, Hunyuan 3D 3.1 28, Meshy 6 45, Rodin Gen-2 45크레딧/회. 커뮤니티 활동으로 모은 MakerWorld 포인트를 80포인트 → 600크레딧으로 교환 가능",
-      "reset": "가입 시 1회 (기능별 체험 횟수, 수량 비공개)",
+      "quota": "계정당 Image to 3D 무료 체험 2회(공식 가이드, 매월 리셋 없음·소진 후 재충전 없음; 캠페인으로 추가 지급될 수 있음). 체험 소진 후 크레딧 차감: Tripo AI 3.1 24, Hitem3D 2.1 24, Hunyuan 3D 3.1 28, Meshy 6 45, Rodin Gen-2 45크레딧/회. 커뮤니티 활동으로 모은 MakerWorld 포인트를 80포인트 → 600크레딧으로 교환 가능",
+      "reset": "가입 시 1회 (Image to 3D 체험 2회)",
       "watermark": "불명",
       "commercialUse": "불명",
       "signup": "Bambu Lab / MakerWorld 계정",
@@ -1184,13 +1184,13 @@
       "멀티모델",
       "3D프린팅",
       "이미지→3D",
-      "수량불명"
+      "체험2회"
     ],
     "confidence": "low",
     "status": "limited",
     "added": "2026-10-15",
-    "updated": "2026-10-15",
-    "lastVerified": "2026-11-11",
+    "updated": "2026-12-07",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "MakerLab Credits: Complete Guide (Image to 3D 모델별 차감량, 무료 체험 우선 적용)",
