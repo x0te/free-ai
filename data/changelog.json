@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-08",
+    "summary": "신규 없음, 변경 1(Ollama 무료 지속 여부 불확실 표기), 10개 항목 재확인 — 외부 사이트 직접 접속 불가로 검색 스니펫 기준. 미·중·한·일 검색 44회",
+    "items": [
+      {
+        "type": "update",
+        "id": "ollama-chat",
+        "text": "Ollama Cloud — 10월 말 가입 스타터 크레딧이 사라졌다는 서드파티 보도가 있어 신뢰도를 낮추고 확인 필요로 표기"
+      },
+      {
+        "type": "check",
+        "text": "10개 항목 재확인 (Noiz·음독상·PicLumen·Pippit·Reve·Rovo Dev·Runway 2종·뤼튼·Ollama) — 위 변경 외 그대로. Musicful·Perso·Craiyon·Google Vids·MiniMax Code와 promo 5건은 수치 확인 못해 lastVerified 유지"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "summary": "신규 1(Tad AI 음악), 변경 2 — Inception 현행 모델 정정·MakerWorld 체험 2회 확정, 21개 항목 재확인. 미·중·한·일 검색 53회, 외부 사이트 직접 접속 불가로 검색 스니펫 기준",
     "items": [

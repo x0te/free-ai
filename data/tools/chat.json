@@ -1298,7 +1298,7 @@
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-11-07",
+    "lastVerified": "2026-12-08",
     "sources": [
       {
         "title": "뤼튼(Wrtn) 사용법 정리: 도구 19종과 무료 범위 - 준이아빠블로그",
@@ -2246,7 +2246,7 @@
       "commercialUse": "불명",
       "signup": "ollama.com 계정",
       "korea": "가능",
-      "notes": "2026년 8월 31일 요금 개편으로 무료는 '스타터 모델 소량'으로 정리됨. 클라우드 모델은 이름에 :cloud 또는 -cloud 태그가 붙음. Pro $20/월(무료 대비 약 50배), Max $100/월."
+      "notes": "2026년 8월 31일 요금 개편으로 무료는 '스타터 모델 소량'으로 정리됨. 클라우드 모델은 이름에 :cloud 또는 -cloud 태그가 붙음. Pro $20/월(무료 대비 약 50배), Max $100/월. [12/8] 11월 말 서드파티 가이드는 10/26~27에 가입 스타터 크레딧이 사라져 무료 클라우드가 없어졌다고 보도(공식 미확인, 8월 요금 개편 글과 상충) — 계정 화면에서 실제 사용 가능 여부 확인 필요."
     },
     "flags": {
       "reset": "monthly",
@@ -2269,8 +2269,8 @@
     "confidence": "low",
     "status": "limited",
     "added": "2026-10-15",
-    "updated": "2026-10-15",
-    "lastVerified": "2026-11-12",
+    "updated": "2026-12-08",
+    "lastVerified": "2026-12-08",
     "sources": [
       {
         "title": "Ollama Pricing (Free: starter models, 1 concurrent request)",
