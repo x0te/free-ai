@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-09",
+    "summary": "신규 없음, 종료 1(Ideogram 신규 가입 무료 크레딧 폐지), 12개 항목 재확인 — 외부 사이트 직접 접속 불가로 검색 스니펫 기준. 미·중·한·일 검색 약 50회",
+    "items": [
+      {
+        "type": "ended",
+        "id": "ideogram-image",
+        "text": "Ideogram — 2026-11-26부터 신규 가입 계정은 무료 크레딧 없음 (기존 무료 계정만 주 30크레딧 유지)"
+      },
+      {
+        "type": "check",
+        "text": "12개 항목 재확인 (Soundful·Soundverse·Stable Audio·Tensor.Art·Agnes 3종·ttsMP3·Craiyon·VocalRemover·CodeBuddy·Media.io) — 변경 없음. Musicful·Perso·MiniMax Code·Tencent 위안바오·Google Vids·Qoder·OpenCode와 카카오 ChatGPT promo는 수치 확인 못해 lastVerified 유지"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "summary": "신규 없음, 변경 1(Ollama 무료 지속 여부 불확실 표기), 10개 항목 재확인 — 외부 사이트 직접 접속 불가로 검색 스니펫 기준. 미·중·한·일 검색 44회",
     "items": [

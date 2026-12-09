@@ -777,16 +777,16 @@
     "models": [
       "Ideogram 4.0"
     ],
-    "headline": "Ideogram 4.0 → 무료 계정 주 30 크레딧 (Google·Apple 가입 계정만, 포스터·로고 글자에 강함)",
+    "headline": "Ideogram: 2026-11-26 이후 신규 가입 계정은 무료 크레딧 없음 (이전 가입자·크리에이터 배지 계정만 주 30 크레딧 유지)",
     "description": "이미지 속 글자(타이포그래피)를 정확하게 그리는 것으로 유명한 서비스. 최신 Ideogram 4.0은 투명 배경, 스타일 제어, 편집 안정성이 좋아졌다. 포스터, 로고, 썸네일 문구 작업에 알맞다.",
     "freeTier": {
-      "quota": "주 30 크레딧 (공식 도움말 기준, Google 또는 Apple 계정으로 가입한 경우만 지급 — 매주 토요일 00:00 UTC 초기화)",
+      "quota": "신규 가입(2026-11-26 03:30 UTC 이후, 크리에이터 배지 없음)은 무료 크레딧 0. 그 전에 가입해 무료 크레딧을 받던 계정은 주 30크레딧 유지 (공식 문서 보도 기준). Google·Apple 연결로도 지급되지 않음",
       "reset": "매주",
       "watermark": "없음/불명",
       "commercialUse": "Ideogram은 생성물의 소유권을 주장하지 않음(약관 준수 시 사용 가능)",
-      "signup": "Google 또는 Apple 계정 (Microsoft·이메일+비밀번호 가입은 무료 크레딧 없음 — 같은 인증 이메일의 Google/Apple 로그인을 연결하면 지급)",
+      "signup": "신규 가입자는 무료 생성 불가 (기존 계정만 해당)",
       "korea": "가능",
-      "notes": "무료 플랜 이미지는 공개되고, 비공개 생성은 유료다. 이전 표기(주 10 슬로 크레딧)에서 공식 문서가 주 30 크레딧으로 바뀌어 있어 정정했으며, 슬로 큐 여부는 문서에 따로 적혀 있지 않다. 커뮤니티 상위 창작자 타이틀을 받으면 주간 크레딧이 늘어난다는 기존 안내가 있었으나 이번에 재확인하지 못했다."
+      "notes": "2026-11-26 기준으로 신규 계정 무료 크레딧이 폐지됨 — 공식 문서(검색 스니펫 기준)에서 확인. 기존 무료 계정과 크리에이터 배지 계정은 유지. 사이트 표기를 ended로 바꾼 날(2026-12-09)로부터 30일 뒤 삭제 예정."
     },
     "howTo": [
       "ideogram.ai에 Google 또는 Apple 계정으로 가입 (Microsoft·이메일 가입은 무료 크레딧 없음)",
@@ -800,9 +800,15 @@
       "공개갤러리"
     ],
     "confidence": "medium",
-    "status": "active",
-    "lastVerified": "2026-11-24",
+    "status": "ended",
+    "lastVerified": "2026-12-09",
     "sources": [
+      {
+        "title": "Ideogram Docs - Signup and registration (2026-11-26부터 신규 계정 무료 크레딧 없음)",
+        "url": "https://docs.ideogram.ai/using-ideogram/getting-started/signup-and-registration",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Ideogram Docs - Free plan 30 credits/week (Google·Apple 가입만, 2026-10-15 확인본)",
         "url": "https://docs.ideogram.ai/plans-and-pricing/available-plans",
@@ -824,7 +830,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-11-24",
+    "updated": "2026-12-09",
     "flags": {
       "reset": "weekly",
       "watermark": "none",
@@ -2266,7 +2272,7 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-09",
     "promo": {
       "text": "ToMoviee Lite 모델 선택 시 이미지 생성 무제한 무료 (페이지에 '기간 한정' 표기, 2026-08 말 게시)",
       "until": "불명"
@@ -2986,7 +2992,7 @@
     "status": "active",
     "added": "2026-10-15",
     "updated": "2026-10-15",
-    "lastVerified": "2026-11-13",
+    "lastVerified": "2026-12-09",
     "sources": [
       {
         "title": "Tensor.Art Review 2026 (aisotools — 무료 크레딧 매일 갱신, 상업 이용은 모델 라이선스 기준)",
@@ -3349,7 +3355,7 @@
     "status": "active",
     "added": "2026-10-15",
     "updated": "2026-10-15",
-    "lastVerified": "2026-11-12",
+    "lastVerified": "2026-12-09",
     "sources": [
       {
         "title": "getimg.ai vs Craiyon: Quality, Features & Pricing Comparison (2026-04 — 무료는 광고·워터마크·대기, 상업 이용은 출처 표기, v5)",
@@ -3407,7 +3413,7 @@
     "status": "active",
     "added": "2026-11-14",
     "updated": "2026-11-14",
-    "lastVerified": "2026-11-14",
+    "lastVerified": "2026-12-09",
     "sources": [
       {
         "title": "Show HN: Agnes AI – Free multimodal API (text, image, video), OpenAI-compatible",
