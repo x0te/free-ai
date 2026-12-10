@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-10",
+    "summary": "신규·변경 없음, 7개 항목 재확인 — 외부 사이트 직접 접속 불가로 검색 스니펫 기준. 미·중·한·일 검색 약 48회",
+    "items": [
+      {
+        "type": "check",
+        "text": "7개 항목 재확인 (Arena Video·Google Vids·Claude·Venice·Vmake·Tunee·VOICEVOX) — 변경 없음. Musicful·Perso·MiniMax Code·Tencent 위안바오·Vozo·반디캠 AI 2종·ChatGPT Images와 promo 항목(카카오 ChatGPT·OpenCode·Qoder·CodeBuddy·Media.io)은 수치 확인 못해 lastVerified 유지"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "summary": "신규 없음, 종료 1(Ideogram 신규 가입 무료 크레딧 폐지), 12개 항목 재확인 — 외부 사이트 직접 접속 불가로 검색 스니펫 기준. 미·중·한·일 검색 약 50회",
     "items": [
