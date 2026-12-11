@@ -107,7 +107,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-11-17",
+    "lastVerified": "2026-12-11",
     "sources": [
       {
         "title": "Bing Image Creator 도움말 (부스트·모델·워터마크 설정)",
@@ -1612,7 +1612,7 @@
         "type": "official"
       }
     ],
-    "lastVerified": "2026-11-17",
+    "lastVerified": "2026-12-11",
     "category": "image",
     "added": "2026-09-29",
     "updated": "2026-09-29",

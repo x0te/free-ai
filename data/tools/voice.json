@@ -37,7 +37,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-11-17",
+    "lastVerified": "2026-12-11",
     "sources": [
       {
         "title": "클로바더빙 공식 사이트 (무료 사용 허용 범위 문구)",
@@ -1471,7 +1471,7 @@
       "commercialUse": "불명",
       "signup": "이메일/Google 계정 (카드 불필요)",
       "korea": "불명 (UI에 한국어 없음, TTS 80개 언어 지원)",
-      "notes": "무료: 동시 작업 1개. 외부 리뷰 일부는 과거 무료 포인트를 10포인트로 보고해 지급량이 바뀌어 왔음. 가입하지 않으면 다운로드·공유 불가."
+      "notes": "무료: 동시 작업 1개. 외부 리뷰 일부는 과거 무료 포인트를 10포인트로 보고해 지급량이 바뀌어 왔음. 가입하지 않으면 다운로드·공유 불가. 2026-12 확인: Vozo 공식 문서에는 웹에서 AI 더빙·립싱크 등 포인트 기능은 상위 플랜 필요라는 문구가 있어, 무료 20포인트로 실제 생성이 되는지는 출처마다 엇갈림."
     },
     "flags": {
       "reset": "once",
@@ -1493,11 +1493,11 @@
       "보이스클론",
       "워터마크"
     ],
-    "confidence": "medium",
+    "confidence": "low",
     "status": "active",
     "added": "2026-10-15",
-    "updated": "2026-10-15",
-    "lastVerified": "2026-11-14",
+    "updated": "2026-12-11",
+    "lastVerified": "2026-12-11",
     "sources": [
       {
         "title": "Vozo Pricing — Free $0: 20 AI points for trial use ≈ 6 AI dubbing minutes, no credit card required",

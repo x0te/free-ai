@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-11",
+    "summary": "신규 없음, 변경 1(Vozo 신뢰도 하향), 11개 항목 재확인 — 외부 사이트 직접 접속 불가로 검색 스니펫 기준. 미·중·한·일 검색 약 55회",
+    "items": [
+      {
+        "type": "update",
+        "id": "vozo-voice",
+        "text": "Vozo — 공식 문서에 웹 AI 더빙·립싱크는 상위 플랜 필요 문구, 무료 20포인트로 실제 생성되는지 엇갈려 신뢰도 낮춤"
+      },
+      {
+        "type": "check",
+        "text": "11개 항목 재확인 (Clipdrop·Bing Image Creator·클로바더빙·MiniMax Code·K-EXAONE·Arena 채팅/이미지·OpenCode·Qoder·카카오 ChatGPT·Vozo) — 수치 변경 없음. Musicful·Perso·Tencent 위안바오·반디캠 AI 2종·ChatGPT Images·Claude는 수치 확인 못해 lastVerified 유지"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "summary": "신규·변경 없음, 7개 항목 재확인 — 외부 사이트 직접 접속 불가로 검색 스니펫 기준. 미·중·한·일 검색 약 48회",
     "items": [
