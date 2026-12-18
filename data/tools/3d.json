@@ -1219,10 +1219,10 @@
       "Zookeeper (CAD 에이전트)",
       "Text-to-CAD"
     ],
-    "headline": "Zoo 무료 플랜: 매월 Zookeeper 사용 시간(양 비공개)으로 텍스트→CAD 모델 생성, STEP·STL 다운로드",
+    "headline": "Zoo 무료 플랜: 매월 약 $10 상당 Zookeeper 크레딧으로 텍스트→CAD 모델 생성, STEP·STL 다운로드",
     "description": "프롬프트로 편집 가능한 CAD 모델(KCL 코드 기반)을 만드는 Zoo의 CAD 에이전트 Zookeeper와 Zoo Design Studio입니다. 메시가 아닌 치수·구조가 살아 있는 기계 부품형 모델을 만들고 STEP·STL로 내보낼 수 있어 3D 프린팅·제품 설계용에 가깝습니다. 브라우저와 Mac·Windows·Linux 앱에서 씁니다.",
     "freeTier": {
-      "quota": "무료 플랜에 매월 Zookeeper 추론(reasoning) 사용 시간 포함 — 정확한 양은 요금표에서 동적으로 표시돼 확인 못 함. 과거 서드파티 자료는 '월 40 Text-to-CAD 크레딧'으로 소개(현행과 다를 수 있음)",
+      "quota": "무료 플랜에 매월 Zookeeper 사용 크레딧 약 $10 포함(Zoo의 Zookeeper 공지 기준, 초과분은 종량제). 과거 서드파티 자료의 '월 40 Text-to-CAD 크레딧'·'월 20분'은 이전 요금제로 보임",
       "reset": "매월 (계정 가입일 기준으로 보고됨, 이월 없음)",
       "watermark": "불명",
       "commercialUse": "불명",
@@ -1249,12 +1249,18 @@
       "한도비공개",
       "3D프린팅"
     ],
-    "confidence": "low",
+    "confidence": "medium",
     "status": "active",
     "added": "2026-10-15",
-    "updated": "2026-10-15",
-    "lastVerified": "2026-11-17",
+    "updated": "2026-12-18",
+    "lastVerified": "2026-12-18",
     "sources": [
+      {
+        "title": "Announcing Zookeeper, Our Conversational CAD Agent (Zoo)",
+        "url": "https://docs.zoo.dev/blog/announcing-zookeeper",
+        "type": "official",
+        "date": "2026"
+      },
       {
         "title": "Zoo Pricing (Free 플랜: 월 Zookeeper 사용 시간 포함)",
         "url": "https://zoo.dev/pricing",

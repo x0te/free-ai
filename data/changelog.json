@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-18",
+    "summary": "변경 2(Google Flow Veo 3.1 Fast·Quality 종료 반영, Zoo 무료 크레딧 정정), 신규 없음, 10개 항목 재확인. 미·중·한·일 검색 약 50회",
+    "items": [
+      {
+        "type": "update",
+        "id": "google-flow-video",
+        "text": "Google Flow — 12/5 Veo 3.1 Fast·Quality·Omni Flash 1.1 종료, 무료 일 50크레딧으로 Veo 3.1 Lite(720p, 10크레딧)·Omni Flash 1.2 사용"
+      },
+      {
+        "type": "fix",
+        "id": "zoo-3d",
+        "text": "Zoo — 무료 한도를 월 약 $10 상당 Zookeeper 크레딧으로 정정"
+      },
+      {
+        "type": "check",
+        "text": "10개 항목 재확인 (Claude·ChatGPT 이미지·Cursor·DeepSeek·Lovart·Clipchamp·ZCode·Suno 등). 공식 페이지 직접 접속이 막혀 검색 스니펫·기사 기준"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "summary": "신규 없음, 변경 1(Vozo 신뢰도 하향), 11개 항목 재확인 — 외부 사이트 직접 접속 불가로 검색 스니펫 기준. 미·중·한·일 검색 약 55회",
     "items": [
