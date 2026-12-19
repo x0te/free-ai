@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-19",
+    "summary": "신규 없음, 정정 1(Fish Audio API 무료 종료일 경과 표기), 14개 항목 재확인. 미·중·한·일 검색 약 45회",
+    "items": [
+      {
+        "type": "fix",
+        "id": "fish-audio-voice",
+        "text": "Fish Audio — API 무료 모델 s2.1-pro-free의 공지 종료일(11/30)이 지나 headline 정정, 연장 여부는 미확인(신뢰도 하향)"
+      },
+      {
+        "type": "check",
+        "text": "14개 항목 재확인 (Duck.ai·Dzine 이미지/영상·Antigravity·Dreamina 이미지·Qoder·Media.io·CodeBuddy·OpenCode·EaseMate·반디캠 이미지/영상·Copilot Audio·Devin Desktop)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "summary": "변경 2(Google Flow Veo 3.1 Fast·Quality 종료 반영, Zoo 무료 크레딧 정정), 신규 없음, 10개 항목 재확인. 미·중·한·일 검색 약 50회",
     "items": [

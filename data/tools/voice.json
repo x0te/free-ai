@@ -230,7 +230,7 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-11-18",
+    "lastVerified": "2026-12-19",
     "sources": [
       {
         "title": "MAI-Voice-2 — Microsoft AI (Try it: MAI Playground / Copilot Audio Expressions / Foundry)",
@@ -380,7 +380,7 @@
       "S2.1 Pro",
       "OpenAudio S1"
     ],
-    "headline": "웹 무료 월 8,000크레딧(약 7분)+보이스 클론 / 개발자용 S2.1 Pro API는 2026-11-30까지 사실상 무제한 무료",
+    "headline": "웹 무료 월 8,000크레딧(약 7분)+보이스 클론 / 개발자용 S2.1 Pro API는 당초 2026-11-30까지 무료로 공지 — 종료일 경과, 연장 여부 미확인",
     "description": "15초 샘플로 목소리를 복제할 수 있는 TTS·보이스 클론 플랫폼으로, 커뮤니티가 올린 수많은 공개 보이스를 쓸 수 있습니다. 2026년 6월 23일부터 최신 S2.1 Pro 모델을 신용카드 없이 API로 무료 개방(공정 사용 정책, 하드 캡 없음)해 개발자들 사이에서 화제가 됐습니다. 한국어를 포함한 83개 언어를 한 모델로 지원합니다.",
     "freeTier": {
       "quota": "웹: 월 8,000크레딧(최대 약 7분 생성), 1회 생성 최대 500자, 공개 보이스 슬롯 3개, 보이스 클론 포함. API: 모델 's2.1-pro-free'를 2026-11-30까지 무료(하드 글자 수 제한 없음, 공정 사용 정책)",
@@ -389,7 +389,7 @@
       "commercialUse": "웹 무료 플랜은 개인·비상업용(FAQ). 무료 API는 연매출 100만 달러 초과 기업은 사전 문의 필요",
       "signup": "이메일/Google 계정 (API 키 발급에 신용카드 불필요)",
       "korea": "가능 (한국어 지원)",
-      "notes": "무료 API는 SLA·지연시간 보장 없음, 요청 데이터가 모델 개선에 쓰일 수 있음. 웹은 표준 생성 속도. OpenRouter에서도 S2.1 Pro Free로 제공."
+      "notes": "무료 API는 SLA·지연시간 보장 없음, 요청 데이터가 모델 개선에 쓰일 수 있음. 웹은 표준 생성 속도. OpenRouter에서도 S2.1 Pro Free로 제공. [12/19 점검] API 무료 모델 s2.1-pro-free의 공지된 종료일(11/30)이 지났지만 OpenRouter·Vercel 목록에는 아직 무료로 표시됨 — 연장 여부는 공식 확인 못함. 웹 무료 플랜(월 8,000크레딧, 비상업)은 제3자 자료로 재확인."
     },
     "howTo": [
       "fish.audio 가입(카드 불필요)",
@@ -404,9 +404,9 @@
       "로그인필요",
       "기간한정"
     ],
-    "confidence": "high",
+    "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-11-20",
+    "lastVerified": "2026-12-19",
     "sources": [
       {
         "title": "Pricing & Plans - Fish Audio",
@@ -429,7 +429,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-19",
     "flags": {
       "reset": "monthly",
       "watermark": "unknown",
