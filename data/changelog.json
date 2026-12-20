@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-20",
+    "summary": "신규·변경 없음, 14개 항목 재확인(승격 이벤트 3개 포함). 미·중·한·일 검색 약 35회, 공식 페이지 직접 열람은 네트워크 제한으로 불가",
+    "items": [
+      {
+        "type": "check",
+        "text": "14개 항목 재확인 (Gamma·Gemini 앱 이미지·Sorceress·tts.ai·위안바오 이미지·Perso·Gemini Notebook 2종·Genspark·GitHub Copilot·Copilot 이미지·CodeBuddy·OpenCode·Media.io) — 검색 스니펫·공식 문서 요약 기준, 변경 없음"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "summary": "신규 없음, 정정 1(Fish Audio API 무료 종료일 경과 표기), 14개 항목 재확인. 미·중·한·일 검색 약 45회",
     "items": [
