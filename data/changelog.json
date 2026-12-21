@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-21",
+    "summary": "신규 2(가입 시 1회 2: RaoMusic·Freebeat), 10개 항목 재확인. 미·중·한·일 검색 약 55회, 공식 페이지 직접 열람은 네트워크 제한으로 불가",
+    "items": [
+      {
+        "type": "new",
+        "id": "raomusic-music",
+        "text": "RaoMusic — 가입 시 1회 50크레딧(노래 약 2곡), 신뢰도 낮음"
+      },
+      {
+        "type": "new",
+        "id": "freebeat-video",
+        "text": "Freebeat — 가입 시 1회 500크레딧, 음악 기반 영상(10초·720p·워터마크·비상업)"
+      },
+      {
+        "type": "check",
+        "text": "10개 항목 재확인 (Google Jules·Stitch·Flow 이미지·AI Studio 채팅/코드/음성·Grok·Civitai·Media.io 이미지·OpenCode) — 검색 스니펫·공식 문서 요약 기준, 변경 없음"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "summary": "신규·변경 없음, 14개 항목 재확인(승격 이벤트 3개 포함). 미·중·한·일 검색 약 35회, 공식 페이지 직접 열람은 네트워크 제한으로 불가",
     "items": [

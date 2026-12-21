@@ -1896,5 +1896,60 @@
         "date": "2026"
       }
     ]
+  },
+  {
+    "id": "raomusic-music",
+    "category": "music",
+    "access": "official",
+    "platform": "RaoMusic",
+    "vendor": "RaoMusic",
+    "url": "https://raomusic.com",
+    "logo": "raomusic",
+    "logoDomain": "raomusic.com",
+    "models": [],
+    "headline": "가입 시 1회 50크레딧 → 노래 약 2곡 (카드 불필요, 매월 충전 여부는 출처마다 달라 불명)",
+    "description": "텍스트나 가사를 입력하면 보컬이 들어간 완성곡과 연주곡을 만들어 주는 AI 작곡 서비스입니다. 신규 가입자에게 50크레딧을 주고, 이후에는 크레딧을 사서 쓰는 방식으로 보고됩니다.",
+    "freeTier": {
+      "quota": "가입 시 50크레딧(약 2곡 분량으로 보고). WAV 다운로드는 4크레딧, 뮤직비디오 생성은 6크레딧이 추가로 든다고 보고됨",
+      "reset": "가입 시 1회 (월 50크레딧 충전이라는 리뷰도 있어 불명)",
+      "watermark": "불명",
+      "commercialUse": "불명",
+      "signup": "이메일/소셜 계정",
+      "korea": "불명",
+      "notes": "출처마다 무료 플랜 유무가 엇갈림(한 곳은 무료 플랜 없음으로 표기). 공식 페이지는 이 세션에서 열지 못해 검색 요약으로만 확인함"
+    },
+    "howTo": [
+      "raomusic.com 가입",
+      "가사 또는 설명 입력 후 생성"
+    ],
+    "tags": [
+      "가입시1회",
+      "신규"
+    ],
+    "confidence": "low",
+    "status": "limited",
+    "flags": {
+      "reset": "once",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": false
+    },
+    "sources": [
+      {
+        "title": "RaoMusic — Product Hunt",
+        "url": "https://www.producthunt.com/products/raomusic/reviews",
+        "type": "community",
+        "date": "2026-12"
+      },
+      {
+        "title": "RaoMusic (SimilarLabs)",
+        "url": "https://similarlabs.com/p/raomusic",
+        "type": "news",
+        "date": "2026-12"
+      }
+    ],
+    "lastVerified": "2026-12-21",
+    "updated": "2026-12-21",
+    "added": "2026-12-21"
   }
 ]

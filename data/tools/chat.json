@@ -483,7 +483,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-11-22",
+    "lastVerified": "2026-12-21",
     "sources": [
       {
         "title": "Gemini API release notes (2026-09-02 Gemini 3.8 Flash GA, 2026-08-13 3.7 Flash GA, 2026-09-18 2.5 접근 제한)",
@@ -555,7 +555,7 @@
     ],
     "confidence": "medium",
     "status": "limited",
-    "lastVerified": "2026-11-22",
+    "lastVerified": "2026-12-21",
     "sources": [
       {
         "title": "Grok Pricing 2026: Plans, Weekly Usage Limits and API Costs - Fello AI (xAI removed the last free image access on March 19, 2026)",
