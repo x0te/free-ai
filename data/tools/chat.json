@@ -123,7 +123,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-12-11",
+    "lastVerified": "2026-12-22",
     "promo": {
       "text": "만 19~34세 · ChatGPT 유료 플랜 첫 이용(또는 유료 종료 후 90일 경과) 대상 ChatGPT Plus 2개월 무료 — 결제수단 등록 불필요, 자동결제 없음, 1인 1회, 모바일로 참여",
       "until": "혜택 소진 시까지 (조기 종료 가능)"
@@ -1581,7 +1581,7 @@
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-11-23",
+    "lastVerified": "2026-12-22",
     "sources": [
       {
         "title": "Rate Limits | GroqDocs",
@@ -1625,7 +1625,7 @@
     "description": "글쓰기 도구로 시작해 멀티모델 채팅·에이전트로 확장한 서비스. 무료 플랜은 카드 없이 '표준 채팅 모델'과 20크레딧을 제공한다. 요금표상 '무제한' 표기는 유료(Max/Pro) 칸에만 있고, 어떤 모델이 표준인지는 공개하지 않는다.",
     "freeTier": {
       "quota": "표준 채팅 모델 사용 가능(무료 칸에는 '무제한' 표기 없음) + 20크레딧. 예약 작업·고급 채팅 모델·이미지/영상 모델은 무료 미포함",
-      "reset": "불명 (크레딧 충전 주기 무료 플랜에 명시 없음)",
+      "reset": "매월 20크레딧으로 보고됨 (공식 무료 칸에 주기 명시 없음, 제3자 리뷰 기준)",
       "watermark": "해당 없음 (텍스트)",
       "commercialUse": "불명",
       "signup": "이메일·Google 계정 (카드 불필요)",
@@ -1644,7 +1644,7 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-11-23",
+    "lastVerified": "2026-12-22",
     "sources": [
       {
         "title": "HIX AI Pricing",
@@ -1653,7 +1653,7 @@
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-22",
     "flags": {
       "reset": "unknown",
       "watermark": "na",
@@ -1769,7 +1769,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-11-23",
+    "lastVerified": "2026-12-22",
     "sources": [
       {
         "title": "API Rate Limits | OpenRouter Docs",

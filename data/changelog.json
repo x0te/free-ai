@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-22",
+    "summary": "신규 없음, 18개 항목 재확인(이벤트 5개 포함), HIX 충전 주기 보강. 미·중·한·일 검색 약 55회, 공식 페이지 직접 열람은 네트워크 제한으로 불가",
+    "items": [
+      {
+        "type": "update",
+        "id": "hix-chat",
+        "text": "HIX AI — 무료 20크레딧은 매월 충전으로 보고됨(제3자 리뷰 기준)으로 보강"
+      },
+      {
+        "type": "check",
+        "text": "18개 항목 재확인 (Musicful·Freebuff·MyEdit·Bing Video Creator·FLORA·Gemini 음악·Groq·Hailuo·HeyGen·Hi3D·HIX·OpenRouter·PixAI + 이벤트 5종 ChatGPT 카카오·Qoder·CodeBuddy·Media.io·OpenCode) — 검색 스니펫·공식 문서 요약 기준, 그 외 변경 없음"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "summary": "신규 2(가입 시 1회 2: RaoMusic·Freebeat), 10개 항목 재확인. 미·중·한·일 검색 약 55회, 공식 페이지 직접 열람은 네트워크 제한으로 불가",
     "items": [
