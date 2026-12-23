@@ -1,0 +1,9 @@
+{
+  "summary@2d11b17f": "3 new entries for the free multimodal Agnes AI API (text, images, video), reflected Qoder's free \"Qoduck\" event — about 40 community searches across the US, China, Korea and Japan, based on search snippets as official pages could not be reached",
+  "item@7cb78029": "Agnes AI text — free Agnes-2.0-Flash API (per press reports, low confidence)",
+  "item@6ec367bf": "Agnes AI images — free Agnes-Image Flash API",
+  "item@e1968058": "Agnes AI video — free Agnes-Video-2.0 API (about 2 a minute)",
+  "item@2e302144": "Qoder — since 11/7 free accounts also get a daily free allowance of the stealth model Qoduck (amount and end date not published)",
+  "item@1cfe8b46": "Vmake — added a note that sources disagree on free export resolution (720p vs 1080p)",
+  "item@3c52ad13": "10 entries rechecked (ttsMP3, VOICEVOX, Vozo, Venice, Tunee, Media.io, OpenCode, CodeBuddy, Suno, Vmake) — Musicful, Dream Track, MyEdit, Perso, ZCode, Zoo, ChatGPT for Kakao, Freebuff and Claude not updated because evidence was lacking or conflicting"
+}
