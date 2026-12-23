@@ -1,0 +1,18 @@
+{
+  "headline@94825fd6": "Free Thai-specialized AI on web and API → Typhoon 2.5 at 200 requests a minute, document reading (OCR) at 20 a minute",
+  "description@ad192134": "Thai and English models released by Thailand's SCB group. In the web playground you can chat, read text from images and PDFs, and transcribe speech. The official docs describe the API as \"a research preview and free\".",
+  "quota@e7ac343b": "Free API. Typhoon 2.5 and 2.1: 5 requests a second, 200 a minute. OCR: 2 a second, 20 a minute. Speech recognition: 100 a minute",
+  "reset@6e64e33e": "Unknown (only per-second and per-minute limits are published)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@867a67cd": "Unknown (check the terms)",
+  "signup@116943e5": "Google account",
+  "korea@585f0eb5": "Unknown (the site opens in Korea; not checked past login)",
+  "notes@5ef9f5d1": "The service says it uses your data to improve its models, so it is better not to enter anything sensitive. We could not check its Korean quality.",
+  "howTo@c064ea29": "Log in with a Google account at playground.opentyphoon.ai.",
+  "howTo@f3f99090": "Choose Text, OCR or ASR and enter text, a document or audio.",
+  "howTo@f85f5c7d": "To use the API, get an API key and call it the OpenAI-compatible way.",
+  "tags@7386f4b7": "Thai",
+  "tags@f722286b": "login required",
+  "source@309b4915": "Typhoon API rate limits (official)",
+  "source@086f96cd": "Typhoon FAQ: free use (official)"
+}

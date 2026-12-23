@@ -1,0 +1,20 @@
+{
+  "headline@eb77ec45": "6,000 tokens a day without login → about 1,100 characters; 30,000 a day with a free account → about 5 audio clips of 1,000 characters",
+  "description@d8bee3f7": "A tool that reads text aloud with open voice models such as Kokoro. You can change the speed and pitch and download WAV or MP3. It shares the free daily tokens with images and chat.",
+  "quota@557ebef3": "6,000 tokens a day without login (about 1,100 characters), 30,000 tokens a day for accounts with a verified email (about 5 clips of 1,000 characters). 500 tokens per request + 5 tokens per character",
+  "reset@3424af0e": "Daily (00:00 UTC = 9 a.m. Korea time, no rollover)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@a0d036d0": "Allowed (official tool page: \"Commercial use OK\")",
+  "signup@9bdf7554": "No login needed (6,000 tokens a day). 30,000 tokens a day for accounts with a verified email",
+  "korea@2ebb4fd3": "Yes (official: available worldwide)",
+  "notes@df4c8394": "The daily tokens are shared by chat, images, music and voice. Video generation is for paid accounts only. Character counts are calculated for Kokoro; advanced voices cost more. We could not confirm Korean voice support. On 2026-12-23 we confirmed that Kokoro audio is generated without login.",
+  "howTo@2b43ddf0": "Open free.ai/tts (no sign-up needed)",
+  "howTo@654f457a": "Choose a language and voice and paste your text",
+  "howTo@a418ba4f": "Check the token cost shown, generate, then download",
+  "tags@840ed9fa": "daily refill",
+  "tags@18d8b9e7": "no login",
+  "tags@8103e666": "no watermark",
+  "tags@c70ebcad": "no card needed",
+  "source@954b228e": "Free.ai token guide",
+  "source@622bd0f3": "Free.ai pricing"
+}

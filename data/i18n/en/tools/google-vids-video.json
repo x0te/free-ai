@@ -1,18 +1,20 @@
 {
-  "headline@5dcf3991": "Google account → 3 AI videos a month of up to 15 seconds with Gemini Omni 1.2 Flash (reported)",
-  "description@36a4340c": "Google's browser-based video editor. When Gemini Omni 1.2 Flash was applied on November 5, 2026, it was reported that anyone with a Google account can make up to 3 free AI videos a month of up to 15 seconds each (changed from 6 clips a month with Omni 1.1 Flash in September). Its strength is a direct link to editing tools such as setting clip length and extending scenes.",
-  "quota@cc0ab76f": "3 a month, up to 15 seconds each (press reports on the 11/5 Omni 1.2 Flash update. Earlier information said 6 a month (clips + avatars combined), and some help text says 60 seconds a month, so figures conflict)",
+  "headline@e42448df": "Google account → 4 Omni 2.1 Flash AI videos a month, up to 25 through January 31, 2027",
+  "description@6a5c50de": "Google's browser-based video editor. With just a personal Google account you can make up to 4 AI videos a month for free, and up to 25 under a promo through January 31, 2027. Its strength is a direct link to editing tools such as setting clip length and extending scenes.",
+  "quota@1a8b8666": "4 a month. Up to 25 under a promo through January 31, 2027 (per the official Google blog on 12/16. The help page says 60 seconds a month, so the figures differ)",
   "reset@633522a8": "Monthly (1st of the month at 00:00 PT, no rollover)",
   "watermark@2f25eae5": "Includes SynthID (invisible)",
   "commercialUse@d79d0664": "Not stated (Google terms apply)",
   "signup@22f05e16": "Google account (personal accounts work)",
   "korea@60aaad1c": "Yes (all countries where Workspace is offered; AI avatars support Korean)",
-  "notes@c7095bd7": "Generation works only on desktop web (mobile is view only). The limit is based on secondary reports, so check the Google Vids help directly (we could not open the official page from our environment). Generation takes about 30 seconds.",
+  "notes@4c283727": "Generation works only on desktop web (mobile is view only). The maximum length per video is 15 seconds according to November reports; whether Omni 2.1 Flash changed this is not confirmed.",
   "howTo@781a02e3": "Go to vids.new in a PC browser and log in with a personal Google account",
   "howTo@7015f0de": "Select \"Create AI videos\"",
-  "howTo@21dd06ad": "Enter a prompt, set the clip length and generate — the limit of 6 a month is shared with avatars",
+  "howTo@e1304968": "Enter a prompt, set the clip length and generate.",
   "tags@5dbb598f": "monthly refill",
   "tags@f722286b": "login required",
   "tags@88400991": "new",
-  "tags@6240b02a": "desktop only"
+  "tags@6240b02a": "desktop only",
+  "source@ac4ad290": "Pepper.pl: 25 free Google Vids videos",
+  "promo@53fe7c79": "Up to 25 free AI videos for personal Google accounts too (normally 4 a month)"
 }
