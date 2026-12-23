@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "free-ai-today",
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "permissions": {
+    "reddit": true,
+    "redis": true,
+    "http": {
+      "enable": true,
+      "domains": ["api.github.com"]
+    }
+  },
+  "settings": {
+    "global": {
+      "githubToken": {
+        "type": "string",
+        "label": "GitHub token (contents: write, x0te/free-ai-reddit-feed only)",
+        "isSecret": true
+      }
+    }
+  },
+  "scheduler": {
+    "tasks": {
+      "collect-start": {
+        "endpoint": "/internal/scheduler/start",
+        "cron": "0 4,17 * * *"
+      },
+      "collect-step": {
+        "endpoint": "/internal/scheduler/step"
+      }
+    }
+  },
+  "triggers": {
+    "onAppInstall": "/internal/triggers/changed",
+    "onAppUpgrade": "/internal/triggers/changed"
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "Collect free AI posts now",
+        "description": "Runs the twice-daily collection right away.",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/collect"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch"
+  },
+  "dev": {
+    "subreddit": "free_ai_today_dev"
+  }
+}

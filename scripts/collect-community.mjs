@@ -8,6 +8,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { mdText } from './lib/http.mjs';
 import { collectFeeds, isFreeAiPost, termRegex } from './lib/feeds.mjs';
 import { collectReddit } from './lib/reddit.mjs';
+import { readRedditFeed } from './lib/reddit-feed.mjs';
 import { collectArchive, ARCHIVE_DAYS } from './lib/reddit-archive.mjs';
 import { loadSources, countryName, flag, FEED_METHODS } from './lib/sources.mjs';
 import { hotKeys } from './lib/hot-keys.mjs';
@@ -127,7 +128,7 @@ function writeReports(out, { sources, results, reddit, archive, hits, stamp, now
   const last = archive.state.latest ? kstDay(archive.state.latest) : '아직 받은 글 없음';
   const archiveLine = archive.status === 'off' ? '수집 꺼짐 → 검색으로 조사'
     : `Arctic Shift 게시판 ${archive.ok}/${archive.tried}곳 성공 · 요청 ${archive.requests}번 중 실패 ${archive.failures}번 · 마지막 글 날짜 ${last} · 최근 ${ARCHIVE_DAYS}일 신호 ${signals.length}개${archive.state.stopped ? ` · 오늘은 멈춤: ${archive.state.stopped}` : ''}`;
-  const redditLine = { skipped: archiveLine, ok: '공식 API 성공', failed: `공식 API 실패 — ${reddit.reason || '읽은 글 없음'}` }[reddit.status];
+  const redditLine = { skipped: archiveLine, ok: reddit.via === 'app' ? `앱이 모은 글 사용 (게시판 ${Number(reddit.read)}/${Number(reddit.total)}곳, ${kstDay(Date.parse(reddit.updated))} 갱신)` : '공식 API 성공', failed: `공식 API 실패 — ${reddit.reason || '읽은 글 없음'}` }[reddit.status];
 
   // 나라: 최근 글이 많은 순
   const codes = [...new Set(sources.map((s) => s.country))];
@@ -203,10 +204,10 @@ async function main() {
   try { prev = JSON.parse(fs.readFileSync(path.join(arg('--prev') || '', 'state.json'), 'utf8')); } catch {}
 
   const subs = sources.filter((s) => s.method === 'reddit-api');
-  // 기본은 아카이브, Secrets 가 있으면 공식 API. 어느 쪽이 실패해도 나머지 결과에는 영향이 없다
-  const redditJob = collectReddit(subs).then(async (reddit) => {
+  // Reddit 앱이 올린 새 파일이 있으면 그것을, 없으면 아카이브(Secrets 가 있으면 공식 API)를 쓴다. 어느 쪽이 실패해도 나머지 결과에는 영향이 없다
+  const redditJob = readRedditFeed(subs).then((feed) => feed || collectReddit(subs)).then(async (reddit) => {
     const useArchive = reddit.status === 'skipped';
-    return { reddit, archive: await collectArchive(useArchive ? subs : [], useArchive ? prev.archive : {}) };
+    return { reddit, archive: await collectArchive(useArchive ? subs : [], useArchive || reddit.via === 'app' ? prev.archive : {}) };
   });
   const [feeds, { reddit, archive }] = await Promise.all([collectFeeds(sources.filter((s) => FEED_METHODS.includes(s.method))), redditJob]);
   const results = [...feeds, ...reddit.results];

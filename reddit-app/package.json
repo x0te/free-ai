@@ -1,0 +1,22 @@
+{
+  "private": true,
+  "name": "free-ai-today",
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build && devvit playtest",
+    "login": "devvit login",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@devvit/start": "0.15.8",
+    "@devvit/web": "0.15.8",
+    "devvit": "0.15.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "typescript": "6.0.3",
+    "vite": "8.4.2"
+  }
+}
