@@ -148,6 +148,16 @@ function logo(t, size = 28) {
   return `<span class="logo logo-fallback" style="width:${size}px;height:${size}px" aria-hidden="true">${esc(t.platform.trim()[0] || '?')}</span>`;
 }
 
+// 화면에 보이는 날짜는 마지막 확인일. '최신순' 정렬은 마지막 변경일(updated)을 그대로 쓴다
+const checkedDate = (t) => t.lastVerified || t.updated;
+
+// 이벤트 마감 표시: 날짜면 '~MM.DD', '소진 시까지' 같은 조건이면 그 문구, 불명이면 표시하지 않음
+const promoUntil = (t) => {
+  const u = t.promo?.until || '';
+  if (/^\d{4}-\d{2}-\d{2}$/.test(u)) return `~${shortDate(u)}`;
+  return !u || /^불명/.test(u) ? '' : u;
+};
+
 function flagData(t) {
   const f = t.flags;
   return [
@@ -169,6 +179,7 @@ function row(t, { showCat = true } = {}) {
     WM_LABEL[f.watermark] ? `<span>${WM_LABEL[f.watermark]}</span>` : '',
     !f.login ? '<span>로그인 불필요</span>' : '',
     f.commercial === true ? '<span>상업 이용 가능</span>' : '',
+    `<span class="row-checked">확인 ${shortDate(checkedDate(t))}</span>`, // 좁은 화면용 (넓은 화면은 오른쪽 .row-date)
   ].filter(Boolean).join('');
   const badges = [
     t.status === 'ended' ? '<span class="badge badge-end">무료 불가</span>' : '',
@@ -185,13 +196,13 @@ function row(t, { showCat = true } = {}) {
       <div class="row-head">${esc(t.headline)}</div>
       <div class="row-meta">${meta}</div>
     </div>
-    <time class="row-date" datetime="${t.updated}" title="마지막 변경 ${t.updated}">${shortDate(t.updated)}</time>
+    <time class="row-date" datetime="${checkedDate(t)}" title="마지막 확인 ${checkedDate(t)} · 마지막 변경 ${t.updated}">확인 ${shortDate(checkedDate(t))}</time>
   </a>
 </li>`;
 }
 
 const toolbar = () => `<div class="toolbar" role="search">
-  <input id="q" type="search" placeholder="모델·사이트 검색  (예: 나노바나나, veo, suno)" autocomplete="off" aria-label="검색">
+  <div class="searchbar"><input id="q" type="search" placeholder="모델·사이트 검색  (예: 나노바나나, veo, suno)" autocomplete="off" aria-label="검색"></div>
   <div class="chips" role="group" aria-label="필터">
     <button type="button" class="chip" data-f="official">공식</button>
     <button type="button" class="chip" data-f="wrapper">Wrapper</button>
@@ -204,7 +215,7 @@ const toolbar = () => `<div class="toolbar" role="search">
   <div class="sortbar">
     <div class="seg" role="group" aria-label="정렬">
       <button type="button" data-sort="hot" aria-pressed="true">🔥 인기순</button>
-      <button type="button" data-sort="new" aria-pressed="false">최신순</button>
+      <button type="button" data-sort="new" aria-pressed="false" title="마지막 변경일 순">최신순</button>
     </div>
     <span class="hot-note">🔥 최근 30일 디시인사이드·클리앙·Hacker News 언급량 상위${hotData.updated ? ` · ${hotData.updated} 기준` : ''}</span>
   </div>
@@ -241,7 +252,7 @@ function layout({ title, desc, path: p, body, active = '', hero = '' }) {
 <meta name="twitter:title" content="${esc(fullTitle)}">
 <meta name="twitter:description" content="${esc(desc || config.tagline)}">
 <meta name="twitter:image" content="${abs('og.png')}">
-<script>try{var m=localStorage.getItem('theme');if(m==='light'||m==='dark')document.documentElement.dataset.theme=m}catch(e){}</script>
+<script>try{var m=localStorage.getItem('theme');if(m==='light'||m==='dark')document.documentElement.dataset.theme=m}catch(e){}document.documentElement.classList.add('js')</script>
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="${url('favicon.svg')}" type="image/svg+xml">
@@ -312,8 +323,14 @@ function changeItems(entry, limit = Infinity) {
 // ── 페이지 ─────────────────────────────────────────────────────
 const pages = {};
 
-// 홈
+// 홈: 카테고리마다 HOME_LIMIT개, 이벤트는 PROMO_LIMIT개만 펼친다. 나머지도 HTML에는 모두 들어 있다(검색·필터·SEO)
+const HOME_LIMIT = 10; // style.css 의 .rows-limited 규칙과 같은 값
+const PROMO_LIMIT = 3;
 {
+  const promoList = (list) =>
+    `<ul class="promo-list">${list
+      .map((t) => `<li><a href="${url('t/' + t.id + '/')}">${logo(t, 18)}<b>${esc(t.platform)}</b><span>${esc(t.promo.text)}</span>${promoUntil(t) ? `<time>${esc(promoUntil(t))}</time>` : ''}</a></li>`)
+      .join('')}</ul>`;
   const promos = sortTools(tools.filter(isPromoActive));
   const latest = changelog[0];
   const active = tools.filter((t) => t.status !== 'ended');
@@ -323,7 +340,8 @@ const pages = {};
       if (!list.length) return '';
       return `<section class="board" data-board>
   <div class="board-head"><h2><a href="${url('c/' + c.id + '/')}">${esc(c.name)}</a></h2><span class="count">${list.length}</span><a class="board-more" href="${url('c/' + c.id + '/')}">게시판 보기</a></div>
-  <ol class="rows">${list.map((t) => row(t, { showCat: false })).join('')}</ol>
+  <ol class="rows${list.length > HOME_LIMIT ? ' rows-limited' : ''}" id="rows-${c.id}">${list.map((t) => row(t, { showCat: false })).join('')}</ol>
+  ${list.length > HOME_LIMIT ? `<button type="button" class="more-btn" aria-expanded="false" aria-controls="rows-${c.id}" data-more="${esc(c.name)} ${list.length - HOME_LIMIT}개 더 보기">${esc(c.name)} ${list.length - HOME_LIMIT}개 더 보기</button>` : ''}
 </section>`;
     })
     .join('');
@@ -373,11 +391,9 @@ const pages = {};
     active: 'home',
     hero,
     body: `
-${promos.length ? `<section class="panel panel-promo"><h2>진행 중인 무료 이벤트</h2><ul class="promo-list">${promos
-      .map((t) => `<li><a href="${url('t/' + t.id + '/')}">${logo(t, 18)}<b>${esc(t.platform)}</b><span>${esc(t.promo.text)}</span>${t.promo.until && /^\d/.test(t.promo.until) ? `<time>~${shortDate(t.promo.until)}</time>` : ''}</a></li>`)
-      .join('')}</ul></section>` : ''}
-${latest ? `<section class="panel"><h2>${latest.date} 변경 사항 <a class="panel-more" href="${url('updates/')}">전체 로그</a></h2>${latest.summary ? `<p class="muted">${esc(latest.summary)}</p>` : ''}${changeItems(latest, 8)}</section>` : ''}
 ${toolbar()}
+${promos.length ? `<section class="panel panel-promo" data-browse><h2>진행 중인 무료 이벤트 <span class="count">${promos.length}</span></h2>${promoList(promos.slice(0, PROMO_LIMIT))}${promos.length > PROMO_LIMIT ? `<details class="promo-rest"><summary>이벤트 ${promos.length - PROMO_LIMIT}개 더 보기</summary>${promoList(promos.slice(PROMO_LIMIT))}</details>` : ''}</section>` : ''}
+${latest ? `<section class="panel" data-browse><h2>${latest.date} 변경 사항 <a class="panel-more" href="${url('updates/')}">전체 로그</a></h2>${latest.summary ? `<p class="muted">${esc(latest.summary)}</p>` : ''}${changeItems(latest, 8)}</section>` : ''}
 ${sections}`,
   });
 }
@@ -433,12 +449,12 @@ for (const t of tools) {
     ${logo(t, 44)}
     <div>
       <h1>${hotBadge(t)}${esc(t.platform)}</h1>
-      <p class="muted">${esc(t.vendor || '')}${t.vendor ? ' · ' : ''}<span class="tag tag-line">${ACCESS_LABEL[t.access] || esc(t.access)}</span>${t.status === 'ended' ? ' <span class="badge badge-end">무료 불가</span>' : t.status === 'limited' ? ' <span class="badge">제한적</span>' : ''}</p>
+      <p class="muted">${esc(t.vendor || '')}${t.vendor ? ' · ' : ''}<span class="tag tag-line">${ACCESS_LABEL[t.access] || esc(t.access)}</span>${t.status === 'ended' ? ' <span class="badge badge-end">무료 불가</span>' : t.status === 'limited' ? ' <span class="badge">제한적</span>' : ''} · <time datetime="${checkedDate(t)}" title="마지막 확인 ${checkedDate(t)} · 마지막 변경 ${t.updated}">확인 ${shortDate(checkedDate(t))}</time></p>
     </div>
   </header>
   ${t.models.length ? `<ul class="model-chips">${t.models.map((m) => `<li>${esc(m)}</li>`).join('')}</ul>` : ''}
   <p class="headline">${esc(t.headline)}</p>
-  ${isPromoActive(t) ? `<div class="promo-box"><b>이벤트</b> ${esc(t.promo.text)}${t.promo.until ? ` <span class="muted">(~${esc(t.promo.until)})</span>` : ''}</div>` : ''}
+  ${isPromoActive(t) ? `<div class="promo-box"><b>이벤트</b> ${esc(t.promo.text)}${promoUntil(t) ? ` <span class="muted">(${esc(promoUntil(t))})</span>` : ''}</div>` : ''}
   <dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
   <p><a class="cta" href="${safeHref(t.url)}" target="_blank" rel="noopener">${esc(t.platform)} 바로가기 ↗</a></p>
   <h2>소개</h2>
@@ -449,7 +465,7 @@ for (const t of tools) {
   ${t.sources.length ? `<h2>출처</h2><ul class="sources">${t.sources
       .map((s) => `<li><span class="stype">${s.type === 'official' ? '공식' : s.type === 'community' ? '커뮤니티' : '뉴스'}</span><a href="${safeHref(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.title || s.url)}</a>${s.date ? `<span class="muted"> · ${esc(s.date)}</span>` : ''}</li>`)
       .join('')}</ul>` : ''}
-  <p class="verify">${t.status !== 'ended' ? `${t.isHot ? '🔥 ' : ''}화제성: 최근 30일 커뮤니티 언급 약 ${(t.hot.dc + t.hot.clien + t.hot.hn).toLocaleString('ko-KR')}건 (디시 ${t.hot.dc.toLocaleString('ko-KR')} · 클리앙 ${t.hot.clien.toLocaleString('ko-KR')} · HN ${t.hot.hn.toLocaleString('ko-KR')})<br>` : ''}마지막 확인 ${esc(t.lastVerified || t.updated)} · 신뢰도 <span class="conf conf-${esc(t.confidence)}">${CONF_LABEL[t.confidence] || esc(t.confidence)}</span> · 등록 ${esc(t.added)}<br>무료 조건은 예고 없이 바뀝니다. 틀리거나 바뀐 정보는 아래 댓글로 알려주세요.</p>
+  <p class="verify">${t.status !== 'ended' ? `${t.isHot ? '🔥 ' : ''}화제성: 최근 30일 커뮤니티 언급 약 ${(t.hot.dc + t.hot.clien + t.hot.hn).toLocaleString('ko-KR')}건 (디시 ${t.hot.dc.toLocaleString('ko-KR')} · 클리앙 ${t.hot.clien.toLocaleString('ko-KR')} · HN ${t.hot.hn.toLocaleString('ko-KR')})<br>` : ''}마지막 확인 ${esc(checkedDate(t))} · 마지막 변경 ${esc(t.updated)} · 신뢰도 <span class="conf conf-${esc(t.confidence)}">${CONF_LABEL[t.confidence] || esc(t.confidence)}</span> · 등록 ${esc(t.added)}<br>무료 조건은 예고 없이 바뀝니다. 틀리거나 바뀐 정보는 아래 댓글로 알려주세요.</p>
   <section class="comments"><h2>댓글 · 사용 후기</h2>${comments('tool:' + t.id)}</section>
 </article>`,
   });
@@ -479,7 +495,7 @@ for (const t of tools) {
     path: 'models/',
     active: 'models',
     body: `<section class="intro intro-sm"><h1>모델별 보기</h1><p class="muted">같은 모델이라도 사이트마다 무료 한도가 다릅니다. 모델 이름 → 무료로 쓸 수 있는 곳.</p></section>
-<div class="toolbar"><input id="q" type="search" placeholder="모델 검색 (예: nano banana, veo 3.1, seedance)" autocomplete="off" aria-label="모델 검색"></div>
+<div class="toolbar" role="search"><div class="searchbar"><input id="q" type="search" placeholder="모델 검색 (예: nano banana, veo 3.1, seedance)" autocomplete="off" aria-label="모델 검색"></div></div>
 <p class="empty" id="empty" hidden>찾는 모델이 없습니다.</p>
 ${groups}`,
   });

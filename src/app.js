@@ -38,8 +38,21 @@ if (slot) {
   const chips = [...document.querySelectorAll('.chip[data-f]')];
   const active = new Set();
 
+  // 목록 중간까지 내린 상태에서 검색·필터를 바꾸면 결과가 고정 영역 위로 숨지 않게 첫 결과로 이동
+  function showResults() {
+    const first = [...boards, empty].find((el) => el && !el.hidden);
+    if (!first) return;
+    const pinned = [...document.querySelectorAll('.site-head, .searchbar, .toolbar')]
+      .filter((el) => getComputedStyle(el).position === 'sticky')
+      .reduce((max, el) => Math.max(max, el.getBoundingClientRect().bottom), 0);
+    const top = first.getBoundingClientRect().top;
+    if (scrollY > 0 && top < pinned) scrollBy(0, top - pinned - 12);
+  }
+
   function apply() {
     const terms = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    // 검색·필터 중에는 '더 보기' 접힘을 풀고 이벤트·변경 사항 패널을 숨긴다 (style.css .is-filtering)
+    root.classList.toggle('is-filtering', terms.length > 0 || active.size > 0);
     for (const el of items) {
       const text = el.dataset.q;
       const flags = (el.dataset.flags || '').split(' ');
@@ -53,15 +66,17 @@ if (slot) {
     }
     if (empty) empty.hidden = any;
   }
+  const update = () => { apply(); showResults(); };
 
-  q.addEventListener('input', apply);
+  q.addEventListener('input', update);
+  if (q.value) apply(); // 뒤로 가기로 검색어가 복원된 경우
   for (const c of chips) {
     c.setAttribute('aria-pressed', 'false');
     c.addEventListener('click', () => {
       const f = c.dataset.f;
       active.has(f) ? active.delete(f) : active.add(f);
       c.setAttribute('aria-pressed', String(active.has(f)));
-      apply();
+      update();
     });
   }
 
@@ -80,6 +95,17 @@ if (slot) {
         );
         list.append(...rows);
       }
+    });
+  }
+
+  // 홈: 카테고리별 '더 보기' / '접기'
+  for (const btn of document.querySelectorAll('.more-btn')) {
+    btn.addEventListener('click', () => {
+      const list = document.getElementById(btn.getAttribute('aria-controls'));
+      const open = list.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? '접기' : btn.dataset.more;
+      if (!open) btn.scrollIntoView({ block: 'center' });
     });
   }
 

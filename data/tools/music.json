@@ -442,7 +442,7 @@
     "models": [
       "MiniMax-Music3"
     ],
-    "headline": "MiniMax Music 3 (Hugging Face): 8월 공개된 오픈 모델로 최대 5분 보컬곡 무료 데모",
+    "headline": "MiniMax Music 3 (Hugging Face): 오픈 모델로 최대 5분 보컬곡 무료 데모",
     "description": "중국 MiniMax가 2026년 8월 13일 오픈 가중치로 공개한 작곡 모델 MiniMax-Music3의 공식 데모입니다. 가사와 음악 설명을 넣으면 작곡·편곡·믹싱까지 된 최대 5분 길이의 완성곡(32kHz 스테레오)을 만들어 줍니다. 공개 직후 커뮤니티에서 파생 Space가 수십 개 생길 만큼 화제가 됐습니다.",
     "freeTier": {
       "quota": "Hugging Face ZeroGPU 할당량: 비로그인 하루 GPU 2분, 무료 계정 하루 5분 (곡 길이에 따라 하루 몇 곡 수준)",
@@ -1010,7 +1010,7 @@
     "models": [
       "YuE2-3B"
     ],
-    "headline": "YuE2-3B (Hugging Face): 9월 공개 오픈 모델, 가사→보컬곡·커버 무료 데모 (비상업)",
+    "headline": "YuE2-3B (Hugging Face): 오픈 모델, 가사→보컬곡·커버 무료 데모 (비상업)",
     "description": "2026년 9월 9일 공개된 오픈소스 작곡 모델 YuE2-3B를 무료로 돌려볼 수 있는 커뮤니티 데모입니다. 스타일 프롬프트와 가사로 48kHz 스테레오 보컬곡을 만들고, 기존 음원을 바탕으로 한 커버·멀티턴 수정도 지원합니다. 공개 2주 만에 허밍→노래 변환 등 파생 Space가 여럿 등장했습니다.",
     "freeTier": {
       "quota": "Hugging Face ZeroGPU 할당량: 비로그인 하루 GPU 2분, 무료 계정 하루 5분 (곡당 생성 시간이 길어 하루 1~3곡 수준으로 추정)",
