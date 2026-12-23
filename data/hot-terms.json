@@ -1722,5 +1722,45 @@
     "en": [
       "Stable Audio"
     ]
+  },
+  "free-ai-site": {
+    "ko": [],
+    "en": [
+      "Free.ai"
+    ]
+  },
+  "bria": {
+    "ko": [],
+    "en": [
+      "Bria AI"
+    ]
+  },
+  "sea-lion": {
+    "ko": [],
+    "en": [
+      "SEA-LION v5",
+      "SEA-LION API"
+    ]
+  },
+  "typhoon": {
+    "ko": [],
+    "en": [
+      "OpenTyphoon",
+      "Typhoon 2.5"
+    ]
+  },
+  "publicai": {
+    "ko": [],
+    "en": [
+      "Public AI Apertus",
+      "Apertus 1.5"
+    ]
+  },
+  "clod": {
+    "ko": [],
+    "en": [
+      "CLōD",
+      "clod.io"
+    ]
   }
 }
