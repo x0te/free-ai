@@ -1,0 +1,16 @@
+{
+  "url": "https://hyper3d.ai/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@로그인|바로 만들기" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

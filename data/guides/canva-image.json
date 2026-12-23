@@ -1,0 +1,28 @@
+{
+  "url": "https://www.canva.com/ai-image-generator/",
+  "dismiss": [
+    "@Manage cookies",
+    "@Save & Close"
+  ],
+  "end": "terms",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        {
+          "text": "만들 그림을 적으세요.",
+          "fill": "input[placeholder*='Describe'], textarea",
+          "value": "창가에서 자는 고양이, 수채화"
+        },
+        { "click": "@Generate AI Images" }
+      ],
+      "settle": 6000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "text": "약관 동의 창이 나옵니다. 내용을 읽고 동의할지 정하세요." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://stitch.withgoogle.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Try now" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

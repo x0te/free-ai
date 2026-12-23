@@ -1,0 +1,44 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "Google, Facebook, Apple 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       5.3,
+       39.8,
+       29.2,
+       23.7
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "Google, Facebook, Apple 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       11.4,
+       41.6,
+       77.2,
+       23.7
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://lumo.proton.me",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "입력창에 질문을 적으세요. 로그인하지 않아도 됩니다.",
+          "fill": "textarea, [contenteditable=true], [role=textbox]",
+          "value": "커피가 잠을 깨우는 이유를 두 문장으로 알려줘"
+        },
+        { "text": "화살표를 눌러 보내세요.", "click": "button.composer-submit-button__action" }
+      ],
+      "settle": 18000
+    },
+    {
+      "acts": [
+        { "text": "답변이 나옵니다." }
+      ]
+    }
+  ]
+}

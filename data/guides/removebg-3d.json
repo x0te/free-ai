@@ -1,0 +1,15 @@
+{
+  "url": "https://www.remove.bg/",
+  "dismiss": [
+    "@Manage cookies",
+    "@Save & Close"
+  ],
+  "end": "upload",
+  "shots": [
+    {
+      "acts": [
+        { "text": "remove.bg 주소로 들어가면 Canva의 배경 제거 화면이 열립니다. 여기에 사진을 올리세요.", "mark": "@Upload your photo|Upload your image|Upload image" }
+      ]
+    }
+  ]
+}

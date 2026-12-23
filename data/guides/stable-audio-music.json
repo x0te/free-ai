@@ -1,0 +1,16 @@
+{
+  "url": "https://www.stableaudio.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Start free|Sign in" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

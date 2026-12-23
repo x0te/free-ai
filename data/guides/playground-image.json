@@ -1,0 +1,16 @@
+{
+  "url": "https://playgroundai.com/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Get started for free|Start Designing" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

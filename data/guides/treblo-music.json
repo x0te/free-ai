@@ -1,0 +1,17 @@
+{
+  "url": "https://www.treblo.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign up" }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

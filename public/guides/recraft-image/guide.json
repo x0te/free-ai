@@ -1,0 +1,37 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Start creating' 버튼을 누르세요.",
+      "box": [
+       4.4,
+       84.1,
+       15.1,
+       8.8
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "이메일, Google, Discord, Apple 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       9.3,
+       30.5,
+       30.8,
+       59.9
+      ]
+     }
+    ],
+    "img": "d2.webp"
+   }
+  ]
+ }
+}

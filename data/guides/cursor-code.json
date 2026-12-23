@@ -1,0 +1,11 @@
+{
+  "url": "https://cursor.com",
+  "end": "install",
+  "shots": [
+    {
+      "acts": [
+        { "text": "다운로드를 눌러 설치 파일을 받으세요.", "mark": "@다운로드" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://fish.audio",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign up free|Sign up" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.seaart.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Log In" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

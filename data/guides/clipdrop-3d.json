@@ -1,0 +1,11 @@
+{
+  "url": "https://clipdrop.co/remove-background",
+  "end": "upload",
+  "shots": [
+    {
+      "acts": [
+        { "text": "여기를 눌러 배경을 지울 사진을 고르세요.", "mark": "text=/Click or drop/" }
+      ]
+    }
+  ]
+}

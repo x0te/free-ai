@@ -1,0 +1,72 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Start building' 버튼을 누르세요.",
+      "box": [
+       81.1,
+       1.9,
+       11.6,
+       6.4
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, GitHub, Apple, 이메일 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       33,
+       23.3,
+       32.8,
+       40.9
+      ]
+     }
+    ],
+    "img": "d2.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Start building' 버튼을 누르세요.",
+      "box": [
+       56,
+       0.9,
+       30.4,
+       6
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, GitHub, Apple, 이메일 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       11,
+       23.3,
+       77.9,
+       43.9
+      ]
+     }
+    ],
+    "img": "m2.webp"
+   }
+  ]
+ }
+}

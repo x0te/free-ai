@@ -1,0 +1,11 @@
+{
+  "url": "https://aistudio.google.com/generate-speech",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://freebuff.com",
+  "end": "install",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "text": "Download for Windows를 눌러 설치 파일을 받으세요.", "mark": "@Download for Windows" }
+      ]
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "text": "Get it on Google Play를 눌러 앱을 받으세요.", "mark": "a:has-text('Get it on Google Play')" }
+      ]
+    }
+  ]
+}

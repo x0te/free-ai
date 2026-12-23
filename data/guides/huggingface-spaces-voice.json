@@ -1,0 +1,23 @@
+{
+  "url": "https://huggingface.co/spaces/Qwen/Qwen3-TTS",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        { "text": "읽어 줄 글을 적으세요.", "fill": "textarea", "value": "안녕하세요. 만나서 반갑습니다.", "clear": true }
+      ],
+      "settle": 1000
+    },
+    {
+      "acts": [
+        { "text": "생성 버튼을 누르세요.", "click": "button:has-text('Generate'), button:has-text('Create')" }
+      ],
+      "settle": 45000
+    },
+    {
+      "acts": [
+        { "text": "손님 한도를 다 쓰면 이렇게 계정을 만들라는 창이 나옵니다." }
+      ]
+    }
+  ]
+}

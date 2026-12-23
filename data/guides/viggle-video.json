@@ -1,0 +1,35 @@
+{
+  "url": "https://viggle.ai",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Create now|Start free" }
+      ],
+      "settle": 7000
+    },
+    {
+      "on": "d",
+      "acts": [
+        {
+          "text": "오른쪽 위 계정 아이콘을 누르세요.",
+          "click": "button[aria-label='Account menu']"
+        }
+      ],
+      "settle": 3000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Sign in" }
+      ]
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

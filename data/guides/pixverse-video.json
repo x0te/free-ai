@@ -1,0 +1,16 @@
+{
+  "url": "https://app.pixverse.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@크레딧 받기|로그인|Login" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

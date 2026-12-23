@@ -1,0 +1,11 @@
+{
+  "url": "https://www.seaart.ai/create/video",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}
