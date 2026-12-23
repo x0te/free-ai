@@ -1,6 +1,6 @@
 {
   "name": "日本語",
-  "publish": false,
+  "publish": true,
   "html": "ja",
   "hreflang": "ja",
   "og": "ja_JP",

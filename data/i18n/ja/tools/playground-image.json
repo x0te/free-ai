@@ -1,0 +1,18 @@
+{
+  "headline@8844f348": "Muse Image・PGv3 → Playground無料は3時間ごとに最大10枚 + プレミアムモデル月3回",
+  "description@5d1b3ee9": "テンプレートを使ったグラフィックデザインとAI画像生成を組み合わせたサービスです。無料アカウントでも独自・基本モデルで継続して生成でき、毎月Nano Banana、GPT Image 2/2.5、Seedreamなどのプレミアムモデルも数回試せます。無料プランでも商用利用が許可されています。",
+  "quota@b5325b25": "3時間ごとに最大10枚（ローリング、比較表ではPGv3 5枚と表記）+ 月3クレジット（Muse Image、Nano Banana、GPT Image 2/2.5、Seedream共用、1枚1クレジット）",
+  "reset@876a70fe": "3時間ローリング / プレミアムクレジットは毎月",
+  "watermark@d27e7347": "不明",
+  "commercialUse@b7f1afb8": "可（無料を含む全プランで全世界ロイヤリティフリーライセンス）",
+  "signup@e4809fb3": "メール、Googleなど",
+  "korea@9614672b": "可",
+  "notes@06ced4a9": "無料ユーザーのAuto標準モデルはMuse Image。無料は1日のダウンロードが2回まで（デザインファイル）、ピーク時は低速、上限後は待ち時間がある。複数アカウントの使用は禁止。Nano Banana Proは無料では使えない。",
+  "howTo@c1b91ff4": "playgroundai.com（旧playground.com）に登録",
+  "howTo@6bbdc267": "Createでモデル（Auto/PGv3、または月3回のプレミアムモデル）を選び、プロンプトを入力",
+  "howTo@959615a5": "結果をテンプレート・デザインに使うか、保存（無料は1日2回までダウンロード）",
+  "tags@256d72a1": "時間ごと補充",
+  "tags@f722286b": "ログイン必要",
+  "tags@d7998a8a": "商用利用可",
+  "tags@6be53367": "テンプレート"
+}

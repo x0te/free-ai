@@ -1,0 +1,19 @@
+{
+  "headline@39626a91": "Perchance: ログイン・クレジットなしで完全無制限・無料（Flux系のChromaモデル、報告）",
+  "description@ac24b56a": "ログインも、日次クレジットも、透かしもなしに、数秒で複数枚をまとめて出力する「本当に無制限」の生成ツールです。最新の商用モデルほどの品質ではありませんが、アイデアスケッチやキャラクターの大量生成には制限なく使いやすく、2026年の無料おすすめリストに繰り返し挙がっています。",
+  "models@b08d8c46": "Chroma（FLUX.1 Schnellベース、コミュニティの報告）",
+  "quota@3b3f9cf9": "無制限 — 日次クレジット・回数制限なし、バッチ生成",
+  "reset@98a1bf67": "無制限",
+  "watermark@d58fa73a": "なし",
+  "commercialUse@d142f9a4": "不明（明記なし）",
+  "signup@596d88e9": "ログイン不要",
+  "korea@9614672b": "可",
+  "notes@d5653f6d": "公式のtext-to-imageプラグインは、Flux SchnellベースのオープンモデルChromaを使うというコミュニティの報告がある（Perchance Lemmy）。品質はNano Banana・Seedreamなどの最新モデルより低い。解像度制限あり（約512×768程度と報告）。広告で運営。コミュニティが作った生成ページごとにバックエンドが異なる場合がある。",
+  "howTo@4ddff566": "perchance.org/ai-text-to-image-generatorを開く",
+  "howTo@aae9190c": "プロンプトとスタイルを選択",
+  "howTo@d8e4c5e2": "生成ボタンを繰り返し押す — 制限なく生成を継続",
+  "tags@98a1bf67": "無制限",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@8103e666": "透かしなし",
+  "tags@65bf675a": "オープンモデル"
+}

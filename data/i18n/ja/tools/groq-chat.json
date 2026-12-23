@@ -1,0 +1,21 @@
+{
+  "headline@e4a6e1cf": "Groqの無料API・Playground: gpt-oss-120b・Qwen3.8 27Bを1日1,000リクエスト、毎秒500〜1000トークンの超高速",
+  "description@1cd194df": "自社のLPUチップで、オープンウェイトモデルを超高速で推論するクラウドです。開発者コンソールのPlaygroundでチャットのようにすぐ使え、カードなしでAPIキーも発行できます。応答が圧倒的に速く、翻訳・要約の自動化に向いています。",
+  "models@84eefb1e": "Whisper Large v3 / v3 Turbo（音声認識）",
+  "models@f21469f9": "Orpheus TTS（英語・アラビア語）",
+  "quota@246084c7": "gpt-oss-120b・gpt-oss-20b・Qwen3.8 27B: 毎分30リクエスト・1日1,000リクエスト、毎分8K・1日200Kトークン / Whisper: 毎分20・1日2,000リクエスト / Orpheus TTS: 1日100リクエスト",
+  "reset@6b1cfdef": "毎日",
+  "watermark@f1a3a907": "該当なし",
+  "commercialUse@e9a309f4": "モデルのライセンスとGroqの規約に従う",
+  "signup@2dd2cfd8": "GroqCloudアカウント（メール・Google・GitHub）、カード不要",
+  "korea@9614672b": "可",
+  "notes@b17f0ff8": "上限は組織単位で適用、アカウントによって例外あり。一般消費者向けのチャットアプリではなく、開発者コンソールのUI。MiniMax M2.7などのプレビューモデルは評価用。",
+  "howTo@c3c43314": "console.groq.comに登録",
+  "howTo@269cb736": "Playgroundでモデル（gpt-oss-120bなど）を選んで会話",
+  "howTo@9129cd83": "必要に応じてAPI Keysで無料キーを発行",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@9b67a5be": "超高速",
+  "tags@c70ebcad": "カード不要",
+  "tags@f722286b": "ログイン必要",
+  "source@ff86dbd8": "awesome-free-models（Groq: 無料、カード不要）"
+}

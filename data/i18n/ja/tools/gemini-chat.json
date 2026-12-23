@@ -1,0 +1,20 @@
+{
+  "headline@f7df42a9": "Gemini無料: 3.5 Flash-Liteのみ（Flash・Proは選択不可）、上限は5時間ごとに補充",
+  "description@fc5c75f5": "GoogleのAIチャットボットです。報道によると、2026年10月9日から個人の無料アカウントはGemini 3.5 Flash-Liteしか使えず、FlashとProはモデル選択から外れました（AI PlusはProのみ外れ、AI ProにはDeep Thinkが追加）。推論レベル（低・中・高）は選べますが、高くするほど上限を多く消費します。Canvas・Gems・画像生成（Nano Banana）・音声解説などの機能が無料で使える範囲は、公式ヘルプでご確認ください。",
+  "quota@b419518c": "固定のメッセージ数なし。計算量ベースの「標準上限」。10/9から無料はFlash-Liteのみ利用可（以前はFlash・Proも一定量使えた）。推論レベルを上げるほど上限を多く消費",
+  "reset@9fdd538e": "5時間ごとに補充（週間上限に達すると週間リセットまで待機）",
+  "watermark@03f213e1": "なし（テキスト出力）/ 生成画像はSynthID",
+  "commercialUse@846a4633": "Googleの規約上、生成コンテンツの所有権は主張しない — 商用利用は可能だがポリシーの順守が必要",
+  "signup@116943e5": "Googleアカウント",
+  "korea@4c16e314": "可（韓国語対応）",
+  "notes@fead7f67": "10/9の変更は韓国内外の複数メディアの報道によるもので、適用時期はアカウントごとに異なる場合がある。Deep Researchなど重い機能を無料で使えるかは公式未確認（不明）。無料のコンテキストウィンドウは32Kトークン（約50ページ、変更前の情報）。動画生成・Daily Brief・Gemini Spark・スケジュールタスクは有料専用。",
+  "howTo@f14ae25d": "gemini.google.comを開くかGeminiアプリをインストールし、Googleアカウントでログイン",
+  "howTo@30cdd622": "質問を入力（無料はFlash-Lite固定、推論レベルは選択可）",
+  "howTo@f00511d6": "上限に達したら5時間後に再び補充",
+  "tags@f2d32a79": "5時間ごと補充",
+  "tags@f722286b": "ログイン必要",
+  "tags@78e87a77": "韓国語対応",
+  "tags@7eb2e059": "画像生成",
+  "tags@2a01f8e1": "モデル制限",
+  "source@c8e33a5d": "Gemini無料は10月9日からFlash-Liteのみ - ウィキツリー"
+}

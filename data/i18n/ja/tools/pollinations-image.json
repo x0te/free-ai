@@ -1,0 +1,20 @@
+{
+  "headline@a5b9fa7c": "Pollinations: クエストでもらえる無料クレジットでFLUX・Z-Image・MAI Image 2.7など（Nano Banana・Seedreamなどは有料専用）",
+  "description@c0292013": "オープンソースで運営されるマルチモーダル生成API・Webプレイグラウンドです。以前はキーなしで無制限に呼び出せましたが、現在はPollenクレジット制（$1≈1 Pollen）に変わりました。クエスト・ティアでもらえる無料Pollenで有料専用以外のモデルを使えるため、開発者やボット制作用として人気があります。",
+  "quota@60e81008": "クエストを達成すると無料クレジット（Quest）がもらえる。定期的な無料付与は確認できていない。有料専用以外のモデルにのみ使え、1枚あたりの価格はMOSS Image・FLUX.1 Schnell 0.002、Z-Image Turbo 0.004、FLUX.2 Klein 4B 0.005、FLUX 1.1 Pro・Kontext Pro 0.03 Pollen",
+  "reset@1dfc308b": "不明（クエスト報酬型、定期付与ではない）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@bd0e2940": "enter.pollinations.aiで登録（APIキー）",
+  "korea@9614672b": "可",
+  "notes@a45babee": "モデルと価格は2026-12-23時点の公式モデルAPIによる。開催中のクエストと報酬量はログインしないと見えず、確認できていない。",
+  "howTo@61fb429d": "enter.pollinations.aiに登録",
+  "howTo@af412d5c": "Questsダッシュボードでクエストを達成し、Quest Pollenを受け取り",
+  "howTo@6f9202d3": "API（gen.pollinations.ai）や、Pollinationsアカウント連携（BYOP）のWebアプリで、有料専用以外のモデルを選んで生成",
+  "tags@15a0c464": "オープンソース",
+  "tags@f722286b": "ログイン必要",
+  "tags@a09f5c60": "クレジット制",
+  "source@c91a904e": "Pollinationsヘルプ",
+  "source@540498e3": "Pollinations画像モデルAPI",
+  "source@4e1360be": "Pollinations News & FAQ（モデル変更のお知らせ）"
+}

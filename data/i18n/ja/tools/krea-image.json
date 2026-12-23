@@ -1,0 +1,19 @@
+{
+  "headline@400a7a6c": "Krea無料: 毎日100ユニット → Krea 2 Turbo 1日50枚・Z-Image約31枚・Flux.1 Dev約30枚（Nano Banana・Seedreamは有料）",
+  "description@7919a9ef": "入力したり描いたりするとすぐ画像が変わる、リアルタイム生成で知られるクリエイティブツールです。無料プランでも、新しい独自モデルKrea 2とリアルタイムモデル、エージェント、小規模なLoRA学習、2Kアップスケールを使えます。",
+  "models@2412e77b": "Krea Realtime（リアルタイム生成）",
+  "quota@a180cc06": "毎日100コンピュートユニット。公式料金表にある無料プランの1日の生成量（1つのモデルに全部使う場合）: Krea 2 Turbo 50枚、Z Image約31枚、Flux.1 Dev約30枚、Flux 2 Klein約25枚、Flux.1 Krea約22枚、Krea 1約18枚、Krea 2 Medium 11枚、Qwen Image約11枚、Qwen Image 2512約7枚、Flux Kontext Dev 6枚、Wan 2.2 Image約6枚、Flux 2・Krea 2 Large 5枚。そのほかRealtime 1日900枚、Edit 33枚、Enhancer 4枚、3D 2個",
+  "reset@6b1cfdef": "毎日",
+  "watermark@d27e7347": "不明",
+  "commercialUse@20d40e63": "不可（商用ライセンスは有料プラン）",
+  "signup@e267dc65": "メール、Googleなど（カード不要）",
+  "korea@9614672b": "可",
+  "notes@7be455ad": "Nano Banana（全バージョン）・Seedream・GPT Image/ChatGPT Image・Flux Pro/Max・Ideogram・Recraft・Qwen Image 2.1/3などの商用APIモデルは、無料プランの欄が空白のため有料専用。画像・動画・3D・リップシンクのモデルは「Limited」アクセス、同時生成1件、LoRA学習1日1回（画像50枚まで）。Nodes・App Builder・商用ライセンスは有料。",
+  "howTo@acac1b31": "krea.aiに登録（カード不要）",
+  "howTo@5fcb2331": "Imageで無料で使えるモデル（Krea 2 Turbo、Flux.1 Dev、Z Imageなど）を選択 — モデルごとにユニット消費量が異なる",
+  "howTo@35f1e1d9": "プロンプトを入力して生成、リアルタイムキャンバスはRealtimeメニューから",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@2e9d4f82": "リアルタイム生成",
+  "tags@4af0e691": "非商用"
+}

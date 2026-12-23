@@ -1,0 +1,19 @@
+{
+  "headline@eb7175d1": "Coverr: 無料アカウントに毎月1,000 AIクレジット → Veo 3.1 Lite動画を月約1本（またはNano Banana画像2〜5枚）",
+  "description@1d605ca8": "無料のストック動画サイトとして有名なCoverrが運営するAI Studioです。無料アカウントにも毎月1,000 AIクレジットが付与され、公式料金表によると、無料プランで使える動画モデルはVeo 3.1 Liteです。ストッククリップを選んでAIで作り直す「Recreate」機能もあります。",
+  "models@26ba9e00": "Nano Banana 2 / 2 Lite / Pro（画像）",
+  "quota@4d2bc450": "毎月1,000 AIクレジット（公式料金表のFree欄）。公式の換算: Veo 3.1 Lite動画 月約1本、Nano Banana 2画像約2枚、Nano Banana 2 Lite約5枚、Nano Banana Pro約2枚。Kling 3.0・LTX・Wanなど残りの動画モデルは無料プランの欄が空白（有料Basicから）",
+  "reset@8c1dc6b3": "毎月（請求サイクルごとに更新）",
+  "watermark@aaf695d4": "不明（Coverr自身のブログの比較表は「Watermark: No」と案内、モデルごとの確認が必要）",
+  "commercialUse@d27e7347": "不明",
+  "signup@31db3bd8": "アカウント登録",
+  "korea@d27e7347": "不明",
+  "notes@39a6d861": "失敗した生成のクレジットは自動で返還。無料のストック動画・音楽のダウンロードは別枠で無制限。有料Basicは月20,000クレジット$4.20（年払い）から。",
+  "howTo@8090f44a": "coverr.coに登録し、AI Studioを開く",
+  "howTo@8d6d729f": "動画モデルでVeo 3.1 Liteを選び、プロンプトを入力（またはストッククリップからRecreate）",
+  "howTo@9438a254": "生成結果をダウンロード — 無料クレジットは月1回更新",
+  "tags@5dbb598f": "毎月リセット",
+  "tags@caada8b3": "クレジット少量",
+  "tags@f722286b": "ログイン必要",
+  "source@5e29287e": "Free AI Video Credits 2026: Coverr vs Runway vs Pollo.ai（Coverrブログ）"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@74fd6725": "Lucid・Phoenixなど → Leonardo.Ai無料アカウントは毎日150トークン",
+  "description@aa7ab86d": "Canvaが買収した画像生成プラットフォームです。独自モデル（Lucid Origin、Phoenixなど）と外部モデルを選べ、キャラクター・スタイル参照、モデル学習、アップスケール、背景除去などのツールが豊富です。ゲームアセットやイラストの制作で人気があります。",
+  "models@11d71a0d": "Nano Bananaなどの外部モデル",
+  "quota@cfdacade": "毎日150ファストトークン（消費量はモデル・解像度・枚数によって異なるため、固定の枚数なし）",
+  "reset@6b1cfdef": "毎日",
+  "watermark@d27e7347": "不明",
+  "commercialUse@e984043e": "無料ユーザーにも非独占の商用利用ライセンスが与えられる。ただしLeonardoが画像の利用権を持ち、画像は公開される",
+  "signup@4c0ca447": "メール、Google、Appleなど",
+  "korea@9614672b": "可",
+  "notes@8afd7da5": "無料プランには、トークンの繰り越し、追加購入、リラックス（無制限の低速）生成がない。Nano Banana、GPT-Image、Seedreamなどの外部モデルはトークンを多く使う。無料の画像はコミュニティに公開される。",
+  "howTo@c20f36a9": "leonardo.aiに登録し、アプリを開く",
+  "howTo@e435964c": "Image Generationでモデル（例: Lucid Origin）と枚数・解像度を選択（トークン消費量の表示を確認）",
+  "howTo@88f8b248": "プロンプトを入力して生成し、必要に応じてアップスケール・編集",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@d7998a8a": "商用利用可",
+  "tags@ef1fda17": "公開ギャラリー"
+}
