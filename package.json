@@ -8,5 +8,8 @@
     "logos": "node scripts/fetch-logos.mjs",
     "hot": "node scripts/hot.mjs",
     "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
   }
 }

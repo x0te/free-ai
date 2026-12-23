@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadGuides, guideHtml } from './guides.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -397,6 +398,7 @@ ${toolbar()}
 }
 
 // 글 상세
+const guides = loadGuides(ROOT);
 // 모델 → 무료 사용처 (같은 카테고리, 무료 불가 항목 제외)
 const byModel = {};
 const modelLabel = (m) => m.replace(/\s*[\(（].*?[\)）]/g, '').trim();
@@ -444,6 +446,7 @@ for (const t of tools) {
   <h2>소개</h2>
   <p>${esc(t.description)}</p>
   ${t.howTo.length ? `<h2>사용 방법</h2><ol class="steps">${t.howTo.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>` : ''}
+  ${guideHtml(guides[t.id], { esc, url })}
   ${alsoFree.length ? `<h2>같은 모델을 무료로 쓸 수 있는 다른 곳</h2><ol class="rows rows-compact">${sortTools(alsoFree).map((x) => row(x)).join('')}</ol>` : ''}
   ${siblings.length ? `<h2>${esc(t.platform)}의 다른 무료 기능</h2><ol class="rows rows-compact">${siblings.map((x) => row(x)).join('')}</ol>` : ''}
   ${t.sources.length ? `<h2>출처</h2><ul class="sources">${t.sources
@@ -559,6 +562,7 @@ ${Object.keys(pages)
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${abs('sitemap.xml')}\n`);
 write('.nojekyll', '');
 
+console.log(`클릭 가이드: ${tools.filter((t) => guides[t.id]).length}/${tools.length}개`);
 const missingLogos = [...new Set(tools.filter((t) => !logoMap[t.logo]).map((t) => t.logo))];
 console.log(`빌드 완료: 서비스 ${tools.length}개, 페이지 ${Object.keys(pages).length}개 → dist/`);
 if (missingLogos.length) console.log(`로고 없음(${missingLogos.length}): ${missingLogos.join(', ')}  → npm run logos`);

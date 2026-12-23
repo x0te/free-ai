@@ -1,0 +1,8 @@
+{
+  "url": "https://chat.deepseek.com",
+  "end": "login",
+  "shots": [
+    { "acts": [{ "text": "회원가입을 누르세요. Google이나 Apple 계정이 있으면 아래쪽 버튼으로 바로 로그인해도 됩니다.", "click": "text=/^회원가입$/" }], "settle": 4000 },
+    { "acts": [{ "text": "이메일과 비밀번호를 적고, 코드 전송을 눌러 받은 코드를 넣으세요.", "mark": ["input[placeholder='이메일 주소']", "input[placeholder='코드']"] }] }
+  ]
+}

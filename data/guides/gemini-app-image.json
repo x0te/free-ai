@@ -1,0 +1,12 @@
+{
+  "url": "https://gemini.google.com/",
+  "end": "login",
+  "dismiss": ["button[aria-label='배너 닫기']"],
+  "shots": [
+    { "on": "d", "acts": [{ "text": "왼쪽 메뉴에서 이미지를 누르세요.", "click": "a:has-text('이미지')" }], "settle": 5000 },
+    { "on": "m", "acts": [{ "text": "왼쪽 위 메뉴를 누르세요.", "click": "button[aria-label='기본 메뉴']" }] },
+    { "on": "m", "acts": [{ "text": "이미지를 누르세요.", "click": "a:has-text('이미지')" }], "settle": 5000 },
+    { "acts": [{ "text": "오른쪽 위 로그인을 누르세요.", "click": "last:xpath=//*[self::a or self::button][normalize-space(.)='로그인']" }], "settle": 5000 },
+    { "acts": [{ "text": "Google 계정으로 로그인하세요.", "mark": "#identifierId" }] }
+  ]
+}

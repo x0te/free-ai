@@ -1,0 +1,8 @@
+{
+  "url": "https://claude.ai",
+  "end": "login",
+  "dismiss": ["[data-testid=consent-reject]"],
+  "shots": [
+    { "acts": [{ "text": "Google, Apple, 이메일 중 하나로 가입하세요.", "mark": ["[data-testid=login-with-google]", "[data-testid=continue]"] }] }
+  ]
+}
