@@ -9,9 +9,13 @@ import { fileURLToPath } from 'node:url';
 import { weekStart, buildWeeks } from '../scripts/pages/weekly.mjs';
 import { collectEnding, endNoticeError } from '../scripts/pages/ending.mjs';
 import { jsonLdTag } from '../scripts/pages/seo.mjs';
+import { collectSources, listLangs, loadLang, publishState } from '../scripts/lib/i18n.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://free-ai.today/';
+const units = collectSources(ROOT);
+const LANGS = listLangs(ROOT).filter((l) => publishState(ROOT, l, units).ok).map((l) => loadLang(ROOT, l));
+const HIDDEN = listLangs(ROOT).filter((l) => !LANGS.some((L) => L.id === l));
 
 test('주간 요약: 월~일로 묶고, 일요일까지는 진행 중', () => {
   assert.equal(weekStart('2026-12-20'), '2026-12-14');
@@ -61,8 +65,9 @@ test('빌드 결과: 링크, 제목, 구조화 데이터, 피드', { concurrency
       const files = fs.readdirSync(dist, { recursive: true }).map((f) => f.replaceAll('\\', '/')).filter((f) => /(^|\/)index\.html$/.test(f));
       const tools = fs.readdirSync(path.join(ROOT, 'data/tools')).flatMap((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tools', f), 'utf8')));
       for (const t of tools.filter((t) => t.status === 'ended')) {
-        assert.ok(!fs.readFileSync(path.join(dist, 't', t.id, 'index.html'), 'utf8').includes('화면 보고 따라 하기'), `${t.id}: 무료가 끝났는데 가이드가 보임`);
+        for (const L of LANGS) assert.ok(!fs.readFileSync(path.join(dist, L.prefix, 't', t.id, 'index.html'), 'utf8').includes('guides/'), `${L.prefix}${t.id}: 무료가 끝났는데 가이드가 보임`);
       }
+      for (const l of HIDDEN) assert.ok(!fs.existsSync(path.join(dist, l)), `${l}: 공개 전인데 페이지가 있음`);
       const titles = new Map();
       for (const f of files) {
         const html = fs.readFileSync(path.join(dist, f), 'utf8');
@@ -76,6 +81,18 @@ test('빌드 결과: 링크, 제목, 구조화 데이터, 피드', { concurrency
         titles.set(title, f);
         assert.ok(html.includes(`<link rel="canonical" href="${SITE}${page}">`), `${f}: canonical`);
         assert.ok(!/>(undefined|null|NaN)</.test(html) && !/content="[^"]*(undefined|NaN)/.test(html), `${f}: 빈 값`);
+
+        // 언어: html lang, 서로를 가리키는 hreflang, 전환 메뉴. 공개 전 언어는 어디에도 없다
+        const L = LANGS.find((x) => !x.isSource && page.startsWith(x.prefix)) || LANGS.find((x) => x.isSource);
+        const rest = page.slice(L.prefix.length);
+        assert.ok(html.includes(`<html lang="${L.html}"`), `${f}: html lang`);
+        const alts = Object.fromEntries([...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]]));
+        assert.deepEqual(Object.keys(alts).filter((k) => k !== 'x-default').sort(), LANGS.map((x) => x.hreflang).sort(), `${f}: hreflang`);
+        for (const x of LANGS) {
+          assert.equal(alts[x.hreflang], `${SITE}${x.prefix}${rest}`, `${f}: hreflang 주소`);
+          assert.ok(exists(x.prefix + rest), `${f}: ${x.id} 페이지 없음`);
+          assert.ok(html.includes(`href="${base}/${x.prefix}${rest}"`), `${f}: 언어 메뉴 ${x.id}`);
+        }
 
         const text = unesc(html.replace(/<script[\s\S]*?<\/script>/g, ''));
         for (const [, raw] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {

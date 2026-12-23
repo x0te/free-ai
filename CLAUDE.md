@@ -19,6 +19,8 @@
 - `data/marks.json` → `public/marks/*.svg` — 홈 배너에 흐르는 단색 로고 마크 (`node scripts/fetch-marks.mjs`, @lobehub/icons 아이콘 이름). 새 플랫폼에 마크가 있으면 매핑 추가
 - `public/og.png`, `apple-touch-icon.png`, `icon-512.png` — 링크 미리보기 썸네일·앱 아이콘 (`node scripts/make-og.mjs`, 로컬 Chrome 필요)
 - `scripts/pages/` — 제목·설명·구조화 데이터(`seo.mjs`), 안내 글(`articles.mjs`), 주간 요약·`weekly.xml`(`weekly.mjs`), 무료 종료 안내(`ending.mjs`). 전부 `data/`에서 자동으로 만들어지므로 매일 업데이트에서 손댈 것은 없다. 글 틀에 특정 서비스의 수치를 직접 적지 않고, 화면에 없는 내용을 구조화 데이터에 넣지 않는다
+- `data/i18n/` — 다국어. 한국어가 원문이고 `/en/` 처럼 언어별 주소로 나간다. 화면 문구는 `ko/ui.json`(원문)과 `<lang>/ui.json`, 데이터 번역은 `<lang>/tools|guides|changelog/`. 형식과 번역 규칙은 [data/i18n/README.md](data/i18n/README.md). 화면 문구를 코드에 직접 쓰지 않는다. `lang.json` 의 `publish` 가 `true` 이고 번역이 80% 이상인 언어만 공개된다
+- `scripts/i18n.mjs` — 번역 관리: `status`(남은 개수) · `todo`(빠졌거나 낡은 원문 뽑기) · `apply`(검사 후 저장) · `check`. 링크 미리보기는 `node scripts/make-og.mjs <lang>` → `public/og-<lang>.png`
 - `site.config.json` — 사이트 이름, 주소, giscus 댓글 설정
 - `scripts/pick.mjs` · `src/pick.js` — `/pick/` 하려는 일로 고르기. `flags` 로만 고르고, `unknown`·`null` 은 "확인되지 않은 곳"에 묶인다. 그래서 `flags` 를 추측으로 채우면 안 된다
 - `scripts/models.mjs` — `/models/` 모델별 비교표. `models` 표기가 같은 항목끼리 한 표로 묶인다(하이픈·단어 순서는 무시). 모델 이름은 한 칸에 하나씩, 다른 항목과 같은 표기로 쓴다
@@ -65,7 +67,16 @@
    ```
    type: `new`(신규) · `update`(변경) · `ended`(무료 종료) · `promo`(이벤트) · `fix`(정정) · `check`(점검, id 없이 "N개 항목 재확인")
 5. **화제성·빌드**: 새 플랫폼을 넣었으면 `data/hot-terms.json`에 검색어 추가 → `node scripts/hot.mjs` (약 3~4분, 접속이 막힌 환경이면 아무것도 바꾸지 않고 끝난다. 매일 밤 배포 때 다시 모으므로 건너뛰어도 된다) → `node scripts/fetch-logos.mjs` (새 logo 키만 받아옴) → `node scripts/build.mjs`. 빌드가 데이터 오류를 출력하면 고친다.
-6. **커밋·푸시**: `git add -A && git commit -m "update: YYYY-MM-DD <요약>" && git push`. 푸시하면 자동 배포된다. 바뀐 게 없는 날도 점검 기록을 커밋한다. 23시(KST)까지 그날 `update:` 커밋이나 변경 기록이 없으면 `update-watch` 워크플로가 실패해 주인에게 알림이 간다.
+6. **번역 갱신**: 원문이 바뀐 글은 다른 언어 페이지에 한국어로 나온다. 데이터와 변경 기록을 다 고친 뒤, 공개된 언어마다 바뀐 것만 번역한다.
+   ```sh
+   node scripts/i18n.mjs status              # "공개" 로 나오는 언어만 한다
+   node scripts/i18n.mjs todo en > todo-en.json    # 빠졌거나 낡은 원문. 값(한국어)을 번역문으로 바꾼다. 키는 그대로
+   node scripts/i18n.mjs apply en todo-en.json     # 검사·저장하고 낡은 번역과 삭제된 항목의 번역을 지운다
+   rm todo-en.json && node scripts/build.mjs
+   ```
+   - 없는 사실을 더하지 않고 한도·상업 이용·기간의 뜻을 바꾸지 않는다. `apply` 가 숫자가 다르다고 경고하면 원문과 다시 비교한다. 규칙은 `data/i18n/README.md`.
+   - 시간이 모자라면 `tools` → `changelog` → `guides` 순서로 하고, 남은 개수를 업데이트 로그에 적는다. 번역이 남아도 커밋은 한다.
+7. **커밋·푸시**: `git add -A && git commit -m "update: YYYY-MM-DD <요약>" && git push`. 푸시하면 자동 배포된다. 바뀐 게 없는 날도 점검 기록을 커밋한다. 23시(KST)까지 그날 `update:` 커밋이나 변경 기록이 없으면 `update-watch` 워크플로가 실패해 주인에게 알림이 간다.
 
 ## 판단 기준
 
@@ -132,6 +143,7 @@
 - 사람 확인 화면이나 IP 주소가 보이면 도구가 저장하지 않고 멈춘다. 이 검사를 끄거나 피해 가지 않는다. 찍은 뒤에는 화면과 설명이 맞는지 눈으로 확인한다
 - `status: "ended"`인 항목의 가이드는 빌드가 알아서 숨긴다. 파일은 그대로 둔다
 - 항목을 삭제할 때는 그 가이드 파일과 이미지도 지운다. 다른 가이드가 `use`로 쓰고 있으면 남긴다
+- 새로 찍거나 단계 글이 바뀌면 공개된 언어의 번역도 갱신한다 (`node scripts/i18n.mjs todo <lang> guides`). 캡처 화면은 한국어 그대로 쓴다
 - 매일 업데이트에서는 다시 찍지 않는다
 
 ## 로컬 미리보기

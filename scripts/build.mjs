@@ -328,10 +328,12 @@ function renderSite(L) {
     <div class="wrap head-top">
       <a class="brand" href="${url()}"><span class="brand-dot" aria-hidden="true"></span>${esc(site.title)}</a>
       <nav class="head-links">
+        <div class="head-pages">
         <a href="${url('pick/')}"${active === 'pick' ? ' aria-current="page"' : ''}>${th('nav.pick')}</a>
         <a href="${url('models/')}"${active === 'models' ? ' aria-current="page"' : ''}>${th('nav.models')}</a>
         <a href="${url('updates/')}"${active === 'updates' ? ' aria-current="page"' : ''}>${th('nav.updates')}</a>
         <a href="${url('board/')}"${active === 'board' ? ' aria-current="page"' : ''}>${th('nav.board')}<span class="head-wide">${th('nav.boardWide')}</span></a>
+        </div>
         ${langMenu(p)}
         <button type="button" class="theme-toggle" id="theme-toggle" aria-label="${th('nav.themeAria')}" title="${th('nav.theme')}">
           <svg class="i-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
