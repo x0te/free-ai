@@ -1,0 +1,16 @@
+{
+  "url": "https://musicgpt.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@MusicGPT 무료 이용|로그인" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

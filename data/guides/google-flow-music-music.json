@@ -1,0 +1,16 @@
+{
+  "url": "https://www.flowmusic.app",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@가입하기|시작하기" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

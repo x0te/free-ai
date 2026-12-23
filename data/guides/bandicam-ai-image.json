@@ -1,0 +1,30 @@
+{
+  "url": "https://bandicam.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "text": "안내 창에서 만들기 시작을 누르세요.", "click": "button:has-text('만들기 시작'), a:has-text('만들기 시작')" }
+      ],
+      "settle": 6000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@AI 이미지" }
+      ],
+      "settle": 5000
+    },
+    {
+      "acts": [
+        { "click": "@로그인" }
+      ],
+      "settle": 5000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "url": "https://app.leonardo.ai/",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Sign Up" }
+      ],
+      "settle": 6000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "login": true }
+      ]
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "click": "last:@Image" }
+      ],
+      "settle": 6000
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

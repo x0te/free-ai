@@ -1,0 +1,16 @@
+{
+  "url": "https://www.musicful.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@로그인" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

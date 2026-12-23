@@ -1,0 +1,11 @@
+{
+  "url": "https://console.groq.com/playground",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

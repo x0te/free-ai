@@ -1,0 +1,25 @@
+{
+  "url": "https://chat.mistral.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "만들 그림을 적으세요.",
+          "fill": "[contenteditable=true], textarea",
+          "value": "창가에서 자는 고양이를 수채화로 그려줘"
+        },
+        {
+          "text": "화살표를 누르세요.",
+          "click": "button[type=submit], button[aria-label*='보내기']"
+        }
+      ],
+      "settle": 9000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

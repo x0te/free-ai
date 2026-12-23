@@ -1,0 +1,11 @@
+{
+  "url": "https://huggingface.co/chat",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

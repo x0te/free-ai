@@ -1,0 +1,72 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Get started for free' 버튼을 누르세요.",
+      "box": [
+       81,
+       2.9,
+       13.1,
+       6.1
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, Apple, 이메일 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       51.6,
+       44.4,
+       27.5,
+       22.7
+      ]
+     }
+    ],
+    "img": "d2.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Get started for free' 버튼을 누르세요.",
+      "box": [
+       58.6,
+       2.3,
+       37.3,
+       6.6
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, Apple, 이메일 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       15.1,
+       40.9,
+       69.7,
+       24.3
+      ]
+     }
+    ],
+    "img": "m2.webp"
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "url": "https://kiro.dev",
+  "end": "install",
+  "shots": [
+    {
+      "acts": [
+        { "text": "Download IDE를 눌러 설치 파일을 받으세요.", "mark": "@Download IDE" }
+      ]
+    }
+  ]
+}

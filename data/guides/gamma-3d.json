@@ -1,0 +1,16 @@
+{
+  "url": "https://gamma.app/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@무료로 시작" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

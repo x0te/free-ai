@@ -1,0 +1,27 @@
+{
+  "url": "https://perso.ai/ko",
+  "dismiss": [
+    "@거부"
+  ],
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "text": "Perso Dubbing을 누르세요.", "click": "text=/^Perso Dubbing$/" }
+      ],
+      "settle": 7000
+    },
+    {
+      "close": true,
+      "acts": [
+        { "click": "@지금 시작하기|무료로 시작하기" }
+      ],
+      "settle": 7000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

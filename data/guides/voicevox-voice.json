@@ -1,0 +1,17 @@
+{
+  "url": "https://voicevox.hiroshiba.jp/",
+  "end": "install",
+  "shots": [
+    {
+      "acts": [
+        { "text": "ダウンロード(다운로드)를 누르세요.", "click": "@ダウンロード" }
+      ],
+      "settle": 3000
+    },
+    {
+      "acts": [
+        { "text": "운영체제를 고르고 ダウンロード를 누르세요.", "mark": "last:@ダウンロード" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://dashboard.cohere.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign Up" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

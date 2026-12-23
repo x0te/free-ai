@@ -1,0 +1,72 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Log in' 버튼을 누르세요.",
+      "box": [
+       89.7,
+       6.6,
+       9.1,
+       5.6
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "처음이면 아래쪽 Create account에서 가입하세요. Google, Discord, Facebook, Apple 아이콘으로도 들어갈 수 있습니다.",
+      "box": [
+       56.9,
+       42.9,
+       22.3,
+       7.2
+      ]
+     }
+    ],
+    "img": "d2.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Log In' 버튼을 누르세요.",
+      "box": [
+       88.5,
+       11.8,
+       8.7,
+       4.9
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "처음이면 아래쪽 Create account에서 가입하세요. Google, Discord, Facebook, Apple 아이콘으로도 들어갈 수 있습니다.",
+      "box": [
+       16.4,
+       45.2,
+       75.4,
+       5.7
+      ]
+     }
+    ],
+    "img": "m2.webp"
+   }
+  ]
+ }
+}

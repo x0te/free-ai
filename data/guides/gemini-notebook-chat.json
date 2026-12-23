@@ -1,0 +1,16 @@
+{
+  "url": "https://notebook.google.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@로그인|Gemini Notebook에 로그인" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

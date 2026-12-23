@@ -1,0 +1,20 @@
+{
+  "url": "https://www.canva.com/ai-assistant/",
+  "dismiss": [
+    "@Manage cookies",
+    "@Save & Close"
+  ],
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign up" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

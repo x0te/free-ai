@@ -1,0 +1,11 @@
+{
+  "url": "https://yuanbao.tencent.com/chat/ai-creation",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "text": "로그인 창이 나옵니다. 위챗, 휴대폰 번호, QQ 중 하나로 로그인하세요." }
+      ]
+    }
+  ]
+}

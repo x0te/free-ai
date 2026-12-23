@@ -1,0 +1,17 @@
+{
+  "url": "https://www.3daistudio.com/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Get started - It's magic|Launch Studio" }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

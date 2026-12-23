@@ -1,0 +1,16 @@
+{
+  "url": "https://www.tunee.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@시작하기" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

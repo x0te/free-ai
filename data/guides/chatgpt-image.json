@@ -1,0 +1,25 @@
+{
+  "url": "https://chatgpt.com/images",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "그리고 싶은 장면을 적으세요.",
+          "fill": "#prompt-textarea, textarea, [contenteditable=true]",
+          "value": "창가에서 자는 고양이, 수채화"
+        },
+        {
+          "text": "화살표를 누르세요.",
+          "click": "[data-testid=send-button], button[aria-label*='보내기']"
+        }
+      ],
+      "settle": 7000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

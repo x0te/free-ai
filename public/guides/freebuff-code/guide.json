@@ -1,0 +1,44 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "Download for Windows를 눌러 설치 파일을 받으세요.",
+      "box": [
+       3.6,
+       50.6,
+       18.9,
+       7.5
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "Get it on Google Play를 눌러 앱을 받으세요.",
+      "box": [
+       3.8,
+       44,
+       92.3,
+       8
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   }
+  ]
+ }
+}

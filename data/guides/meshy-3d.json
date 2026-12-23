@@ -1,0 +1,16 @@
+{
+  "url": "https://www.meshy.ai/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@무료 가입하기|로그인" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

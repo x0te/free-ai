@@ -1,0 +1,16 @@
+{
+  "url": "https://moescape.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Log In" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

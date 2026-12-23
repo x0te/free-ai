@@ -1,0 +1,30 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "end": "human",
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'MakerLab' 버튼을 누르세요.",
+      "box": [
+       0.9,
+       29.7,
+       17.7,
+       7.7
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": []
+ }
+}

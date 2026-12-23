@@ -1,0 +1,17 @@
+{
+  "url": "https://www.aidemos.meta.com/segment-anything",
+  "end": "terms",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Try it" }
+      ],
+      "settle": 7000
+    },
+    {
+      "acts": [
+        { "text": "이용 안내가 나옵니다. 약관을 읽고 동의하면 Accept를 누르세요.", "mark": "@Accept" }
+      ]
+    }
+  ]
+}

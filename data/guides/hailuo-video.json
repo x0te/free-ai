@@ -1,0 +1,16 @@
+{
+  "url": "https://hailuoai.video",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@지금 가입|로그인" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.aistudios.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@가입하기|로그인" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

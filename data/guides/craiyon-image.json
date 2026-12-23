@@ -1,0 +1,15 @@
+{
+  "url": "https://www.craiyon.com",
+  "end": "human",
+  "shots": [
+    {
+      "acts": [
+        { "text": "만들 그림을 영어로 적으세요.", "fill": "textarea", "value": "a cat sleeping by the window, watercolor" },
+        {
+          "text": "화살표를 누르세요.",
+          "mark": "button[aria-label*='Draw' i], button[type=submit], button[aria-label*='Generate' i], button[aria-label*='Create' i]"
+        }
+      ]
+    }
+  ]
+}

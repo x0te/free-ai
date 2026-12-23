@@ -1,0 +1,16 @@
+{
+  "url": "https://civitai.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign In|Sign In/Sign up" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

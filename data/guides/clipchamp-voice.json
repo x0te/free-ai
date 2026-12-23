@@ -1,0 +1,18 @@
+{
+  "url": "https://app.clipchamp.com",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "login": true }
+      ]
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "text": "휴대폰에서는 쓸 수 없습니다. PC에서 여세요." }
+      ]
+    }
+  ]
+}

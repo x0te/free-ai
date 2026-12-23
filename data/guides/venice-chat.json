@@ -1,0 +1,16 @@
+{
+  "url": "https://venice.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign up" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

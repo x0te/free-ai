@@ -1,0 +1,16 @@
+{
+  "url": "https://www.genspark.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@가입하기|Sign Up" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

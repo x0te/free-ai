@@ -1,0 +1,23 @@
+{
+  "url": "https://mubert.com/render",
+  "dismiss": [
+    "@Next",
+    "@Next|Done|Finish|Got it|Close"
+  ],
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@가입하기" }
+      ],
+      "settle": 6000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "text": "무료 계정 만들기를 누르세요.", "mark": "@무료 계정 만들기" }
+      ]
+    }
+  ]
+}

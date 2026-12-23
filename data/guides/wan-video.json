@@ -1,0 +1,16 @@
+{
+  "url": "https://create.wan.video",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Log in" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

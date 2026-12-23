@@ -1,0 +1,16 @@
+{
+  "url": "https://chatgpt.com/codex",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Log in|로그인" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

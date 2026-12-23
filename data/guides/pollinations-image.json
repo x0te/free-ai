@@ -1,0 +1,17 @@
+{
+  "url": "https://enter.pollinations.ai",
+  "end": "login",
+  "shots": [
+    {
+      "on": "m",
+      "acts": [
+        { "click": "@Sign in" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://huggingface.co/spaces",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "쓸 모델 이름을 적으세요.",
+          "fill": "input[placeholder*='Ask anything' i]",
+          "value": "Z-Image-Turbo"
+        }
+      ],
+      "settle": 5000
+    },
+    {
+      "acts": [
+        { "text": "결과에서 Z Image Turbo를 누르세요.", "click": "a:has-text('Z Image Turbo'), article:has-text('Z Image Turbo')" }
+      ],
+      "settle": 9000
+    },
+    {
+      "acts": [
+        { "text": "만들 그림을 영어로 적으세요.", "fill": "textarea", "value": "a cat sleeping by the window, watercolor" },
+        { "text": "Generate Image를 누르세요.", "click": "button:has-text('Generate')" }
+      ],
+      "settle": 40000
+    },
+    {
+      "acts": [
+        { "text": "손님 한도를 다 쓰면 이렇게 계정을 만들라는 창이 나옵니다." }
+      ]
+    }
+  ]
+}

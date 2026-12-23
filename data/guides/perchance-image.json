@@ -1,0 +1,12 @@
+{
+  "url": "https://perchance.org/ai-text-to-image-generator",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        { "text": "만들 그림을 영어로 적으세요.", "fill": "textarea", "value": "a cat sleeping by the window, watercolor" },
+        { "text": "generate를 누르세요.", "mark": "@✨ generate|generate|✨generate" }
+      ]
+    }
+  ]
+}

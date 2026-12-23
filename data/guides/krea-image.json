@@ -1,0 +1,16 @@
+{
+  "url": "https://www.krea.ai/image",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Get started|Sign in|Log in|Sign up" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.bing.com/images/create",
+  "end": "done",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "text": "만들 그림을 적으세요.", "fill": "textarea", "value": "창가에서 자는 고양이, 수채화" },
+        { "click": "@생성|만들기" }
+      ],
+      "settle": 35000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "text": "그림이 나옵니다." }
+      ]
+    }
+  ]
+}

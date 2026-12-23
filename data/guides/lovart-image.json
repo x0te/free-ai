@@ -1,0 +1,24 @@
+{
+  "url": "https://www.lovart.ai",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@로그인" }
+      ]
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "text": "위쪽 가입 버튼을 누르세요.", "click": "text=무료 이미지 1회 받기" }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.heygen.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@무료로 시작하기|로그인|무료로 시작" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

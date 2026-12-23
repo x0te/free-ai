@@ -1,0 +1,27 @@
+{
+  "url": "https://huggingface.co/spaces/ACE-Step/Ace-Step-v1.5",
+  "settle": 14000,
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "만들고 싶은 노래를 영어로 적으세요.",
+          "fill": "[placeholder*='Describe the music']",
+          "value": "calm acoustic ballad, soft piano"
+        },
+        {
+          "text": "가사를 적으세요.",
+          "fill": "[placeholder*='Enter lyrics']",
+          "value": "[Verse] Rain is falling on my window"
+        }
+      ],
+      "settle": 1000
+    },
+    {
+      "acts": [
+        { "text": "아래쪽 Generate Music을 누르세요.", "mark": "button:has-text('Generate Music')" }
+      ]
+    }
+  ]
+}

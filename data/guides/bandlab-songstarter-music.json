@@ -1,0 +1,18 @@
+{
+  "url": "https://www.bandlab.com/songstarter",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Sign up" }
+      ]
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

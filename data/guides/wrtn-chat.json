@@ -1,0 +1,37 @@
+{
+  "url": "https://wrtn.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "입력창에 질문을 적으세요. 로그인하지 않아도 됩니다.",
+          "fill": "textarea, [contenteditable=true], [role=textbox]",
+          "value": "커피가 잠을 깨우는 이유를 두 문장으로 알려줘"
+        },
+        {
+          "text": "화살표를 눌러 보내세요.",
+          "click": "button[aria-label*='전송'], button[aria-label*='보내기'], button[type=submit]"
+        }
+      ],
+      "settle": 12000
+    },
+    {
+      "acts": [
+        { "text": "답변이 나옵니다. 파일 첨부나 저장을 쓰려면 로그인을 누르세요.", "click": "@로그인" }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        {
+          "text": "카카오, 구글, 네이버, 애플 계정 중 하나로 로그인하세요.",
+          "mark": [
+            "text=카카오 계정으로 로그인",
+            "text=애플 계정으로 로그인"
+          ]
+        }
+      ]
+    }
+  ]
+}

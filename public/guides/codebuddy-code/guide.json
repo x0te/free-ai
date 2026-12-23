@@ -1,0 +1,72 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Login' 버튼을 누르세요.",
+      "box": [
+       74.8,
+       7.6,
+       9.4,
+       6.1
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, GitHub, X, Apple 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       3.4,
+       32.5,
+       42.5,
+       31.7
+      ]
+     }
+    ],
+    "img": "d2.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Start Online' 버튼을 누르세요.",
+      "box": [
+       60.9,
+       60.2,
+       36.3,
+       8.6
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, GitHub, X, Apple 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       1.8,
+       34.9,
+       96.4,
+       34
+      ]
+     }
+    ],
+    "img": "m2.webp"
+   }
+  ]
+ }
+}

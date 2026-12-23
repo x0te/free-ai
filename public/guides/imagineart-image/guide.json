@@ -1,0 +1,100 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Start creating free' 버튼을 누르세요.",
+      "box": [
+       31.8,
+       60,
+       16.3,
+       7.7
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "'Sign Up' 버튼을 누르세요.",
+      "box": [
+       90.4,
+       1.9,
+       7.1,
+       5.6
+      ]
+     }
+    ],
+    "img": "d2.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, Facebook, Discord, Apple, 이메일 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       15.3,
+       35.1,
+       30.4,
+       53.3
+      ]
+     }
+    ],
+    "img": "d3.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Start creating free' 버튼을 누르세요.",
+      "box": [
+       24.9,
+       42.4,
+       50.2,
+       8.3
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "'Login' 버튼을 누르세요.",
+      "box": [
+       80.3,
+       2.1,
+       17.9,
+       6
+      ]
+     }
+    ],
+    "img": "m2.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, Facebook, Discord, Apple, 이메일 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       3.8,
+       28.1,
+       92.3,
+       64
+      ]
+     }
+    ],
+    "img": "m3.webp"
+   }
+  ]
+ }
+}

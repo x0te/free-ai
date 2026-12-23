@@ -1,0 +1,23 @@
+{
+  "url": "https://huggingface.co/spaces/Qwen/Qwen-Image-2.1",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        { "text": "만들 그림을 영어로 적으세요.", "fill": "textarea", "value": "a cat sleeping by the window, watercolor" }
+      ],
+      "settle": 1000
+    },
+    {
+      "acts": [
+        { "text": "생성 버튼을 누르세요.", "click": "button:has-text('Generate'), button:text-is('Run')" }
+      ],
+      "settle": 45000
+    },
+    {
+      "acts": [
+        { "text": "손님 한도를 다 쓰면 이렇게 계정을 만들라는 창이 나옵니다." }
+      ]
+    }
+  ]
+}

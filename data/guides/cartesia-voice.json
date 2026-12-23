@@ -1,0 +1,11 @@
+{
+  "url": "https://play.cartesia.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

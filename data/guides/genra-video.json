@@ -1,0 +1,17 @@
+{
+  "url": "https://genra.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Open in Browser|Try in Browser|Try Genra" }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

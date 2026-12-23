@@ -1,0 +1,11 @@
+{
+  "url": "https://app.hume.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

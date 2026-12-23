@@ -1,0 +1,11 @@
+{
+  "url": "https://poe.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

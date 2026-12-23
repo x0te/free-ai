@@ -1,0 +1,16 @@
+{
+  "url": "https://atoms.dev",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@회원가입" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://elevenlabs.io/app",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "text": "처음이면 아래쪽 Sign up을 누르세요.", "click": "@Sign up" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

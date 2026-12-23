@@ -1,0 +1,18 @@
+{
+  "url": "https://raphael.app",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "text": "만들 그림을 적으세요.", "fill": "textarea", "value": "a cat sleeping by the window, watercolor" },
+        { "text": "Generate를 누르세요.", "click": "button:has-text('Generate')" }
+      ],
+      "settle": 20000
+    },
+    {
+      "acts": [
+        { "text": "그날 무료 횟수를 다 쓰면 이렇게 로그인 창이 나옵니다." }
+      ]
+    }
+  ]
+}

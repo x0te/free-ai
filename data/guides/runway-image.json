@@ -1,0 +1,23 @@
+{
+  "url": "https://runway.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Try Runway|Try Runway for free" }
+      ],
+      "settle": 7000
+    },
+    {
+      "acts": [
+        { "click": "@Sign up" }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

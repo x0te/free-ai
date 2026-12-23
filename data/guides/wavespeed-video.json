@@ -1,0 +1,17 @@
+{
+  "url": "https://wavespeed.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign In" }
+      ],
+      "settle": 7000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

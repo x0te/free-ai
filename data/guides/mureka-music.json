@@ -1,0 +1,23 @@
+{
+  "url": "https://www.mureka.ai",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Try free now" }
+      ]
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "text": "아래쪽 Me를 누르세요.", "click": "text=/^Me$/" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

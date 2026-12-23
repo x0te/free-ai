@@ -1,0 +1,39 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "Microsoft, Google, 이메일 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       50.6,
+       29.7,
+       43.8,
+       35.7
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "휴대폰에서는 쓸 수 없습니다. PC에서 여세요.",
+      "box": null
+     }
+    ],
+    "img": "m1.webp"
+   }
+  ]
+ }
+}

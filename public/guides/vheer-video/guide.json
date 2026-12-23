@@ -1,0 +1,72 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Sign in to create a video' 버튼을 누르세요.",
+      "box": [
+       35.4,
+       35.9,
+       16.7,
+       6.1
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "이메일, Google 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       31.7,
+       38.4,
+       36.7,
+       33.1
+      ]
+     }
+    ],
+    "img": "d2.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Sign in to create a video' 버튼을 누르세요.",
+      "box": [
+       24.3,
+       39.5,
+       51.4,
+       6.6
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "이메일, Google 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       9.2,
+       39,
+       81.5,
+       35.4
+      ]
+     }
+    ],
+    "img": "m2.webp"
+   }
+  ]
+ }
+}

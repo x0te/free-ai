@@ -1,0 +1,19 @@
+{
+  "url": "https://www.piclumen.com",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@무료 가입" }
+      ],
+      "settle": 5000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

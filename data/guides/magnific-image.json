@@ -1,0 +1,16 @@
+{
+  "url": "https://www.magnific.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign up|Log in" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

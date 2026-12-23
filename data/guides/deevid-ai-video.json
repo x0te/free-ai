@@ -1,0 +1,17 @@
+{
+  "url": "https://deevid.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@로그인|무료로 시작하기" }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

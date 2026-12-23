@@ -1,0 +1,27 @@
+{
+  "url": "https://huggingface.co/spaces/mrfakename/yue2-3b",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "가사를 적으세요.",
+          "fill": "textarea >> nth=1",
+          "value": "[Verse]\nRain is falling on my window"
+        }
+      ],
+      "settle": 1000
+    },
+    {
+      "acts": [
+        { "text": "Generate song을 누르세요.", "click": "button:has-text('Generate song')" }
+      ],
+      "settle": 30000
+    },
+    {
+      "acts": [
+        { "text": "손님 한도를 다 쓰면 이렇게 계정을 만들라는 창이 나옵니다." }
+      ]
+    }
+  ]
+}

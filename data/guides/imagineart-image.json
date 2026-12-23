@@ -1,0 +1,22 @@
+{
+  "url": "https://www.imagine.art",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Start creating free|Try it free" }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "click": "@Sign Up|Login" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

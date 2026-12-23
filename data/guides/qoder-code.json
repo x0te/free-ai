@@ -1,0 +1,12 @@
+{
+  "url": "https://qoder.com",
+  "end": "install",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "text": "Download를 눌러 설치 파일을 받으세요.", "mark": "a:has-text('Download'), button:has-text('Download')" }
+      ]
+    }
+  ]
+}

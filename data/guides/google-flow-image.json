@@ -1,0 +1,16 @@
+{
+  "url": "https://flow.google.com/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Google Flow로 만들기" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

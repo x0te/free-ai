@@ -1,0 +1,12 @@
+{
+  "url": "https://pollo.ai",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "text": "로그인 버튼을 누르세요.", "mark": "a:text-is('Login'), button:text-is('Login'), a:text-is('Log in'), button:text-is('Log in'), button:text-is('로그인')" }
+      ]
+    }
+  ]
+}

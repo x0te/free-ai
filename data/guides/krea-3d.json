@@ -1,0 +1,19 @@
+{
+  "url": "https://www.krea.ai/3d",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Get started|Sign in|Log in" }
+      ],
+      "settle": 7000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

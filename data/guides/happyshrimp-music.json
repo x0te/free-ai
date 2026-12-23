@@ -1,0 +1,23 @@
+{
+  "url": "https://www.happyshrimp.ai",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Sign in" }
+      ]
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "text": "위쪽 Sign up 버튼을 누르세요.", "click": "button:has-text('Sign up to get')" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

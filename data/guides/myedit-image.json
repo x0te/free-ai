@@ -1,0 +1,27 @@
+{
+  "url": "https://myedit.online/kr/photo-editor/ai-image-generator",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@사용해 보기" }
+      ],
+      "settle": 7000
+    },
+    {
+      "acts": [
+        { "text": "만들 그림을 적으세요.", "fill": "textarea", "value": "창가에서 자는 고양이, 수채화" },
+        { "click": "@생성|생성하기|만들기" }
+      ],
+      "settle": 9000
+    },
+    {
+      "acts": [
+        {
+          "text": "이메일, Google, Facebook, Apple 중 하나로 로그인하세요.",
+          "mark": "input[placeholder*='이메일']"
+        }
+      ]
+    }
+  ]
+}

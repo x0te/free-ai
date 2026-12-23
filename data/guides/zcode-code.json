@@ -1,0 +1,11 @@
+{
+  "url": "https://zcode.z.ai/en",
+  "end": "install",
+  "shots": [
+    {
+      "acts": [
+        { "text": "PC에서 Download를 눌러 설치 파일을 받으세요.", "mark": "@Download ZCode Download for Windows x64|Download ZCode|Download" }
+      ]
+    }
+  ]
+}

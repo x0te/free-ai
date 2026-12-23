@@ -1,0 +1,17 @@
+{
+  "url": "https://ondoku3.com/ko/",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        { "text": "읽어 줄 글을 적으세요.", "fill": "textarea", "value": "안녕하세요. 만나서 반갑습니다.", "clear": true }
+      ],
+      "settle": 1000
+    },
+    {
+      "acts": [
+        { "text": "읽기를 누르세요.", "mark": "@읽기" }
+      ]
+    }
+  ]
+}

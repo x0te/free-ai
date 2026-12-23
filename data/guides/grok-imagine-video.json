@@ -1,0 +1,16 @@
+{
+  "url": "https://grok.com/imagine",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@가입하기" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

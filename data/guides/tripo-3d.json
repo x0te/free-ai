@@ -1,0 +1,16 @@
+{
+  "url": "https://www.tripo3d.ai/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@무료로 시작하기|Tripo Studio 사용해 보기|무료 체험" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}
