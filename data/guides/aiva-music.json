@@ -1,0 +1,17 @@
+{
+  "url": "https://www.aiva.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Create a free account" }
+      ],
+      "settle": 8000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://docs.exaone.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@API Key 발급하기|로그인" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

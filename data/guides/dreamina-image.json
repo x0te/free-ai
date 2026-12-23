@@ -1,0 +1,23 @@
+{
+  "url": "https://dreamina.capcut.com/ai-tool/home",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@AI 이미지" }
+      ],
+      "settle": 5000
+    },
+    {
+      "acts": [
+        { "click": "@로그인" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://www.vidu.com",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Try Vidu" }
+      ],
+      "settle": 7000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Sign in" }
+      ]
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

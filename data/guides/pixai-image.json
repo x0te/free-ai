@@ -1,0 +1,19 @@
+{
+  "url": "https://pixai.art",
+  "dismiss": [
+    "@취소"
+  ],
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign in" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "url": "https://huggingface.co/spaces/microsoft/TRELLIS.2",
+  "end": "upload",
+  "shots": [
+    {
+      "acts": [
+        { "text": "물체가 하나만 나온 사진을 올리세요.", "mark": "text=클릭하여 업로드" }
+      ],
+      "settle": 1000
+    },
+    {
+      "acts": [
+        { "text": "Generate GLB를 누르세요. 끝나면 Download GLB로 받습니다.", "mark": "button:has-text('Generate GLB'), button:has-text('Generate')" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "Download for Windows를 눌러 설치 파일을 받으세요.",
+      "box": [
+       21,
+       47,
+       18,
+       6.1
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": []
+ }
+}

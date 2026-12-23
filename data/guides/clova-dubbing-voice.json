@@ -1,0 +1,16 @@
+{
+  "url": "https://clovadubbing.naver.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@무료로 시작하기" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

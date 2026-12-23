@@ -1,0 +1,30 @@
+{
+  "url": "https://www.google.com/search?udm=50",
+  "end": "human",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "입력창의 + 버튼을 누르세요.",
+          "click": "button[aria-label*='추가'], button[aria-label*='더하기'], button[aria-label*='+']"
+        }
+      ],
+      "settle": 2500
+    },
+    {
+      "acts": [
+        { "click": "@이미지 만들기" }
+      ],
+      "settle": 3000
+    },
+    {
+      "acts": [
+        { "text": "만들 그림을 적으세요.", "fill": "textarea", "value": "창가에서 자는 고양이, 수채화" },
+        {
+          "text": "화살표를 누르세요.",
+          "mark": "button[aria-label*='보내기'], button[aria-label*='전송'], button[type=submit]"
+        }
+      ]
+    }
+  ]
+}

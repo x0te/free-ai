@@ -1,0 +1,26 @@
+{
+  "url": "https://kling.ai/app",
+  "dismiss": [
+    "@Only essential"
+  ],
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Sign In|Log in" }
+      ]
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "text": "Sign in for free credits를 누르세요.", "click": "text=Sign in for free credits" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

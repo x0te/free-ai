@@ -1,0 +1,16 @@
+{
+  "url": "https://aistudio.google.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "text": "Get started를 누르세요.", "click": "a:has-text('Get started')" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

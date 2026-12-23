@@ -1,0 +1,11 @@
+{
+  "url": "https://typecast.ai/kr",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

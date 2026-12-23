@@ -1,0 +1,16 @@
+{
+  "url": "https://www.genspark.ai/tools/ai-video-generator",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Try Free" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

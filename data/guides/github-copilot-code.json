@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/features/copilot/plans",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "text": "Free 요금제 아래 버튼을 누르고 GitHub 계정으로 로그인하세요.", "mark": "@Get started|Get started for free|Start free|Sign up" }
+      ]
+    }
+  ]
+}

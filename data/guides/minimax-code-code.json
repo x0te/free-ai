@@ -1,0 +1,16 @@
+{
+  "url": "https://agent.minimax.io",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign in" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

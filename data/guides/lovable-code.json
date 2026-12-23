@@ -1,0 +1,25 @@
+{
+  "url": "https://lovable.dev",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "만들 앱을 적으세요.",
+          "fill": "textarea, [contenteditable=true], [role=textbox]",
+          "value": "할 일을 적고 지우는 간단한 앱"
+        },
+        {
+          "text": "화살표를 누르세요.",
+          "click": "button[type=submit], button[aria-label*='보내기'], button[aria-label*='Send']"
+        }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

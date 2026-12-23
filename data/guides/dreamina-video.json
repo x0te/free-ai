@@ -1,0 +1,17 @@
+{
+  "url": "https://dreamina.capcut.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@로그인|지금 사용해 보기" }
+      ],
+      "settle": 7000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

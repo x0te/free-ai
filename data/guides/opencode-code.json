@@ -1,0 +1,12 @@
+{
+  "url": "https://opencode.ai/product",
+  "end": "install",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "text": "Download for Windows를 눌러 설치 파일을 받으세요.", "mark": "@Download for Windows" }
+      ]
+    }
+  ]
+}

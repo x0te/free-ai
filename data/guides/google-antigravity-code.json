@@ -1,0 +1,11 @@
+{
+  "url": "https://antigravity.google",
+  "end": "install",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@다운로드|download 다운로드" }
+      ]
+    }
+  ]
+}

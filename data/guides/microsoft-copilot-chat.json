@@ -1,0 +1,16 @@
+{
+  "url": "https://copilot.microsoft.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign in|로그인" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}
