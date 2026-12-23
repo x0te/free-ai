@@ -10,7 +10,7 @@
   "korea@d27e7347": "不明",
   "notes@d40eb97d": "年满 18 岁。官方介绍称免登录聊天也是 1.5 版 8B，但 2026-12-23 打开时页面显示为“Apertus 1 8B”。模型较小，简单计算也可能出错。",
   "howTo@5a5f6f67": "打开 publicai.co/chat。",
-  "howTo@0f86ba63": "输入问题后由 Apertus 1.5 8B 回答。",
+  "howTo@27422274": "输入问题后由 Apertus 8B 回答。",
   "howTo@c9237445": "70B 模型需在 chat.publicai.co 注册免费账号并开启 Thinking Mode。",
   "tags@18d8b9e7": "无需登录",
   "tags@5b29fcb2": "开放权重",

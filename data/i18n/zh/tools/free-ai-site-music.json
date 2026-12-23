@@ -7,7 +7,7 @@
   "commercialUse@a0d036d0": "可以（官方工具页面“Commercial use OK”）",
   "signup@9bdf7554": "无需登录（每天 6,000 token）。邮箱验证账号为每天 30,000 token",
   "korea@2ebb4fd3": "可用（官方：全球提供）",
-  "notes@7a624173": "每日 token 由聊天、图像、音乐、语音共用。视频生成仅限付费账号。3~10 分钟的长曲需要注册，约 9,000~23,000 token。价格页面也写有每首约 2,000 token，生成前请确认页面显示的 token。我们没有实际制作，只核实了官方页面显示的 token。",
+  "notes@7a9c26b8": "每日 token 由聊天、图像、音乐、语音共用。视频生成仅限付费账号。ACE-Step 1 分钟以内约 5,000 token，2 分钟约 7,000 token，因此无需登录时最长 1 分钟。MiniMax-Music3 15 秒约 4,000 token，30 秒约 6,000 token。3~10 分钟的长曲需要注册，约 9,000~23,000 token。价格页面也写有每首约 2,000 token，生成前请确认页面显示的 token。我们没有实际制作，只核实了官方页面显示的 token。",
   "howTo@02b5fdb7": "打开 free.ai/music（无需注册）",
   "howTo@cff4ad61": "描述类型、乐器和氛围，并选择长度",
   "howTo@e7c3ac21": "确认显示的 token 后生成，并下载 WAV",

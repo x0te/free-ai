@@ -5,7 +5,7 @@
   "reset@150832e1": "注册时一次（没有每月补充的说明）",
   "watermark@eb4512e8": "没有关于可见标识的说明。包含 C2PA 信息和隐形水印",
   "commercialUse@746ac7f4": "不明（价目表没有单独说明免费方案的商用条件）",
-  "signup@9fa2a19b": "需要账号，无需绑卡",
+  "signup@365bd526": "GitHub、Google、Microsoft 账号或邮箱，无需绑卡",
   "korea@b8dfedec": "不明（没有是否在韩国提供的说明）",
   "notes@5094662a": "100 次为图像生成和编辑等所有调用的合计。采用队列方式，可能比付费慢。",
   "howTo@ba544f10": "在 bria.ai/pricing 通过 Try for free 注册",
