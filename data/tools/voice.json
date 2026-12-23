@@ -1636,5 +1636,199 @@
       "login": false,
       "commercial": null
     }
+  },
+  {
+    "id": "rime-voice",
+    "category": "voice",
+    "platform": "Rime",
+    "vendor": "Rime",
+    "access": "official",
+    "url": "https://www.rime.ai/",
+    "logo": "rime",
+    "logoDomain": "rime.ai",
+    "models": [
+      "Rime Coda v2",
+      "Rime Mist v3",
+      "Rime Prism"
+    ],
+    "headline": "매월 $50 무료 사용량 → Coda v2 음성 약 1,000분 또는 Mist v3 약 1,600분 (한국어 없음)",
+    "description": "전화 상담과 음성 에이전트용으로 만든 음성 합성 API입니다. 카드 없이 가입해도 매월 $50어치를 모든 모델에 쓸 수 있습니다. 영어·스페인어·일본어 등은 되지만 한국어 음성은 없습니다.",
+    "freeTier": {
+      "quota": "매월 $50 사용량. 분당 Mist v3 $0.03, Coda v2 $0.05, Prism $0.08",
+      "reset": "매월 (남은 금액은 이월 안 됨)",
+      "watermark": "불명",
+      "commercialUse": "불명",
+      "signup": "이메일 가입, 카드 불필요",
+      "korea": "사이트는 한국에서 열림 (가입 단계는 미확인)",
+      "notes": "한국어 미지원. Coda는 영어·스페인어·포르투갈어·일본어·프랑스어·독일어·아랍어·이탈리아어·힌디어·네덜란드어 10개 언어. 1분은 약 1,000자로 계산된다."
+    },
+    "flags": {
+      "reset": "monthly",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "rime.ai에서 무료로 가입합니다.",
+      "언어에 맞는 모델과 음성을 고릅니다.",
+      "대시보드나 API로 음성을 만듭니다."
+    ],
+    "tags": [
+      "매월충전",
+      "TTS",
+      "API",
+      "카드불필요",
+      "넉넉한무료"
+    ],
+    "confidence": "high",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Rime 요금제(공식)",
+        "url": "https://www.rime.ai/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Rime 음성·언어 목록(공식)",
+        "url": "https://docs.rime.ai/docs/voices",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "80aj(Linux.do 글 소개): Rime 매월 $50 무료",
+        "url": "https://www.80aj.com/2026/12/15/rime-tts-1000-minutes-free/",
+        "type": "community",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "inworld-voice",
+    "category": "voice",
+    "platform": "Inworld",
+    "vendor": "Inworld AI",
+    "access": "official",
+    "url": "https://inworld.ai/tts",
+    "logo": "inworld",
+    "logoDomain": "inworld.ai",
+    "models": [
+      "Realtime TTS-2",
+      "Realtime TTS-2 Flash"
+    ],
+    "headline": "무료 On-Demand 계정 → 음성 합성 최대 70분 + 커스텀 음성 5개, 상업 이용 가능",
+    "description": "감정과 말투를 지시할 수 있는 실시간 음성 합성 서비스입니다. 무료 계정에 최대 70분의 음성 합성이 포함되고 음성 복제와 음성 디자인도 시험할 수 있습니다. 한국어를 포함한 여러 언어를 지원합니다.",
+    "freeTier": {
+      "quota": "On-Demand 계정에 음성 합성 최대 70분 포함, 커스텀 음성 5개까지",
+      "reset": "불명 (매월 다시 채워지는지 공식 문서에 없음)",
+      "watermark": "불명",
+      "commercialUse": "가능 (On-Demand 플랜에 상업 라이선스 포함)",
+      "signup": "Inworld 계정",
+      "korea": "사이트는 한국에서 열림 (가입 단계는 미확인)",
+      "notes": "포함분을 넘으면 사용량만큼 과금된다. 무료 계정은 동시 생성 등 한도가 더 낮을 수 있다. 일부 고급 언어 모델은 카드 등록이 필요하다."
+    },
+    "flags": {
+      "reset": "unknown",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": true
+    },
+    "howTo": [
+      "inworld.ai에 가입합니다.",
+      "TTS Playground에서 음성과 언어를 고릅니다.",
+      "글을 넣어 음성을 만들고 저장합니다."
+    ],
+    "tags": [
+      "TTS",
+      "보이스클론",
+      "한국어지원",
+      "API",
+      "상업이용가능"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Inworld 요금제(공식)",
+        "url": "https://inworld.ai/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Inworld 과금 문서(공식)",
+        "url": "https://docs.inworld.ai/portal/billing",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "deepgram-voice",
+    "category": "voice",
+    "platform": "Deepgram",
+    "vendor": "Deepgram",
+    "access": "official",
+    "url": "https://deepgram.com/",
+    "logo": "deepgram",
+    "logoDomain": "deepgram.com",
+    "models": [
+      "Flux TTS",
+      "Aura-2",
+      "Nova-3 (음성 인식)"
+    ],
+    "headline": "가입 시 1회 $200 크레딧(만료 없음) → Nova-3 받아쓰기 약 43,000분, 음성 합성도 가능 (한국어 음성 없음)",
+    "description": "음성 인식과 음성 합성을 API로 제공하는 개발자용 서비스입니다. 카드 없이 가입하면 $200 크레딧을 한 번 받고 기한 없이 쓸 수 있습니다. 음성 합성은 영어·일본어·스페인어 등을 지원하지만 한국어 음성은 없습니다.",
+    "freeTier": {
+      "quota": "$200 크레딧 1회. 공식 계산으로 Nova-3 음성 인식 약 43,000분",
+      "reset": "가입 시 1회 (만료 없음)",
+      "watermark": "불명",
+      "commercialUse": "불명",
+      "signup": "Deepgram 계정, 카드 불필요",
+      "korea": "사이트는 한국에서 열림 (가입 단계는 미확인)",
+      "notes": "음성 합성(Aura) 지원 언어는 영어·스페인어·독일어·프랑스어·네덜란드어·이탈리아어·일본어. 음성 합성으로 몇 분이 나오는지는 단가를 확인하지 못해 계산하지 않았다."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "deepgram.com에서 무료로 가입합니다.",
+      "콘솔에서 API 키를 만듭니다.",
+      "음성 합성이나 받아쓰기 API를 호출합니다."
+    ],
+    "tags": [
+      "가입시1회",
+      "API크레딧",
+      "TTS",
+      "카드불필요",
+      "개발자용"
+    ],
+    "confidence": "high",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Deepgram 요금제(공식)",
+        "url": "https://deepgram.com/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Deepgram 음성·언어 목록(공식)",
+        "url": "https://developers.deepgram.com/docs/tts-models",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]

@@ -1339,5 +1339,59 @@
       "login": true,
       "commercial": null
     }
+  },
+  {
+    "id": "printpal-3d",
+    "category": "3d",
+    "platform": "PrintPal",
+    "vendor": "PrintPal",
+    "access": "wrapper",
+    "url": "https://printpal.io/",
+    "logo": "printpal",
+    "logoDomain": "printpal.io",
+    "models": [
+      "모델명 비공개"
+    ],
+    "headline": "무료 월 10회 → 3D 프린팅용 모델 생성, STL·OBJ 내려받기 (비상업)",
+    "description": "3D 프린터로 뽑을 모델을 AI로 만드는 사이트입니다. 무료 계정은 매월 10번까지 기본 해상도로 만들고 STL과 OBJ로 받을 수 있습니다. 글로 CAD를 만드는 모드와 고해상도, 상업 이용은 유료입니다.",
+    "freeTier": {
+      "quota": "월 10회 기본 AI 생성",
+      "reset": "매월",
+      "watermark": "불명",
+      "commercialUse": "불가 (상업 이용 권한은 유료 플랜부터)",
+      "signup": "Google 계정 / 이메일, 카드 불필요",
+      "korea": "사이트는 한국에서 열림 (가입 단계는 미확인)",
+      "notes": "기본 해상도와 표준 대기열. Text-to-CAD, 프린팅 디자인 도구, GLB·PLY 내보내기는 유료."
+    },
+    "flags": {
+      "reset": "monthly",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": false
+    },
+    "howTo": [
+      "printpal.io에 가입합니다.",
+      "만들 모델을 설명하거나 이미지를 넣어 생성합니다.",
+      "STL이나 OBJ로 받아 슬라이서에서 확인합니다."
+    ],
+    "tags": [
+      "매월충전",
+      "3D프린팅",
+      "카드불필요",
+      "비상업"
+    ],
+    "confidence": "high",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "PrintPal 요금제(공식)",
+        "url": "https://printpal.io/pricing",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
