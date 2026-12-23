@@ -1,5 +1,5 @@
 {
-  "summary@851cfc99": "Opened official pages directly in a browser to recheck 48 entries. Reflected the end of free Ollama Cloud, HuggingChat and Bing Video Creator, Nano Banana 3 for free in the Gemini app, and 5 Bing images a day without login. Added 17 new entries from communities in several countries and official pages. Reflected the end of free Reve, remove.bg, Soundful, AI21 and Jules, and the planned end of Marble",
+  "summary@deccc686": "Opened official pages directly in a browser to recheck 48 entries. Reflected the end of free Ollama Cloud, HuggingChat and Bing Video Creator, Nano Banana 3 for free in the Gemini app, and 5 Bing images a day without login. Added 17 new entries from communities in several countries and official pages. Reflected the end of free Reve, remove.bg, Soundful, AI21 and Jules, and the planned end of Marble. From a survey of sources by country, added Free.ai, Bria, SEA-LION, Typhoon, CLōD and Public AI, and reflected the Google Vids promo of 25 free videos",
   "item@52d5125e": "Cloudflare Workers AI — Free API with 10,000 neurons a day → about 360,000 output tokens on gpt-oss-20b",
   "item@f2069477": "Cloudflare Workers AI (images) — Free API with 10,000 neurons a day → about 170 FLUX.1 Schnell images at 1024×1024 (calculated at 4 steps)",
   "item@dfac54e3": "NVIDIA Build (NIM API) — Call Nemotron 3 Ultra and Kimi K3.1 Pro through free endpoints (reported at about 40 requests a minute)",
@@ -66,5 +66,16 @@
   "item@2a9c2d6e": "Microsoft Copilot — changed to login required, since the first screen without login is now a login prompt; official source added",
   "item@73848240": "Pollinations — replaced dead sources and updated the list of models usable with free credits",
   "item@7cbd66e3": "Dead source cleanup — replaced or removed official addresses that disappeared for SeaArt, Hailuo, Pollinations, Qoder and Bing Video Creator",
-  "item@74620379": "15 entries rechecked (Runway image, Runway video, Udio, Microsoft Copilot image, MakerWorld MakerLab (Image to 3D) 3d, Tad AI music, HIX AI (HIX Chat) chat, Vozo voice, Leonardo.Ai image, Leonardo.Ai video, EaseMate AI video, OpenAI Codex code, Wrtn chat, Poe chat, Kimi chat) — by opening official pages directly in a browser"
+  "item@74620379": "15 entries rechecked (Runway image, Runway video, Udio, Microsoft Copilot image, MakerWorld MakerLab (Image to 3D) 3d, Tad AI music, HIX AI (HIX Chat) chat, Vozo voice, Leonardo.Ai image, Leonardo.Ai video, EaseMate AI video, OpenAI Codex code, Wrtn chat, Poe chat, Kimi chat) — by opening official pages directly in a browser",
+  "item@b534d8c6": "Free.ai images — 6,000 tokens a day without login → about 6 images; 30,000 a day with a free account → about 30 (1,000 tokens each)",
+  "item@dde7da0e": "Bria — Free plan with 100 generations (one time only) → about 100 Fibo images, no card registration",
+  "item@6eaba5bc": "Free.ai chat — 6,000 tokens a day without login, 30,000 a day with a free account → about 15–60 Qwen4 35B answers",
+  "item@74711028": "Free.ai music — 6,000 tokens a day without login → about 1 song; 30,000 a day with a free account → about 6 songs (about 5,000 tokens each)",
+  "item@5daa2ea8": "Free.ai voice — 6,000 tokens a day without login → about 1,100 characters; 30,000 a day with a free account → about 5 audio clips of 1,000 characters",
+  "item@830ad972": "SEA-LION — 1 free trial API key with just a Google login → call SEA-LION v5 10 times a minute",
+  "item@288b00a2": "Typhoon — Free Thai-specialized AI on web and API → Typhoon 2.5 at 200 requests a minute, document reading (OCR) at 20 a minute",
+  "item@3624c1ae": "CLōD — Free API: 50 requests and 200,000 tokens a day",
+  "item@ce591534": "Public AI (Apertus) — Chat with the Swiss open model Apertus 8B without login",
+  "item@4d21ad9c": "Google Vids — Up to 25 free AI videos through January 31, 2027 (normally 4 a month)",
+  "item@e3c34612": "DeepSeek — Confirmed in the official change log that the web and app model was updated to a new version of V4.1-Flash (December 14)"
 }

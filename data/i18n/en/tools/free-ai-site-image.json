@@ -1,0 +1,21 @@
+{
+  "headline@2030222e": "6,000 tokens a day without login → about 6 images; 30,000 a day with a free account → about 30 (1,000 tokens each)",
+  "description@219ee423": "An AI collection site that runs open models itself and also connects external ones. Tokens that refill daily are shared by images, chat, music and voice. Models the site runs itself work with the free daily tokens, while advanced models may cost more tokens or be paid.",
+  "quota@026ee38a": "6,000 tokens a day without login (about 6 images), 30,000 tokens a day for accounts with a verified email (about 30 images). 1,000 tokens per image",
+  "reset@3424af0e": "Daily (00:00 UTC = 9 a.m. Korea time, no rollover)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@a0d036d0": "Allowed (official tool page: \"Commercial use OK\")",
+  "signup@9bdf7554": "No login needed (6,000 tokens a day). 30,000 tokens a day for accounts with a verified email",
+  "korea@2ebb4fd3": "Yes (official: available worldwide)",
+  "notes@5b88e9bc": "The daily tokens are shared by chat, images, music and voice. Video generation is for paid accounts only. The token cost of each model is shown before you generate. Image counts are calculated as if the whole daily amount went to images. On 2026-12-23 we confirmed that it generates without login.",
+  "howTo@4899b297": "Open free.ai/image (no sign-up needed)",
+  "howTo@1d59efbd": "Choose a model and aspect ratio and describe the picture you want",
+  "howTo@0e57b449": "Check the token cost shown and click Generate Image",
+  "tags@840ed9fa": "daily refill",
+  "tags@18d8b9e7": "no login",
+  "tags@8103e666": "no watermark",
+  "tags@c70ebcad": "no card needed",
+  "source@4f7d2e22": "Free.ai image generator",
+  "source@954b228e": "Free.ai token guide",
+  "source@622bd0f3": "Free.ai pricing"
+}

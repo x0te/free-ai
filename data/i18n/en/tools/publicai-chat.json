@@ -1,0 +1,22 @@
+{
+  "vendor@cf8749ac": "Metagov (nonprofit) · Swiss AI Initiative",
+  "headline@d4d56318": "Chat with the Swiss open model Apertus 8B without login; sign up free for the Apertus 1.5 70B reasoning model (usage limit not published)",
+  "description@8c7cefea": "A nonprofit chat where you can try Apertus, an open language model made by EPFL, ETH Zurich and CSCS in Switzerland. The 8B model works without login, and the 70B reasoning model with a free account. Both the weights and the training data are open, so you can also download the model and run it yourself.",
+  "quota@1f385cce": "Free. 8B without login, 70B with a free account. No published figure for a usage limit",
+  "reset@6b431acc": "Unknown (limits not published)",
+  "watermark@f1a3a907": "Not applicable",
+  "commercialUse@6aded4e4": "Unknown (under the terms the output belongs to the user, but the service is described as designed for research and education)",
+  "signup@f064d139": "8B needs no login; 70B needs a free account",
+  "korea@d27e7347": "Unknown",
+  "notes@d40eb97d": "Ages 18 and up. The official introduction says the chat without login is also version 1.5 8B, but when we opened it on 2026-12-23 the screen showed \"Apertus 1 8B\". It is a small model and can get even simple calculations wrong.",
+  "howTo@5a5f6f67": "Open publicai.co/chat.",
+  "howTo@0f86ba63": "Type a question and Apertus 1.5 8B answers.",
+  "howTo@c9237445": "For the 70B model, create a free account at chat.publicai.co and turn on Thinking Mode.",
+  "tags@18d8b9e7": "no login",
+  "tags@5b29fcb2": "open weights",
+  "tags@23cc5490": "Switzerland",
+  "tags@322ffb8b": "nonprofit",
+  "source@4a4c6a75": "Public AI: Apertus 1.5 release (official)",
+  "source@36b68aaa": "Public AI terms of use (official)",
+  "source@d17e97b3": "Liip: 6 ways to try Apertus 1.5"
+}
