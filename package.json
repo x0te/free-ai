@@ -8,6 +8,7 @@
     "logos": "node scripts/fetch-logos.mjs",
     "hot": "node scripts/hot.mjs",
     "sources": "node --max-http-header-size=65536 scripts/check-sources.mjs --out .source-check",
+    "community": "node --max-http-header-size=65536 scripts/collect-community.mjs --out .community",
     "test": "node --test",
     "dev": "node scripts/build.mjs && node scripts/serve.mjs"
   },

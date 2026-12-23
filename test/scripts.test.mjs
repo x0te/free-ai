@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { lastDueDate, hasUpdate } from '../scripts/check-daily-update.mjs';
 import { parseRobots, robotsAllows, mdText } from '../scripts/lib/http.mjs';
-import { parseFeed, isFreeAiPost, mentions, collectFeeds } from '../scripts/lib/feeds.mjs';
+import { parseFeed, isFreeAiPost, mentions } from '../scripts/lib/feeds.mjs';
 import { classify, nextState, relevantLines, pageLines } from '../scripts/check-sources.mjs';
 
 const kst = (s) => Date.parse(s + '+09:00');
@@ -45,12 +45,6 @@ test('피드: RSS·Atom·작은따옴표 속성', () => {
 test('언급 수는 단어 경계를 지킨다', () => {
   const p = (title) => ({ title, text: '' });
   assert.equal(mentions([p('Kreativ'), p('Krea 2 출시'), p('用Krea生成'), p('v0.dev')], 'Krea'), 2);
-});
-
-test('한 커뮤니티가 실패해도 나머지는 수집된다', async () => {
-  const get = async (u) => (u.includes('bad') ? { status: 403, body: '' } : { status: 200, body: '<item><title>a</title><link>https://a.b/1</link></item>' });
-  const [bad, good] = await collectFeeds([{ urls: ['https://bad'] }, { urls: ['https://ok'] }], get);
-  assert.deepEqual([bad.posts.length, bad.errors, good.posts.length], [0, ['HTTP 403'], 1]);
 });
 
 test('출처 분류: 막힌 곳은 확인 불가로 남긴다', () => {

@@ -5,7 +5,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { politeGet, robotsFor, decode, mdText, sleep } from './lib/http.mjs';
-import { collectFeeds, isFreeAiPost } from './lib/feeds.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const KEEP_CHANGES_DAYS = 14;
@@ -116,7 +115,7 @@ function summaryReport(tools, state, today, stamp) {
   const md = [
     `# 공식 출처 점검 — ${today} (KST)`, '',
     `생성 ${stamp} · 항목 ${tools.length}개 · 주소 ${urls.length}개 → 열림 ${count('ok')} · 없어짐 ${count('gone')} · 확인 불가 ${count('unverifiable')}`, '',
-    '항목별 문구는 `items/<id>.md`, 커뮤니티 새 글은 `community.md`.', '', WARN, '',
+    '항목별 문구는 `items/<id>.md`.', '', WARN, '',
     '## 최근 7일 안에 무료 조건 문구가 바뀐 항목', '',
   ];
   // 열 때마다 문구가 달라지는 페이지(돌아가는 배너 등)는 실제 변경과 섞이지 않게 따로 적는다
@@ -136,17 +135,6 @@ function summaryReport(tools, state, today, stamp) {
   return md.join('\n') + '\n';
 }
 
-function communityReport(feeds, today) {
-  const since = Date.now() - 3 * 86400e3;
-  const md = [`# 커뮤니티 새 글 — ${today} (KST)`, '', '최근 3일 글 중 "무료"와 AI 가 함께 나온 것. 제목은 단서일 뿐이니 공식 출처로 확인한 뒤 싣는다.', '', WARN, ''];
-  for (const f of feeds) {
-    const hits = f.posts.filter((p) => (p.date == null || p.date >= since) && isFreeAiPost(p)).slice(0, 15);
-    const note = f.errors.length ? ` · 실패 ${f.errors.length}/${f.urls.length} (${[...new Set(f.errors)].join(', ')})` : '';
-    md.push(`## ${f.region} — ${f.name}`, '', `읽은 글 ${f.posts.length}개${note}`, '', ...hits.map((p) => `- ${mdText(p.title, 160)} <${p.link.replace(/[<>\s]/g, '')}>`), '');
-  }
-  return md.join('\n');
-}
-
 async function main() {
   const arg = (n) => (process.argv.includes(n) ? process.argv[process.argv.indexOf(n) + 1] : null);
   const out = arg('--out');
@@ -161,7 +149,6 @@ async function main() {
   const hosts = new Map();
   for (const u of new Set(tools.flatMap((t) => t.urls))) hosts.set(new URL(u).host, [...(hosts.get(new URL(u).host) || []), u]);
 
-  const feedsJob = only ? Promise.resolve([]) : collectFeeds();
   const state = {};
   // 주소가 많은 사이트부터. 같은 사이트는 한 번에 하나씩 간격을 두고 연다
   const queue = [...hosts.values()].sort((a, b) => b.length - a.length);
@@ -187,10 +174,8 @@ async function main() {
   write('report.md', report);
   write('README.md', report.split('\n## ')[0]);
   write('state.json', JSON.stringify(Object.fromEntries(Object.entries(state).sort(([a], [b]) => a.localeCompare(b))), null, 1) + '\n');
-  const feeds = await feedsJob;
-  write('community.md', communityReport(feeds, today));
 
-  const lines = [report.split('\n')[2], '', ...feeds.map((f) => `- ${f.errors.length === f.urls.length ? '실패' : f.errors.length ? '일부' : '성공'} ${f.region} ${f.name}: 글 ${f.posts.length}개${f.errors.length ? ` (${f.errors.join(', ')})` : ''}`)];
+  const lines = [report.split('\n')[2]];
   console.log(lines.join('\n'));
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
 }
