@@ -1,0 +1,58 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "Free 요금제의 Try for free를 누르면 로그인 화면으로 갑니다.",
+      "box": [
+       13.7,
+       72.2,
+       20.7,
+       8.3
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "Free 요금제의 Try for free를 누르세요.",
+      "box": [
+       2.8,
+       22.3,
+       81.5,
+       8.9
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "GitHub, Google, Microsoft, 이메일 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       5.1,
+       29.7,
+       89.7,
+       34.6
+      ]
+     }
+    ],
+    "img": "m2.webp"
+   }
+  ]
+ }
+}

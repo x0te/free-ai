@@ -1,0 +1,15 @@
+{
+  "url": "https://publicai.co/chat",
+  "end": "done",
+  "shots": [
+    { "on": "d", "acts": [
+      { "text": "질문을 적으세요.", "fill": "textarea[aria-label='Message input']", "value": "스위스의 수도는 어디야?" },
+      { "text": "보내기 버튼을 누르세요.", "click": "button[aria-label='Send message']" }
+    ], "settle": 15000 },
+    { "on": "m", "acts": [
+      { "text": "질문을 적으세요.", "fill": "textarea[aria-label='Message input']", "value": "스위스의 수도는 어디야?" },
+      { "text": "키보드의 엔터를 누르세요. 보내기 버튼은 빨간 상담 아이콘에 가려집니다.", "click": "textarea[aria-label='Message input']", "press": "Enter" }
+    ], "settle": 15000 },
+    { "acts": [{ "text": "로그인하지 않아도 답이 나옵니다." }] }
+  ]
+}
