@@ -1,0 +1,21 @@
+{
+  "headline@fe9e6825": "DeepSeek gratuit : V4-Pro en version finale sur le web et dans l’application, un chatbot entièrement gratuit, sans aucun abonnement",
+  "description@7a2d2c60": "Le chatbot de l’entreprise chinoise DeepSeek : sur le web et dans l’application, ni bouton de paiement ni abonnement, un simple compte donne accès au dernier modèle. La version finale de DeepSeek-V4-Pro a été déployée dans l’application, sur le web et dans l’API le 13 août 2026, et V4.1-Flash, multimodal, est sorti dans l’API le 10 septembre. On peut activer ou désactiver le raisonnement (DeepThink) et la recherche web ; il est fort en mathématiques et en code.",
+  "quota@9d906b85": "Gratuit (aucun abonnement web ou application). Limite quotidienne non communiquée — en cas d’affluence, attente possible avec le message « serveur occupé »",
+  "reset@d088a045": "Illimité (limite officielle non communiquée)",
+  "watermark@acb4a24f": "Aucun (sortie texte)",
+  "commercialUse@1507b4d2": "Inconnu (conditions de DeepSeek à vérifier, droit chinois)",
+  "signup@9788d8ae": "E-mail/numéro de téléphone/compte Google",
+  "korea@144daaac": "Oui (téléchargement rétabli dans les boutiques d’applications coréennes après l’examen de l’autorité coréenne de protection des données en 2025)",
+  "notes@85c10445": "La politique de confidentialité indique que les serveurs sont en Chine — évitez les données professionnelles ou personnelles sensibles et désactivez de préférence « améliorer le modèle pour tous » dans les paramètres. L’API est payante.",
+  "howTo@63c6d93d": "Allez sur chat.deepseek.com ou installez l’application DeepSeek",
+  "howTo@66a52006": "Inscrivez-vous par e-mail ou avec un compte Google",
+  "howTo@2c64ba88": "Activez au besoin « DeepThink » (raisonnement) ou « Search » (recherche web), puis posez votre question",
+  "howTo@534c56b7": "Désactivez dans les paramètres l’utilisation de vos données pour l’entraînement",
+  "tags@c01ff744": "entièrement gratuit",
+  "tags@a0dc6c24": "mode raisonnement",
+  "tags@f722286b": "connexion requise",
+  "tags@b80fc6fd": "prudence avec les données",
+  "tags@78e87a77": "disponible en coréen",
+  "source@5f005c8e": "DeepSeek : étendue de l’accès gratuit et traitement des données - blog Junyiappa (en coréen)"
+}

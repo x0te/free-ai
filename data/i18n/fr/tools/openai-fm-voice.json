@@ -1,0 +1,19 @@
+{
+  "headline@d5e49c6f": "Gratuit sans connexion — voix gpt-4o-mini-tts avec consigne de ton (Vibe), génération et téléchargement immédiats",
+  "description@0d925f11": "Site de démonstration TTS d’OpenAI : choisissez une voix et ajoutez une consigne de ton (Vibe), comme « conseiller calme » ou « commentateur sportif », pour faire lire une phrase. Écoute et enregistrement sans inscription, idéal pour tester un ton de voix. Il lit aussi le coréen (au niveau des langues prises en charge par Whisper).",
+  "quota@0fa59aff": "Essai gratuit sans connexion (aucun chiffre officiel, blocage possible en cas de demandes excessives)",
+  "reset@d27e7347": "Inconnu",
+  "watermark@7b5e0ecf": "Aucun (inconnu)",
+  "commercialUse@fcdd00d0": "Inconnu — les règles d’OpenAI imposent d’informer les auditeurs qu’il s’agit d’une voix générée par IA",
+  "signup@596d88e9": "Sans connexion",
+  "korea@9614672b": "Oui",
+  "notes@28b98478": "Site de démonstration, inadapté aux longs textes et à la production en masse. Protection anti-robots (contrôle de sécurité Vercel) : passez par un navigateur. Code source publié sous licence MIT.",
+  "howTo@d3587c88": "Allez sur openai.fm (sans inscription)",
+  "howTo@5b8a9786": "Choisissez une voix et un préréglage Vibe (ton), ou rédigez vos consignes",
+  "howTo@6e10318f": "Saisissez un script en coréen → écoutez avec Play, enregistrez avec Download",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@98a1bf67": "illimité",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@ac9d7edf": "démo",
+  "source@672478eb": "Text to speech | OpenAI API (mentionne OpenAI.fm)"
+}

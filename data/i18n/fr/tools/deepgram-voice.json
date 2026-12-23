@@ -1,0 +1,21 @@
+{
+  "headline@c2df1459": "200 $ de crédits une fois à l’inscription (sans expiration) → environ 43 000 minutes de transcription Nova-3, synthèse vocale possible aussi (pas de voix coréenne)",
+  "description@9ee15a14": "Service pour développeurs proposant reconnaissance et synthèse vocales par API. L’inscription, sans carte bancaire, donne une fois 200 $ de crédits utilisables sans limite de temps. La synthèse vocale prend en charge l’anglais, le japonais, l’espagnol, etc., mais n’a pas de voix coréenne.",
+  "models@80ec11ab": "Nova-3 (reconnaissance vocale)",
+  "quota@20392a0f": "200 $ de crédits une fois. Selon le calcul officiel, environ 43 000 minutes de reconnaissance vocale Nova-3",
+  "reset@59842101": "Une fois à l’inscription (sans expiration)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@f062775a": "Compte Deepgram, sans carte bancaire",
+  "korea@a5b9ea3c": "Le site s’ouvre depuis la Corée (étape d’inscription non vérifiée)",
+  "notes@4a448b16": "Langues de la synthèse vocale (Aura) : anglais, espagnol, allemand, français, néerlandais, italien, japonais. Le tarif de la synthèse vocale n’ayant pu être vérifié, nous n’avons pas calculé le nombre de minutes.",
+  "howTo@9bc69b58": "Inscrivez-vous gratuitement sur deepgram.com.",
+  "howTo@79adab59": "Créez une clé API dans la console.",
+  "howTo@af362934": "Appelez l’API de synthèse vocale ou de transcription.",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@15cf8267": "crédits API",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@05d7919e": "pour développeurs",
+  "source@1b9eb6fc": "Tarifs Deepgram (officiel)",
+  "source@49250fad": "Liste des voix et langues Deepgram (officiel)"
+}

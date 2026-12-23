@@ -1,0 +1,22 @@
+{
+  "platform@a60b1ccb": "Wan (site officiel)",
+  "headline@5c0bc65a": "Site officiel Wan gratuit : crédits de pointage quotidien (50/jour selon la presse) → environ 5 courtes vidéos Wan 3.0 par jour, avec filigrane",
+  "description@19ae6fcd": "Utiliser directement Wan 3.0, le modèle vidéo d’Alibaba (sortie officielle le 24 août), sur son site international. Texte, images, mais aussi documents et pages web servent de référence, et l’on peut modifier ou prolonger une vidéo existante. Un compte gratuit reçoit des crédits en pointant chaque jour ; 1080p, vidéos longues de 10 à 30 secondes et retrait du filigrane sont payants.",
+  "quota@3b4992ea": "Crédits gratuits cumulés par pointage quotidien (Check In). Selon Kapwing (1/9) : 50 à l’inscription + 50 par jour en pointant, 10 crédits par vidéo → environ 5 par jour. La grille officielle indique Pro 300 crédits = 60 vidéos au maximum (environ 5 crédits chacune) : le coût peut varier selon les réglages. 1 vidéo et 1 image soumises à la fois",
+  "reset@8f1080c4": "Chaque jour (pointage)",
+  "watermark@92e4bc8a": "Filigrane visible (téléchargement sans filigrane payant)",
+  "commercialUse@867a67cd": "Inconnu (conditions à vérifier)",
+  "signup@32b1534a": "Inscription requise (version internationale create.wan.video)",
+  "korea@1ae38298": "Semble possible (site international. Application indisponible dans certaines régions, web mobile conseillé. La version chinoise 通义万相 est distincte)",
+  "notes@7062da8e": "En gratuit : 6 styles d’image seulement ; 1080p et vidéos longues de 10 à 30 secondes payants (Pro 10 $ par mois, à partir de 5 $/mois en annuel). Publier ou évaluer des résultats rapporterait des crédits. Avec une vidéo en entrée, entrée + sortie de 30 secondes au maximum. Pour les modèles Wan à poids ouverts, voyez la fiche Hugging Face.",
+  "howTo@d1c4f4f9": "Allez sur create.wan.video et inscrivez-vous",
+  "howTo@e49f0f4c": "Une fois connecté, cliquez chaque jour sur Check In pour recevoir des crédits gratuits",
+  "howTo@15c21969": "Dans Generate, créez une courte vidéo à partir de texte ou d’une image (filigrane en gratuit)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@660ceb47": "pointage quotidien",
+  "tags@1f20153a": "filigrane",
+  "tags@f722286b": "connexion requise",
+  "tags@f6f0b0ec": "nouveaux modèles",
+  "source@3759747f": "Wan AI Pricing (Free: Daily check-in to earn free credits / retrait du filigrane, 1080p et 10 à 30 secondes payants)",
+  "source@678fb3fd": "How to Use Wan 3.0: Alibaba’s AI Video Generator (Kapwing) — 50 à l’inscription, 50 par pointage, 10 crédits par vidéo"
+}

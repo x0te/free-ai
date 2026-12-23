@@ -1,0 +1,18 @@
+{
+  "headline@84742308": "Compte ChatGPT gratuit → petites tâches de code avec Codex dans l’application de bureau ChatGPT (GPT-6 Luna, vitesse Standard, limite non communiquée)",
+  "description@21ffe8e8": "Codex, l’agent de code d’OpenAI, lit et modifie le code et exécute des commandes dans l’application de bureau, la CLI, les extensions d’IDE et sur le web (cloud). Selon la grille officielle, Codex est inclus dans ChatGPT Free, mais seulement pour des « tâches de code rapides » avec GPT-6 Luna dans l’application de bureau ChatGPT. La limite gratuite n’est pas publiée et beaucoup disent être bloqués dès la première vraie tâche : à considérer comme un aperçu.",
+  "quota@2a6b4066": "Chiffre non communiqué. La grille officielle parle seulement d’un « essai pour des tâches de code rapides », et l’achat d’utilisation supplémentaire serait impossible en gratuit",
+  "reset@ac3b81d9": "Inconnu (offres payantes : fenêtre de 5 heures + limite hebdomadaire ; aucun chiffre officiel pour le gratuit)",
+  "watermark@5207bb2a": "Sans objet (génération de code)",
+  "commercialUse@3832d435": "Inconnu (pas d’interdiction explicite)",
+  "signup@3dd01935": "Compte ChatGPT",
+  "korea@9614672b": "Oui",
+  "notes@6b3082ba": "Grille officielle : gratuit et Go n’ont que GPT-6 Luna (vitesse Standard) dans l’application de bureau ChatGPT, en déploiement progressif. Codex CLI, extensions d’IDE, tâches web (cloud), revue de code automatique et intégration Slack sont indiqués à partir de Plus ; selon la presse, la CLI n’est pas accessible en gratuit. La génération d’images dans Codex est aussi exclue du gratuit",
+  "howTo@09d777bf": "Connectez-vous sur chatgpt.com avec un compte gratuit",
+  "howTo@25383593": "Installez l’application de bureau ChatGPT et ouvrez Codex (déploiement progressif en gratuit)",
+  "howTo@24ed4e5e": "Ouvrez un dossier de travail et commencez par de petites modifications",
+  "tags@0250bcd8": "agent de code",
+  "tags@1efa0404": "limite non communiquée",
+  "tags@f703083e": "pour essayer",
+  "tags@f722286b": "connexion requise"
+}

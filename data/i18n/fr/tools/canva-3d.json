@@ -1,0 +1,21 @@
+{
+  "headline@0b15f6f8": "Jusqu’à 20 utilisations de l’IA par mois (remise à zéro le 1er) → design, textes et images ; une fois la limite atteinte, on peut continuer en patientant",
+  "description@2b09ca64": "Ensemble de fonctions IA intégrées à la plateforme de design Canva. À partir d’un prompt, on crée des présentations, des visuels pour les réseaux sociaux ou des graphiques, on rédige des textes avec Magic Write, on génère des images ou on sépare une image en calques avec Magic Layers. Un compte gratuit dispose d’environ 20 utilisations par mois, outils IA Standard et Premium confondus.",
+  "models@449143a3": "Génération d’images Canva",
+  "quota@c7e41648": "Jusqu’à 20 utilisations par mois, outils IA Standard et Premium confondus (estimation, variable selon la complexité de la tâche). Au-delà, les outils Standard et Premium restent utilisables, avec simplement une courte attente entre deux générations",
+  "reset@11a89cf3": "Chaque mois (le 1er à 00:00 UTC = 9 h, heure de Corée)",
+  "watermark@34140f18": "Inconnu (aucune mention d’un filigrane visible sur les créations de l’IA de Canva)",
+  "commercialUse@893267e2": "Généralement autorisé (sous réserve de la licence de contenu et des conditions IA de Canva)",
+  "signup@6c3efefa": "Compte Canva (e-mail, Google, etc.)",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@7d406f23": "Les outils Ultra AI (design conversationnel Canva AI 2.0, génération de clips vidéo, etc.) et l’IA premium d’Affinity ne sont pas accessibles gratuitement. La suppression d’arrière-plan et le redimensionnement magique, entre autres, sont réservés à Pro. Consommation visible dans Paramètres → Facturation → Utilisation de l’IA.",
+  "howTo@a3d23034": "Inscrivez-vous sur canva.com et ouvrez le champ de saisie de Canva AI sur la page d’accueil.",
+  "howTo@e1f89da8": "Faites votre demande en langage courant, par exemple « crée une présentation » ou « génère une image d’affiche », ou utilisez Magic Write.",
+  "howTo@dafe1c4f": "Peaufinez le résultat dans l’éditeur, puis téléchargez-le. L’utilisation de l’IA restante s’affiche dans Paramètres → Facturation.",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@f722286b": "connexion requise",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@9484a47c": "design",
+  "tags@6f2fdfea": "présentations",
+  "source@a5d671d6": "Canva Pricing (officiel)"
+}

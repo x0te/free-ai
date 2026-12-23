@@ -1,0 +1,21 @@
+{
+  "headline@9df16c2f": "ChatGPT dans KakaoTalk : conversation gratuite, environ 5 à 6 images par jour (selon des retours)",
+  "description@368ea804": "Partenariat entre OpenAI et Kakao qui permet d’utiliser ChatGPT directement dans l’onglet des discussions de KakaoTalk (dès 14 ans). Il est relié à KakaoMap, aux réservations, etc., et la conversation est gratuite au départ. L’offre de 2 mois de Plus gratuits pour les jeunes a été retirée, sa page n’existant plus.",
+  "models@d7948a73": "ChatGPT (selon l’offre du compte OpenAI relié)",
+  "quota@bcbf16ee": "Limites proches de l’offre gratuite de ChatGPT ; environ 5 à 6 créations ou régénérations d’images par jour (test d’un compte gratuit par IT Donga)",
+  "reset@8470f740": "Chaque jour (images)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@ae6651a1": "Selon les conditions d’OpenAI",
+  "signup@0cf982bf": "KakaoTalk + compte ChatGPT relié (dès 14 ans)",
+  "korea@9614672b": "Oui",
+  "notes@cc5288a2": "Selon des retours, la limite d’images se réinitialise le lendemain. Le passage au payant renvoie aux offres d’OpenAI. La page de l’offre de 2 mois de Plus gratuits pour les 19-34 ans renvoie une erreur 404 au 2026-12-23 ; nous n’avons pas trouvé d’annonce de fin.",
+  "howTo@ccb01eb1": "Dans l’onglet des discussions de KakaoTalk, ouvrez « ChatGPT » et reliez votre compte ChatGPT.",
+  "howTo@2a780469": "Posez une question ou demandez une image dans la discussion.",
+  "tags@19c74ed2": "service coréen",
+  "tags@bff20dc3": "promo",
+  "tags@bc983da7": "jeunes",
+  "tags@bc7a582e": "sans moyen de paiement",
+  "source@7f07c133": "Aide de ChatGPT pour Kakao (officiel)",
+  "source@1ab80a4d": "[Info] Offre gratuite Kakao ChatGPT Plus (DC Inside, forum sur l’utilisation de l’IA)",
+  "source@17053854": "[Essai IA] KakaoTalk avec ChatGPT : que vaut la régénération d’images ? (IT Donga)"
+}

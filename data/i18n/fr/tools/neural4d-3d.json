@@ -1,0 +1,23 @@
+{
+  "headline@e77251f6": "Neural4D gratuit : 50 crédits par semaine → environ 5 modèles 3D sans texture par semaine (environ 20 par mois), génération et téléchargement (OBJ, FBX, GLB, STL) ; résultats gratuits dans le domaine public",
+  "description@6f9e4fb7": "Service qui crée des maillages 3D à partir d’images ou de texte avec son propre modèle Direct3D-S2. Photos, croquis et vues multiples sont reconstruits en maillage fermé (watertight). Un compte gratuit peut télécharger les modèles sans texture ; le téléchargement avec textures PBR et la propriété à des fins commerciales sont payants.",
+  "quota@0eabb2a1": "50 crédits par semaine (page officielle du générateur gratuit : « 50 free power per week »). Grille officielle : 10 crédits par génération (texture +10, PBR +10) → environ 5 modèles sans texture par semaine. La colonne gratuite de la grille, « ≈ 20 models per month », concorde. Des crédits de bienvenue (quantité non communiquée) s’ajoutent à l’inscription",
+  "reset@6db95b60": "Chaque semaine (crédits de bienvenue une seule fois à l’inscription)",
+  "watermark@691b0e16": "Aucun (officiel : pas de filigrane sur les exports gratuits)",
+  "commercialUse@2014b3a5": "Inconnu — selon la FAQ tarifaire, les créations de l’offre gratuite entrent dans le domaine public et une mention de N4D est demandée sur les pages commerciales. Modèles privés et propriété payants",
+  "signup@e58d3979": "Google / X / WeChat / e-mail",
+  "korea@729f3f51": "Inconnu (aucune mention de restriction régionale)",
+  "notes@131a03dd": "En gratuit, seuls les .obj, .fbx, .glb et .stl sans texture (blank) sont téléchargeables ; les textures PBR sont payantes (page officielle du générateur gratuit). Priorité basse (Low). La grille tarifaire affiche seulement « - » pour les crédits gratuits ; les 50 crédits par semaine viennent de la page de présentation. Les générations échouées sont remboursées automatiquement en crédits. Crédits supplémentaires en invitant des amis (selon une ancienne version du guide).",
+  "howTo@355b5c8a": "Inscrivez-vous sur neural4d.com avec Google, X, un e-mail, etc.",
+  "howTo@a11444a7": "Choisissez Image to 3D ou Text to 3D, puis importez une image (de préférence un seul objet sur fond simple) ou saisissez un prompt (10 crédits par génération).",
+  "howTo@dcf4e3b8": "Téléchargez le résultat sans texture en OBJ, GLB, STL, etc. (l’option texture coûte des crédits en plus et son téléchargement est payant).",
+  "tags@3b183dae": "recharge hebdomadaire",
+  "tags@f722286b": "connexion requise",
+  "tags@dfda6373": "image→3D",
+  "tags@32b7aa70": "texte→3D",
+  "tags@8103e666": "sans filigrane",
+  "tags@8b4b3709": "textures payantes",
+  "source@ac3a6a54": "Neural4D Pricing (gratuit ≈ 20 modèles par mois, 10 crédits par génération, créations gratuites dans le domaine public)",
+  "source@965872e0": "Neural4D Free 3D Model Generator (50 crédits par semaine, téléchargement gratuit des modèles sans texture)",
+  "source@fc695ecf": "How to Use Neural4D (crédits gratuits attribués automatiquement à l’inscription)"
+}

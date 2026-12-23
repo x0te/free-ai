@@ -1,0 +1,23 @@
+{
+  "vendor@382a5b7f": "Hugging Face (démos de la communauté et des créateurs de modèles)",
+  "headline@3f2a6890": "Hugging Face Spaces gratuit : 5 minutes ZeroGPU par jour avec un compte gratuit → environ 4 vidéos Wan 2.2 14B Fast 480p de 5 secondes (1 à 2 avec MiniMax H3)",
+  "description@09937364": "Faire tourner des modèles vidéo open source dans les démos Hugging Face sur GPU gratuit (ZeroGPU). On y utilise gratuitement dans le navigateur le Space image→vidéo Wan 2.2 14B Fast, le plus populaire, le Space officiel de MiniMax H3 (modèle à poids ouverts de juillet 2026, bien classé et générant aussi le son), ou encore Lightricks LTX-2.3. La limite est un temps de GPU quotidien selon le type de compte.",
+  "models@ed104daa": "MiniMax H3 (poids ouverts)",
+  "models@c0cdab64": "Wan 2.2 image→vidéo (Space accéléré FP8 et AoTI)",
+  "models@78f3477d": "Space communautaire Wan 2.2 I2V",
+  "quota@a23c8d01": "Temps de GPU ZeroGPU par jour : 2 minutes sans connexion, 5 minutes avec un compte gratuit (PRO : 40 minutes). Wan 2.2 14B Fast : environ 70 secondes de GPU par vidéo de 5 secondes (81 images) en 480p et 6 étapes → environ 4 par jour en gratuit (environ 6 avec les 3,5 secondes par défaut). MiniMax H3 : au moins 60 secondes réservées par génération → environ 1 à 2 par jour",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@477c44f3": "Aucun (sortie brute du modèle ouvert)",
+  "commercialUse@5f0597c5": "Selon la licence du modèle (Wan 2.2 : Apache 2.0, MiniMax H3 : licence communautaire propre, LTX-2 : licence Lightricks)",
+  "signup@ddf97c7c": "Sans connexion (2 minutes) / compte Hugging Face gratuit (5 minutes). Certains Spaces exigent une connexion HF (OAuth)",
+  "korea@9614672b": "Oui",
+  "notes@4aedcf4c": "File d’attente en cas d’affluence ; les Spaces s’arrêtent ou changent souvent. Nombres estimés d’après la formule de temps GPU du code du Space. Résolution le plus souvent de 480p à 720p.",
+  "howTo@643a0e1c": "Inscrivez-vous gratuitement sur huggingface.co et connectez-vous (limite GPU 2→5 minutes)",
+  "howTo@7c59a098": "Dans Spaces, cherchez « wan2-2-fp8da-aoti-faster » (Wan 2.2) ou « MiniMaxAI/MiniMax-H3-Turbo-Lora »",
+  "howTo@9a4facf2": "Saisissez une image et un prompt, puis Generate — en cas de dépassement, remise à zéro le lendemain",
+  "tags@15a0c464": "open source",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@8103e666": "sans filigrane",
+  "tags@791d258c": "connexion facultative",
+  "source@81fac83e": "Space : MiniMax H3 Turbo LoRA (MiniMaxAI, officiel)"
+}

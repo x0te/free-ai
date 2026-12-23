@@ -1,0 +1,22 @@
+{
+  "headline@2b32367e": "Manus gratuit : 300 crédits par jour (remise à zéro à 9 h, heure de Corée ; plafond de 1 500 par mois) + 1 000 crédits à l’inscription (selon des retours) → recherches et documents avec l’agent Manus 2.0 Lite",
+  "description@2f2075be": "Agent IA généraliste qui effectue seul des recherches web et crée documents, diapositives et sites. L’offre gratuite donne accès au mode Chat et à Manus 2.0 Lite en mode Agent, avec 300 nouveaux crédits chaque jour. Les crédits quotidiens ne sont pas reportés, et un utilisateur gratuit ne peut en dépenser que 1 500 par mois.",
+  "models@caa24d43": "Mode Chat",
+  "models@df038ec2": "Manus 2.0 Lite (mode Agent, réservé aux crédits quotidiens gratuits)",
+  "quota@b5c3382f": "300 crédits par jour (remis à 300 à minuit UTC = 9 h en Corée, sans report). Plafond mensuel de 1 500 crédits quotidiens pour les utilisateurs gratuits. Les crédits quotidiens ne servent qu’à Manus 2.0 Lite. 1 000 crédits seraient offerts aux nouveaux inscrits (les crédits gratuits n’expirent pas). 1 tâche à la fois, 2 automatisations programmées",
+  "reset@62eec841": "Chaque jour (plafond de 1 500 crédits par mois) + 1 000 crédits une fois à l’inscription (selon des retours)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@47697f40": "Inscription à un compte Manus",
+  "korea@9614672b": "Oui",
+  "notes@f599c6b4": "Le coût varie selon la complexité ; Manus décrit lui-même cette quantité comme prévue « pour des questions simples ». Des utilisateurs se plaignent que les crédits fondent vite depuis la fin, fin août, de la promo gratuite du nouveau modèle. Ordre d’utilisation : promo > quotidiens > mensuels > achetés > gratuits. Pro à partir de 20 $/mois.",
+  "howTo@2a08a592": "Inscrivez-vous sur manus.im",
+  "howTo@1a5f1b4e": "En mode Agent, confiez une tâche à Manus 2.0 Lite (crédits quotidiens)",
+  "howTo@7a8d76ec": "Recharge de 300 crédits chaque jour à 9 h, heure de Corée (les crédits quotidiens restants sont perdus)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@1f6871f8": "bonus d’inscription",
+  "tags@475d33c7": "agent",
+  "tags@f722286b": "connexion requise",
+  "source@78ae8f72": "Rules for credits consumption (plafond mensuel de 1 500 crédits quotidiens gratuits)",
+  "source@60a2fc72": "Will my daily refresh credits accumulate or reset? (remise à zéro à minuit UTC)"
+}

@@ -1,0 +1,22 @@
+{
+  "headline@3e8fadeb": "Compte gratuit → 50 crédits par jour : 5 vidéos Veo 3.1 Lite de 8 secondes en 720p par jour (environ 150 par mois), ou environ 2 en 720p de 8 secondes avec Omni Flash 1.2",
+  "description@1f0a1ed2": "Studio de création vidéo IA de Google. Avec Veo 3.1 et Gemini Omni Flash, il crée des vidéos sonores à partir de texte et d’images, enchaîne les scènes (Scenebuilder), conserve les personnages et propose un agent Flow. Même sans abonnement, 50 crédits sont versés chaque jour : c’est l’un des meilleurs moyens de créer régulièrement et gratuitement des vidéos de très haute qualité.",
+  "quota@ae5541ba": "50 crédits par jour. Par génération : Veo 3.1 Lite 10 crédits (identique pour 4, 6 et 8 secondes, 720p) ; Gemini Omni Flash 1.2, 10 secondes au maximum — 1 crédit par seconde en 360p, 3 en 720p. → Au choix : 5 vidéos Lite de 8 secondes, environ 2 Omni Flash 720p de 8 secondes (24 crédits) ou environ 6 en 360p de 8 secondes. Veo 3.1 Fast et Quality ainsi qu’Omni Flash 1.1 ayant pris fin le 2026-12-05, seuls Lite et Omni Flash 1.2 restent gratuits",
+  "reset@cf867199": "Chaque jour (50 crédits rechargés le lendemain, à partir de la première génération du jour, sans report)",
+  "watermark@2f25eae5": "SynthID (invisible) inclus",
+  "commercialUse@217dc4d7": "Aucune restriction propre à l’offre gratuite précisée — sous réserve des conditions et règles de Google sur l’IA générative (incertain)",
+  "signup@e10b3360": "Compte Google (18 ans et plus, pays pris en charge)",
+  "korea@3248db4b": "Oui (aide en coréen, nombreux témoignages d’utilisation gratuite en Corée)",
+  "notes@ebd00276": "Veo 3.1 Lite ne permet ni prolongation ni retouche vidéo (texte et images de départ/fin uniquement). Sans abonnement, la vidéo peut être bloquée aux heures de pointe (14-17 h UTC = 23 h-2 h en Corée) ; images et agent restent disponibles. L’agrandissement en 1080p est réservé aux abonnés : 720p en gratuit. Les crédits servent aussi aux images et à l’agent. Prompts en anglais conseillés. Google peut modifier les tarifs en crédits à tout moment : vérifiez les réglages de Flow.",
+  "howTo@6ed76ad7": "Allez sur labs.google/fx/tools/flow et connectez-vous avec un compte Google (18 ans et plus)",
+  "howTo@025a1863": "Créez un projet, puis choisissez comme modèle vidéo Veo 3.1 Lite (pour le nombre) ou Omni Flash 1.2",
+  "howTo@40000737": "Réglez la durée sur 8 secondes, saisissez un prompt et générez — crédits restants en haut de l’écran ; évitez 23 h-2 h, heure de Corée",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@2c072bfe": "audio inclus",
+  "tags@2b55b787": "haute qualité",
+  "tags@d826bbc4": "limité aux heures de pointe",
+  "tags@78e87a77": "disponible en coréen",
+  "source@cfa761f8": "Gérer les crédits Google Flow - Centre d’aide Google Flow",
+  "source@c792a71d": "Changement des crédits gratuits de Google Flow (Threads @jh_aicafe)"
+}

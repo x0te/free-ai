@@ -1,0 +1,21 @@
+{
+  "platform@9df45036": "Gemini Notebook (ex-NotebookLM)",
+  "headline@fb716175": "Compte gratuit → vos documents en podcast : 3 résumés audio IA + 3 résumés vidéo par jour (coréen pris en charge)",
+  "description@aa28ca84": "Importez PDF, pages web, vidéos YouTube, etc. : le service crée un « résumé audio » de type podcast où deux animateurs IA dialoguent. Rebaptisé de NotebookLM en Gemini Notebook le 16 juillet 2026, il utilise Gemini 3.8 Flash TTS depuis septembre. On choisit le format (analyse approfondie, résumé, critique, débat), et la génération est possible en coréen.",
+  "quota@8b5ff397": "3 résumés audio et 3 résumés vidéo par jour, 50 messages par jour, 100 notebooks, 50 sources par notebook, 10 Deep Research par mois. Vidéos cinématiques non proposées en gratuit",
+  "reset@f32e8ca3": "Chaque jour (24 heures à partir de la première utilisation selon des retours)",
+  "watermark@b8b9bb6b": "Audio : filigrane invisible de type SynthID. Pour les résidents en Corée, filigrane visible ajouté automatiquement aux images et vidéos générées",
+  "commercialUse@1ef289c1": "Inconnu (outil d’étude et de recherche personnelles)",
+  "signup@116943e5": "Compte Google",
+  "korea@6516a3f7": "Oui (résumés audio et vidéo en coréen)",
+  "notes@24c56a3d": "Les anciens liens notebooklm.google.com redirigent vers notebook.google.com. Limites relevées en payant (Plus 6/jour, Pro 20/jour). En Corée, en Inde et au Vietnam, le filigrane visible est automatique et seuls Pro/Ultra peuvent le désactiver.",
+  "howTo@21e8843c": "Allez sur notebook.google.com et connectez-vous avec un compte Google",
+  "howTo@4f2d4502": "Créez un carnet → ajoutez des sources (PDF, liens, YouTube, etc.)",
+  "howTo@1bd66fa4": "Dans le panneau Studio, choisissez « AI 오디오 개요 » (résumé audio IA) ou le résumé vidéo, réglez la langue et le format dans la personnalisation, puis générez",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@f722286b": "connexion requise",
+  "tags@6e8d8b9b": "podcast",
+  "source@54687aee": "Upgrade Gemini Notebook - Gemini Notebook Help (tableau des limites)",
+  "source@5741ff6b": "Mise à jour des résumés vidéo et audio de NotebookLM (blog Google Corée)"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@4a224aec": "Ideogram : plus de crédits gratuits pour les comptes créés après le 2026-11-26 (seuls les anciens inscrits et les comptes avec badge créateur gardent 30 crédits par semaine)",
+  "description@e367cdbd": "Service réputé pour restituer fidèlement le texte dans les images (typographie). La dernière version, Ideogram 4.0, améliore le fond transparent, le contrôle du style et la stabilité des retouches. Idéal pour les affiches, logos et textes de miniatures.",
+  "quota@46b6b7fa": "Nouveaux inscrits (après le 2026-11-26 03:30 UTC, sans badge créateur) : 0 crédit gratuit. Les comptes antérieurs qui recevaient des crédits gratuits gardent 30 crédits par semaine (d’après la documentation officielle rapportée). Relier Google ou Apple n’en donne pas non plus",
+  "reset@a07c1033": "Chaque semaine",
+  "watermark@ce54ca63": "Aucun/inconnu",
+  "commercialUse@85d4503b": "Ideogram ne revendique pas la propriété des créations (utilisables dans le respect des conditions)",
+  "signup@24f2badf": "Pas de génération gratuite pour les nouveaux inscrits (comptes existants uniquement)",
+  "korea@9614672b": "Oui",
+  "notes@8bd68d5d": "Crédits gratuits supprimés pour les nouveaux comptes au 2026-11-26 — vérifié dans la documentation officielle (d’après les extraits de recherche). Comptes gratuits existants et comptes avec badge créateur conservés. Fiche à supprimer 30 jours après son passage au statut « ended » sur le site (2026-12-09).",
+  "howTo@9a64b1a7": "Inscrivez-vous sur ideogram.ai avec un compte Google ou Apple (pas de crédits gratuits avec Microsoft ou un e-mail)",
+  "howTo@891c8327": "Dans le prompt, mettez entre guillemets le texte à afficher et choisissez le modèle (4.0/Auto)",
+  "howTo@0e9ca6ac": "Téléchargez le résultat",
+  "tags@3b183dae": "recharge hebdomadaire",
+  "tags@f722286b": "connexion requise",
+  "tags@18670403": "rendu du texte",
+  "tags@ef1fda17": "galerie publique",
+  "source@e452a7f2": "Ideogram Docs - Signup and registration (pas de crédits gratuits pour les nouveaux comptes depuis le 2026-11-26)",
+  "source@93d4d40b": "Ideogram Docs - Free plan 30 credits/week (inscription Google ou Apple uniquement, version vérifiée le 2026-10-15)",
+  "source@2ef529dd": "Ideogram Docs (documentation complète)"
+}

@@ -1,0 +1,20 @@
+{
+  "headline@07c0d197": "Adobe Firefly gratuit : générations gratuites chaque jour (nombre non communiqué), courtes vidéos avec Luma Ray3.14 — Veo 3.1, Kling 3.0 et Runway en crédits payants",
+  "description@7924b123": "Firefly réunit dans un même espace les modèles d’Adobe et ceux de partenaires comme Google Veo, Kling, Runway et Luma. Depuis le 20 août 2026, on peut créer gratuitement chaque jour images, vidéos et audio sans abonnement ; la page tarifaire officielle cite comme modèles gratuits Nano Banana (images) et Luma Ray3.14 (vidéo). Le nombre quotidien n’est pas publié.",
+  "quota@59656c53": "Limite quotidienne gratuite (chiffre non communiqué) — Luma Ray3.14 annoncé comme utilisable pour la vidéo",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@ea99a43d": "Inconnu (les résultats Firefly portent des métadonnées Content Credentials)",
+  "commercialUse@98308d20": "Inconnu (Adobe n’annonce comme sûrs pour un usage commercial que les résultats de ses propres modèles Firefly)",
+  "signup@f1c9c618": "Adobe ID (compte gratuit)",
+  "korea@70acd91c": "Oui (page disponible en coréen)",
+  "notes@0d50be84": "Réservés au payant (en crédits) : Veo 3.1 / Veo 3.1 Fast, Kling 3.0, Runway Gen-4.5, Firefly Video, etc. Standard (9,99 $/mois) : 2 000 crédits = environ 40 vidéos de 5 secondes. L’offre spéciale « génération illimitée » des abonnements ne s’applique pas aux comptes gratuits.",
+  "howTo@bf4746f6": "Allez sur firefly.adobe.com → connectez-vous avec un compte Adobe gratuit",
+  "howTo@246d83cb": "Dans Video > Generate Video, choisissez le modèle Luma Ray3.14",
+  "howTo@10902c5b": "Générez à partir d’un prompt ou d’une image (limite gratuite rechargée le lendemain une fois épuisée)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@2eaa6691": "nouvelle offre gratuite",
+  "source@f3c9c297": "Offres Adobe Firefly (Not ready to buy a plan? … free daily generations … Nano Banana and Luma Ray3.14)",
+  "source@e35415fc": "Adobe Firefly AI Video Generator (modèles partenaires Veo 3.1 Fast, Ray3.14, Runway Gen-4.5, Kling 3.0)"
+}

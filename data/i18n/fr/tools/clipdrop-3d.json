@@ -1,0 +1,20 @@
+{
+  "headline@f915f013": "Par jour : 20 suppressions d’arrière-plan, 20 agrandissements ×2, 20 Cleanup, 20 Relight et 50 suppressions de texte gratuits",
+  "description@757ada9f": "Service web qui réunit des outils IA de retouche photo : suppression d’arrière-plan, effacement d’objets gênants (Cleanup), changement d’éclairage (Relight), suppression du texte dans une image, agrandissement. Le quota gratuit de chaque outil se recharge toutes les 24 heures, ce qui convient bien à des retouches légères et fréquentes.",
+  "quota@463fdcda": "Toutes les 24 heures : 20 suppressions d’arrière-plan, 20 agrandissements d’image (×2), 20 Cleanup, 20 Relight, 50 suppressions de texte",
+  "reset@d68acc72": "Chaque jour (par tranche de 24 heures)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@bf9ea044": "Certains outils sont utilisables sans connexion. Se connecter gratuitement augmente le nombre d’utilisations",
+  "korea@9614672b": "Oui",
+  "notes@615e6010": "Text to image, Uncrop et Replace Background (remplacement de l’arrière-plan) sont barrés pour l’offre gratuite dans la grille tarifaire → réservés à Pro. En gratuit, une seule image à la fois (pas de traitement par lots) et résolution limitée (Pro : haute résolution, agrandissement jusqu’à ×16). En cas d’affluence, la file d’attente gratuite peut être saturée",
+  "howTo@8ef2e125": "Allez sur clipdrop.co et choisissez l’outil voulu (ex. : Remove background).",
+  "howTo@778cd252": "Importez une image : le résultat s’affiche en quelques secondes.",
+  "howTo@948cd4f6": "Téléchargez le résultat. Si votre quota ne suffit pas, connectez-vous gratuitement pour l’augmenter.",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@f8158b8b": "suppression d’arrière-plan",
+  "tags@b35990b2": "agrandissement",
+  "tags@2ee38691": "retouche photo",
+  "source@3bdbc998": "Clipdrop Pricing (officiel)"
+}

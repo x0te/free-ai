@@ -1,0 +1,21 @@
+{
+  "headline@5b212039": "Gratuit → 5 dollars de crédits une fois à l’inscription (selon des retours) + 7 messages par jour, déploiement direct sur Vercel",
+  "description@b97d1dcd": "Créateur d’applications et d’interfaces IA de Vercel : il génère à partir d’un prompt des écrans et des applications full-stack en React/Next.js. Le mode design permet d’ajuster l’écran directement ; avec la synchronisation GitHub et le déploiement Vercel en un clic, il plaît aux développeurs. Le nombre de messages quotidiens gratuits étant faible, il convient à de courtes maquettes d’interface.",
+  "models@2a371cd9": "Modèle v0",
+  "quota@36a46d17": "L’équivalent de 5 dollars de crédits une fois à l’inscription (selon un site de suivi des prix, l’ancien « 5 dollars par mois » aurait changé début octobre ; à confirmer officiellement) + limite de 7 messages par jour",
+  "reset@6beac729": "Une fois à l’inscription (crédits, selon des retours) / chaque jour (messages)",
+  "watermark@5207bb2a": "Sans objet (génération de code)",
+  "commercialUse@3832d435": "Inconnu (pas d’interdiction explicite)",
+  "signup@942f80ea": "Compte Vercel (e-mail, GitHub, etc.)",
+  "korea@9614672b": "Oui",
+  "notes@33bedb09": "En gratuit, pas de projets partagés. Design Mode, synchronisation GitHub et déploiement Vercel utilisables gratuitement",
+  "howTo@3fc523b7": "Allez sur v0.app et connectez-vous avec un compte Vercel",
+  "howTo@bbee6ee3": "Décrivez l’écran ou l’application voulu",
+  "howTo@45d77710": "Modifiez le résultat, puis déployez sur Vercel avec Deploy ou synchronisez avec GitHub",
+  "tags@93c03f6f": "création d’applications",
+  "tags@5bac21fb": "génération d’interfaces",
+  "tags@1f6871f8": "bonus d’inscription",
+  "tags@7160f0c6": "déploiement Vercel",
+  "tags@f722286b": "connexion requise",
+  "source@e3b31ffc": "UsagePricing — v0 : passage des crédits Free à un versement unique"
+}

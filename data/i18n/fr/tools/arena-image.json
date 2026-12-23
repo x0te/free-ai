@@ -1,0 +1,18 @@
+{
+  "platform@e7378c33": "Arena (ex-LMArena)",
+  "headline@dbee3223": "Arena (ex-LMArena) gratuit : comparez en mode duel ou direct les derniers modèles, dont Nano Banana, Seedream 5.0, GPT Image et Qwen",
+  "description@ed2417c7": "Plateforme d’évaluation qui classe les modèles d’IA. Dans l’arène image, on compare et vote entre deux résultats (Battle) ou on choisit un modèle (Direct), gratuitement. Des modèles non encore sortis apparaissent parfois anonymement en duel, ce qui en fait un moyen apprécié d’essayer gratuitement les nouveautés. L’adresse lmarena.ai a été transférée vers arena.ai.",
+  "quota@e6ceae4f": "Gratuit — limite quotidienne officielle non communiquée (restriction possible selon le trafic). Battle : comparaison des résultats de 2 modèles anonymes ; Direct : modèle au choix",
+  "reset@d27e7347": "Inconnu",
+  "watermark@68dc6934": "Inconnu (filigranes des fournisseurs de modèles, ex. : Google SynthID peut subsister)",
+  "commercialUse@7be91196": "Inconnu — plateforme de recherche et d’évaluation",
+  "signup@0ae1bc7f": "Inconnu (une connexion peut être demandée pour générer des images)",
+  "korea@9614672b": "Oui",
+  "notes@2b7952d8": "En tête du classement au 2026-09-24 : gpt-image-2.5, mai-image-2.6, reve-2.1, grok-imagine-image-2.0, gemini-3.1-flash-image, seedream-5.0-pro, qwen-image-3.0-pro, etc. — en duel, ces modèles récents ou non sortis peuvent apparaître au hasard. Liste Direct selon les données du site (2026-09-29). Les saisies sont traitées par des IA tierces et les données peuvent être partagées pour la recherche : évitez d’importer des photos personnelles.",
+  "howTo@5e8284e2": "Allez sur arena.ai/image",
+  "howTo@14ee3e95": "Choisissez le mode Battle (comparaison anonyme) ou Direct (choix du modèle)",
+  "howTo@6e8f2b2f": "Saisissez un prompt → enregistrez le résultat ; en duel, le nom des modèles est révélé après le vote",
+  "tags@9caae35a": "gratuit",
+  "tags@ae42dd3d": "dernier modèle",
+  "tags@1efa0404": "limite non communiquée"
+}

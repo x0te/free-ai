@@ -1,0 +1,22 @@
+{
+  "headline@14301e1b": "Inception : 100 millions de tokens gratuits par nouveau compte (sans informations de paiement) → API de l’actuel Mercury 3 (Mercury 2 et 2.5 fermés aux nouveaux utilisateurs)",
+  "description@6db6e8b5": "Plateforme API d’Inception Labs, qui développe Mercury, un modèle de langage par diffusion. Depuis le 8 octobre, chaque nouveau compte reçoit 100 millions de tokens gratuits (10 millions auparavant) et une clé API sans informations de paiement. Mercury Chat, à essayer dans le navigateur, existe séparément.",
+  "models@81a6673a": "Mercury 3 (modèle de langage par diffusion)",
+  "quota@02a83c55": "100 millions de tokens une fois par nouveau compte (sans informations de paiement). La limite de débit du niveau gratuit a aussi été multipliée par 10 (chiffre non publié). Une fois épuisés, il faut enregistrer un moyen de paiement",
+  "reset@6cb80b53": "Une fois à l’inscription",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@aa7ca511": "Inscription à la plateforme Inception, sans carte bancaire",
+  "korea@d27e7347": "Inconnu",
+  "notes@1a484e53": "Service centré sur l’API, pas une application de chat ordinaire (il faut du code ou un client compatible OpenAI). Mercury Chat (chat.inceptionlabs.ai) est présenté comme un essai dans le navigateur, mais sa limite gratuite n’est pas vérifiée. Durée de validité des 100 millions de tokens non annoncée. Selon la page officielle des modèles, Mercury 2 et 2.5 ne sont plus proposés aux nouveaux utilisateurs et Mercury 3 est le modèle principal actuel. Les documents divergent sur l’attribution des 100 millions de tokens, par compte ou par clé API.",
+  "howTo@3fd1ea44": "Inscrivez-vous sur platform.inceptionlabs.ai et créez une clé API",
+  "howTo@d9ce3ba6": "Dans un client compatible OpenAI, saisissez l’URL de base https://api.inceptionlabs.ai/v1 et la clé",
+  "howTo@7ec5c44e": "Choisissez le modèle actuel Mercury 3 (essai dans le navigateur : chat.inceptionlabs.ai)",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@9b67a5be": "ultra-rapide",
+  "tags@f722286b": "connexion requise",
+  "source@be23b759": "Models - Inception Docs (Mercury 2 et 2.5 fermés aux nouveaux utilisateurs, Mercury 3 actuel)",
+  "source@fa3ab2aa": "Mercury 2: 10x free tokens (blog Inception, 100 millions de tokens par nouvelle clé API)",
+  "source@e59aefe0": "Models - Inception Docs (prix de Mercury 2.5)"
+}

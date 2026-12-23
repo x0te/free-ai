@@ -1,0 +1,22 @@
+{
+  "platform@e82aeafd": "Hugging Face Spaces (démos TRELLIS.2 · Hunyuan3D-2.1)",
+  "vendor@9220f67f": "Microsoft / Tencent (hébergé par Hugging Face)",
+  "headline@b470b0d1": "5 minutes de GPU par jour avec connexion (2 minutes sans) → image→3D gratuit avec TRELLIS.2",
+  "description@e76bbc4d": "TRELLIS.2, le modèle image→3D de 4B de paramètres publié en open source par Microsoft, est utilisable gratuitement dans la démo officielle sur Hugging Face. Il crée des assets avec textures PBR jusqu’à une résolution de 1536³, téléchargeables en GLB, et sa licence MIT laisse une assez grande liberté d’utilisation des résultats. Le même quota ZeroGPU permet aussi d’utiliser le Space officiel Hunyuan3D-2.1 de Tencent.",
+  "quota@dc16ca60": "Temps de GPU ZeroGPU par jour : 2 minutes sans connexion, 5 minutes avec un compte gratuit (commun à tous les Spaces ZeroGPU). La durée d’une génération dépend de la résolution et des réglages : on estime le nombre de générations de quelques-unes à une bonne dizaine par jour",
+  "reset@5aec4e95": "Chaque jour (24 heures après la première utilisation du GPU)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@5a684d00": "Autorisé pour TRELLIS.2 (licence MIT). Hunyuan3D-2.1 suit la licence communautaire de Tencent, dont le territoire exclut la Corée",
+  "signup@b06f697e": "Sans connexion (se connecter avec un compte Hugging Face augmente le quota)",
+  "korea@5480f10e": "Oui (pour TRELLIS.2). La licence de Hunyuan3D-2.1 exclut la Corée du territoire d’utilisation",
+  "notes@9b6000cc": "Au 2026-09-29, les deux Spaces fonctionnent sur ZeroGPU (RUNNING). Une file d’attente se forme en cas d’affluence, et moins il vous reste de quota, plus vous reculez dans la file. Les PNG à fond transparent donnent de bons résultats. Compte PRO : 40 minutes par jour.",
+  "howTo@7993290d": "Allez sur huggingface.co/spaces/microsoft/TRELLIS.2 (connectez-vous à Hugging Face pour augmenter le quota).",
+  "howTo@2f89a158": "Importez une image au fond épuré (si possible transparent) et cliquez sur Generate.",
+  "howTo@fbe91d0e": "Vérifiez l’aperçu 3D et exportez en GLB. Une fois le quota épuisé, revenez 24 heures plus tard.",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@15a0c464": "open source",
+  "tags@dfda6373": "image→3D",
+  "tags@d7998a8a": "usage commercial autorisé",
+  "source@eb47462c": "Tencent Hunyuan 3D 2.1 License (clause Territory)"
+}

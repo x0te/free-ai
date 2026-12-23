@@ -1,0 +1,20 @@
+{
+  "headline@f7df42a9": "Gemini gratuit : 3.5 Flash-Lite uniquement (Flash et Pro non sélectionnables), limite rechargée toutes les 5 heures",
+  "description@fc5c75f5": "Le chatbot IA de Google. Selon la presse, depuis le 9 octobre 2026, les comptes personnels gratuits n’ont plus accès qu’à Gemini 3.5 Flash-Lite ; Flash et Pro ont disparu du choix des modèles (AI Plus perd seulement Pro, AI Pro gagne Deep Think). Le niveau de raisonnement (bas, moyen, élevé) reste réglable, mais plus il est élevé, plus il consomme la limite. Pour l’étendue gratuite de Canvas, Gems, de la génération d’images (Nano Banana) ou des résumés audio, consultez l’aide officielle.",
+  "quota@b419518c": "Pas de nombre de messages fixe. « Limite standard » fondée sur la puissance de calcul. Depuis le 9/10, seul Flash-Lite est gratuit (auparavant, une certaine quantité de Flash et Pro). Un raisonnement plus élevé consomme davantage la limite",
+  "reset@9fdd538e": "Rechargée toutes les 5 heures (une fois le plafond hebdomadaire atteint, attente jusqu’à la réinitialisation de la semaine)",
+  "watermark@03f213e1": "Aucun (sortie texte) / SynthID sur les images générées",
+  "commercialUse@846a4633": "Selon les conditions de Google, aucune revendication de propriété sur le contenu généré — usage commercial possible dans le respect des règles",
+  "signup@116943e5": "Compte Google",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@fead7f67": "Le changement du 9/10 repose sur plusieurs médias coréens et étrangers ; la date d’application peut varier selon les comptes. La disponibilité gratuite des fonctions lourdes comme Deep Research n’est pas confirmée officiellement (inconnue). Fenêtre de contexte gratuite de 32K tokens (environ 50 pages, avant le changement). Génération de vidéos, Daily Brief, Gemini Spark et actions programmées réservés aux offres payantes.",
+  "howTo@f14ae25d": "Allez sur gemini.google.com ou installez l’application Gemini, puis connectez-vous avec un compte Google",
+  "howTo@30cdd622": "Posez votre question (Flash-Lite imposé en gratuit, niveau de raisonnement au choix)",
+  "howTo@f00511d6": "Une fois la limite atteinte, elle se recharge 5 heures plus tard",
+  "tags@f2d32a79": "recharge toutes les 5 h",
+  "tags@f722286b": "connexion requise",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@7eb2e059": "génération d’images",
+  "tags@2a01f8e1": "choix de modèles limité",
+  "source@c8e33a5d": "Gemini gratuit limité à Flash-Lite depuis le 9 octobre - Wikitree (en coréen)"
+}

@@ -1,0 +1,22 @@
+{
+  "platform@833ff280": "Générateur vidéo local WaveSpeed",
+  "headline@fede2a8c": "Illimité sans connexion → vidéos de 2 à 5 secondes avec la carte graphique de votre PC (832×480 au maximum, sans son)",
+  "description@7ab8bd37": "Outil qui crée des vidéos dans le navigateur avec la carte graphique de votre ordinateur. Sans serveur, il n’a pas de limite de nombre, et le site indique que ni les prompts ni les vidéos ne quittent l’appareil. Il faut en revanche environ 8 Go de mémoire graphique et une version récente de Chrome ou Edge.",
+  "models@0babe0c6": "Modèle non communiqué (modèle local d’environ 5,7 Go)",
+  "quota@1c354e2a": "Illimité (exécuté sur votre ordinateur)",
+  "reset@98a1bf67": "illimité",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@596d88e9": "Sans connexion",
+  "korea@49d32877": "Oui (le site s’ouvre depuis la Corée et tourne sur l’appareil)",
+  "notes@55d32557": "Téléchargement unique d’environ 5,7 Go au départ. La vitesse dépend de la carte graphique. La limite est celle annoncée officiellement ; nous n’avons pas créé de vidéo nous-mêmes. Distinct de WaveSpeedAI, qui fonctionne sur serveur avec des crédits.",
+  "howTo@1e25a63b": "Ouvrez le site avec Chrome ou Edge sur un PC doté d’au moins 8 Go de mémoire graphique.",
+  "howTo@135aea0a": "Décrivez la scène et testez d’abord en taille Quick.",
+  "howTo@cfd3405b": "Téléchargez en MP4 le résultat qui vous plaît.",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@98a1bf67": "illimité",
+  "tags@8103e666": "sans filigrane",
+  "tags@15fb0349": "confidentialité",
+  "tags@6240b02a": "ordinateur uniquement",
+  "source@221f3757": "WaveSpeed Unlimited AI Video Generator (officiel)"
+}

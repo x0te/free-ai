@@ -1,0 +1,19 @@
+{
+  "headline@f212bad5": "Gratuit → 2 000 complétions de code par mois + un peu de chat et d’agent (limite en crédits IA), mode agent et Copilot CLI inclus",
+  "description@bf71387b": "L’assistant de code IA de GitHub, utilisable dans les principaux éditeurs (VS Code, JetBrains, Visual Studio, etc.), sur GitHub.com et dans le terminal (Copilot CLI). L’offre gratuite donne aussi accès au mode agent et à la CLI : idéal pour essayer le code assisté par IA sans changer d’éditeur. Depuis juin 2026, la tarification repose sur les GitHub AI Credits, fondés sur les tokens ; la complétion garde une limite distincte.",
+  "models@b64a54cf": "Sélection automatique du modèle (Anthropic, OpenAI, Google, etc.)",
+  "quota@0d8f4d1c": "2 000 complétions de code par mois. Chat et agent indiqués seulement comme « limited usage » et mesurés par une limite mensuelle de crédits IA (l’ancienne mention « 50 chats » a disparu de la page tarifaire, chiffres non communiqués)",
+  "reset@6154acb5": "Chaque mois",
+  "watermark@5207bb2a": "Sans objet (génération de code)",
+  "commercialUse@3832d435": "Inconnu (pas d’interdiction explicite)",
+  "signup@ebe3704a": "Compte GitHub",
+  "korea@9614672b": "Oui",
+  "notes@527bc884": "Passage à la facturation à l’usage le 2026-06-01 (1 AI Credit = 0,01 dollar). En gratuit, sélection automatique du modèle uniquement et pas d’achat de crédits (attente une fois la limite atteinte). Les étudiants vérifiés ont droit gratuitement à l’offre distincte Copilot Student",
+  "howTo@f6f8b3a8": "Connectez-vous avec un compte GitHub et démarrez l’offre Free sur github.com/features/copilot",
+  "howTo@2b36b092": "Installez l’extension GitHub Copilot dans VS Code ou un autre éditeur, puis connectez-vous",
+  "howTo@2b7b307a": "Choisissez le mode Ask/Agent dans le panneau de chat ; pour le terminal, installez Copilot CLI",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@e10b8589": "complétion",
+  "tags@14b38229": "mode agent",
+  "tags@f722286b": "connexion requise"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@fe70c506": "Fin de l’essai gratuit : la page d’inscription d’AI21 Studio a disparu (vérifié le 23 décembre 2026)",
+  "description@b706971c": "Plateforme pour développeurs d’AI21 Labs, qui permettait d’essayer les modèles Jamba sur le web et par API. Les adresses du studio et de l’inscription renvoient désormais toutes à la page d’accueil de l’entreprise, consacrée à l’entraînement de modèles pour les entreprises.",
+  "quota@55375b34": "Terminé (auparavant 10 $ de crédits une fois à l’inscription)",
+  "reset@cafdc61b": "Terminé",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@9a8e0a6b": "Impossible (l’adresse d’inscription renvoie à la page d’accueil de l’entreprise)",
+  "korea@d27e7347": "Inconnu",
+  "notes@de417fa2": "La page tarifaire et la documentation mentionnent encore l’essai gratuit de 10 $, mais l’inscription est en réalité impossible. Nous n’avons pas trouvé d’annonce de fin.",
+  "howTo@9beb3851": "Aucune nouvelle inscription n’est possible actuellement.",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@5969679d": "contexte long",
+  "tags@f722286b": "connexion requise",
+  "source@62c9e851": "Page d’accueil d’AI21 (vers laquelle renvoie l’adresse du studio)",
+  "source@d9297dd9": "Pricing - AI21 Docs (Free trial usage: $10 credit good for three months, playground inclus)"
+}

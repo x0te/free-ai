@@ -1,0 +1,23 @@
+{
+  "platform@998ebdc6": "Vmake (Meitu)",
+  "headline@a8798800": "Vmake (Meitu) : 20 crédits par jour avec un compte gratuit (valables le jour même) → agent de publicités UGC et certains modèles vidéo, 1080p avec filigrane (coût par vidéo non communiqué)",
+  "description@b98efba9": "Outil vidéo IA pour l’e-commerce et les réseaux sociaux créé par l’entreprise chinoise Meitu. Un compte gratuit reçoit 20 crédits par jour, utilisables pour les publicités de style UGC de Vmake Labs Agent et certains modèles vidéo. L’export se fait en 1080p, mais avec filigrane, et l’usage commercial commence avec le payant.",
+  "models@2e2f878c": "Vmake Labs Agent (publicités UGC)",
+  "models@71f435ee": "Certains modèles vidéo seulement en gratuit (Seedance 2.0, Sora 2 et Veo 3.1 à partir de Plus)",
+  "quota@6cee37cf": "20 crédits par jour (grille officielle : « Get 20 credits daily · Valid for 1 day »), pour les vidéos UGC de Vmake Labs Agent. Modèles vidéo : « Limited Models » en gratuit (Seedance 2.0, Sora 2 et Veo 3.1 à partir de Plus). Coût par vidéo non communiqué officiellement",
+  "reset@0c3e0356": "Chaque jour (valable le jour même)",
+  "watermark@c7b9188e": "Filigrane visible (officiel : filigrane sur les exports vidéo gratuits en 1080p)",
+  "commercialUse@369c0099": "Interdit (grille officielle : usage commercial à partir de Plus)",
+  "signup@31db3bd8": "Création de compte",
+  "korea@d27e7347": "Inconnu",
+  "notes@856740b7": "En gratuit, outils annexes limités : 1 miniature IA par jour, 3 conversions vidéo/audio→texte, etc. Amélioration de la qualité, retrait du filigrane et suppression de l’arrière-plan vidéo payants. Offre payante Plus : 1 000 crédits par mois. Certaines synthèses tierces limitent l’export gratuit à 720p : indications de résolution contradictoires (grille officielle revérifiée le 14/11 : toujours 20 crédits par jour, valables le jour même).",
+  "howTo@29793f81": "Inscrivez-vous sur vmake.ai (20 crédits par jour)",
+  "howTo@38a5b9d5": "Dans Vmake Labs Agent, indiquez une image du produit et le style de publicité voulu",
+  "howTo@e4353ae2": "Générez avec les crédits du jour, puis téléchargez (crédits perdus le lendemain)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@1f20153a": "filigrane",
+  "tags@c18759b8": "usage commercial interdit",
+  "tags@475d33c7": "agent",
+  "tags@1efa0404": "limite non communiquée",
+  "tags@f722286b": "connexion requise"
+}

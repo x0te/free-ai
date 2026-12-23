@@ -1,0 +1,21 @@
+{
+  "platform@11e42d57": "Hi3D (ex-Hitem3D)",
+  "headline@ff94613d": "100 crédits à vie à l’inscription → de quoi essayer environ 3 modèles 3D ; mais en gratuit, pas de téléchargement des fichiers (seulement 5 envois à l’imprimante par mois)",
+  "description@866907f3": "Service image→3D de Hi3D (ex-Hitem3D), qui utilise ses propres modèles Hi3D v3.0 et v2.1. Il restitue bien les arêtes vives et les formes détaillées, d’où son intérêt pour les figurines et l’impression 3D. Les offres payantes exportent en FBX, GLB, OBJ, STL et USDZ ; d’après la grille tarifaire officielle, le téléchargement est bloqué pour un compte gratuit, qui sert donc surtout à juger la qualité et à essayer l’envoi à l’imprimante.",
+  "quota@844631e1": "100 crédits à vie (attribués une fois), 10 assets gratuits générés et 7 enregistrés au maximum. Selon des tests, une génération en mode Fast avec texture coûte environ 30 crédits (environ 2 fois plus en mode Pro). D’après la grille officielle, pas de téléchargement de modèle en gratuit (Download limit: Not available) ; seul « Send to printer » permet d’envoyer 5 modèles par mois vers un slicer compatible",
+  "reset@8c825fea": "Une fois à l’inscription (crédits supplémentaires possibles via le parrainage, des missions dans l’application et des événements)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@8b6d2422": "Les modèles gratuits sont publics (CC BY 4.0) et exigent une mention de la source. Les droits privés ou commerciaux exclusifs sont payants",
+  "signup@99941d7a": "Inscription requise (sans carte bancaire)",
+  "korea@9614672b": "Oui",
+  "notes@7f17a6fe": "3 nouveaux essais gratuits par tâche, 1 tâche à la fois, canal standard. Certaines fonctions, dont Text to Image et Image to 3D, sont indiquées comme de simples essais (« Trial some features »). Chaque nouvel inscrit via un lien de partage rapporte 10 crédits (50 crédits par jour au maximum, annonce officielle sur X de 2025-12). Hi3D v3.0 est sorti en 2026-08 (l’offre gratuite de 48 heures pour le lancement est terminée). Nous n’avons pas pu confirmer si v3.0 est utilisable avec les crédits gratuits. Offres payantes : 1 000 à 8 000 crédits par mois",
+  "howTo@c57b9d26": "Inscrivez-vous sur hi3d.ai avec « Try for free ».",
+  "howTo@108df000": "Dans Image to 3D, importez une image et choisissez le mode et l’ajout ou non d’une texture.",
+  "howTo@750e52fa": "Consultez le résultat en ligne ou envoyez-le avec « Send to printer » vers un slicer compatible comme Bambu Studio ou OrcaSlicer (le téléchargement du fichier nécessite une offre payante).",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@f722286b": "connexion requise",
+  "tags@dfda6373": "image→3D",
+  "tags@6ca6b935": "impression 3D",
+  "tags@36780f44": "téléchargement payant",
+  "source@aadb4490": "Hi3D Pricing (officiel)"
+}

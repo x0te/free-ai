@@ -1,0 +1,23 @@
+{
+  "headline@4f9ed3ff": "Kimi gratuit : seul le chat ordinaire est gratuit (K2.6 selon des retours) ; le dernier K3, les agents et la recherche approfondie consomment des crédits d’abonnement (à partir de 49 ¥ par mois)",
+  "description@606b089a": "Le chatbot de l’entreprise chinoise Moonshot AI. Kimi K3, sorti en juillet 2026 (contexte de 1 million de tokens, compréhension d’images et de vidéos), est le dernier modèle, mais selon l’aide officielle, K3, K3 Agent Swarm, Deep Research, PPT, la publication de sites web et Kimi Code consomment tous des crédits d’abonnement payant. Le compte gratuit sert surtout au chat ordinaire ; selon la communauté, c’est K2.6 qui répond et les demandes à la version complète de K3 sont bloquées.",
+  "models@2c1752dd": "Kimi K2.6 (chat gratuit, selon la communauté)",
+  "models@77df69e3": "Kimi K3 (abonnement payant)",
+  "quota@c2714dd2": "Chat ordinaire gratuit (chiffres non communiqués, K2.6 selon la communauté). K3, agents, Deep Research, PPT et Kimi Code nécessitent des crédits d’abonnement",
+  "reset@d27e7347": "Inconnu",
+  "watermark@acb4a24f": "Aucun (sortie texte)",
+  "commercialUse@867a67cd": "Inconnu (conditions à vérifier)",
+  "signup@7c1304d0": "kimi.ai : numéro de téléphone (+82 accepté) ou compte Google",
+  "korea@6dea3055": "Oui (kimi.ai propose une interface en coréen et la connexion avec un numéro +82. kimi.com est destiné à la Chine continentale, avec connexion +86 ou WeChat)",
+  "notes@a74211a7": "Abonnements : Andante 49 ¥ / Moderato 99 ¥ / Allegretto 199 ¥ / Allegro 699 ¥ (par mois), toutes les fonctions partageant une même réserve de crédits. Les conversations K3 à 1 million de tokens sont réservées à Allegro. Selon un retour (zentor, mis à jour le 24/9), les demandes premium d’un compte gratuit sont bloquées et non rétrogradées. En septembre 2026, Anthropic a accusé Moonshot d’avoir extrait sans autorisation des réponses de Claude. Service d’une entreprise chinoise : évitez les données sensibles.",
+  "howTo@470593ea": "Depuis la Corée, allez sur kimi.ai et non sur kimi.com.",
+  "howTo@0649e53b": "Connectez-vous avec un compte Google ou un numéro de téléphone +82.",
+  "howTo@f9c2e1ec": "Posez vos questions au modèle de chat par défaut ou importez un document.",
+  "tags@531d1e95": "longs documents",
+  "tags@65bf675a": "modèle ouvert",
+  "tags@f722286b": "connexion requise",
+  "tags@1efa0404": "limite non communiquée",
+  "source@860f2acc": "Kimi, version internationale (officiel)",
+  "source@07d55f2c": "Offres Kimi",
+  "source@49d16987": "Kimi Membership Plans - Kimi Help Center (K3, K3 Swarm, etc. consomment des crédits d’abonnement)"
+}

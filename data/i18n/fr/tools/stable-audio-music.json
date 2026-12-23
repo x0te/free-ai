@@ -1,0 +1,22 @@
+{
+  "platform@bbc8bf14": "Stable Audio (studio web)",
+  "headline@0fad6b48": "Stable Audio web : 50 crédits gratuits par mois → environ 12 morceaux en mixage complet (4 crédits) ou environ 8 en multipiste (6 crédits), non commercial uniquement",
+  "description@f7a1363b": "Le studio web officiel de génération musicale de Stability AI. À partir d’un prompt, on crée un mixage complet d’un coup (FULL MIX), ou on passe en mode multipiste, où un agent enregistre chaque instrument séparément, puis on ajoute, régénère ou remplace des passages. Mixage, effets, bounce et export ne coûtent pas de crédits. Plus fort pour les musiques de fond et instrumentaux que pour les chansons.",
+  "models@3f6ba9fc": "Modèle du studio web Stable Audio (version non communiquée)",
+  "quota@7b067fe6": "50 crédits par mois. Selon la documentation officielle : ouverture d’une session FULL MIX 4 crédits (→ environ 12 morceaux), MULTI-TRACK 6 crédits (→ environ 8) ; ajout, régénération, remplacement de passage et prolongation d’une piste 4 crédits chacun. Mention de la grille : « environ 12 full-mix ou 8 multi-track generations a month »",
+  "reset@6da67078": "Chaque mois (renouvelé le 1er, sans report)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@e20d85fd": "Interdit — gratuit pour usage personnel et non commercial (licence commerciale à partir de Solo, 12 $/mois)",
+  "signup@27855c4c": "Compte e-mail/réseau social",
+  "korea@6373b6a9": "Oui (service en anglais, aucune restriction de pays indiquée)",
+  "notes@362f6a32": "Durée au choix : automatique, 0:30, 1:00, 1:30, 3:00 (6 minutes au maximum en payant ; maximum gratuit non précisé). Les générations échouées ne sont pas décomptées. Le plugin DAW Stable Audio partage les mêmes crédits. Le centre d’aide parle de « 50 crédits à l’inscription », ce qui diverge, mais la FAQ tarifaire précise que l’offre gratuite se renouvelle le 1er de chaque mois.",
+  "howTo@3c3eb3a3": "Inscrivez-vous gratuitement sur stableaudio.com",
+  "howTo@c5081aa6": "Saisissez un prompt → choisissez FULL MIX (4 crédits) ou MULTI-TRACK (6 crédits) et la durée, puis START",
+  "howTo@6286a1f8": "Régénérez ou remplacez seulement les pistes voulues, puis exportez le mixage (gratuit)",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@f722286b": "connexion requise",
+  "tags@4af0e691": "non commercial",
+  "tags@d711948d": "instrumental",
+  "tags@69cbc043": "multipiste",
+  "source@24b6fc5e": "Guide de Stable Audio — What costs credits (FULL MIX 4 · MULTI-TRACK 6)"
+}

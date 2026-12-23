@@ -1,0 +1,23 @@
+{
+  "headline@f43e79ef": "Magic Hour gratuit : 300 crédits à l’inscription + 100 crédits à récupérer chaque jour (nombre total de fois plafonné), synchronisation labiale et outils vidéo en 480p",
+  "description@f89ccf47": "Service réunissant des outils vidéo IA à base de modèles : échange de visage, synchronisation labiale, image→vidéo, traduction vidéo. L’inscription donne 300 crédits, et l’on peut en récupérer 100 de plus par jour, mais le nombre total de fois est fixé par compte. Les résultats gratuits sont surtout en 480p.",
+  "models@e2f71181": "LTX-2.3 (publicités UGC, 480p en gratuit)",
+  "models@eb3c69d8": "AI Music Video Generator (480p en gratuit)",
+  "models@0c33ce57": "Outils à modèles : échange de visage, synchronisation labiale, traduction vidéo, etc.",
+  "quota@b25edcdd": "300 crédits à l’inscription + 100 crédits par récupération quotidienne (FAQ officielle, nombre total plafonné par compte). Le journal officiel d’août annonce aussi 1 vidéo publicitaire UGC IA gratuite par jour (LTX 2.3, 480p, 3 secondes au maximum)",
+  "reset@05321b1d": "Une fois à l’inscription + récupération quotidienne (nombre plafonné)",
+  "watermark@9a6022f0": "Filigrane visible possible (FAQ officielle : les vidéos et audios gratuits peuvent porter un filigrane, pas les images)",
+  "commercialUse@fc2942fe": "Semble interdit (la grille officielle présente les droits commerciaux comme un avantage payant)",
+  "signup@86de22fa": "Création de compte (certains outils sans inscription — officiel : « No signup required »)",
+  "korea@25557664": "Inconnu (page tarifaire affichée en wons)",
+  "notes@58e79a66": "Page tarifaire officielle vérifiée le 2026-12-23. Les crédits n’expirent pas. Synchronisation labiale, extension vidéo et sous-titres en 480p gratuit ; vidéos et audios peuvent porter un filigrane. Certains outils s’essaient sans inscription.",
+  "howTo@02dd091c": "Inscrivez-vous sur magichour.ai (sans carte bancaire)",
+  "howTo@7c93bd9c": "Dans AI UGC Ad Generator, importez la photo d’une personne, puis saisissez un script",
+  "howTo@8cdc8001": "Générez une vidéo de 3 secondes au maximum avec LTX 2.3 en 480p (1 par jour)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@1f20153a": "filigrane",
+  "tags@f69edf4b": "basse résolution",
+  "tags@1efa0404": "limite non communiquée",
+  "tags@f722286b": "connexion requise",
+  "source@51dc36c9": "Tarifs et FAQ Magic Hour"
+}

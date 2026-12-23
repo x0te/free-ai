@@ -1,0 +1,20 @@
+{
+  "headline@9bc03c12": "YouTube Shorts Dream Track : musique de fond de Shorts créée gratuitement avec Lyria (appareil en anglais requis, pas de téléchargement)",
+  "description@789d3cf7": "En créant un Short dans l’application YouTube, un court prompt suffit pour générer et ajouter une musique de fond IA avec paroles et accompagnement. Depuis l’arrivée de Lyria 3, la fonction s’est étendue hors des États-Unis ; les morceaux ne s’utilisent que dans les Shorts (et les posts image). Pratique pour ajouter une musique sans souci de droits d’auteur.",
+  "quota@06b211f1": "Gratuit (aucune limite de génération publiée)",
+  "reset@d27e7347": "Inconnu",
+  "watermark@73da2a2f": "Mention textuelle « Créé avec Dream Track »",
+  "commercialUse@3b131edc": "Usage limité aux Shorts — règles habituelles de monétisation des chaînes et des Shorts, pas d’utilisation séparée du morceau",
+  "signup@593c72b9": "Compte YouTube (Google)",
+  "korea@24b71f3b": "Disponible dans la plupart des pays hors EEE (Espace économique européen) → la Corée est concernée, mais la langue de YouTube sur l’appareil doit être l’anglais",
+  "notes@52b3ca86": "Prompt de 50 caractères au maximum (85 dans l’application YouTube Create) — selon l’aide officielle, dans toutes les langues prises en charge, pas seulement l’anglais. Le passage par YouTube Create est limité aux États-Unis et à Android. Le fichier audio n’est pas téléchargeable (seuls certains Shorts contenant le morceau le sont). D’autres utilisateurs peuvent remixer avec ce son. Utilisable aussi dans les posts image (Post).",
+  "howTo@3149c053": "Réglez la langue de l’application YouTube du téléphone sur l’anglais",
+  "howTo@6c8fe76e": "Créer (+) → Short ou Post → Add sound → choisissez Create Music",
+  "howTo@aae36835": "Décrivez le morceau voulu (50 caractères au maximum, langues prises en charge), générez-le et ajoutez-le au Short",
+  "tags@9caae35a": "gratuit",
+  "tags@63c34ec1": "Shorts uniquement",
+  "tags@e8d02e2a": "mobile",
+  "tags@f722286b": "connexion requise",
+  "tags@fc6bc90e": "appareil en anglais",
+  "source@4c326905": "Aide de Dream Track en coréen"
+}

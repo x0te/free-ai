@@ -1,0 +1,21 @@
+{
+  "headline@85056008": "VOICEVOX : logiciel PC gratuit de TTS et de chant en japonais — génération illimitée, usage commercial possible avec la mention « VOICEVOX:nom du personnage »",
+  "description@6aebffad": "Logiciel libre et gratuit de synthèse vocale, célèbre pour les vidéos commentées par « Zundamon » sur YouTube et Niconico au Japon. Installé sur PC et utilisé hors ligne, il n’a pas de limite de génération ; on peut affiner l’intonation et créer des chansons avec les fonctions de fredonnement et de chant. Un moteur appelable depuis d’autres applications (Docker compris) et la bibliothèque centrale sont aussi publiés.",
+  "models@d8dea366": "VOICEVOX 0.25.2 (voix de personnages : ずんだもん, 四国めたん, etc.)",
+  "quota@8653c23c": "Illimité (installation locale)",
+  "reset@98a1bf67": "illimité",
+  "watermark@d9295b9e": "Aucun (mais mention obligatoire au générique)",
+  "commercialUse@35a057df": "Autorisé (sous conditions) — les particuliers peuvent l’utiliser à des fins commerciales ou non avec la mention « VOICEVOX:nom du personnage ». Les règles varient selon le personnage : certains exigent une vérification préalable si une entreprise est impliquée, d’autres (No.7, etc.) sont réservés à un usage non commercial",
+  "signup@596d88e9": "Sans connexion",
+  "korea@c805b890": "Oui (mais texte japonais uniquement — aucune voix coréenne)",
+  "notes@2a240f5a": "Windows / macOS / Linux, version 0.25.2. Voix « VOICEVOX Nemo » sans personnage également proposées.",
+  "howTo@0e57cdd6": "Sur voicevox.hiroshiba.jp, téléchargez le fichier d’installation adapté à votre système",
+  "howTo@4787418f": "Choisissez un personnage → saisissez un texte japonais, réglez intonation et vitesse",
+  "howTo@0f81c80d": "Exportez en WAV → mentionnez « VOICEVOX:nom du personnage » lors de l’utilisation",
+  "tags@98a1bf67": "illimité",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@15a0c464": "open source",
+  "tags@aa5ef29c": "à installer",
+  "tags@0cef5a96": "commercial avec mention de la source",
+  "source@5695a2b2": "窓の杜 — article sur VOICEVOX 音声ライブラリ利用規約 (conditions des bibliothèques vocales)"
+}

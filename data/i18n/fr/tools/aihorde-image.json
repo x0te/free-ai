@@ -1,0 +1,21 @@
+{
+  "vendor@4ebbe7cc": "Haidra (à but non lucratif, gérée par la communauté)",
+  "headline@754689d1": "AI Horde : génération d’images entièrement gratuite sur les GPU de bénévoles — illimitée et sans connexion (avec file d’attente)",
+  "description@90f4e9e4": "Réseau de génération open source à but non lucratif, où des bénévoles du monde entier prêtent leur GPU. Sans inscription et anonymement, on crée des images avec plus de 170 modèles publics, dont SDXL et Flux Schnell ; créer un compte et cumuler des « Kudos » fait avancer dans la file. S’utilise sur le site aihorde.net ou via des interfaces comme ArtBot.",
+  "models@142af64d": "Modèles communautaires de la famille SDXL (AlbedoBase XL, Juggernaut XL, etc.)",
+  "models@1c3e1e3d": "Famille SD 1.5",
+  "quota@65568062": "Gratuit et illimité (sans crédits). Les utilisateurs anonymes ont la priorité la plus basse : plusieurs minutes d’attente ou plus en cas d’affluence",
+  "reset@98a1bf67": "illimité",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@5f66966c": "Selon la licence du modèle",
+  "signup@40a33964": "Sans connexion (avec un compte, les Kudos augmentent la priorité)",
+  "korea@9614672b": "Oui",
+  "notes@c1213828": "Le 30/9, nous avons compté environ 20 machines d’image et 400 requêtes en attente — la vitesse dépend beaucoup du nombre de machines. Pas de modèles commerciaux récents comme Nano Banana. Génération de texte (LLM) également prise en charge. Des modèles NSFW sont présents : vérifiez le réglage du filtre.",
+  "howTo@94945e26": "Allez sur aihorde.net puis Generate (ou utilisez une interface comme ArtBot)",
+  "howTo@de34dac5": "Choisissez un modèle et saisissez un prompt — en anonyme, envoyez directement la demande",
+  "howTo@cf11fec9": "Quand votre tour arrive, téléchargez le résultat",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@98a1bf67": "illimité",
+  "tags@15a0c464": "open source",
+  "tags@c01ff744": "entièrement gratuit"
+}

@@ -1,0 +1,22 @@
+{
+  "platform@1957b12b": "WorkBuddy Code (ex-CodeBuddy, version internationale)",
+  "headline@ccf49ef4": "100 crédits gratuits par mois + 25 crédits de présence par jour (jusqu’à 975 par mois, bonus compris) + 250 crédits à l’inscription",
+  "description@009ceb25": "Version internationale de l’IDE et de la CLI de code IA de Tencent Cloud, renommée de CodeBuddy en WorkBuddy Code. Le produit et les comptes restent les mêmes. L’offre gratuite donne 100 crédits par mois, et davantage en pointant chaque jour dans l’application de bureau.",
+  "quota@37faec97": "100 crédits par mois (sans report) + 25 crédits de présence par jour + bonus de présence de 50, 50 et 100 crédits à 3, 7 et 14 jours dans le mois + 250 crédits une fois à l’inscription (valables 14 jours)",
+  "reset@4784eca8": "Chaque mois + présence quotidienne",
+  "watermark@5207bb2a": "Sans objet (génération de code)",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@bdd3b2fc": "Inscription à un compte codebuddy.ai",
+  "korea@dc7a408f": "Semble possible (version internationale ; les versions chinoises de CodeBuddy et WorkBuddy sont des services distincts)",
+  "notes@54f60f00": "Les crédits de présence s’obtiennent dans l’application de bureau et ne sont valables que dans le mois. Selon la documentation tarifaire, les familles GPT, Gemini et Grok ne sont pas accessibles en gratuit, alors que la colonne gratuite de l’écran des offres cite GPT et Gemini : les deux se contredisent. Les 100 crédits gratuits mensuels cessent dès que vous prenez une offre payante.",
+  "howTo@443ffb5a": "Inscrivez-vous sur codebuddy.ai pour recevoir 250 crédits et installez l’application de bureau.",
+  "howTo@61dc72e3": "Pointez chaque jour dans Check-in Bonus, dans le menu du profil.",
+  "howTo@f4cc5435": "Vérifiez les crédits restants dans Plan & Credits.",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@bff20dc3": "promo",
+  "tags@1f6871f8": "bonus d’inscription",
+  "tags@f722286b": "connexion requise",
+  "source@fb196919": "CodeBuddy Docs — Pricing (conditions promotionnelles de l’offre Free)",
+  "source@3de95d14": "用免费 codebuddy 站起来蹬了款盯盘软件 (V2EX, avis sur l’usage gratuit de la version chinoise)"
+}

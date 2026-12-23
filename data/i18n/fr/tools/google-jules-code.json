@@ -1,0 +1,18 @@
+{
+  "headline@e6dd5115": "Plus de nouvelles tâches (lecture seule), fin du service le 31 décembre 2026",
+  "description@47a931cc": "Agent de code asynchrone de Google. Il est désormais en lecture seule, uniquement pour consulter les tâches passées, et sa fin est annoncée pour le 31 décembre 2026. Consultez avant cette date les historiques dont vous avez besoin.",
+  "quota@22140a19": "Terminé (impossible de confier de nouvelles tâches ; auparavant 15 tâches gratuites par jour)",
+  "reset@cafdc61b": "Terminé",
+  "watermark@5207bb2a": "Sans objet (génération de code)",
+  "commercialUse@3832d435": "Inconnu (pas d’interdiction explicite)",
+  "signup@f2774c7f": "Compte Google + compte GitHub relié",
+  "korea@9614672b": "Oui",
+  "notes@04f0663d": "Les sessions passées sont consultables en lecture seule jusqu’au 31 décembre 2026. La documentation officielle mentionne encore l’ancienne limite gratuite.",
+  "howTo@4978abbc": "Consultez vos tâches passées sur jules.google.com avant le 31 décembre 2026.",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@3f4e7e16": "agent asynchrone",
+  "tags@1e6a7fb4": "relié à GitHub",
+  "tags@ac645eec": "automatisation des PR",
+  "tags@f722286b": "connexion requise",
+  "source@149fe57a": "Annonce de la fin de Jules (écran officiel)"
+}

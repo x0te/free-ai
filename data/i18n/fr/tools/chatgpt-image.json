@@ -1,0 +1,18 @@
+{
+  "headline@5f1fa806": "ChatGPT Images 2.5 → accessible aux comptes gratuits (environ 2 à 3 images par jour selon des retours)",
+  "description@9dd6c79c": "On crée des images dans la conversation ChatGPT et on les retouche en plusieurs étapes. Images 2.5, sorti le 8 septembre 2026, est jusqu’à 50 % plus rapide que la version 2.0, conserve mieux les personnes des photos de référence et sait dessiner à partir d’un croquis. Il est fort pour les affiches et infographies contenant du texte.",
+  "quota@bbeb2eef": "OpenAI ne publie pas de chiffre pour le gratuit. La communauté évoque environ 2 à 3 images sur 24 heures glissantes. Le chat texte est illimité depuis août 2026, mais les images ont une limite distincte",
+  "reset@908c8742": "Glissant (recharge à l’heure indiquée dans le message de l’application, pas à minuit)",
+  "watermark@b9044a44": "Pas de filigrane visible. Métadonnées C2PA et filigrane invisible inclus",
+  "commercialUse@5a9954fc": "Selon les conditions d’OpenAI, les droits sur les créations reviennent à l’utilisateur (usage commercial possible dans le respect des règles)",
+  "signup@3a92a065": "Compte OpenAI (e-mail, Google, Apple, etc.)",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@b605682d": "Même dans la limite, la génération gratuite peut être lente, avec attente aux heures de pointe. Les images avec raisonnement avancé (Thinking) et la haute résolution sont plus largement disponibles en payant. Certains articles décrivent la limite gratuite d’images comme hebdomadaire. Lors d’un test de 2026-10, un compte gratuit aurait généré plus de 20 images en un jour sans message de limite (forts écarts, aucun chiffre officiel).",
+  "howTo@095fd80d": "Connectez-vous à chatgpt.com, puis ouvrez le menu « Images » à gauche ou écrivez « crée une image » dans le chat",
+  "howTo@e020daff": "Décrivez précisément la scène, le style et le texte voulus, et joignez au besoin une photo ou un croquis",
+  "howTo@c92d583f": "Sélectionnez le résultat, affinez-le par de nouvelles consignes, puis téléchargez-le",
+  "tags@132511ed": "petite limite",
+  "tags@f722286b": "connexion requise",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@d7998a8a": "usage commercial autorisé"
+}

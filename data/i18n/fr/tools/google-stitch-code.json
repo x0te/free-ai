@@ -1,0 +1,21 @@
+{
+  "headline@742b8fc9": "Entièrement gratuit → 400 crédits de design + 15 de redesign par jour (environ 3 crédits pour un écran simple)",
+  "description@32c2a323": "Stitch est l’outil de design IA de Google Labs qui génère des écrans d’applications et de sites à partir de texte, de croquis ou de captures. On crée plusieurs écrans sur un même canevas, des prototypes cliquables, du code HTML/Tailwind ou React à exporter, et on colle dans Figma. Il n’existe aucune offre payante : tout est gratuit, et les designs peuvent être transmis à AI Studio ou Antigravity pour devenir de vraies applications.",
+  "quota@668dbc50": "400 crédits de design + 15 crédits de redesign par jour (environ 12 450 par mois). Coût selon la complexité : environ 3 crédits pour un portfolio d’une page (Gemini 3 Flash), un nombre à deux chiffres pour une application à plusieurs écrans",
+  "reset@6bdf095a": "Chaque jour (minuit UTC, 9 h heure de Corée)",
+  "watermark@cbb81651": "Sans objet (design d’interface, code)",
+  "commercialUse@c1aa32ea": "Inconnu (service expérimental de Google Labs)",
+  "signup@116943e5": "Compte Google",
+  "korea@2a428b3f": "Oui (signalé, non confirmé)",
+  "notes@3677119b": "Ni offre payante ni achat de crédits (en septembre 2026). Au départ : 350 générations standard + 200 expérimentales par mois, remplacées par des crédits quotidiens avec Stitch 2.0 en 2026. Export vers Antigravity et Netlify ajouté en mai 2026",
+  "howTo@ec9bc42d": "Allez sur stitch.withgoogle.com et connectez-vous avec un compte Google",
+  "howTo@24d1bc2a": "Choisissez mobile ou web, puis décrivez l’écran voulu ou importez une image",
+  "howTo@3db4feca": "Modifiez l’écran obtenu par la conversation et reliez les écrans en prototype",
+  "howTo@9872c74b": "Collez dans Figma ou exportez en code HTML ou React",
+  "tags@7a8c463f": "design d’interface",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@c01ff744": "entièrement gratuit",
+  "tags@c75f30ea": "export Figma",
+  "tags@8d3e7506": "export de code",
+  "tags@f722286b": "connexion requise"
+}

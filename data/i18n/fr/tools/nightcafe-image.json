@@ -1,0 +1,19 @@
+{
+  "headline@4783a30b": "NightCafe gratuit : SD de base illimité + 5 à 8 crédits Relax par jour pour Z-Image, Flux Schnell, etc. (Nano Banana, Seedream et GPT Image réservés à PRO)",
+  "description@0a18f6e0": "Une communauté d’art IA de longue date, animée par des défis quotidiens et des votes. La génération Stable Diffusion de base est gratuite et illimitée, et les crédits quotidiens permettent d’utiliser un peu des modèles récents comme Flux 2, Nano Banana, Seedream, GPT Image et Ideogram 3.0.",
+  "models@38b24e0b": "Stable Diffusion 1.5, DreamShaper v8 (0 crédit, illimité)",
+  "quota@582689d4": "Génération de base (base) SD 1.5 et DreamShaper v8 illimitée (0 crédit). En plus, 5 crédits Relax par jour en se connectant ou via l’application, +3 en participant ou votant au défi quotidien, 10 pour 5 jours de connexion d’affilée. Z-Image Turbo, Flux Schnell et Flux 2 Klein 4B coûtent environ 0,5 crédit par image : 5 à 8 crédits par jour donnent environ 10 à 16 images",
+  "reset@3bb05d86": "Chaque jour (crédits cumulables, sans expiration)",
+  "watermark@24868fab": "Inconnu (marque NightCafe en gratuit selon des retours)",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@49c3f33c": "Compte e-mail/Google",
+  "korea@9614672b": "Oui",
+  "notes@6315f940": "Les crédits gratuits sont des crédits Relax, à faible priorité (en général de quelques secondes à 1 minute d’attente). Selon le guide officiel des modèles, Nano Banana 2 Lite (environ 3,5), Seedream 4.0 (environ 3,5), GPT Image 2/2.5 Low (environ 1), Qwen Image 2512 et Muse Image exigent l’abonnement PRO ; Nano Banana Pro (environ 11) et GPT Image 2 High (environ 22) sont réservés aux crédits Fast (payants). La « génération de base » exclut les options comme l’image de départ ou ControlNet.",
+  "howTo@fd1e95e2": "Inscrivez-vous sur creator.nightcafe.studio",
+  "howTo@ad4135e9": "Connectez-vous chaque jour pour recevoir les crédits gratuits (Relax), et votez au défi quotidien pour en gagner d’autres",
+  "howTo@3554aa4e": "SD 1.5 et DreamShaper sont illimités ; Z-Image Turbo, Flux Schnell, etc. utilisent des crédits",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@5e1e6df4": "illimité (modèle de base)",
+  "tags@f722286b": "connexion requise",
+  "tags@68718210": "communauté"
+}

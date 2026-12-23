@@ -1,0 +1,20 @@
+{
+  "headline@e5079e92": "10 générations gratuites par mois → modèles pour l’impression 3D, téléchargement en STL et OBJ (non commercial)",
+  "description@f287a1ff": "Site qui crée par IA des modèles destinés à l’imprimante 3D. Un compte gratuit permet 10 générations par mois en résolution de base, à récupérer en STL et OBJ. Le mode texte→CAO, la haute résolution et l’usage commercial sont payants.",
+  "models@9c90259c": "Nom du modèle non communiqué",
+  "quota@1a3aaa1f": "10 générations IA de base par mois",
+  "reset@6154acb5": "Chaque mois",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@fd969b14": "Interdit (droits d’usage commercial à partir des offres payantes)",
+  "signup@b3a9eb16": "Compte Google / e-mail, sans carte bancaire",
+  "korea@a5b9ea3c": "Le site s’ouvre depuis la Corée (étape d’inscription non vérifiée)",
+  "notes@8897de9d": "Résolution de base et file d’attente standard. Text-to-CAD, outils de conception pour l’impression et exports GLB et PLY payants.",
+  "howTo@f55e8da0": "Inscrivez-vous sur printpal.io.",
+  "howTo@39a54c1b": "Décrivez le modèle voulu ou importez une image, puis lancez la génération.",
+  "howTo@52df45ed": "Téléchargez en STL ou OBJ et vérifiez dans votre slicer.",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@6ca6b935": "impression 3D",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@4af0e691": "non commercial",
+  "source@008bedf9": "Offres PrintPal (officiel)"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@694cafe5": "Grok gratuit : chat et voix gratuits avec connexion (limites non communiquées), images et vidéos réservées aux offres payantes",
+  "description@ffa1e6db": "Le chatbot de xAI, dont l’atout est de répondre en cherchant en temps réel dans les publications X (Twitter) et sur le web. Selon la FAQ officielle, le niveau gratuit a des limites séparées pour le chat et la voix, réinitialisées chacune à son rythme. La génération d’images et de vidéos (Imagine) fait partie des offres payantes.",
+  "models@890191cd": "Grok 4.6 (en gratuit : mode Fast/léger)",
+  "quota@6a54b65b": "Limites séparées pour le chat et la voix au niveau gratuit (FAQ officielle, chiffres non communiqués). Fin août-début septembre, des utilisateurs ont signalé une limite atteinte après 1 à 3 questions",
+  "reset@46fb2030": "Inconnu (chat et voix réinitialisés chacun à son rythme, officiel)",
+  "watermark@acb4a24f": "Aucun (sortie texte)",
+  "commercialUse@39041e23": "Inconnu (conditions de xAI à vérifier)",
+  "signup@6d012b91": "Compte X/Google/e-mail (le 2026-12-23, une question sans connexion n’a obtenu qu’une invitation à s’inscrire, sans réponse)",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@991530fe": "Les offres payantes sont désormais Plus (10 000 ₩ par mois), Premium, Super et Ultra. Même après avoir épuisé la limite hebdomadaire payante, le chat et la voix du niveau gratuit restent utilisables.",
+  "howTo@e832334f": "Connectez-vous sur grok.com, dans l’application Grok ou dans l’application X",
+  "howTo@8bfe226c": "Posez votre question — pour l’actualité, la réponse s’appuie sur une recherche en temps réel",
+  "howTo@c6647237": "Consultez la limite restante dans Paramètres > Utilisation",
+  "tags@1557adb7": "recherche en temps réel",
+  "tags@129293bf": "limite hebdomadaire",
+  "tags@1efa0404": "limite non communiquée",
+  "tags@78e87a77": "disponible en coréen",
+  "source@8e1aa2c5": "Offres Grok",
+  "source@93001006": "Guide complet de Grok : inscription, limites gratuites, offres - blog Junyiappa (en coréen)"
+}

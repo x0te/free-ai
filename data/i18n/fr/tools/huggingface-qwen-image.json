@@ -1,0 +1,19 @@
+{
+  "platform@077c5e23": "Hugging Face Spaces (démo Qwen-Image 2.1)",
+  "headline@2bc3d618": "Qwen-Image 2.1 → gratuit et sans connexion dans la démo officielle sur Hugging Face",
+  "description@54ca564c": "Qwen-Image 2.1, publié en poids ouverts le 20 septembre 2026 par l’équipe Qwen d’Alibaba, s’essaie directement sur sa page de démo officielle Hugging Face. On peut tester des prompts sans compte, et se connecter augmente le temps de GPU.",
+  "quota@a167d7ae": "Gratuit (pas de limite fixe publiée, file d’attente en cas d’affluence). Soumis au temps de GPU quotidien de ZeroGPU sur Hugging Face, le plus faible étant sans connexion (selon des retours)",
+  "reset@4b03de70": "Chaque jour (allocation ZeroGPU, selon des retours)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@1ca935b6": "Interdit (Qwen Research License, recherche et évaluation ; licence distincte pour l’usage commercial)",
+  "signup@53c1924f": "Sans connexion (limite plus élevée avec un compte Hugging Face)",
+  "korea@9614672b": "Oui",
+  "notes@9bba7b2a": "ModelScope API-Inference permet aussi environ 250 appels gratuits par jour, mais exige un compte Alibaba Cloud avec identité vérifiée. Avec un GPU de 16 à 24 Go de VRAM, le modèle tourne en local.",
+  "howTo@6c8c6b9c": "Allez sur huggingface.co/spaces/Qwen/Qwen-Image-2.1",
+  "howTo@f127c863": "Saisissez un prompt et les options (format, etc.), puis générez (patientez s’il y a une file)",
+  "howTo@37c9d122": "Enregistrez l’image (usage non commercial, recherche)",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@5b29fcb2": "poids ouverts",
+  "tags@4af0e691": "non commercial",
+  "tags@f6f0b0ec": "nouveaux modèles"
+}

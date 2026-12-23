@@ -1,0 +1,22 @@
+{
+  "headline@4bd4ea4b": "Poe gratuit : 300 points par jour, soit des dizaines d’utilisations de bots économiques type GPT-5 nano, ou 2 à 3 de type Claude Haiku",
+  "description@b511e809": "Site de Quora réunissant des chatbots multimodèles : un seul compte donne accès aux LLM et bots d’image de plusieurs entreprises. Chaque bot consomme des « compute points » ; avec un compte gratuit, mieux vaut privilégier les modèles bon marché. Fin mars 2026, les points gratuits ont été divisés par 10 : l’offre est moins généreuse qu’avant.",
+  "models@8e5d5e91": "Famille Gemini Flash",
+  "models@dbb02af6": "Claude Haiku 4.5 (environ 2 à 3 fois par jour)",
+  "quota@f87e69e8": "300 compute points par jour (réduits de 3 000 à 300 depuis le 2026-03-30). Par message, environ 6 pt pour GPT-5 nano, 9 pt pour Gemini Flash, 80 à 120 pt pour Claude Haiku 4.5 (selon des retours) → environ 30 à 50 messages avec un bot économique",
+  "reset@808c98be": "Chaque jour (ni report ni cumul, 300 pt au maximum)",
+  "watermark@07628c0d": "Sans objet (texte) / bots d’image : selon la politique du fournisseur",
+  "commercialUse@71c6e5f5": "Inconnu (selon les conditions du fournisseur de chaque modèle)",
+  "signup@a4a36a78": "Compte e-mail, Google ou Apple",
+  "korea@9614672b": "Oui",
+  "notes@466cc494": "Un modèle de raisonnement coûteux consomme en une fois l’essentiel des points du jour, et 300 pt ne suffisent pas pour des bots agents comme Manus. Réservés au payant (selon des retours) : modèles premium comme GPT-5.5 et Claude Opus 4.7, certains bots exclusifs. Le coût en points de chaque bot change souvent.",
+  "howTo@fd872fc2": "Allez sur poe.com et inscrivez-vous par e-mail ou avec Google",
+  "howTo@196ab091": "Dans l’exploration des bots à gauche, choisissez un bot peu coûteux en points (nano, Flash, Haiku, etc.)",
+  "howTo@fe71a8e5": "Consultez les points restants du jour dans Paramètres > Solde de points",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@adf47889": "multimodèle",
+  "tags@f722286b": "connexion requise",
+  "tags@b848fcd6": "à points",
+  "source@76439096": "Poe FAQ (points gratuits réinitialisés chaque jour)",
+  "source@da676cf8": "Poe AI Compute Points Explained (mis à jour en 2026-04)"
+}

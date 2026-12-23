@@ -1,0 +1,19 @@
+{
+  "headline@8bc65c84": "Compte On-Demand gratuit → 70 minutes de synthèse vocale au maximum + 5 voix personnalisées, usage commercial autorisé",
+  "description@22d45390": "Service de synthèse vocale en temps réel auquel on peut indiquer émotion et ton. Le compte gratuit inclut jusqu’à 70 minutes de synthèse vocale et permet d’essayer le clonage et la création de voix. Plusieurs langues sont prises en charge, dont le coréen.",
+  "quota@07fd4b24": "Compte On-Demand : 70 minutes de synthèse vocale au maximum incluses, 5 voix personnalisées au maximum",
+  "reset@8532bba8": "Inconnu (la documentation officielle ne dit pas si le quota se recharge chaque mois)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@9c09e21b": "Autorisé (licence commerciale incluse dans l’offre On-Demand)",
+  "signup@a733ec53": "Compte Inworld",
+  "korea@a5b9ea3c": "Le site s’ouvre depuis la Corée (étape d’inscription non vérifiée)",
+  "notes@cd6e730d": "Au-delà du quota inclus, l’utilisation est facturée. Les comptes gratuits peuvent avoir des limites plus basses, par exemple sur les générations simultanées. Certains modèles de langage avancés exigent une carte bancaire.",
+  "howTo@7e418aaf": "Inscrivez-vous sur inworld.ai.",
+  "howTo@4ce23c01": "Dans TTS Playground, choisissez une voix et une langue.",
+  "howTo@08af2043": "Saisissez un texte, créez la voix et enregistrez-la.",
+  "tags@3a17b2f2": "clonage de voix",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@d7998a8a": "usage commercial autorisé",
+  "source@705e3bd2": "Tarifs Inworld (officiel)",
+  "source@7ee48601": "Documentation de facturation Inworld (officiel)"
+}

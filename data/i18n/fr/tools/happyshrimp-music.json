@@ -1,0 +1,21 @@
+{
+  "headline@4902c5ed": "HappyShrimp (Alibaba) : 120 crédits par connexion quotidienne ≈ environ 6 morceaux par jour + 320 crédits à l’inscription, téléchargement en MP3",
+  "description@414c2726": "Service de composition IA lancé en bêta par Alibaba en août 2026, à la fois en Chine et à l’international sur le web. Décrivez en langage courant une ambiance, une histoire ou un style de voix : il crée un morceau complet avec paroles, mélodie, arrangement et chant. Un modèle V1.1 (« Clearer words »), aux paroles plus intelligibles, a été ajouté depuis.",
+  "models@172892cb": "HappyShrimp V1.1 (essai gratuit)",
+  "quota@8d38781e": "320 crédits à l’inscription + 120 par connexion quotidienne. D’après la grille payante (3 000 crédits = 150 morceaux au maximum), environ 20 crédits par morceau → environ 6 morceaux par jour, et environ 16 avec le bonus d’inscription (2 morceaux par génération)",
+  "reset@dd1185d4": "Chaque jour (à la connexion)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@b2217861": "Semble interdit — dans la grille, les « droits commerciaux sur les nouveaux morceaux » figurent parmi les avantages payants (à partir de Standard, 5 $/mois). En bêta : politique de licence détaillée pas encore publiée",
+  "signup@e31d92fe": "Compte requis (connexion)",
+  "korea@becd0b5b": "Oui (site international ; des morceaux à titre coréen existent — qualité de la prononciation coréenne non vérifiée)",
+  "notes@f4e1d39d": "En gratuit : 2 tâches simultanées, téléchargement MP3, essai du dernier V1.1 (selon la grille). WAV, MP4 et file prioritaire semblent payants. Service en bêta : les règles peuvent changer. Selon un tiers (non vérifié), les conditions prévoient que les crédits d’inscription expirent 24 heures après leur attribution — mieux vaut les utiliser tout de suite. Une clause d’autorisation très large sur le contenu est aussi pointée du doigt.",
+  "howTo@a9444e22": "Allez sur happyshrimp.ai et inscrivez-vous (bonus de 320 crédits)",
+  "howTo@d392105b": "Connectez-vous chaque jour pour recevoir 120 crédits",
+  "howTo@6f9879ef": "Saisissez un prompt ou des paroles (option Smart Lyrics ou Instrumental) → choisissez parmi les 2 morceaux et téléchargez en MP3",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@5c8cae84": "chansons avec voix",
+  "tags@a1fb7b11": "téléchargement possible",
+  "tags@f722286b": "connexion requise",
+  "tags@88400991": "nouveau",
+  "tags@9478ba7d": "bêta"
+}

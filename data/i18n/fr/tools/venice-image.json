@@ -1,0 +1,21 @@
+{
+  "headline@24674b7f": "Venice gratuit : 15 images par jour après inscription (modèle de base, avec filigrane) — les modèles de pointe comme Nano Banana Pro exigent des crédits Pro",
+  "description@e67f3449": "Génération d’images d’un service d’IA axé sur la confidentialité, qui déclare ne stocker ni conversations ni créations sur ses serveurs. Un compte gratuit permet 15 images par jour avec les modèles ouverts de base (Base). Les modèles de pointe comme Nano Banana Pro, GPT Image 2.5, Grok Imagine et Flux 3, ainsi que l’agrandissement et la suppression d’arrière-plan, nécessitent des crédits payants (Pro).",
+  "models@0b4a24c9": "Modèles d’image de base de Venice (Base models, noms non communiqués)",
+  "quota@43bab586": "15 prompts image + 10 textes par jour (grille officielle, « Base AI models » uniquement). Modèles d’image de pointe (Nano Banana Pro, GPT Image 2.5, Grok Imagine, Flux 3) réservés aux crédits Pro",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@054ed388": "Filigrane visible (FAQ officielle : retrait payant)",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@96f82049": "Inscription requise (Sign up for free)",
+  "korea@aaa54200": "Semble possible",
+  "notes@4777edce": "Les modèles étant non censurés, un filtre de contenu adulte (Mature Filter) est réglable — à utiliser avec prudence. Un article de 2025 (Xataka) évoquait 5 images par jour sans connexion ; non vérifié aujourd’hui. Agrandissement, suppression d’arrière-plan et retouche générative figurent parmi les fonctions Pro. À partir de Pro à 18 $/mois : textes illimités et 1 000 images par jour.",
+  "howTo@8f1d7181": "Inscrivez-vous sur venice.ai avec « Sign Up for Free ».",
+  "howTo@7a5d0eae": "Choisissez le mode image et saisissez un prompt (modèle de base).",
+  "howTo@887440bc": "Générez et téléchargez jusqu’à 15 images par jour (avec filigrane).",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@1f20153a": "filigrane",
+  "tags@15fb0349": "confidentialité",
+  "source@fea66c58": "Venice Pricing (Free : Base AI models, 15 image prompts per day ; Watermark removal réservé à Pro)",
+  "source@e5ec8193": "Venice FAQs (retrait du filigrane)"
+}

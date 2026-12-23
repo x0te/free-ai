@@ -1,0 +1,18 @@
+{
+  "headline@58d5d8be": "Hy Image 3.5 preview → génération gratuite dans Tencent Yuanbao (jusqu’en 2K, nombre non communiqué)",
+  "description@318f9092": "La famille de modèles Hunyuan de Tencent a été renommée « Hy », et Hy Image 3.5 preview est sorti le 21 septembre 2026. Yuanbao (元宝), l’assistant IA de Tencent, l’a adopté en premier pour les affiches, fiches de connaissances, portraits et retouches photo. Le rendu des petits caractères chinois et anglais serait meilleur.",
+  "quota@c864e9e1": "Gratuit. Génération directe dans « 创作 » (création) de Yuanbao (application, PC, web), sans facturation. Nombre quotidien non publié officiellement ; la communauté et la presse chinoises présentent la génération gratuite de Yuanbao comme une « fonction intégrée durable ». Résolution jusqu’en 2K",
+  "reset@d27e7347": "Inconnu",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@9fd7dad0": "Connexion uniquement par QR WeChat, téléphone chinois (+86) ou QQ",
+  "korea@4d78bcd5": "Limité (pas de connexion par e-mail, Google ou +82. Il faut un compte WeChat ou QQ ; nous n’avons pas vérifié si un compte coréen fonctionne)",
+  "notes@3e4c0008": "Hy Image 3.5 preview a été officiellement présenté le 22 septembre 2026, après environ deux mois de déploiement progressif dans Yuanbao. Il gère texte→image, image→image et la retouche par la conversation. L’API pour entreprises (Tencent Cloud TokenHub) coûte 0,15 yuan par image 2K. Miora, WorkRally et OnSolo de Tencent proposaient 2 semaines d’essai gratuit à partir de l’annonce (jusqu’aux environs du 6/10). À l’étranger, il existe aussi la version internationale Hy AI Studio (aistudio.tencent.ai), dont l’étendue gratuite n’est pas vérifiée.",
+  "howTo@a7bc59e1": "Sur yuanbao.tencent.com, cliquez sur 登录 (connexion).",
+  "howTo@da9ce2de": "Scannez le QR code avec l’application WeChat ou connectez-vous avec QQ.",
+  "howTo@1c6e6952": "Dans AI 创作 (création IA), saisissez un prompt pour créer une image.",
+  "tags@72f26edc": "service chinois",
+  "tags@f6f0b0ec": "nouveaux modèles",
+  "tags@f722286b": "connexion requise",
+  "source@a6028618": "Écran de connexion de Yuanbao (officiel)"
+}

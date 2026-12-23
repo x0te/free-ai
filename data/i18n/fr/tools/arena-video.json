@@ -1,0 +1,20 @@
+{
+  "platform@87ee93fa": "Arena (ex-LMArena), Video Arena",
+  "headline@fbfba98d": "Arena Video Arena gratuit : 2 générations par 24 heures, comparant chaque fois les vidéos de 5 à 8 secondes de 2 modèles récents anonymes",
+  "description@6ccda367": "Le mode duel vidéo d’Arena. À partir d’un prompt (ou d’une image), deux modèles vidéo anonymes créent chacun une vidéo de 5 à 8 secondes ; leur nom est révélé après le vote. On ne choisit pas le modèle, mais on essaie gratuitement les derniers modèles commerciaux.",
+  "models@ba18b752": "Modèles vidéo récents anonymes (mode Battle uniquement, pas de choix du modèle)",
+  "quota@42fe46ca": "2 générations par 24 heures (chacune donne les résultats de 2 modèles anonymes → 2 vidéos), vidéos de 5 à 8 secondes",
+  "reset@730e1dc8": "24 heures glissantes",
+  "watermark@dd4dc380": "Inconnu (selon la politique du fournisseur du modèle)",
+  "commercialUse@7be91196": "Inconnu — plateforme de recherche et d’évaluation",
+  "signup@f33ed1d0": "Connexion obligatoire",
+  "korea@9614672b": "Oui",
+  "notes@f03570ea": "Mode Battle uniquement (ni Direct ni Side by Side) → impossible de choisir un modèle. Jusqu’à 10 minutes par génération. Limites modifiables selon l’annonce. Résultats pris en compte dans les classements Text-to-Video et Image-to-Video.",
+  "howTo@de79fcf6": "Connectez-vous à arena.ai",
+  "howTo@ae0222cc": "Cliquez sur l’icône de pellicule (vidéo) à côté du champ de saisie",
+  "howTo@2d1a9aea": "Saisissez un prompt → comparez les deux vidéos et votez pour révéler le nom des modèles",
+  "tags@9caae35a": "gratuit",
+  "tags@f722286b": "connexion requise",
+  "tags@435314db": "2 par jour",
+  "tags@563cb249": "comparaison de modèles"
+}

@@ -1,0 +1,22 @@
+{
+  "platform@1dd2da86": "Krea (génération 3D · agrandissement Enhance)",
+  "headline@2f466816": "100 unités de calcul par jour → environ 2 modèles 3D par jour (Hunyuan3D, TRELLIS, Tripo), ou environ 4 agrandissements Enhance par jour",
+  "description@440320f3": "Krea est connu pour ses images et vidéos ; son onglet 3D réunit plusieurs modèles, dont Hunyuan3D, TRELLIS et Tripo, entre lesquels on peut passer librement. L’offre gratuite donne chaque jour 100 unités partagées entre image, vidéo et 3D. Enhance (l’outil d’agrandissement) s’essaie même sans inscription, un nombre limité de fois.",
+  "quota@07505655": "100 unités de calcul par jour (communes à l’image, à la vidéo et à la 3D). D’après la grille officielle, environ 2 modèles 3D par jour si l’on ne fait que de la 3D, ou environ 4 agrandissements par jour avec Enhancer seul. Agrandissement jusqu’en 2K avec le modèle de base",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@1e80de87": "Interdit (la licence commerciale est incluse à partir de l’offre payante Basic)",
+  "signup@19ee6185": "Inscription requise pour la 3D (sans carte bancaire). Enhance est utilisable sans connexion, de façon limitée",
+  "korea@9614672b": "Oui",
+  "notes@535e54e1": "L’accès gratuit aux modèles 3D est indiqué comme « Limited » : seuls certains modèles peuvent être disponibles. 1 seule tâche image à la fois en gratuit. Une fois les unités épuisées, il faut attendre la recharge du lendemain. L’agrandissement avancé (jusqu’en 8K, etc.) est payant",
+  "howTo@49c52b13": "Inscrivez-vous sur krea.ai et allez sur krea.ai/3d.",
+  "howTo@f99eb84f": "Choisissez Hunyuan3D-2.1, TRELLIS ou Tripo dans la liste des modèles, puis importez une image ou saisissez un texte.",
+  "howTo@cc14b18c": "Si vous n’avez besoin que d’un agrandissement, importez votre image sur krea.ai/enhancer, sans connexion.",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@4af0e691": "non commercial",
+  "tags@adf47889": "multimodèle",
+  "tags@b35990b2": "agrandissement",
+  "source@d13c8241": "Krea Pricing (officiel)",
+  "source@0255ca1c": "Krea 3D Generator (officiel)"
+}

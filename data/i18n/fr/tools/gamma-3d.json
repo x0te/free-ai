@@ -1,0 +1,21 @@
+{
+  "headline@703e0074": "400 crédits à l’inscription (une seule fois) + 200 par parrainage → jusqu’à 10 diapositives IA à la fois",
+  "description@3ea8640b": "À partir d’un sujet ou d’un document, l’IA crée une présentation, un document ou une page web, mise en page comprise. Le compte gratuit donne accès à l’édition par agent IA et aux modèles d’image de base, et le résultat reste naturel même avec une saisie en coréen. Les crédits ne se rechargent pas chaque mois : il faut en gagner en parrainant des amis.",
+  "models@c0d15abd": "Modèles d’image de base (Basic)",
+  "quota@ff2f9537": "400 crédits offerts une seule fois à l’inscription (décomptés selon le nombre de diapositives et d’images). 200 crédits par parrainage ; un compte gratuit peut détenir au maximum 2 000 crédits",
+  "reset@17c7615f": "Une fois à l’inscription (pas de recharge automatique, crédits gagnés par parrainage)",
+  "watermark@d8ca110e": "Filigrane visible (badge « Made with Gamma », retiré avec une offre payante)",
+  "commercialUse@c107cb1e": "Inconnu (aucune restriction d’usage commercial n’est précisée pour l’offre gratuite)",
+  "signup@7b8bc124": "E-mail ou compte Google (sans carte bancaire)",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@866ee4cd": "Jusqu’à 10 diapositives par prompt (on peut en ajouter ensuite à la main) ; 50 000 tokens au maximum pour la première demande. Les erreurs de l’IA et ses demandes de précision ne consomment pas de crédits.",
+  "howTo@a7b308d1": "Inscrivez-vous sur gamma.app (sans carte bancaire).",
+  "howTo@7a2219bc": "Dans « Create with AI », saisissez un sujet ou collez un document, puis fixez le nombre de diapositives (10 maximum).",
+  "howTo@7fc926c3": "Vérifiez et modifiez le plan, lancez la génération, affinez avec l’agent IA, puis exportez en PDF ou autre format, ou partagez par lien.",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@1f20153a": "filigrane",
+  "tags@f722286b": "connexion requise",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@6f2fdfea": "présentations",
+  "source@c47a2091": "How can I upgrade my Gamma subscription? (comparaison des offres)"
+}

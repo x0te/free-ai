@@ -1,0 +1,18 @@
+{
+  "headline@ef45c50f": "Pollo AI gratuit : 20 crédits → environ 4 vidéos Pollo 2.5 (modèle maison) 720p de 5 secondes (Seedance 2.5, Veo et Kling en pratique payants)",
+  "description@5683fd69": "Agrégateur réunissant des dizaines de modèles vidéo (Kling, Veo, Hailuo, Vidu, Seedance, etc.) et le modèle maison Pollo. L’offre gratuite n’a que 20 crédits : d’après la grille officielle, la limite réaliste est d’environ 4 vidéos avec Pollo 2.5 (5 crédits pour 5 secondes). Des utilisateurs signalent la disparition des crédits de connexion quotidienne en 2026.",
+  "quota@49e11320": "20 crédits gratuits (tableau officiel : Pollo 2.5 720p 5 secondes = 5 crédits → 4, Pollo 2.0 720p 5 secondes = 10 crédits → 2, Seedance 2.5 480p 5 secondes = 30 crédits → impossible)",
+  "reset@c699a8f3": "Une fois à l’inscription, semble-t-il — selon la FAQ officielle, les crédits gratuits sont des « crédits bonus » (inscription, pointage quotidien, parrainage, etc.) sans expiration. « 20 crédits par mois » n’est cité que par certains tests",
+  "watermark@eeffeee4": "Filigrane visible (FAQ officielle : téléchargement sans filigrane avec abonnement)",
+  "commercialUse@70cd3092": "Inconnu (le gratuit sert en pratique d’essai)",
+  "signup@58492f52": "Inscription par e-mail/compte Google",
+  "korea@70acd91c": "Oui (page disponible en coréen)",
+  "notes@5762e0da": "1 tâche à la fois. Réservés au payant : Seedance 2.5 et modèles coûteux comme Veo et Kling (en pratique impossibles avec 20 crédits). L’application mentionne « 20 crédits en rejoignant Discord » (validité non vérifiée). Les anciens crédits de connexion et de pointage quotidiens auraient été réduits ou supprimés en 2026 (Reddit r/generativeAI).",
+  "howTo@58b24a85": "Inscrivez-vous sur pollo.ai",
+  "howTo@dff2b266": "Dans AI Video Generator, choisissez le modèle Pollo 2.5",
+  "howTo@e28e9dc1": "Générez en 5 secondes et 720p (5 crédits par vidéo)",
+  "tags@1f20153a": "filigrane",
+  "tags@f722286b": "connexion requise",
+  "tags@0b2cd718": "modèle maison",
+  "tags@caada8b3": "peu de crédits"
+}

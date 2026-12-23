@@ -1,0 +1,20 @@
+{
+  "headline@12ce605a": "20 générations gratuites par jour → jusqu’à environ 600 modèles 3D par mois avec Hunyuan 3D 3.x",
+  "description@5d94d526": "Plateforme internationale, en anglais, pour utiliser Hunyuan 3D, le modèle de génération 3D de Tencent. À partir de texte, d’images ou de croquis (jusqu’à 8 vues), elle crée des assets 3D avec textures PBR, exportables en OBJ et GLB. En 2026, elle est devenue « HY 3D Studio », qui couvre aussi la retopologie, les UV, les textures, le rigging et l’animation. Sa limite gratuite est jugée la plus généreuse parmi les meilleurs modèles 3D hébergés.",
+  "quota@c089b0de": "Jusqu’à 20 générations gratuites par jour pour les particuliers (selon l’annonce officielle de Tencent ; des tests de septembre 2026 rapportent le même chiffre)",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@afd78629": "Inconnu (conditions du service web à vérifier. Tencent met en avant des « assets de qualité commerciale »)",
+  "signup@c3931364": "Inscription par e-mail",
+  "korea@b9fb7f61": "Inconnu (l’accès au site web n’est pas confirmé. À noter : la licence open source de Hunyuan3D 2.1 exclut la Corée du territoire d’utilisation)",
+  "notes@597eeb97": "Les fonctions sont en cours de regroupement dans 3D Studio. 3D Smart Topology et Sketch to 3D quittent le laboratoire ; on les retrouve dans les menus géométrie, retopologie et texture de 3D Studio. La limite de 20 par jour n’est visible qu’après connexion et n’a pas pu être revérifiée cette fois-ci. Sortie OBJ et GLB. L’API pour entreprises est distincte.",
+  "howTo@77aace89": "Inscrivez-vous ou connectez-vous par e-mail sur hy3d.tencent.ai.",
+  "howTo@0473db4d": "Dans 3D Studio, créez un modèle à partir d’un texte ou d’une image.",
+  "howTo@f85bc6f7": "Si besoin, retouchez la topologie et les textures, puis téléchargez en GLB ou OBJ.",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@32b7aa70": "texte→3D",
+  "tags@dfda6373": "image→3D",
+  "tags@7f1bc61f": "limite généreuse",
+  "source@8af57ac7": "Annonce du regroupement des fonctions de HY 3D Global (écran officiel)"
+}

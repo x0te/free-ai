@@ -1,0 +1,18 @@
+{
+  "headline@ead16a4c": "Fin des crédits gratuits de HuggingChat : les comptes gratuits n’ont plus de crédits mensuels, il faut en acheter ou être PRO (vérifié dans la documentation officielle)",
+  "description@3c0a43cd": "Application de chat de Hugging Face consacrée aux modèles open source. Le coût d’inférence se paie en crédits Inference Providers ; les crédits mensuels des comptes gratuits ayant disparu, il faut acheter des crédits ou s’abonner à PRO.",
+  "models@236c9ad7": "Omni (routeur automatique)",
+  "models@8a6b733d": "Environ 136 modèles ouverts",
+  "quota@431025bd": "Aucun (tableau officiel Inference Providers : Free Users « None », achat de crédits nécessaire). PRO inclut 2 $ par mois",
+  "reset@d58fa73a": "Aucun",
+  "watermark@1f889a8e": "Sans objet (texte)",
+  "commercialUse@94e32530": "Variable selon la licence du modèle",
+  "signup@595c08d1": "Connexion à un compte Hugging Face requise",
+  "korea@9614672b": "Oui",
+  "notes@bc7f450b": "Documentation officielle vérifiée le 2026-12-23. Un site de suivi externe signale la disparition au 2026-10-15. Le chat sans connexion ne démarrait pas, et nous n’avons pas pu vérifier l’écran d’un compte gratuit connecté.",
+  "howTo@9cd404a2": "Pour utiliser gratuitement des modèles ouverts, voyez les fiches OpenRouter, Groq et Qwen Chat",
+  "tags@cafdc61b": "Terminé",
+  "tags@15a0c464": "open source",
+  "tags@f722286b": "connexion requise",
+  "source@b7fbe03d": "Tarifs et crédits Inference Providers"
+}

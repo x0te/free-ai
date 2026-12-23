@@ -1,0 +1,19 @@
+{
+  "headline@2c3c72f6": "Viggle gratuit : 5 vidéos par jour (danse d’une personne en photo, échange de personnage), filigrane",
+  "description@faa2d24a": "Service spécialisé dans les vidéos mèmes : il fait bouger une personne en photo selon les gestes d’une autre vidéo (transfert de mouvement) ou remplace la personne d’une vidéo par votre personnage. Un compte gratuit peut créer 5 vidéos par jour et essayer 5 minutes le Real-Time Swap, qui change de personnage en direct devant la caméra. Les modèles externes comme Kling, Veo, Wan et Nano Banana exigent des crédits payants.",
+  "models@9143a430": "Modèle maison Viggle de transfert de mouvement et d’échange de personnage",
+  "quota@0b08d7bc": "5 vidéos par jour (1 génération à la fois), session Real-Time Swap de 5 minutes, vidéo importée de 1 minute au maximum. 0 crédit mensuel → modèles externes à crédits (Kling, Veo, Wan, Nano Banana, Seedance, etc.) inutilisables",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@2cccd2af": "Filigrane visible (retiré dès l’offre payante)",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@83da9a5b": "Inscription requise",
+  "korea@cd5d8f9f": "Semble possible (aucune restriction régionale annoncée)",
+  "notes@d3fe7a43": "Résultats et fichiers conservés 7 jours seulement. Sessions multipistes à plusieurs personnages limitées. Vidéos illimitées à partir de Pro, 9,99 $/mois (7,99 $ en annuel).",
+  "howTo@c804a132": "Inscrivez-vous sur viggle.ai",
+  "howTo@73406d66": "Choisissez la photo de la personne à animer et la vidéo du mouvement à imiter (ou un modèle)",
+  "howTo@686bf520": "Générez, puis téléchargez sous 7 jours (filigrane en gratuit)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@1f20153a": "filigrane",
+  "tags@8c2f54e0": "échange de personnage",
+  "tags@f722286b": "connexion requise"
+}

@@ -1,0 +1,22 @@
+{
+  "platform@c1b43e07": "Treblo (ex-Sonauto)",
+  "headline@36fdbc47": "Treblo (ex-Sonauto) : chansons gratuites et illimitées avec le dernier Melodia v3 + téléchargement MP3, WAV et FLAC, sans restriction d’usage commercial",
+  "description@4654125d": "Service de musique IA qui crée une chanson complète avec voix à partir de paroles ou d’une ambiance, renommé de Sonauto en Treblo le 3 juin. Sur le web et dans l’application, on crée sans limite avec le dernier modèle, sans crédits ni plafond quotidien, et le téléchargement est gratuit. Il a fait parler de lui en août, quand on a appris que « Rubberz », classé au Billboard Hot 100, avait été créé avec Treblo.",
+  "quota@c7751bc9": "Illimité (ni limite quotidienne ni crédits, dernier Melodia v3). Inpainting, prolongation et extraction des pistes également gratuits selon des retours",
+  "reset@98a1bf67": "illimité",
+  "watermark@ea726db6": "Pas de filigrane audible (selon des retours) — mais Treblo a publié un classificateur open source qui reconnaît ses morceaux",
+  "commercialUse@67c93573": "Autorisé — la FAQ officielle précise qu’aucune restriction ne s’applique, même au niveau gratuit, et que les droits appartiennent à l’utilisateur (les paroles, etc. que vous fournissez doivent être à vous)",
+  "signup@0c2c35fe": "Google, Discord, Apple ou e-mail",
+  "korea@cd5d8f9f": "Semble possible (aucune restriction régionale annoncée)",
+  "notes@b9c1e6ef": "Téléchargement en OGG, MP3, WAV, FLAC et M4A. Applications iOS et Android. Seul élément payant : l’API Melodia pour développeurs (à partir de 11 $/mois). La lecture commence en environ 15 secondes. L’ancienne adresse sonauto.ai renvoie vers treblo.com.",
+  "howTo@dd2ad59e": "Allez sur treblo.com et inscrivez-vous avec Google, un e-mail, etc.",
+  "howTo@36069b8d": "Saisissez des paroles ou l’ambiance et le genre voulus, puis cliquez sur Make my song",
+  "howTo@14a143e4": "Téléchargez le morceau en MP3, WAV, FLAC, etc.",
+  "tags@98a1bf67": "illimité",
+  "tags@c01ff744": "entièrement gratuit",
+  "tags@5c8cae84": "chansons avec voix",
+  "tags@d7998a8a": "usage commercial autorisé",
+  "tags@da94025f": "changement de nom",
+  "tags@f722286b": "connexion requise",
+  "source@92c31817": "Treblo — 'Truly free. Unlimited songs with our latest model.' (accueil et FAQ officiels)"
+}

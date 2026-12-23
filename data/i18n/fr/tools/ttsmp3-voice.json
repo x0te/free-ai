@@ -1,0 +1,22 @@
+{
+  "headline@d621cc85": "ttsMP3 : sans connexion, 3 000 caractères par jour (Amazon Polly) + 1 000 en voix IA (OpenAI TTS) gratuits, téléchargement MP3 et usage commercial autorisé",
+  "description@325b8884": "Site TTS gratuit sans inscription, avec des voix standard Amazon Polly (plus de 28 langues, dont la voix coréenne « Seoyeon ») et des voix IA OpenAI TTS. Les voix standard se règlent en SSML (pauses, accentuation, vitesse, hauteur, chuchotement), et les voix IA acceptent des consignes de ton (Voice Instructions). La FAQ officielle précise que l’usage commercial est autorisé sans mention de la source.",
+  "models@0be286b7": "Amazon Polly (voix standard)",
+  "models@4f5cdc2b": "OpenAI Text-To-Speech (voix IA)",
+  "quota@c6c5b1aa": "Voix standard (Amazon Polly) : 3 000 caractères par jour (environ 375 mots) ; voix IA (OpenAI TTS) : 1 000 caractères par jour (environ 125 mots). 3 000 caractères au maximum par saisie",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@9dc42990": "Autorisé — FAQ officielle : projets commerciaux ou non (YouTube, applications, e-learning, etc.), sans mention de la source",
+  "signup@596d88e9": "Sans connexion",
+  "korea@97e0b932": "Oui (voix coréenne Seoyeon proposée)",
+  "notes@da5cd93e": "Pour en faire plus, forfaits payants comme le premium de 24 heures. Voix IA : langue détectée automatiquement. Site avec publicités.",
+  "howTo@72b08bd0": "Allez sur ttsmp3.com (sans inscription)",
+  "howTo@9354724a": "Choisissez « Korean / Seoyeon » comme langue (ou une voix OpenAI sur la page AI Voices)",
+  "howTo@b5112b48": "Saisissez un texte → convertissez, puis téléchargez le MP3",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@d7998a8a": "usage commercial autorisé",
+  "tags@f7081dc8": "avec publicité",
+  "source@8ff4f728": "What is ttsMP3.com? (recueil d’avis d’utilisateurs)"
+}

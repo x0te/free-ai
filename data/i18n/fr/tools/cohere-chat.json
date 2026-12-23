@@ -1,0 +1,17 @@
+{
+  "headline@1ee8f2f9": "Clé d’essai gratuite Cohere : 1 000 appels par mois sur tous les modèles, dont Command A et Command A Reasoning, avec une simple inscription (Chat : 20 par minute)",
+  "description@796dea66": "Tableau de bord pour développeurs de l’entreprise canadienne Cohere, qui délivre une clé API d’essai (trial) dès l’inscription. Elle donne accès à tous les modèles et API, dont la famille Command A, et le playground du tableau de bord permet de les tester comme un chat. La clé d’essai est destinée aux prototypes et aux tests.",
+  "quota@67f22bbf": "Clé d’essai : 1 000 appels API par mois, 20 par minute pour les modèles Chat (Command A, A+, Reasoning, Vision, Translate, famille R, North Mini Code). Embeddings : 2 000 entrées par minute ; reconnaissance vocale : 5 par minute",
+  "reset@6154acb5": "Chaque mois",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@4848ad61": "Interdit (clé d’essai réservée aux tests et prototypes ; usage commercial avec une clé de production payante)",
+  "signup@c621dba9": "Inscription à un compte Cohere, sans carte bancaire",
+  "korea@9614672b": "Oui",
+  "notes@a0826942": "Pour les nouvelles variantes comme Command A Reasoning, même les clés de production sont limitées à 1 000 appels par mois. Aucune source communautaire trouvée.",
+  "howTo@efeefb6b": "Inscrivez-vous sur dashboard.cohere.com (clé d’essai délivrée automatiquement)",
+  "howTo@ef4042c3": "Dans le Playground, choisissez un modèle comme Command A et discutez",
+  "howTo@c8885629": "Copiez la clé d’essai depuis le menu API Keys pour l’utiliser dans une autre application",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@f722286b": "connexion requise"
+}
