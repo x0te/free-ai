@@ -1,6 +1,6 @@
 {
-  "headline@fe9e6825": "DeepSeek無料: Web・アプリにV4-Pro正式版を搭載、料金プラン自体がない完全無料チャットボット",
-  "description@7a2d2c60": "中国DeepSeekのチャットボットで、Webとアプリには決済ボタンも料金プランもなく、アカウントを作るだけで最新モデルを使えます。2026年8月13日にDeepSeek-V4-Pro正式版がアプリ・Web・APIに適用され、9月10日にはマルチモーダル対応のV4.1-FlashがAPIで公開されました。推論（DeepThink）とWeb検索のオン・オフを切り替えられ、数学・コーディングの質問に強いです。",
+  "headline@f48e6e68": "DeepSeek無料: Web・アプリで料金プランなしでV4.1-Flash・V4-Proチャット（1日の上限は非公開）",
+  "description@c6103a68": "中国DeepSeekのチャットボットで、Webとアプリで料金プランなしに、アカウントを作るだけで使えます。2026年8月13日にDeepSeek-V4-Proの正式版が、12月14日にはV4.1-Flashの新バージョン（1214）がアプリ・Web・APIに適用されました。推論（DeepThink）・Web検索をオン・オフでき、数学・コーディングの質問に強いです。",
   "quota@9d906b85": "無料（Web・アプリに料金プランなし）。1日の上限は公式非公開 — 混雑時は「サーバー混雑」で待つことがある",
   "reset@d088a045": "無制限（公式の上限は非公開）",
   "watermark@acb4a24f": "なし（テキスト出力）",
@@ -17,5 +17,6 @@
   "tags@f722286b": "ログイン必要",
   "tags@b80fc6fd": "データに注意",
   "tags@78e87a77": "韓国語対応",
+  "source@01f85a51": "DeepSeek API Docs - Change Log（V4.1-Flash-1214をWeb・アプリ・APIに適用）",
   "source@5f005c8e": "DeepSeekまとめ: 無料で使える範囲とデータの扱い - ジュニパパブログ"
 }
