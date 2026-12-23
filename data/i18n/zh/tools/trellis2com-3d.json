@@ -1,0 +1,22 @@
+{
+  "vendor@53360614": "trellis2.com（与 Microsoft 无关）",
+  "headline@dfdbec09": "免费的只有内嵌的 Hugging Face 演示 → 图片转 3D（以 GPU 配额为限），网站自身的生成需付费",
+  "description@b3ecce61": "把一张图片变成 3D 模型的网站。它使用 Microsoft 公开的 TRELLIS.2，但不是 Microsoft 的官方服务。能免费生成的只有页面内嵌的 Hugging Face 公开演示，网站自己运行的生成需要付费积分。下载示例 GLB 和在浏览器中预览 GLB 是免费的。",
+  "quota@45e58563": "网站自身没有免费生成。内嵌的 Hugging Face 演示遵循 ZeroGPU 配额（Hugging Face 说明：未登录每天 2 分钟，免费账号 5 分钟）",
+  "reset@de1b6d70": "每日（以 Hugging Face 配额为准）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@bfb023e7": "不明（网站条款称成果归用户所有，但须遵守模型许可证条件）",
+  "signup@090afd07": "演示无需登录",
+  "korea@7d6e2ec8": "不明（网站在韩国可以打开）",
+  "notes@a465e761": "按首页说明，网站自身的生成每次 30 积分起，最便宜的积分包为 $4.9（120 积分）。人多时演示需要排队或会触及限额。也可以直接在 Hugging Face 打开同一个演示。条款中没有运营方名称。",
+  "howTo@ac13b9cc": "打开 trellis2.com，点击 Try Free Demo。",
+  "howTo@0a0ff41a": "点击 Load Free Community Demo 载入 Hugging Face 演示，然后上传图片。",
+  "howTo@a2641d50": "以 GLB 格式下载结果。Upload Your Photo 是付费生成，请注意区分。",
+  "tags@dfda6373": "图片转 3D",
+  "tags@18d8b9e7": "无需登录",
+  "tags@38a17e9f": "Hugging Face 演示",
+  "tags@209d4edc": "自身生成需付费",
+  "source@0e9af43c": "trellis2.com 价格方案",
+  "source@34955256": "trellis2.com 介绍",
+  "source@ff337666": "Hugging Face ZeroGPU 配额说明"
+}

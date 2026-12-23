@@ -1,0 +1,22 @@
+{
+  "vendor@832ebaeb": "Zapmatte (run by an individual)",
+  "headline@58f5abcd": "First 10 seconds without login + about 20 seconds once on Google sign-up → remove green or blue screens from video",
+  "description@47a6966f": "A tool that removes the background from video shot in front of a green or blue screen. It is not generative AI that makes new video; it uses AI to cut out the person and returns files with a transparent background. The free part is a one-time trial.",
+  "models@9109d13a": "Model not disclosed (AI matting)",
+  "quota@24e27303": "The first 10 seconds of 1 video per device without login. Most new Google sign-ups get 20 more seconds (one time only)",
+  "reset@6b70bcd0": "Once at sign-up (plus 10 seconds without login)",
+  "watermark@edaacc6e": "None (official: no watermark on free downloads either)",
+  "commercialUse@e68625a9": "Allowed (terms: commercial use permitted)",
+  "signup@05c93026": "No login for the first 10 seconds, then a Google account",
+  "korea@7d6e2ec8": "Unknown (the site opens from Korea)",
+  "notes@d53f9931": "Videos up to 3 minutes and 4K. It cannot process footage shot without a green or blue screen. Downloads come as ProRes 4444, transparent WebM and alpha matte MP4. Devices or IPs that already received the sign-up bonus do not get it again. Files are deleted after 30 days. After that, from $4.99 for 60 seconds.",
+  "howTo@3f7688a5": "Open zapmatte.com and upload a video shot on a green or blue screen.",
+  "howTo@a297d199": "Choose a transparent background, or add a color or picture.",
+  "howTo@e4417831": "Click Remove green screen and download the file that suits your editor.",
+  "tags@18d8b9e7": "no login",
+  "tags@f8158b8b": "background removal",
+  "tags@faad13fd": "video editing",
+  "tags@8103e666": "no watermark",
+  "source@fe516433": "Zapmatte pricing",
+  "source@1cf4ee4a": "Zapmatte terms of service"
+}

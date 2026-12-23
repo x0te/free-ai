@@ -3043,5 +3043,71 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "id": "adun-chat",
+    "category": "chat",
+    "platform": "Adun",
+    "vendor": "Adun (개인 개발)",
+    "access": "wrapper",
+    "url": "https://adun.dev/",
+    "logo": "adun",
+    "logoDomain": "adun.dev",
+    "models": [
+      "모델명 비공개 (OpenRouter 이용)"
+    ],
+    "headline": "가입 시 1회 메시지 4개 → AI 튜터와 짧은 공부 (카드 불필요)",
+    "description": "목표와 수준을 말하면 학습 계획을 짜고 문제 풀이를 도와주는 AI 튜터입니다. 무료는 계정당 메시지 4개가 전부입니다. 계속 쓰려면 이용권을 사고 ChatGPT 같은 AI 계정도 따로 연결해야 합니다.",
+    "freeTier": {
+      "quota": "계정당 메시지 4개 (모든 대화 합산, 한 번뿐)",
+      "reset": "가입 시 1회",
+      "watermark": "해당 없음",
+      "commercialUse": "불명",
+      "signup": "계정 가입 (카드·AI 계정 불필요)",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "무료 메시지는 OpenRouter와 협력 업체로 보내 답을 만들고, 운영자가 볼 수 있는 사본을 최대 30일 보관한다. 화면은 영어와 러시아어. 이용권은 7일 $9부터이고 AI 이용료는 별도다."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "na",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "adun.dev에서 Try it for free를 누르고 가입합니다.",
+      "배우고 싶은 것과 지금 수준을 한 메시지에 함께 적습니다.",
+      "4개를 다 쓰면 멈춥니다. 자동으로 결제되지 않습니다."
+    ],
+    "tags": [
+      "가입시1회",
+      "학습",
+      "튜터",
+      "카드불필요"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Adun 이용약관 (무료 메시지)",
+        "url": "https://adun.dev/terms/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Adun 요금제",
+        "url": "https://adun.dev/pricing/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Adun 소개",
+        "url": "https://adun.dev/about/",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]

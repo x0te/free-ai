@@ -1395,5 +1395,77 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "id": "trellis2com-3d",
+    "category": "3d",
+    "platform": "trellis2.com",
+    "vendor": "trellis2.com (Microsoft와 무관)",
+    "access": "wrapper",
+    "url": "https://trellis2.com/",
+    "logo": "trellis2com",
+    "logoDomain": "trellis2.com",
+    "models": [
+      "TRELLIS.2-4B"
+    ],
+    "headline": "무료는 끼워 넣은 Hugging Face 데모뿐 → 이미지→3D (GPU 할당량만큼), 사이트 자체 생성은 유료",
+    "description": "이미지 한 장을 3D 모델로 바꾸는 웹사이트입니다. Microsoft가 공개한 TRELLIS.2를 쓰지만 Microsoft의 공식 서비스가 아닙니다. 무료로 쓸 수 있는 생성은 페이지 안에 띄운 Hugging Face 공개 데모이고, 사이트가 직접 돌리는 생성은 유료 크레딧이 필요합니다. 샘플 GLB 받기와 브라우저 GLB 미리보기는 무료입니다.",
+    "freeTier": {
+      "quota": "사이트 자체 무료 생성 없음. 끼워 넣은 Hugging Face 데모는 ZeroGPU 할당량을 따름(Hugging Face 안내: 비로그인 하루 2분, 무료 계정 5분)",
+      "reset": "매일 (Hugging Face 할당량 기준)",
+      "watermark": "불명",
+      "commercialUse": "불명 (사이트 약관은 모델 라이선스 조건에 따라 본인 소유라고 안내)",
+      "signup": "데모는 로그인 불필요",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "자체 생성은 홈페이지 기준 1회 30크레딧부터이고 가장 싼 묶음이 $4.9(120크레딧). 데모는 사람이 몰리면 기다리거나 한도에 걸린다. 같은 데모를 Hugging Face에서 바로 열 수도 있다. 약관에 운영 주체 이름이 없음."
+    },
+    "flags": {
+      "reset": "daily",
+      "watermark": "unknown",
+      "login": false,
+      "commercial": null
+    },
+    "howTo": [
+      "trellis2.com을 열고 Try Free Demo를 누릅니다.",
+      "Load Free Community Demo로 Hugging Face 데모를 불러와 이미지를 올립니다.",
+      "결과를 GLB로 받습니다. Upload Your Photo 쪽은 유료 생성이므로 구분해서 누릅니다."
+    ],
+    "tags": [
+      "이미지→3D",
+      "로그인불필요",
+      "Hugging Face 데모",
+      "자체생성유료"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "trellis2.com",
+        "url": "https://trellis2.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "trellis2.com 요금제",
+        "url": "https://trellis2.com/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "trellis2.com 소개",
+        "url": "https://trellis2.com/about",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Hugging Face ZeroGPU 할당량 안내",
+        "url": "https://huggingface.co/docs/hub/en/spaces-zerogpu",
+        "type": "official",
+        "date": "2026-09"
+      }
+    ]
   }
 ]

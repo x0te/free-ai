@@ -416,6 +416,61 @@
         "type": "fix",
         "id": "clod-chat",
         "text": "CLōD — 한도를 넘는 요청의 과금 안내가 공식 페이지끼리 다른 점과 이미지·영상 무료 안내 추가"
+      },
+      {
+        "type": "new",
+        "id": "trellis2com-3d",
+        "text": "trellis2.com — 무료는 끼워 넣은 Hugging Face 데모뿐 → 이미지→3D (GPU 할당량만큼), 사이트 자체 생성은 유료"
+      },
+      {
+        "type": "new",
+        "id": "livebridge-voice",
+        "text": "라이브브릿지 (LiveBridge) — 첫 로그인 24시간 무료 + 광고 1편마다 20분 → 영상 음성을 번역 자막으로 (Android)"
+      },
+      {
+        "type": "new",
+        "id": "ghost-mannequin-tool-image",
+        "text": "Ghost Mannequin Tool — 가입 시 1회 이미지 3장 → 옷 사진을 마네킹 없는 상품 사진으로 (워터마크 없음)"
+      },
+      {
+        "type": "new",
+        "id": "h3img-image",
+        "text": "H3Img — 가입 시 1회 3크레딧 → MiniMax H3 Image 2K 이미지 최대 3장 (30일 안에 사용)"
+      },
+      {
+        "type": "new",
+        "id": "stivio-video",
+        "text": "Stivio — 가입 시 1회 10크레딧 → 사진으로 5초 영상 1개 (화면 가운데 워터마크)"
+      },
+      {
+        "type": "new",
+        "id": "saypix-image",
+        "text": "Saypix — 로그인 없이 1회 + Google 가입 시 1회 5크레딧 → Nano Banana 2.1 사진 편집 약 6번"
+      },
+      {
+        "type": "new",
+        "id": "zapmatte-video",
+        "text": "Zapmatte — 로그인 없이 첫 10초 + Google 가입 시 1회 약 20초 → 영상의 초록·파란 배경 제거"
+      },
+      {
+        "type": "new",
+        "id": "voiceslab-voice",
+        "text": "Voiceslab — 무료 월 3,000자 + 내 목소리 복제 1개 → MP3로 받기 (카드 불필요)"
+      },
+      {
+        "type": "new",
+        "id": "adun-chat",
+        "text": "Adun — 가입 시 1회 메시지 4개 → AI 튜터와 짧은 공부 (카드 불필요)"
+      },
+      {
+        "type": "new",
+        "id": "tshirtdesignai-image",
+        "text": "T-Shirt Design AI — 가입 시 1회 2크레딧 → 티셔츠 도안 1개 + 인쇄용 PNG 1개 (카드 불필요)"
+      },
+      {
+        "type": "new",
+        "id": "portrait-to-skin-image",
+        "text": "Portrait to Skin — 로그인 없이 무료 → 얼굴 사진으로 마인크래프트 자바 스킨 PNG 만들기"
       }
     ]
   },

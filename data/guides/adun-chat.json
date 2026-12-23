@@ -1,0 +1,21 @@
+{
+  "url": "https://adun.dev/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "click": "@Try it for free"
+        }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        {
+          "login": true
+        }
+      ]
+    }
+  ]
+}

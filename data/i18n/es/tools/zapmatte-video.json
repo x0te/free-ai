@@ -1,0 +1,22 @@
+{
+  "vendor@832ebaeb": "Zapmatte (gestionado por un particular)",
+  "headline@58f5abcd": "Primeros 10 segundos sin iniciar sesión + unos 20 segundos una sola vez al registrarte con Google → quita fondos verdes y azules de vídeos",
+  "description@47a6966f": "Una herramienta que quita el fondo de vídeos grabados delante de una tela verde o azul. No es una IA generativa que cree vídeos nuevos: recorta a la persona con IA y devuelve archivos con fondo transparente. Lo gratuito es una prueba única.",
+  "models@9109d13a": "Modelo no revelado (recorte con IA)",
+  "quota@24e27303": "Los primeros 10 segundos de 1 vídeo por dispositivo sin iniciar sesión. La mayoría de los registros con Google reciben 20 segundos más (una sola vez)",
+  "reset@6b70bcd0": "Una vez al registrarte (más 10 segundos sin iniciar sesión)",
+  "watermark@edaacc6e": "Sin marca (oficial: tampoco en las descargas gratuitas)",
+  "commercialUse@e68625a9": "Permitido (términos: se admite el uso comercial)",
+  "signup@05c93026": "Primeros 10 segundos sin iniciar sesión; después, cuenta de Google",
+  "korea@7d6e2ec8": "Sin confirmar (el sitio se abre desde Corea)",
+  "notes@d53f9931": "Vídeos de hasta 3 minutos y 4K. No procesa vídeos grabados sin fondo verde o azul. Se descargan en ProRes 4444, WebM transparente y máscara alfa MP4. Si el dispositivo o la IP ya recibieron el extra de registro, no se vuelve a dar. Los archivos se borran a los 30 días. Después, desde $4.99 por 60 segundos.",
+  "howTo@3f7688a5": "Abre zapmatte.com y sube un vídeo grabado con fondo verde o azul.",
+  "howTo@a297d199": "Elige si dejas el fondo transparente o añades un color o una foto.",
+  "howTo@e4417831": "Pulsa Remove green screen y descarga el archivo adecuado para tu editor.",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@f8158b8b": "Quitar fondo",
+  "tags@faad13fd": "Edición de vídeo",
+  "tags@8103e666": "Sin marca de agua",
+  "source@fe516433": "Precios de Zapmatte",
+  "source@1cf4ee4a": "Términos de uso de Zapmatte"
+}

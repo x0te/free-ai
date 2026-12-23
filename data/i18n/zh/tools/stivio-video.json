@@ -1,0 +1,21 @@
+{
+  "vendor@e7541c87": "Stivio（个人运营）",
+  "headline@09111a91": "注册时一次性 10 积分 → 用照片生成 1 个 5 秒视频（画面中央有水印）",
+  "description@b06fd817": "用一张照片和动作描述制作短视频的网站。它中转 Kling、Wan、MiniMax 等其他公司的模型，不是这些公司的官方服务。免费部分只有首次登录时获得的 10 积分，够做 1 个 5 秒视频。",
+  "quota@29740c06": "首次登录获得 10 积分（仅一次）。5 秒视频 10 积分起",
+  "reset@6cb80b53": "注册时一次",
+  "watermark@09b6ac94": "有可见水印（画面中央 stivio.ai）",
+  "commercialUse@46bcc452": "不明（首页只提到付费方案可商用，条款则写明在方案限额内允许）",
+  "signup@76ca1ff5": "Google 或 Apple 账号，无需绑卡",
+  "korea@7d6e2ec8": "不明（网站在韩国可以打开）",
+  "notes@1e023026": "Seedance 2.5 为 15 积分起，Seedance 2.0 为 25 积分起，免费积分不够用。支持 JPG、PNG、WebP，最大 10MB。之后 160 积分 $19 起。",
+  "howTo@62406aea": "在 stivio.ai 用 Google 或 Apple 账号登录。",
+  "howTo@0fe70bdb": "上传照片，用英语描述动作。",
+  "howTo@ba8b99d1": "确认是 5 秒、10 积分的模型后生成，然后下载 MP4。",
+  "tags@becc78b7": "注册时一次",
+  "tags@c99e8b68": "图片转视频",
+  "tags@1f20153a": "有水印",
+  "tags@adf47889": "多模型",
+  "source@03ae7b80": "Stivio（价格与 FAQ）",
+  "source@2e8ea335": "Stivio 使用条款"
+}

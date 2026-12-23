@@ -1,0 +1,21 @@
+{
+  "platform@c981df91": "LiveBridge (라이브브릿지)",
+  "vendor@5b7944fe": "LiveBridge",
+  "headline@ae3b6283": "24 horas gratis desde el primer inicio de sesión + 20 minutos por anuncio → subtítulos traducidos del audio de vídeos (Android)",
+  "description@334c8900": "Una aplicación Android que reconoce con IA la voz de los vídeos que se reproducen en el móvil y muestra subtítulos traducidos sobre la pantalla. No crea audio ni vídeo nuevos. También puede mostrar el texto original y traducir el texto que aparece en pantalla.",
+  "models@89ae4461": "Modelo no revelado (reconocimiento de voz y traducción)",
+  "quota@798e166a": "24 horas seguidas gratis desde el primer inicio de sesión, una vez por cuenta de Google. Después, 20 minutos más por cada anuncio visto",
+  "reset@73361f46": "Las primeras 24 horas, una sola vez; después, 20 minutos por anuncio visto",
+  "watermark@f1a3a907": "No aplica",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@9ca14ebc": "Cuenta de Google (mayores de 14 años)",
+  "korea@e559baf9": "Disponible (aplicación en coreano)",
+  "notes@fdca884d": "Requiere Android 11 o posterior e internet. No funciona con aplicaciones que bloquean la captura de audio ni con contenido protegido. El tiempo obtenido se reinicia al cerrar la aplicación y la pantalla compartida. Según el modo elegido, el audio o su transcripción se envía al servidor del operador. La política de privacidad está en una dirección de servidor y no en un dominio propio, y no pudimos confirmar el nombre del operador. Según la descripción de la tienda; no la hemos instalado.",
+  "howTo@cf35e625": "Instálala desde Google Play e inicia sesión con una cuenta de Google.",
+  "howTo@8aeaf9a8": "Elige el idioma del vídeo y el de los subtítulos, y sigue las indicaciones para permitir los permisos y compartir pantalla.",
+  "howTo@c140c804": "Reproduce el vídeo con sonido. Cuando se acabe el tiempo, mira un anuncio para añadir 20 minutos.",
+  "tags@e3c7d735": "Subtítulos traducidos",
+  "tags@a92a51de": "Reconocimiento de voz",
+  "tags@eb189282": "Anuncios",
+  "source@265e754c": "LiveBridge en Google Play"
+}

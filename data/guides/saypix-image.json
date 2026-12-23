@@ -1,0 +1,13 @@
+{
+  "url": "https://saypix.io/",
+  "end": "upload",
+  "shots": [
+    {
+      "acts": [
+        {
+          "mark": "@Upload a photo"
+        }
+      ]
+    }
+  ]
+}

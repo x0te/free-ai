@@ -1,0 +1,21 @@
+{
+  "url": "https://stivio.ai/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "click": "@Sign in"
+        }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        {
+          "login": true
+        }
+      ]
+    }
+  ]
+}

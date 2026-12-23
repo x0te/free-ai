@@ -1,0 +1,22 @@
+{
+  "vendor@13e29003": "TshirtDesignAI（个人运营）",
+  "headline@fb23435b": "注册时一次性 2 积分 → T 恤图案 1 个 + 印刷用 PNG 1 个（无需绑卡）",
+  "description@b021495a": "用文字或参考图制作 T 恤图案，并展示穿在衣服上的效果的网站。它中转外部服务商的模型。免费部分只有首次登录时获得的 2 积分，够做 1 个图案和 1 个印刷用文件。",
+  "models@7d844ab5": "模型名未公开（中转外部模型）",
+  "quota@b6c44c5a": "首次登录获得 2 积分（仅一次）。制作图案 1 积分，下载印刷用文件 1 积分",
+  "reset@6cb80b53": "注册时一次",
+  "watermark@eedda462": "无（官方：预览下载无水印）",
+  "commercialUse@46bcc452": "不明（首页只提到付费方案可商用，条款则写明在方案限额内允许）",
+  "signup@9229567b": "Google 账号，无需绑卡",
+  "korea@7d6e2ec8": "不明（网站在韩国可以打开）",
+  "notes@b17c6e8d": "印刷用文件为透明背景 4500×5400 PNG（300DPI）。网站称制作一个图案约需 60~90 秒。条款只写明是个体经营，没有运营者姓名。之后每月 $19 起。",
+  "howTo@dfd2a41f": "在 tshirtdesignai.com 用 Google 账号登录。",
+  "howTo@bdd369a6": "用文字描述图案，并选择画风和衣服颜色。",
+  "howTo@ae04af23": "满意的话，用剩下的 1 积分下载印刷用 PNG。",
+  "tags@becc78b7": "注册时一次",
+  "tags@f62fbf95": "T 恤",
+  "tags@9f9947d6": "印刷用",
+  "tags@c70ebcad": "无需绑卡",
+  "source@1dce971b": "T-Shirt Design AI（价格与 FAQ）",
+  "source@aa16bf02": "T-Shirt Design AI 使用条款"
+}

@@ -1,0 +1,22 @@
+{
+  "vendor@92303e5e": "Saypix（个人运营）",
+  "headline@41af41ff": "未登录 1 次 + Google 注册时一次性 5 积分 → 用 Nano Banana 2.1 编辑照片约 6 次",
+  "description@ffcbc9dc": "用文字写出要改的内容，就会修改照片的编辑器。可用于更换背景、去除物体、修复老照片。网站中转 Google 和 OpenAI 的模型，与这两家公司无关。免费部分是只有一次的试用额度。",
+  "quota@2fffbd9f": "未登录每台设备可编辑 1 次。用 Google 注册大多可得 5 积分（仅一次）。Nano Banana 2.1 为 1 积分，GPT Image 2.6 为 2 积分",
+  "reset@5667cae7": "注册时一次（未登录的 1 次另计）",
+  "watermark@f32e0f62": "无（官方：所有下载均无水印）",
+  "commercialUse@e68625a9": "可以（条款：允许商业用途）",
+  "signup@65c2163b": "首次编辑无需登录，之后需 Google 账号",
+  "korea@7d6e2ec8": "不明（网站在韩国可以打开）",
+  "notes@4ada9be5": "通过邮件链接创建的账号没有免费积分，同一设备或 IP 已领取过的也不再发放。免费编辑需要 1 分钟以上。知道链接的人都能查看编辑结果页面。之后 40 积分 $4.99 起。",
+  "howTo@f76cf359": "打开 saypix.io 并上传照片。",
+  "howTo@c89255fc": "写明要改的内容和要保留的部分，然后点击 Edit image。",
+  "howTo@09beca41": "想继续修改，请用 Google 账号登录领取免费积分。",
+  "tags@18d8b9e7": "无需登录",
+  "tags@becc78b7": "注册时一次",
+  "tags@2ee38691": "照片编辑",
+  "tags@8103e666": "无水印",
+  "source@3549006f": "Saypix 价格方案",
+  "source@9904f8d8": "Saypix 使用条款",
+  "source@0924f766": "Saypix 介绍"
+}

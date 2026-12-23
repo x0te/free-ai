@@ -1,0 +1,44 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Upload a green screen video' 버튼을 누르세요.",
+      "box": [
+       9.4,
+       56,
+       21,
+       4.9
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Upload a green screen video' 버튼을 누르세요.",
+      "box": [
+       17.7,
+       71.4,
+       64.5,
+       5.3
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   }
+  ]
+ }
+}

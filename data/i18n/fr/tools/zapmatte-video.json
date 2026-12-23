@@ -1,0 +1,22 @@
+{
+  "vendor@832ebaeb": "Zapmatte (géré par un particulier)",
+  "headline@58f5abcd": "10 premières secondes sans connexion + environ 20 secondes une seule fois à l’inscription Google → suppression des fonds verts et bleus en vidéo",
+  "description@47a6966f": "Un outil qui retire l’arrière-plan des vidéos filmées devant un fond vert ou bleu. Ce n’est pas une IA générative qui crée de nouvelles vidéos : l’IA détoure la personne et renvoie des fichiers à fond transparent. La partie gratuite est un essai unique.",
+  "models@9109d13a": "Modèle non communiqué (détourage par IA)",
+  "quota@24e27303": "Les 10 premières secondes d’une (1) vidéo par appareil sans connexion. La plupart des inscriptions Google reçoivent 20 secondes de plus (une seule fois)",
+  "reset@6b70bcd0": "Une fois à l’inscription (10 secondes sans connexion en plus)",
+  "watermark@edaacc6e": "Aucun (officiel : pas de filigrane, même en gratuit)",
+  "commercialUse@e68625a9": "Autorisé (conditions : usage commercial permis)",
+  "signup@05c93026": "10 premières secondes sans connexion, puis compte Google",
+  "korea@7d6e2ec8": "Inconnu (le site s’ouvre depuis la Corée)",
+  "notes@d53f9931": "Vidéos jusqu’à 3 minutes et 4K. Les vidéos filmées sans fond vert ou bleu ne sont pas traitées. Fichiers fournis en ProRes 4444, WebM transparent et cache alpha MP4. Pas de bonus d’inscription si l’appareil ou l’IP l’a déjà reçu. Fichiers supprimés après 30 jours. Ensuite, à partir de $4.99 les 60 secondes.",
+  "howTo@3f7688a5": "Ouvrez zapmatte.com et importez une vidéo filmée sur fond vert ou bleu.",
+  "howTo@a297d199": "Choisissez de garder un fond transparent ou d’ajouter une couleur ou une image.",
+  "howTo@e4417831": "Cliquez sur Remove green screen et téléchargez le fichier adapté à votre logiciel de montage.",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@f8158b8b": "suppression d’arrière-plan",
+  "tags@faad13fd": "montage vidéo",
+  "tags@8103e666": "sans filigrane",
+  "source@fe516433": "Tarifs Zapmatte",
+  "source@1cf4ee4a": "Conditions d’utilisation de Zapmatte"
+}

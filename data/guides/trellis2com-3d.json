@@ -1,0 +1,29 @@
+{
+  "url": "https://trellis2.com/",
+  "end": "upload",
+  "shots": [
+    {
+      "acts": [
+        {
+          "click": "@Try Free Demo"
+        }
+      ]
+    },
+    {
+      "acts": [
+        {
+          "click": "@Load Free Community Demo"
+        }
+      ],
+      "settle": 25000
+    },
+    {
+      "acts": [
+        {
+          "mark": "iframe[src*=\"hf.space\"],iframe[src*=\"huggingface\"]",
+          "text": "불러온 Hugging Face 데모에 이미지를 올리세요. 사이트의 'Upload Your Photo'는 유료 생성입니다."
+        }
+      ]
+    }
+  ]
+}

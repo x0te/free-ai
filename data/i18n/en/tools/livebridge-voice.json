@@ -1,0 +1,21 @@
+{
+  "platform@c981df91": "LiveBridge (라이브브릿지)",
+  "vendor@5b7944fe": "LiveBridge",
+  "headline@ae3b6283": "Free for 24 hours from first login + 20 minutes per ad → translated subtitles for video audio (Android)",
+  "description@334c8900": "An Android app that uses AI to recognize speech in videos playing on your phone and shows translated subtitles on top of the screen. It does not create new audio or video. It can also show the original text and translate text on the screen.",
+  "models@89ae4461": "Model not disclosed (speech recognition and translation)",
+  "quota@798e166a": "Free for 24 consecutive hours from first login, once per Google account. After that, 20 more minutes for each ad watched",
+  "reset@73361f46": "The first 24 hours are one time only; then 20 minutes per ad watched",
+  "watermark@f1a3a907": "Not applicable",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@9ca14ebc": "Google account (age 14 or over)",
+  "korea@e559baf9": "Available (Korean-language app)",
+  "notes@fdca884d": "Needs Android 11 or later and an internet connection. Apps that block audio capture and protected content do not work. Earned time resets once you close both the app and screen sharing. Depending on the mode you choose, the audio or its transcript is sent to the operator's server. The privacy policy sits on a server address rather than the app's own domain, and we could not confirm the operator's name. Based on the store description; we have not installed it.",
+  "howTo@cf35e625": "Install it from Google Play and log in with a Google account.",
+  "howTo@8aeaf9a8": "Choose the source and subtitle languages, then follow the prompts to allow permissions and screen sharing.",
+  "howTo@c140c804": "Play a video with the sound on. When time runs out, watch an ad to add 20 minutes.",
+  "tags@e3c7d735": "translated subtitles",
+  "tags@a92a51de": "speech recognition",
+  "tags@eb189282": "ads",
+  "source@265e754c": "LiveBridge on Google Play"
+}

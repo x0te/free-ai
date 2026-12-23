@@ -1,0 +1,21 @@
+{
+  "platform@c981df91": "LiveBridge (라이브브릿지)",
+  "vendor@5b7944fe": "LiveBridge",
+  "headline@ae3b6283": "24 heures gratuites dès la première connexion + 20 minutes par publicité → sous-titres traduits pour le son des vidéos (Android)",
+  "description@334c8900": "Une application Android qui reconnaît par IA la voix des vidéos lues sur le téléphone et affiche des sous-titres traduits à l’écran. Elle ne crée ni son ni vidéo. Elle peut aussi afficher le texte original et traduire le texte présent à l’écran.",
+  "models@89ae4461": "Modèle non communiqué (reconnaissance vocale et traduction)",
+  "quota@798e166a": "24 heures consécutives gratuites dès la première connexion, une fois par compte Google. Ensuite, 20 minutes de plus par publicité regardée",
+  "reset@73361f46": "Les 24 premières heures une seule fois, puis 20 minutes par publicité regardée",
+  "watermark@f1a3a907": "Sans objet",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@9ca14ebc": "Compte Google (14 ans ou plus)",
+  "korea@e559baf9": "Disponible (application en coréen)",
+  "notes@fdca884d": "Android 11 ou plus récent et connexion internet requis. Les applications qui bloquent la capture du son et les contenus protégés ne fonctionnent pas. Le temps obtenu est remis à zéro une fois l’application et le partage d’écran fermés. Selon le mode choisi, le son ou sa transcription est envoyé au serveur de l’exploitant. La politique de confidentialité se trouve à une adresse de serveur et non sur un domaine propre, et le nom de l’exploitant n’a pas pu être vérifié. D’après la description du Play Store ; nous ne l’avons pas installée.",
+  "howTo@cf35e625": "Installez l’application depuis Google Play et connectez-vous avec un compte Google.",
+  "howTo@8aeaf9a8": "Choisissez la langue de la vidéo et celle des sous-titres, puis autorisez les accès et le partage d’écran selon les indications.",
+  "howTo@c140c804": "Lancez la vidéo avec le son. Quand le temps est écoulé, regardez une publicité pour ajouter 20 minutes.",
+  "tags@e3c7d735": "sous-titres traduits",
+  "tags@a92a51de": "reconnaissance vocale",
+  "tags@eb189282": "publicité",
+  "source@265e754c": "LiveBridge sur Google Play"
+}

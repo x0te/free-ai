@@ -1,0 +1,21 @@
+{
+  "vendor@e7541c87": "Stivio (run by an individual)",
+  "headline@09111a91": "10 credits, once at sign-up → one 5-second video from a photo (watermark across the middle)",
+  "description@b06fd817": "A site that makes short videos from a photo and a description of the motion. It relays models from other companies such as Kling, Wan and MiniMax, and is not an official service of any of them. The only free part is the 10 credits given at first login, enough for one 5-second video.",
+  "quota@29740c06": "10 credits at first login (one time only). A 5-second video starts at 10 credits",
+  "reset@6cb80b53": "Once at sign-up",
+  "watermark@09b6ac94": "Visible watermark (stivio.ai across the middle of the frame)",
+  "commercialUse@46bcc452": "Unknown (the home page mentions commercial use only for paid plans, while the terms allow it within your plan's limits)",
+  "signup@76ca1ff5": "Google or Apple account, no card needed",
+  "korea@7d6e2ec8": "Unknown (the site opens from Korea)",
+  "notes@1e023026": "Seedance 2.5 starts at 15 credits and Seedance 2.0 at 25, so the free credits do not cover them. JPG, PNG or WebP up to 10 MB. After that, from $19 for 160 credits.",
+  "howTo@62406aea": "Log in at stivio.ai with a Google or Apple account.",
+  "howTo@0fe70bdb": "Upload a photo and describe the motion in English.",
+  "howTo@ba8b99d1": "Check that it is set to 5 seconds and a 10-credit model, generate, then download the MP4.",
+  "tags@becc78b7": "once at sign-up",
+  "tags@c99e8b68": "image to video",
+  "tags@1f20153a": "watermark",
+  "tags@adf47889": "multiple models",
+  "source@03ae7b80": "Stivio (pricing and FAQ)",
+  "source@2e8ea335": "Stivio terms of service"
+}
