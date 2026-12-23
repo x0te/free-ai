@@ -7,7 +7,7 @@
   "commercialUse@d27e7347": "Unknown",
   "signup@11152770": "CLōD account (no card needed)",
   "korea@d27e7347": "Unknown",
-  "notes@ef1dc16e": "Up to 8,000 input tokens and 2,000 output tokens per free request. Anything larger is billed as paid use. In the model list on 2026-12-23, only 3 text models were marked as free. The free models may change.",
+  "notes@c3222c73": "Each free request allows up to 8,000 input tokens and 2,000 output tokens. For larger requests the official pages disagree: the docs say they are billed, while the pricing page says you get an error and are not charged. The pricing page also lists 5 images and 3 videos a day as free, but we could not confirm which models that covers. In the model list on 2026-12-23, only 3 text models were marked free. The free models may change.",
   "howTo@d3eaea97": "Create a free account at clod.io.",
   "howTo@baaea581": "Create an API key in the dashboard.",
   "howTo@cae926d5": "Pick the name of a model marked Free at app.clod.io/models and call it at api.clod.io/v1.",

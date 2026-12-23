@@ -1,0 +1,33 @@
+{
+  "url": "https://free.ai/image/",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "만들 그림을 적으세요.",
+          "fill": "#prompt",
+          "value": "a cat sleeping by the window, watercolor"
+        }
+      ],
+      "settle": 1000
+    },
+    {
+      "acts": [
+        {
+          "text": "모델은 Stable Diffusion XL 그대로 두세요. 이미지 1장에 1,000토큰으로 가장 적게 듭니다.",
+          "mark": "#model"
+        }
+      ],
+      "settle": 500
+    },
+    {
+      "acts": [
+        {
+          "text": "이미지 생성을 누르세요.",
+          "mark": "#generate-btn"
+        }
+      ]
+    }
+  ]
+}

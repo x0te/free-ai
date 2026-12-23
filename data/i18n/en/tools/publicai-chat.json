@@ -10,7 +10,7 @@
   "korea@d27e7347": "Unknown",
   "notes@d40eb97d": "Ages 18 and up. The official introduction says the chat without login is also version 1.5 8B, but when we opened it on 2026-12-23 the screen showed \"Apertus 1 8B\". It is a small model and can get even simple calculations wrong.",
   "howTo@5a5f6f67": "Open publicai.co/chat.",
-  "howTo@0f86ba63": "Type a question and Apertus 1.5 8B answers.",
+  "howTo@27422274": "Type a question and Apertus 8B answers.",
   "howTo@c9237445": "For the 70B model, create a free account at chat.publicai.co and turn on Thinking Mode.",
   "tags@18d8b9e7": "no login",
   "tags@5b29fcb2": "open weights",

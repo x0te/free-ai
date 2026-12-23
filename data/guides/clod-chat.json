@@ -1,0 +1,9 @@
+{
+  "url": "https://app.clod.io/models",
+  "end": "human",
+  "shots": [
+    { "acts": [{ "text": "이름 옆에 Free가 붙은 모델이 무료입니다.", "mark": "a:has-text('Gemma 4 31B')" }], "settle": 500 },
+    { "acts": [{ "click": "@Create account" }], "settle": 8000 },
+    { "acts": [{ "login": true }] }
+  ]
+}
