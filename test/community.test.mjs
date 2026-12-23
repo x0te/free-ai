@@ -6,6 +6,7 @@ import path from 'node:path';
 import { loadSources, sourceProblems, countryName, flag } from '../scripts/lib/sources.mjs';
 import { parseJson, collectFeeds, isFreeAiPost, fillUrl } from '../scripts/lib/feeds.mjs';
 import { collectReddit, redditUserAgent } from '../scripts/lib/reddit.mjs';
+import { readRedditFeed } from '../scripts/lib/reddit-feed.mjs';
 import { collectArchive } from '../scripts/lib/reddit-archive.mjs';
 import { decodeBody } from '../scripts/lib/http.mjs';
 import { merge, countMentions, canonical, fitSummary, SUMMARY_BYTES } from '../scripts/collect-community.mjs';
@@ -171,4 +172,22 @@ test('summary.md: 글이 많아도 크기 제한을 지키고 나라마다 고�
   const small = fitSummary({ head: ['# 제목'], groups: many(2).slice(0, 3), signalHead });
   assert.equal(small.filter((l) => l.startsWith('- ')).length, 6);
   assert.ok(small.includes('### 나라1 (2개 중 2개)') && !small.includes('## Reddit'));
+});
+
+test('Reddit 앱 파일: 새것이면 쓰고, 없거나 오래됐거나 이상하면 쓰지 않는다', async () => {
+  const now = Date.parse('2026-12-23T06:00:00Z');
+  const subs = [src({ name: 'r/LocalLLaMA', method: 'reddit-api', sub: 'LocalLLaMA', topic: 'ai', url: undefined }), src({ name: 'r/freebies', method: 'reddit-api', sub: 'freebies', url: undefined })];
+  const good = { title: 'New free model', link: 'https://www.reddit.com/r/LocalLLaMA/comments/a1/', date: '2026-12-23T03:00:00Z', subreddit: 'LocalLLaMA' };
+  const read = (body, ok = true) => readRedditFeed(subs, { now, fetcher: async () => ({ ok, json: async () => body }) });
+  const feed = { updated: '2026-12-23T04:30:00Z', subreddits: 221, read: 220, posts: [good, { ...good, link: 'https://evil.example/r/LocalLLaMA/comments/a1/' }, { ...good, link: 'https://www.reddit.com/r/unknown/comments/a2/' }, { ...good, title: null }, null] };
+  const r = await read(feed);
+  assert.deepEqual([r.status, r.results.map((x) => x.posts.length)], ['ok', [1, 0]]);
+  // 앱이 고른 글은 수집기의 판정도 통과하고, 다음 실행으로 넘기지 않는 Reddit 글로 표시된다
+  const { hits } = merge({}, r.results, new Map(), now);
+  assert.deepEqual(hits.map((h) => [h.title, h.reddit]), [['New free model', true]]);
+  assert.equal(await read({ ...feed, updated: '2026-12-21T04:30:00Z' }), null);
+  assert.equal(await read({ ...feed, updated: undefined }), null);
+  assert.equal(await read({ ...feed, posts: {} }), null);
+  assert.equal(await read({}, false), null);
+  assert.equal(await readRedditFeed(subs, { now, fetcher: async () => { throw new Error('x'); } }), null);
 });

@@ -5,26 +5,54 @@
     "dir": "dist/server",
     "entry": "index.cjs"
   },
+  "permissions": {
+    "reddit": true,
+    "redis": true,
+    "http": {
+      "enable": true,
+      "domains": ["api.github.com"]
+    }
+  },
+  "settings": {
+    "global": {
+      "githubToken": {
+        "type": "string",
+        "label": "GitHub token (contents: write, x0te/free-ai-reddit-feed only)",
+        "isSecret": true
+      }
+    }
+  },
+  "scheduler": {
+    "tasks": {
+      "collect-start": {
+        "endpoint": "/internal/scheduler/start",
+        "cron": "0 4,17 * * *"
+      },
+      "collect-step": {
+        "endpoint": "/internal/scheduler/step"
+      }
+    }
+  },
+  "triggers": {
+    "onAppInstall": "/internal/triggers/changed",
+    "onAppUpgrade": "/internal/triggers/changed"
+  },
   "menu": {
     "items": [
       {
-        "label": "새 글 읽기 시험",
-        "description": "다른 게시판 새 글 제목을 개발자 로그에 찍습니다",
+        "label": "Collect free AI posts now",
+        "description": "Runs the twice-daily collection right away.",
         "location": "subreddit",
         "forUserType": "moderator",
-        "endpoint": "/internal/menu/read-test"
+        "endpoint": "/internal/menu/collect"
       }
     ]
-  },
-  "triggers": {
-    "onAppInstall": "/internal/triggers/read-test",
-    "onAppUpgrade": "/internal/triggers/read-test"
   },
   "scripts": {
     "build": "vite build",
     "dev": "vite build --watch"
   },
-  "permissions": {
-    "reddit": true
+  "dev": {
+    "subreddit": "free_ai_today_dev"
   }
 }

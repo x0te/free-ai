@@ -103,22 +103,7 @@ export async function collectFeeds(sources, { get = politeGet, concurrency = 24,
   return results;
 }
 
-const FREE = new RegExp([
-  '\\bfree(?![- ]?(?:lanc|dom|bsd|style|ze|zing|range))\\b', '\\bfreebies?\\b', 'no credit card', '무료', '공짜', '免费', '免費', '白嫖', '薅羊毛', '无料', '無料', 'タダで',
-  'бесплатн', 'безкоштовн', 'безплатн', 'besplatn', 'kostenlos', 'kostenfrei', 'gratuit', '\\bgratis\\b', 'grátis', 'miễn phí', 'ücretsiz', 'bedava', 'مجان', 'رایگان', 'مفت', 'חינם', 'בחינם',
-  'ฟรี', 'darmow', '\\bzdarma\\b', '\\bzadarmo\\b', 'ingyen', '\\bilmai', 'δωρεάν', 'मुफ्त', 'मुफ़्त', 'फ्री', 'বিনামূল্যে', 'ফ্রি', 'இலவச', 'ఉచిత', '\\bpercuma\\b', '\\blibreng\\b', '\\bpulsuz\\b', '\\btegin\\b', 'тегін',
-].join('|'), 'i');
-const AI = new RegExp([
-  '\\b(?:gen)?AI\\b', '\\bA\\.I\\.', '\\bIA\\b', '\\bKI\\b', '\\bLLMs?\\b', '(?<![а-яё])(?:ИИ|ШІ)(?![а-яёі])', 'нейросет', 'нейромереж', 'искусственн\\S* интеллект', 'штучн\\S* інтелект',
-  'GPT', 'Claude', 'Gemini', 'Copilot', 'DeepSeek', 'Qwen', '\\bGrok\\b', '\\bKimi\\b', 'Midjourney', 'Stable Diffusion', '\\bSuno\\b', '\\bUdio\\b', '\\bKling\\b', '\\bVeo\\b', '\\bSora\\b', 'Seedance', 'Seedream', 'Dreamina', 'Hailuo', 'ElevenLabs', 'Perplexity', 'NotebookLM', 'Nano Banana', 'OpenRouter', 'Hugging ?Face', '\\bOllama\\b', '\\bCursor\\b',
-  '人工智能', '人工智慧', '人工知能', '大模型', '生成式', '生图', '生圖', 'AIGC', '豆包', '可灵', '即梦', '通义', '인공지능', '생성형', '챗봇', '제미나이', '클로드', '챗지피티',
-  'inteligencia artificial', 'inteligência artificial', 'intelligence artificielle', 'intelligenza artificiale', 'künstliche\\S* intelligenz', 'kunstmatige intelligentie', 'sztuczn\\S* inteligencj', 'umělá inteligence', 'mesterséges intelligencia', 'inteligență artificială', 'τεχνητή νοημοσύνη',
-  'yapay zek[aâ]', 'süni intellekt', 'trí tuệ nhân tạo', 'kecerdasan buatan', 'ذكاء (?:ال)?اصطناعي', 'الذكاء الاصطناعي', 'هوش مصنوعی', 'בינה מלאכותית', 'ปัญญาประดิษฐ์', 'एआई', 'कृत्रिम बुद्धि', 'কৃত্রিম বুদ্ধি', 'এআই',
-].join('|'), 'i');
-export const isFreeAiPost = (p) => {
-  const lead = p.text.slice(0, 300);
-  return (AI.test(p.title) && FREE.test(p.title + ' ' + lead)) || (FREE.test(p.title) && AI.test(lead));
-};
+export { isFreeAiPost } from './free-ai.mjs';
 // 단어 경계를 지켜 센다 ("Krea" 가 "Kreativ" 에 걸리지 않게). 한중일 글자는 띄어쓰기 없이 붙으므로 경계로 본다 ("Geminiの")
 const W = '[\\p{Script=Latin}\\p{Script=Cyrillic}\\p{N}]';
 export const termRegex = (term) => new RegExp(`(?<!${W})${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?!${W})`, 'iu');

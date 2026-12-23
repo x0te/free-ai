@@ -13,11 +13,13 @@
 - `data/hot.json` — `node scripts/hot.mjs` 결과 (디시·Hacker News 최근 30일 언급량 + 나라별 커뮤니티 언급 수 → score). 목록 기본 정렬과 🔥 표시에 쓰임
 - `docs/communities.md` — 매일 볼 나라, 요일별 순환표, 현지어 검색어. 지역별 설명은 `docs/communities/<지역>.md`
 - `data/sources/*.json` — 자동 수집하는 커뮤니티·사이트 목록 (형식은 `data/sources/README.md`)
+- `reddit-app/` — Reddit 새 글을 모으는 Devvit 앱. 결과는 `x0te/free-ai-reddit-feed` 의 `feed` 브랜치. Reddit 게시판(`data/sources`)이나 `scripts/lib/free-ai.mjs` 를 고치면 `node scripts/sync-reddit-app.mjs`. 앱 자체는 주인이 올려야 바뀐다
 - `community-feed` 브랜치 — 나라별 커뮤니티의 무료 AI 새 글 (`scripts/collect-community.mjs`, 하루 두 번)
 - `source-check` 브랜치 — 공식 출처 자동 점검 결과 (`scripts/check-sources.mjs`, 매일 새벽)
 - `public/logos/<logo>.<ext>` — 공식 아이콘 (`node scripts/fetch-logos.mjs` 로 수집)
 - `data/marks.json` → `public/marks/*.svg` — 홈 배너에 흐르는 단색 로고 마크 (`node scripts/fetch-marks.mjs`, @lobehub/icons 아이콘 이름). 새 플랫폼에 마크가 있으면 매핑 추가
 - `public/og.png`, `apple-touch-icon.png`, `icon-512.png` — 링크 미리보기 썸네일·앱 아이콘 (`node scripts/make-og.mjs`, 로컬 Chrome 필요)
+- `scripts/pages/reddit-app.mjs` — Reddit 앱의 이용약관·개인정보처리방침(`/reddit-app/terms/`, `/reddit-app/privacy/`). 앱이 하는 일이 바뀌면 함께 고친다
 - `scripts/pages/` — 제목·설명·구조화 데이터(`seo.mjs`), 안내 글(`articles.mjs`), 주간 요약·`weekly.xml`(`weekly.mjs`), 무료 종료 안내(`ending.mjs`). 전부 `data/`에서 자동으로 만들어지므로 매일 업데이트에서 손댈 것은 없다. 글 틀에 특정 서비스의 수치를 직접 적지 않고, 화면에 없는 내용을 구조화 데이터에 넣지 않는다
 - `data/i18n/` — 다국어. 한국어가 원문이고 `/en/` 처럼 언어별 주소로 나간다. 화면 문구는 `ko/ui.json`(원문)과 `<lang>/ui.json`, 데이터 번역은 `<lang>/tools|guides|changelog/`. 형식과 번역 규칙은 [data/i18n/README.md](data/i18n/README.md). 화면 문구를 코드에 직접 쓰지 않는다. `lang.json` 의 `publish` 가 `true` 이고 번역이 80% 이상인 언어만 공개된다
 - `scripts/i18n.mjs` — 번역 관리: `status`(남은 개수) · `todo`(빠졌거나 낡은 원문 뽑기) · `apply`(검사 후 저장) · `check`. 링크 미리보기는 `node scripts/make-og.mjs <lang>` → `public/og-<lang>.png`

@@ -1,44 +1,33 @@
-// 1단계 시험판: 앱이 설치되지 않은 게시판의 새 글을 읽을 수 있는지 로그로만 확인한다.
-// 저장하거나 밖으로 보내는 것은 없다. 설치·업그레이드될 때와 게시판 메뉴를 누를 때 실행된다.
-import type { ServerResponse } from 'node:http';
-import { context, createServer, getServerPort, reddit } from '@devvit/web/server';
+import type { IncomingMessage, ServerResponse } from 'node:http';
+import { createServer, getServerPort, reddit, redis, scheduler, settings } from '@devvit/web/server';
+import { start, step, type Deps } from './collect';
+import subreddits from './generated/subreddits.json';
 
-const SUBREDDITS = ['LocalLLaMA', 'StableDiffusion', 'singularity'];
-const LIMIT = 5;
-// 요청 하나는 30초까지다. 한 곳이 멈춰도 설치가 실패하지 않게 한다.
-const READ_TIMEOUT_MS = 7000;
+const deps: Deps = {
+  subreddits,
+  store: {
+    get: (key) => redis.get(key),
+    set: (key, value) => redis.set(key, value),
+    count: async (key) => {
+      const n = await redis.incrBy(key, 1);
+      await redis.expire(key, 86400);
+      return n;
+    },
+  },
+  listNew: (subredditName, limit) => reddit.getNewPosts({ subredditName, limit, pageSize: 100 }),
+  getPost: (id) => reddit.getPostById(id as `t3_${string}`),
+  schedule: (data, runAt) => scheduler.runJob({ name: 'collect-step', data, runAt }),
+  token: () => settings.get<string>('githubToken'),
+  fetch: (...args) => fetch(...args),
+  now: () => Date.now(),
+  sleep: (ms) => new Promise((ok) => setTimeout(ok, ms)),
+  log: (line) => console.log(`[수집] ${line}`),
+};
 
-async function readNew(name: string) {
-  let timer: NodeJS.Timeout | undefined;
-  const timeout = new Promise<never>((_, reject) => {
-    timer = setTimeout(() => reject(new Error(`${READ_TIMEOUT_MS / 1000}초 안에 응답 없음`)), READ_TIMEOUT_MS);
-  });
-  try {
-    return await Promise.race([
-      reddit.getNewPosts({ subredditName: name, limit: LIMIT, pageSize: LIMIT }).all(),
-      timeout,
-    ]);
-  } finally {
-    clearTimeout(timer);
-  }
-}
-
-async function readTest(): Promise<string> {
-  console.log(`[시험] 시작. 앱이 설치된 곳: r/${context.subredditName}`);
-  let ok = 0;
-  for (const name of SUBREDDITS) {
-    try {
-      const posts = await readNew(name);
-      console.log(`[시험] r/${name}: ${posts.length}개 읽음`);
-      for (const post of posts) console.log(`[시험]   ${post.createdAt.toISOString()} ${post.title}`);
-      if (posts.length > 0) ok++;
-    } catch (err) {
-      console.error(`[시험] r/${name}: 실패 - ${err instanceof Error ? err.message : String(err)}`);
-    }
-  }
-  const summary = `${SUBREDDITS.length}곳 중 ${ok}곳 성공`;
-  console.log(`[시험] 끝. ${summary}`);
-  return summary;
+async function readJSON(req: IncomingMessage): Promise<any> {
+  const chunks: Buffer[] = [];
+  for await (const c of req) chunks.push(c as Buffer);
+  return JSON.parse(Buffer.concat(chunks).toString('utf8') || '{}');
 }
 
 // Devvit 은 Content-Length 가 없는 응답을 오류로 처리한다.
@@ -48,22 +37,24 @@ function writeJSON(res: ServerResponse, status: number, body: object): void {
   res.end(json);
 }
 
+const routes: Record<string, (body: any) => Promise<object>> = {
+  '/internal/triggers/changed': async () => { await start(deps, { force: true }); return { status: 'ok' }; },
+  '/internal/scheduler/start': async () => { await start(deps); return {}; },
+  '/internal/scheduler/step': async (body) => { await step(deps, body.data); return {}; },
+  '/internal/menu/collect': async () => ({ showToast: (await start(deps)) ? 'Collection started. See the app logs.' : 'A collection is already running.' }),
+};
+
 const server = createServer(async (req, res) => {
-  req.resume();
   try {
-    if (req.method === 'POST' && req.url === '/internal/triggers/read-test') {
-      await readTest();
-      writeJSON(res, 200, { status: 'ok' });
-    } else if (req.method === 'POST' && req.url === '/internal/menu/read-test') {
-      writeJSON(res, 200, { showToast: `[시험] ${await readTest()}` });
-    } else {
-      writeJSON(res, 404, { status: 'not found' });
-    }
+    const body = await readJSON(req);
+    const route = req.method === 'POST' ? routes[req.url ?? ''] : undefined;
+    if (route) writeJSON(res, 200, await route(body));
+    else writeJSON(res, 404, { status: 'not found' });
   } catch (err) {
-    console.error('[시험] 처리 오류', err);
+    console.error('[수집] 처리 오류', err instanceof Error ? err.message : err);
     writeJSON(res, 500, { status: 'error' });
   }
 });
 
-server.on('error', (err) => console.error('[시험] 서버 오류', err));
+server.on('error', (err) => console.error('[수집] 서버 오류', err.message));
 server.listen(getServerPort());

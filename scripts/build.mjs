@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { loadGuides, guideHtml } from './guides.mjs';
 import { categoryMeta, toolMeta, toolModified, maxDate, jsonLdTag, createLd } from './pages/seo.mjs';
 import { articlePages, eligible } from './pages/articles.mjs';
+import { redditAppPages } from './pages/reddit-app.mjs';
 import { weeklyPages } from './pages/weekly.mjs';
 import { endingPage, endNoticeError, endNoticeHtml } from './pages/ending.mjs';
 import { modelKey, modelAnchors, modelsPage } from './models.mjs';
@@ -394,6 +395,7 @@ function renderSite(L) {
   for (const [rel, p] of Object.entries({
     ...articles.pages,
     ...weekly.pages,
+    ...redditAppPages(pageHelpers),
     ...endingPage({ tools, categories, changelog, today, sortTools, eligible, h: pageHelpers }),
   })) pages[rel] = layout(p);
 

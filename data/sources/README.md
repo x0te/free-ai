@@ -85,7 +85,9 @@
 
 ## Reddit
 
-Reddit 은 robots.txt 로 웹 수집을 금지하므로 reddit.com 은 읽지 않는다. 대신 공개 아카이브 **Arctic Shift** 에서 제목에 "free"가 들어간 최근 14일 글을 찾는다. 결과는 `summary.md` 와 `countries/<나라>.md` 의 "Reddit 최근 1~2주 신호"에 나온다.
+Reddit 은 robots.txt 로 웹 수집을 금지하므로 reddit.com 은 읽지 않는다. 우리 Reddit 앱(`reddit-app/`)이 하루 두 번 올리는 [reddit.json](https://github.com/x0te/free-ai-reddit-feed/tree/feed)이 30시간 안에 갱신됐으면 그것을 쓴다. 이때는 오늘 글이므로 나라별 새 글에 함께 나온다. 게시판을 더하거나 빼면 `node scripts/sync-reddit-app.mjs` 를 실행해 앱의 목록도 맞춘다.
+
+그 파일이 없거나 오래됐으면 공개 아카이브 **Arctic Shift** 에서 제목에 "free"가 들어간 최근 14일 글을 찾는다. 결과는 `summary.md` 와 `countries/<나라>.md` 의 "Reddit 최근 1~2주 신호"에 나온다.
 
 - **Arctic Shift 는 Reddit 이 승인한 서비스가 아닌 제3자 아카이브라 언제든 끊길 수 있다.** 실패해도 나머지 수집은 그대로 된다.
 - 글이 며칠 늦게 들어온다. 오늘 새 소식으로 쓰지 않고 화제성 집계에도 넣지 않는다. 최신 소식은 검색(`reddit free AI video` 등)으로 본다.
