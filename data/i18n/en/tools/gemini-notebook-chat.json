@@ -1,0 +1,21 @@
+{
+  "platform@9df45036": "Gemini Notebook (formerly NotebookLM)",
+  "headline@88227f2a": "Gemini Notebook (formerly NotebookLM) free: 50 chats and 3 audio overviews a day, 10 Deep Research runs a month",
+  "description@094d8f5c": "An AI research notebook that answers with citations based only on material you upload, such as PDFs, Google Docs, web links and YouTube videos. It was renamed from NotebookLM to \"Gemini Notebook\" on July 16, 2026 (notebooklm.google.com → notebook.google.com), and it can make podcast-style audio overviews, video overviews, mind maps, reports, flashcards, infographics and slides for free.",
+  "quota@7309dbaa": "100 notebooks, 50 sources per notebook, 50 chats a day, 3 audio overviews a day, 3 video overviews a day, 10 reports a day, 10 flashcard sets a day, 10 Deep Research runs a month; infographics and slides are limited",
+  "reset@f927cf3f": "Daily (Deep Research monthly)",
+  "watermark@acb4a24f": "None (text output)",
+  "commercialUse@cb3be371": "Under its terms Google claims no ownership of generated content — check the copyright of the material you upload separately",
+  "signup@116943e5": "Google account",
+  "korea@a31d9a9d": "Yes (Korean audio overviews supported)",
+  "notes@34b2b0ed": "Inside a notebook, answers are based only on uploaded sources. Opening a notebook from the Gemini app may mix in web search and other sources. Paid plans (AI Plus/Pro/Ultra) have at least double the limits.",
+  "howTo@21e8843c": "Go to notebook.google.com and log in with a Google account",
+  "howTo@4f2d4502": "Create a new notebook → add sources such as PDFs, links and YouTube videos",
+  "howTo@d779204d": "Ask questions in chat, or create audio/video overviews and reports in Studio",
+  "tags@840ed9fa": "daily refill",
+  "tags@bdd66869": "source-based",
+  "tags@b8333e10": "audio overview",
+  "tags@da94025f": "rebranded",
+  "tags@78e87a77": "Korean supported",
+  "source@25a7b605": "How to use Gemini Notebook - Juniappa Blog (Korean)"
+}

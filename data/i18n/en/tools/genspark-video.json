@@ -1,0 +1,18 @@
+{
+  "headline@27de3efa": "Genspark free: 100 credits a day (50% off for free members) for 14+ models such as Veo, Kling and Seedance — but daily refills stop once the account's \"lifetime free allowance\" is used up",
+  "description@f63d1c5e": "Genspark is a super-agent AI workspace. In its AI Video agent you can choose from more than 14 models such as Veo 3.1, Seedance 2.x, Kling V3, MiniMax H3 and PixVerse V6, or let MOA pick automatically. The official page says free members get 100 credits a day at a 50% discount. It has many Korean users and a Korean page.",
+  "quota@dd06f72a": "100 credits a day for free members (official: \"at a 50% discount\"). However, free accounts have a lifetime cap on free credits, and daily refills stop once it is used up (total not published). Video prices per model are not published; it says only \"several\", depending on the model",
+  "reset@44dec397": "Daily (stops when the account reaches its lifetime cap)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@ab1a2032": "Depends on each model's terms (official FAQ)",
+  "signup@41dc7c90": "Google, Microsoft, Apple or email account",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@6669c43a": "Official credit guide: \"Free accounts have a lifetime allowance of free credits. Once your account has used its lifetime allowance, the daily free refill stops\". Credits are shared with other features such as slides and deep research. Video is the most expensive task, so with costly models (Veo 3.1, Seedance 2.5) 100 credits may not make even 1. The page still lists Sora, but it is presumed unusable since its API ended on 2026-09-24.",
+  "howTo@4c4f3a1e": "Sign up at genspark.ai",
+  "howTo@e22b2de7": "Select AI Video (agent), then pick a model yourself or let MOA choose",
+  "howTo@d8a0c2c5": "Enter a prompt → check the credits shown before generating",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@adf47889": "multiple models",
+  "tags@78e87a77": "Korean supported"
+}

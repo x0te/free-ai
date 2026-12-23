@@ -1,0 +1,19 @@
+{
+  "headline@d422ee7b": "Adobe Firefly free: daily free generations with no plan — includes the partner model Nano Banana (daily number not published)",
+  "description@db056600": "A service that brings Adobe's own Firefly models and partner models from Google, OpenAI, Luma and others into one app. Even without a plan it offers \"free daily generations\" for images, video and audio, and Adobe presents Nano Banana as a leading model you can use for free. The daily number is not published.",
+  "models@5ea6a404": "Firefly Image (Adobe's own)",
+  "quota@36e5e91d": "Free daily generations (images, video, audio) — exact daily number not published",
+  "reset@6b1cfdef": "Daily",
+  "watermark@bb9324d8": "Unknown (Adobe attaches Content Credentials metadata)",
+  "commercialUse@5500eb19": "Unknown — no stated commercial-use conditions for the free tier",
+  "signup@47bb2218": "Adobe account (free)",
+  "korea@9614672b": "Yes",
+  "notes@796ccd48": "Partner models and premium video/audio features outside the free daily generations need generative credits. \"Unlimited Generate Image\" is a benefit of paid plans from Standard up. As this is Adobe's service with its own models, it may overlap with the official-service entries.",
+  "howTo@d0873b86": "Go to firefly.adobe.com and log in with an Adobe account",
+  "howTo@655b6bfc": "In image generation, select Nano Banana or Firefly Image as the model",
+  "howTo@cb3c747a": "When the daily free limit runs out, it refills the next day",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@1efa0404": "limit not published",
+  "source@49527ecd": "Best free AI image generator (Firefly entry)"
+}

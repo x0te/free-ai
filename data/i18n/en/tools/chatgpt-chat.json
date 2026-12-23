@@ -1,0 +1,23 @@
+{
+  "headline@c0d8c6df": "ChatGPT free: unlimited text chat with GPT-5.6 Luna + Think button, but with ads below answers (in Korea too)",
+  "description@213d9c50": "The most widely used general-purpose AI chatbot. Since August 6, 2026 the default model for Free and Go users has been GPT-5.6 Luna, which removed the message limit for ordinary text chat; for hard questions the \"Think\" button makes it reason longer. GPT-6 Luna, released September 22, is available to free users in the desktop app. Tools such as file upload, image generation and voice still have separate limits.",
+  "models@17ddb247": "GPT-6 Luna (desktop app)",
+  "quota@3a0f62e8": "Unlimited text chat (with abuse safeguards), with stronger reasoning via the Think button. Tools such as file upload, image generation, voice and data analysis have separate limits (images about 2–3 a day per community reports)",
+  "reset@9cf71104": "Text is unlimited / tool limits use a rolling window (unclear)",
+  "watermark@acb4a24f": "None (text output)",
+  "commercialUse@7d5687ac": "Under OpenAI's terms the rights to output belong to the user, so commercial use is allowed (subject to terms and policies)",
+  "signup@0283a3d6": "Limited use without login; unlimited text and Luna are for logged-in free accounts (email/Google/Apple/Microsoft)",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@c78129dc": "Since June 19, 2026, logged-in adult Free and Go users in Korea also see \"Sponsored\" card ads below answers. The paid GPT-5.6 Sol and the reasoning-effort slider need Plus or higher. For free accounts GPT-6 Luna is available only in the desktop app.",
+  "howTo@ae2787e0": "Go to chatgpt.com or install the mobile or desktop app",
+  "howTo@48829194": "Log in with a free account (unlimited text chat requires login)",
+  "howTo@57d75afa": "For hard questions, turn on the \"Think\" button in the input box",
+  "howTo@5b84767c": "To try GPT-6 Luna, select the model in the ChatGPT desktop app",
+  "tags@e5f6eb94": "unlimited text",
+  "tags@f7081dc8": "has ads",
+  "tags@2acd491f": "login recommended",
+  "tags@78e87a77": "Korean supported",
+  "tags@a0dc6c24": "reasoning mode",
+  "source@31ce0947": "OpenAI brings ChatGPT ads to Korea for the Free and Go plans - The Asia Business Daily (Korean)",
+  "source@fffef16b": "How far ChatGPT's free unlimited access goes, and its ad conditions - Juniappa Blog (Korean)"
+}

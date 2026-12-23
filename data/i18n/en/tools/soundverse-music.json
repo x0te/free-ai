@@ -1,0 +1,23 @@
+{
+  "headline@6f97d547": "Soundverse: 1,000 tokens once at sign-up (1 second of music = 1 token) → about five 3-minute songs, 10 MP3 exports a month (reported), non-commercial",
+  "description@c00ba616": "A music production platform where AI composition, voice cloning and source separation happen on one screen. You can make songs from text, lengthen them with the Extend tool or refine them in a multitrack editor. A free account is a one-time trial that uses only the tokens given at sign-up.",
+  "models@a0573392": "Soundverse's own models (Text to Music, etc.)",
+  "quota@fda147e2": "1,000 tokens once at sign-up (official price list). Text to Music is charged by length: 15 seconds = 15, 1 minute = 60, 3 minutes = 180, 5 minutes = 300 tokens → about five 3-minute songs or three 5-minute songs. The same tokens are used for source separation and voice models",
+  "reset@c721d26f": "Once at sign-up (the official help FAQ still says \"100 free tokens\", so they conflict)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@bafd76ea": "Not allowed — commercial rights come with paid plans (free output is non-commercial)",
+  "signup@49c3f33c": "Email/Google account",
+  "korea@0ba4e528": "Yes (international website, no notice of country limits)",
+  "notes@a7dfb8df": "According to review sites, free includes 10 MP3 exports a month and source separation (reported). WAV and stem exports are paid. The help FAQ (100 tokens) and price list (1,000 tokens) differ, so check the amount you actually receive.",
+  "howTo@d0947964": "Sign up free at soundverse.ai (1,000 tokens given)",
+  "howTo@c3dd6a86": "In Text to Music, enter a genre and mood and choose a length (15 seconds to 5 minutes)",
+  "howTo@fe3d98f6": "Export the result as MP3 (tokens are charged by length)",
+  "tags@becc78b7": "once at sign-up",
+  "tags@f722286b": "login required",
+  "tags@4af0e691": "non-commercial",
+  "tags@3a17b2f2": "voice cloning",
+  "tags@cf53fdf7": "source separation",
+  "tags@89aec3a8": "conflicting information",
+  "source@b7c49f33": "Soundverse help FAQ — token use by length (3 minutes = 180 tokens)",
+  "source@121d4853": "Soundverse AI review — Free: 1,000 tokens, 10 MP3 exports/month, non-commercial"
+}

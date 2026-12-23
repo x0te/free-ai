@@ -1,0 +1,21 @@
+{
+  "headline@e4a6e1cf": "Groq free API and playground: gpt-oss-120b and Qwen3.8 27B at 1,000 requests a day, ultra-fast at 500–1,000 tokens per second",
+  "description@1cd194df": "A cloud that runs open-weight models at very high speed on its own LPU chips. You can use it like a chat right in the developer console's Playground, and get an API key without a card. Its responses are overwhelmingly fast, which is good for automating translation and summaries.",
+  "models@84eefb1e": "Whisper Large v3 / v3 Turbo (speech recognition)",
+  "models@f21469f9": "Orpheus TTS (English, Arabic)",
+  "quota@246084c7": "gpt-oss-120b, gpt-oss-20b, Qwen3.8 27B: 30 requests a minute and 1,000 a day, 8K tokens a minute and 200K a day / Whisper: 20 requests a minute, 2,000 a day / Orpheus TTS: 100 requests a day",
+  "reset@6b1cfdef": "Daily",
+  "watermark@f1a3a907": "Not applicable",
+  "commercialUse@e9a309f4": "Follows the model licenses and Groq's terms",
+  "signup@2dd2cfd8": "GroqCloud account (email, Google, GitHub), no card needed",
+  "korea@9614672b": "Yes",
+  "notes@b17f0ff8": "Limits apply per organization, and some accounts may differ. It is a developer console UI, not a chat app for general consumers. Preview models such as MiniMax M2.7 are for evaluation.",
+  "howTo@c3c43314": "Sign up at console.groq.com",
+  "howTo@269cb736": "Select a model (gpt-oss-120b, etc.) in Playground and chat",
+  "howTo@9129cd83": "If needed, get a free key under API Keys",
+  "tags@840ed9fa": "daily refill",
+  "tags@9b67a5be": "ultra-fast",
+  "tags@c70ebcad": "no card needed",
+  "tags@f722286b": "login required",
+  "source@ff86dbd8": "awesome-free-models (Groq: free, no card needed)"
+}

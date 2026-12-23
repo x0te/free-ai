@@ -1,0 +1,18 @@
+{
+  "headline@13404ea3": "MAI-Image-2.6-Flash → 5 images a day without login; with login, 15 fast generations a day, then standard speed",
+  "description@5df54469": "Microsoft's free image generator. It automatically uses the in-house model MAI-Image-2.6-Flash, and you can start right away without login. Once logged in you get up to 15 fast generations a day, after which it continues at a slower standard speed.",
+  "quota@15b6a493": "Up to 5 images a day without login. With login, 15 fast generations a day, then an automatic switch to standard speed (may be limited at Microsoft's discretion)",
+  "reset@6b1cfdef": "Daily",
+  "watermark@74888dd2": "Visible \"Made with AI\" watermark without login. With login you can turn it off in settings",
+  "commercialUse@a2c4310a": "The Image Creator terms are reported to be for personal, non-commercial use in principle (needs checking)",
+  "signup@148f1a8d": "No login needed (uploading and editing images needs a personal Microsoft account; work and school accounts do not work)",
+  "korea@8a9f6366": "Yes (Korean help pages available)",
+  "notes@22c09787": "On 2026-12-23 we confirmed ourselves that 4 images were generated without login. You cannot choose the model. Generated images are kept for up to 90 days. Rewards points can add fast generations.",
+  "howTo@8357420b": "At bing.com/images/create, enter a prompt and click Generate (no login needed)",
+  "howTo@354bd8e1": "To make more, or to upload and edit images, log in with a personal Microsoft account",
+  "howTo@815eb6a7": "Download the result you want",
+  "tags@18d8b9e7": "no login",
+  "tags@840ed9fa": "daily refill",
+  "tags@78e87a77": "Korean supported",
+  "source@9e677599": "Bing Image Creator help"
+}

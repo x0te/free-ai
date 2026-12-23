@@ -1,0 +1,22 @@
+{
+  "headline@63dc2d71": "LG AI Research K-EXAONE API free: just get a key (there is a daily limit, figure not published)",
+  "description@c0279be1": "LG AI Research opened its K-EXAONE 2.5 API completely free on its own platform at NVIDIA AI Day Seoul 2026 on November 9. It was opened to test real-world use, and no end date has been announced. As a developer API it has no chat UI; you connect it to coding agents or apps.",
+  "models@3de72ddb": "K-EXAONE (formerly K-EXAONE 2.5)",
+  "quota@52eddfa8": "Free (official changelog: \"currently available free of charge\"). There are per-minute and daily request limits, shown in the response headers, and agreeing to data use raises the daily limit. A personal review reports about 100 a day",
+  "reset@6392bad1": "Unknown (free period not announced; real-world test period)",
+  "watermark@f1a3a907": "Not applicable",
+  "commercialUse@0be4ba49": "Reported as not allowed (one reading is that the terms permit only non-commercial use; the press release says \"for development and research\")",
+  "signup@63d03e41": "Sign up at docs.exaone.ai and get an API key (reported as no card needed)",
+  "korea@9614672b": "Yes",
+  "notes@92b9ebfc": "Official docs checked 2026-12-23. No end date for free use is announced. The 30-day key expiry and the non-commercial condition come from a personal review.",
+  "howTo@7b000449": "Create an account at docs.exaone.ai and get an API key",
+  "howTo@607223ed": "Call it with an OpenAI-compatible client or the endpoint in the official docs (keys reportedly need renewing every 30 days)",
+  "tags@6e081b59": "Korean",
+  "tags@c70ebcad": "no card needed",
+  "tags@f722286b": "login required",
+  "tags@4af0e691": "non-commercial",
+  "source@bf3f7e09": "EXAONE API changelog",
+  "source@2ce2dc2a": "EXAONE API rate limits",
+  "source@7003a1a7": "LG AI Research opens the K-EXAONE 2.5 API for free (Newstomato, Korean)",
+  "source@29ba46ca": "Trying out LG's free EXAONE API (Korean)"
+}

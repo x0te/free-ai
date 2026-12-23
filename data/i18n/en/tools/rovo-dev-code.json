@@ -1,0 +1,22 @@
+{
+  "headline@38f54825": "Standalone product to end (date not set): for now, still 350 free credits a month per Jira site",
+  "description@80bda8fd": "Atlassian's AI coding agent, used in the terminal, a VS Code extension and code review. Atlassian has announced that it will end the standalone product and move the features into Jira subscriptions. It said it will give at least 60 days' notice of the end date, and until then you can keep using it as now.",
+  "models@f8c1f5d4": "Unknown (Atlassian selects the model automatically)",
+  "quota@ab9703ac": "350 credits a month per user, per Jira site with Rovo Dev Free enabled (official estimate: about 2–8 code reviews or about 1–10 CLI tasks). Stops when used up until the next billing cycle",
+  "reset@e131bc15": "Monthly (by billing cycle)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@c05d8b7c": "Atlassian account + membership in a Jira site with Rovo Dev Free turned on",
+  "korea@aaa54200": "Appears to work",
+  "notes@3919786f": "No end date has been announced yet. We could not confirm whether any free allowance will remain after the move to Jira. The 350 free credits are based on earlier information that we could not recheck this time.",
+  "howTo@4e149a24": "Join a Jira site with Rovo Dev Free turned on as a member, using an Atlassian account",
+  "howTo@cfc7a6dd": "Install Rovo Dev CLI or the VS Code extension and log in",
+  "howTo@c7ec5009": "Check your remaining credits on the Rovo Dev usage screen",
+  "tags@5dbb598f": "monthly refill",
+  "tags@0250bcd8": "coding agent",
+  "tags@c0614364": "Jira integration",
+  "tags@f722286b": "login required",
+  "source@7415c0c5": "Rovo Dev end-of-product FAQ (official)",
+  "source@17e50903": "Token limits and usage in Rovo Dev CLI (beta limits)",
+  "source@7f2fee6b": "Explanation of Rovo Dev's 350 free credits (issoh, Japanese)"
+}

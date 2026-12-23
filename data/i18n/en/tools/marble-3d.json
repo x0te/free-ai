@@ -1,0 +1,22 @@
+{
+  "vendor@2de8f9bc": "World Labs (to be acquired by AMD)",
+  "headline@36f019ea": "Ending January 8, 2027: no new sign-ups; existing free accounts can use it until then",
+  "description@e2c4993a": "World Labs' world model service, which makes explorable 3D spaces from text or a single photo. It has announced that the service and API will end on January 8, 2027, and new accounts can no longer be created. The successor service, Atlas, has opened at atlas.worldlabs.ai.",
+  "models@fcc1dd80": "Marble (world model)",
+  "quota@35901a55": "Up to 4 world generations (official docs). Generating from one basic image costs about 1,580 credits, and free credits are reported to be 7,000",
+  "reset@28ce9da2": "Monthly (reported)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@79f08fcc": "Not allowed (commercial rights to generated worlds are stated only for the paid Pro and Max plans)",
+  "signup@4c2239f0": "New accounts cannot be created (existing accounts only)",
+  "korea@2a428b3f": "Yes (reported)",
+  "notes@0e232558": "World files (splats, meshes, panoramas) stay available only by direct link until February 28, 2027, after which account contents are deleted. The free plan cannot edit or export. We could not confirm Atlas's free conditions.",
+  "howTo@0c1f016d": "Log in to marble.worldlabs.ai with an existing account.",
+  "howTo@0ce71064": "If there are worlds you want to keep, save them before January 8, 2027.",
+  "tags@f722286b": "login required",
+  "tags@592a67fd": "world generation",
+  "tags@4af0e691": "non-commercial",
+  "tags@f703083e": "trial",
+  "tags@846e59f2": "acquisition",
+  "source@06e8c547": "Marble shutdown notice (official screen)",
+  "endNotice@7e04a2ac": "Marble and the Marble API end. After that, worlds cannot be created, opened or downloaded"
+}

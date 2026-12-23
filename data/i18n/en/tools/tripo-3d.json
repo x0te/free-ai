@@ -1,0 +1,21 @@
+{
+  "headline@644c210e": "200 credits a month → about 13 3D models (15 credits per HD generation), 15 exports a month",
+  "description@db21e92d": "A service that makes game-ready 3D models from text or images in seconds. Even the free plan includes basic production tools such as HD models, texture generation and editing up to 4K, and retopology. It is fast, which suits concept checks and prototyping.",
+  "models@d5562b0c": "Tripo (latest HD model)",
+  "quota@8deace06": "200 credits a month (about 13 models by the official figure). HD generation 15 credits, texture generation 10, auto rigging 20",
+  "reset@e131bc15": "Monthly (by billing cycle)",
+  "watermark@aa06105f": "Unknown (some reviews report Tripo branding)",
+  "commercialUse@03c8dd99": "Not allowed. Free models are uploaded as Public; commercial use and private models are for paid plans only",
+  "signup@b67a530a": "Email or Google account",
+  "korea@9614672b": "Yes",
+  "notes@600c9d96": "1 concurrent job, regular queue. 15 exports a month, only for models made with H2.5. 10 stored models, 1 day of edit history, 3 free retries, no batch generation.",
+  "howTo@e4dbb400": "Go to tripo3d.ai and sign up with a Google account or email.",
+  "howTo@399e6812": "Choose Text to 3D or Image to 3D and enter a prompt or image.",
+  "howTo@fc3cf759": "Check the result, apply texturing or retopology if needed, and export (15 a month).",
+  "tags@5dbb598f": "monthly refill",
+  "tags@f722286b": "login required",
+  "tags@4af0e691": "non-commercial",
+  "tags@32b7aa70": "text to 3D",
+  "tags@dfda6373": "image to 3D",
+  "source@166f3539": "Tripo AI Pricing (official)"
+}

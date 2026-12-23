@@ -1,0 +1,21 @@
+{
+  "headline@048e1e79": "Google AI Studio: free up to Gemini 3.8 Flash, with a 1-million-token context",
+  "description@19b87dce": "Google's web tool for developers, where you can test Gemini models directly in chat and even build apps. The official pricing page says using AI Studio is free in all available regions, and Gemini 3.8 Flash (the smartest Flash, 1-million-token context), released September 2, 2026, 3.7 Flash, released August 13, 3.6 Flash and 3.5 Flash-Lite all have a free API tier. Its advantages are a much longer context than the Gemini app (32K for free users) and detailed settings such as temperature and system prompts.",
+  "quota@973620c9": "AI Studio is free to use. Gemini 3.8 Flash, 3.7 Flash, 3.6 Flash and 3.5 Flash-Lite have a free API tier (check per-minute and daily request limits for your account in AI Studio). Gemini 3.1 Pro Preview has no free API tier",
+  "reset@0eab1ce4": "Daily (for the daily request limit)",
+  "watermark@acb4a24f": "None (text output)",
+  "commercialUse@fc32ca03": "Allowed (subject to the Gemini API terms) — but free-tier input and output may be used to improve Google products",
+  "signup@116943e5": "Google account",
+  "korea@9614672b": "Yes",
+  "notes@ed845d3e": "Gemini 3.8 Flash input limit is 1,048,576 tokens. Since 2026-09-18 the Gemini 2.5 family is available only to existing users (3.5 Flash-Lite and 3.8 Flash are recommended for new projects). Pro and image generation models have no free tier and may need a billing account. Google Search grounding is free up to 5,000 times a month on the paid tier. Shared apps that call the API and Cloud Run deployments can incur costs.",
+  "howTo@b2015b0e": "Go to aistudio.google.com and log in with a Google account",
+  "howTo@0503acda": "In Chat (Playground), select Gemini 3.8 Flash as the model",
+  "howTo@fc6acf25": "Chat while adjusting system instructions, temperature and so on",
+  "howTo@d58c22c5": "If needed, get a free API key with \"Get API key\"",
+  "tags@05d7919e": "for developers",
+  "tags@5969679d": "long context",
+  "tags@ab3558e4": "free API",
+  "tags@f722286b": "login required",
+  "source@2d1d4f66": "Gemini API release notes (2026-09-02 Gemini 3.8 Flash GA, 2026-08-13 3.7 Flash GA, 2026-09-18 limits on 2.5 access)",
+  "source@ecf69044": "How to use Google AI Studio: building apps and websites with Gemini - Juniappa Blog (Korean)"
+}

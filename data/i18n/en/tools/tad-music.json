@@ -1,0 +1,20 @@
+{
+  "headline@4b751bcc": "Tad AI free plan: 21 credits a month → up to 2 songs and 2 AI covers (per the official price list; about 5 credits per song reported)",
+  "description@2b0fb9b7": "An AI composition site that makes vocal songs from lyrics and a style description. The free plan has very few credits and is just for a taste; paid Standard ($7.99/month) has 500 credits and Pro ($23.99/month) 2,000.",
+  "models@2b6e589e": "Tad AI (its own music model, name not disclosed)",
+  "quota@94b20981": "21 credits a month (official price list: up to 2 songs, up to 2 AI covers, 1 at a time). TechRadar reports about 5 credits per song",
+  "reset@6f594976": "Monthly (based on \"21 credits a month\" in the price list)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@5aa5027d": "Unknown — \"commercial use\" appears in the free column of the official price list, but third-party reviews say free is non-commercial",
+  "signup@f641de45": "Account sign-up (no card needed)",
+  "korea@de6c7d65": "Yes (no reports of access limits in Korea)",
+  "notes@df020947": "With so few credits it is really only a few songs a month. Check the terms of service for commercial use. We could not open the official site directly, so this is based on search snippets (official price list + outside reviews).",
+  "howTo@f95f15df": "Sign up at tad.ai",
+  "howTo@3e377ce7": "Enter lyrics and a style description to make a song",
+  "howTo@26274aea": "Play and download within the 21 free credits a month (check the terms before commercial use)",
+  "tags@5dbb598f": "monthly refill",
+  "tags@f722286b": "login required",
+  "tags@5c8cae84": "vocal songs",
+  "tags@bca8fb9f": "low limit",
+  "tags@a34f12b3": "commercial use unknown"
+}

@@ -1,0 +1,23 @@
+{
+  "headline@e77251f6": "Neural4D free: 50 credits a week → about 5 untextured 3D models a week (about 20 a month) to generate and download (OBJ, FBX, GLB, STL); free output is public domain",
+  "description@6f9e4fb7": "A service that makes 3D meshes from images or text with its own 3D generation model, Direct3D-S2. Give it photos, sketches or multi-view images and it reconstructs a watertight mesh. Free accounts can download untextured models, but downloads with PBR textures and commercial ownership are paid.",
+  "quota@0eabb2a1": "50 credits a week (official free generator page: \"50 free power per week\"). Official pricing: 10 credits per generation (texture +10, PBR +10) → about 5 untextured models a week. The free column on the pricing page matches: \"≈ 20 models per month\". Welcome credits at sign-up are separate (amount not published)",
+  "reset@6db95b60": "Weekly (welcome credits once at sign-up)",
+  "watermark@691b0e16": "None (official: no watermark on free exports)",
+  "commercialUse@2014b3a5": "Unknown — the pricing FAQ says free plan output becomes public domain, while the commercial page asks for attribution to N4D. Private models and ownership are paid",
+  "signup@e58d3979": "Google / X / WeChat / email",
+  "korea@729f3f51": "Unknown (no regional limits mentioned)",
+  "notes@131a03dd": "Free users can download only untextured (blank) .obj, .fbx, .glb and .stl files; PBR textures are paid (official free generator page). Low job priority. The pricing page shows only \"-\" for credits in the free column, so the 50 weekly credits are based on the feature page. Credits for failed generations are refunded automatically. Inviting friends gives extra credits (per an older guide).",
+  "howTo@355b5c8a": "Sign up at neural4d.com with Google, X, email, etc.",
+  "howTo@a11444a7": "Choose Image to 3D or Text to 3D and enter an image (a single object on a simple background is recommended) or a prompt to generate (10 credits each).",
+  "howTo@dcf4e3b8": "Download the result without textures as OBJ, GLB, STL, etc. (textures cost extra credits, and downloading them is paid).",
+  "tags@3b183dae": "weekly refill",
+  "tags@f722286b": "login required",
+  "tags@dfda6373": "image to 3D",
+  "tags@32b7aa70": "text to 3D",
+  "tags@8103e666": "no watermark",
+  "tags@8b4b3709": "paid textures",
+  "source@ac3a6a54": "Neural4D Pricing (free ≈20 models a month, 10 credits per generation, free output is public domain)",
+  "source@965872e0": "Neural4D Free 3D Model Generator (50 credits a week, free users download untextured models)",
+  "source@fc695ecf": "How to Use Neural4D (free credits given automatically at sign-up)"
+}

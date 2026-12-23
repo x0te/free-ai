@@ -1,0 +1,19 @@
+{
+  "headline@4ed4ca98": "Grok Imagine: officially free covers only chat and voice, with images and video from paid Plus (in September some reported 1 a day still worked)",
+  "description@d2ea2369": "xAI's image and video generation feature. In early 2026 dozens a day were free, but free generation was blocked on March 19. It partly returned on August 21 at about 1 video a day, but since September 5 it varies by account, with some dropping back to 0.",
+  "quota@d88ced0b": "The free tier in the official FAQ mentions only chat and voice, and the price list shows Imagine from Plus. In September 2026 free accounts reported 1 or 0 six-second 480p videos a day",
+  "reset@d27e7347": "Unknown",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@9587fcf0": "X or Grok (xAI) account",
+  "korea@0254411c": "Yes (grok.com, X app)",
+  "notes@62dddb38": "On 2026-12-23, requests without login showed only a sign-up prompt. We could not confirm whether it currently works on a free account.",
+  "howTo@ae451443": "Log in at grok.com or in Grok in the X app",
+  "howTo@9410daf9": "In the Imagine menu, enter a prompt or image and generate in Video mode",
+  "howTo@dd311a0c": "If a paid plan notice appears, free video is blocked on that account",
+  "tags@3bcf7252": "unstable",
+  "tags@f722286b": "login required",
+  "tags@aaba9de0": "limited",
+  "tags@f69edf4b": "low resolution",
+  "source@8e1aa2c5": "Grok plans"
+}

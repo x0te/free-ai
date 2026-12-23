@@ -1,0 +1,19 @@
+{
+  "headline@8bc65c84": "Free On-Demand account → up to 70 minutes of speech synthesis + 5 custom voices, commercial use allowed",
+  "description@22d45390": "A real-time speech synthesis service where you can direct emotion and tone. The free account includes up to 70 minutes of speech synthesis, and you can also try voice cloning and voice design. It supports several languages including Korean.",
+  "quota@07fd4b24": "The On-Demand account includes up to 70 minutes of speech synthesis and up to 5 custom voices",
+  "reset@8532bba8": "Unknown (the official docs do not say whether it refills monthly)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@9c09e21b": "Allowed (the On-Demand plan includes a commercial license)",
+  "signup@a733ec53": "Inworld account",
+  "korea@a5b9ea3c": "The site opens in Korea (sign-up step not checked)",
+  "notes@cd6e730d": "Beyond the included amount you are charged for usage. Free accounts may have lower limits, such as on concurrent generation. Some advanced language models need a registered card.",
+  "howTo@7e418aaf": "Sign up at inworld.ai.",
+  "howTo@4ce23c01": "Choose a voice and language in TTS Playground.",
+  "howTo@08af2043": "Enter text to make audio and save it.",
+  "tags@3a17b2f2": "voice cloning",
+  "tags@78e87a77": "Korean supported",
+  "tags@d7998a8a": "commercial use",
+  "source@705e3bd2": "Inworld pricing (official)",
+  "source@7ee48601": "Inworld billing docs (official)"
+}

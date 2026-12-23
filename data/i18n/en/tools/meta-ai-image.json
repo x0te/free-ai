@@ -1,0 +1,20 @@
+{
+  "headline@e03c1b7b": "Meta AI (Muse Image) → free (about 25 images a day reported; launched in Korea in May 2026)",
+  "description@08383f2d": "Make images and edit photos in Meta's AI chatbot Meta AI (meta.ai, the Meta AI app, Instagram, WhatsApp). In July 2026 \"Muse Image\", the first image model from Meta Superintelligence Labs (MSL), was released, and it connects directly to Instagram Stories and more. Meta AI officially launched in Korea in May 2026.",
+  "quota@da59204d": "Official figure not published (\"everyday use is free\"). When you hit the limit, you are told to upgrade to Meta One or wait for a refill. Independent testing reports about 25 images a day",
+  "reset@15ae8a11": "Daily (\"daily free usage limit\" in the official help; reported as rolling)",
+  "watermark@84585820": "Visible \"Imagined with Meta AI\" watermark reported + invisible mark (Content Seal)",
+  "commercialUse@eab25276": "Unknown (follows Meta's terms)",
+  "signup@1ac0a44e": "Meta account (Facebook, Instagram, etc.)",
+  "korea@b99ec113": "Yes (launched in Korea 2026-05-13, including image generation). The new Muse Image model, however, reached some countries first",
+  "notes@1f0f5eab": "The paid subscription Meta One launched worldwide on September 15, 2026 (Core $7.99 a month, Premium $19.99 a month). Meta said \"Meta AI remains free for everyday use\", and subscribing raises image and video generation limits. You cannot choose a model. One feature lets people tag public Instagram photos to use them in images (you can opt out).",
+  "howTo@19a22d17": "Log in with a Meta account at meta.ai or in the Meta AI app (the Meta AI chat in Instagram and WhatsApp also works)",
+  "howTo@e2777ae7": "Type \"Imagine ~\" or \"make an image of ~\"",
+  "howTo@b4f4769a": "Edit or animate the result, or share it to your story",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@1f20153a": "watermark",
+  "tags@78e87a77": "Korean supported",
+  "source@adbe82a9": "Meta AI lands in Korea… based on its own model \"Muse Spark\" (Korean)",
+  "source@348a3607": "Meta launches image generation model \"Muse Image\" - ETNews (Korean)"
+}

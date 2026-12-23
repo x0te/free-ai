@@ -1,0 +1,17 @@
+{
+  "headline@a9be74a6": "Vheer free: generate and download images with Vheer Quality, no login, no watermark",
+  "description@a3fae90f": "An image generation and editing site you use right in the browser without signing up. Paid plans and credits are gone and it is now \"100% free\", with a single in-house model, Vheer Quality.",
+  "quota@5e01dfdf": "Free (the official page gives no usage limit)",
+  "reset@e7d77a94": "Unknown (no limit stated)",
+  "watermark@3957f4a5": "None (official information)",
+  "commercialUse@9d04e471": "Stated as allowed (official FAQ: \"can be used for commercial purposes, depending on the licensing options\")",
+  "signup@1a8a15d8": "No login needed (login to save history)",
+  "korea@9614672b": "Yes",
+  "notes@14febb9b": "On 2026-12-23 we confirmed it by generating one 1K image without login. The page has ads.",
+  "howTo@770b48e9": "Go to vheer.com/ai-text-to-image",
+  "howTo@d8dd52b5": "Enter a prompt and click Generate (up to about 2 minutes)",
+  "howTo@83fd5212": "Download the result right away (results without login are not saved)",
+  "tags@18d8b9e7": "no login",
+  "tags@8103e666": "no watermark",
+  "source@0018e974": "Vheer text to image"
+}

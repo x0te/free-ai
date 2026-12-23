@@ -1,0 +1,19 @@
+{
+  "headline@88dd4bbf": "Civitai free: generate with community models and LoRAs using Buzz earned daily (25 boost + up to 100 for reactions, etc.)",
+  "description@b399fdf3": "The world's largest community for sharing open-source image models and LoRAs, where you can run countless community models right in the on-site generator. Without paying, you can collect Buzz (the site currency) by visiting and being active each day and spend it on generation.",
+  "models@e1c0dc47": "SDXL and SD1.5 community checkpoints/LoRAs",
+  "models@c6041745": "Flux family",
+  "quota@20a221f9": "Daily: Daily Boost 25 Buzz (claimed in the generator) + 2 Buzz per image reaction (up to 100 a day) + 25 for your first post + 1 Buzz per ad watched (up to 100 a day), etc. — about 150–250 Buzz a day depending on activity",
+  "reset@0e55d35e": "Daily (UTC)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@209c6af0": "License differs by model",
+  "signup@585112b1": "Email/Google/Discord account",
+  "korea@9614672b": "Yes",
+  "notes@d7c9a911": "Buzz per image varies with model, resolution and settings. Unrestricted (adult) content generation has been split off to civitai.red. Paid membership starts at Bronze $10 (10,000 Buzz a month). Earning amounts are based on the reward settings in Civitai's open-source code.",
+  "howTo@cedac8b9": "Sign up at civitai.com",
+  "howTo@fdc12e3c": "Open Generate at the top, claim Daily Boost Buzz, and react to images to earn more",
+  "howTo@4369eaa8": "Choose a checkpoint/LoRA and generate with Buzz",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@d04728b6": "community models"
+}

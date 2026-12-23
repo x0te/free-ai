@@ -1,0 +1,18 @@
+{
+  "headline@9fa78cf2": "Felo free: 200 credits a day → 4 Nano Banana, 2 Nano Banana 2 (1K) or 5 Nano Banana 2 Lite images a day",
+  "description@6eb2f7d6": "The AI search service Felo includes image generation, so even free accounts can use Nano Banana and GPT Image with the 200 credits they get each day. Korean guides to using Nano Banana for free also mention it as an alternative place to use it.",
+  "quota@81fd78e4": "200 bonus credits a day (1 credit ≈ $0.001). Cost per image: Nano Banana 50, Nano Banana 2 0.5K 50 / 1K 70 / 2K 100, Nano Banana 2 Lite (1K) 40, GPT Image 1.5 150 (temporary 50% discount price). That is about 4 Nano Banana, 2 Nano Banana 2 (1K), 5 Nano Banana 2 Lite or 1 GPT Image 1.5 image a day",
+  "reset@d61eff59": "Daily (resets at midnight, no rollover)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@e2fd9b2d": "Felo account (Google, etc.), no card needed",
+  "korea@9614672b": "Yes",
+  "notes@942269dc": "Credits are shared with other features such as search (Pro Search 15 credits) and research. Not included for free: AI Designer, AI Slides, custom agents, video, API. Advanced models such as Nano Banana Pro (175 credits for 1K/2K, discount price), GPT-6 Astra and Claude Fable are \"limited\" on free.",
+  "howTo@1bb2bbc6": "Sign up or log in at felo.ai",
+  "howTo@1b3229ff": "In Image Generation, select Nano Banana 2 or GPT Image",
+  "howTo@7133d9fd": "Generate within 200 credits a day",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@fd32258c": "AI search",
+  "source@9d90f543": "A practical guide to unlimited image generation with Nano Banana Pro (Tenorshare, Korean)"
+}

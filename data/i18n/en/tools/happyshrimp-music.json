@@ -1,0 +1,21 @@
+{
+  "headline@4902c5ed": "HappyShrimp (Alibaba): 120 credits for logging in daily ≈ about 6 songs a day + 320 credits at sign-up, MP3 downloads",
+  "description@414c2726": "An AI composition service that Alibaba released in beta in August 2026, opening it both within China and on an international website. Describe a mood, story and vocal style in plain language and it makes a complete song with lyrics, melody, arrangement and vocals. It later added the V1.1 model (\"Clearer words\"), said to make lyrics easier to understand.",
+  "models@172892cb": "HappyShrimp V1.1 (free trial)",
+  "quota@8d38781e": "320 credits at sign-up + 120 credits for each daily login. Converting from the paid price list (3,000 credits = up to 150 songs), a song is about 20 credits → about 6 songs a day, and about 16 from the sign-up bonus (2 songs per generation)",
+  "reset@dd1185d4": "Daily (given on login)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@b2217861": "Appears not allowed — in the price list \"commercial rights to newly made songs\" is a paid item (from Standard $5/month). As it is in beta, the detailed license policy is not yet published",
+  "signup@e31d92fe": "Account required (login)",
+  "korea@becd0b5b": "Yes (international website; there are songs with Korean titles — Korean pronunciation quality unconfirmed)",
+  "notes@f4e1d39d": "Free: 2 tasks at once, MP3 downloads, free trial of the latest V1.1 (per the price list). WAV and MP4 downloads and the priority queue appear to be paid. Policies may change as it is in beta. The terms page reportedly says sign-up credits expire 24 hours after they are issued (third party, unconfirmed) — it is safer to use them right after signing up. A broad license clause over your content has also been pointed out.",
+  "howTo@a9444e22": "Go to happyshrimp.ai and sign up (320 bonus credits)",
+  "howTo@d392105b": "Log in daily for 120 credits",
+  "howTo@6f9879ef": "Enter a prompt or lyrics (choose Smart Lyrics or Instrumental) → pick one of the 2 songs and download as MP3",
+  "tags@840ed9fa": "daily refill",
+  "tags@5c8cae84": "vocal songs",
+  "tags@a1fb7b11": "downloadable",
+  "tags@f722286b": "login required",
+  "tags@88400991": "new",
+  "tags@9478ba7d": "beta"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@4a224aec": "Ideogram: accounts created since 2026-11-26 get no free credits (only earlier accounts and creator-badge accounts keep 30 credits a week)",
+  "description@e367cdbd": "A service known for drawing text (typography) in images accurately. The latest Ideogram 4.0 improves transparent backgrounds, style control and editing stability. It suits posters, logos and thumbnail text.",
+  "quota@46b6b7fa": "New sign-ups (after 2026-11-26 03:30 UTC, without a creator badge) get 0 free credits. Accounts that signed up earlier and were receiving free credits keep 30 a week (per reports on the official docs). Connecting Google or Apple does not give credits either",
+  "reset@a07c1033": "Weekly",
+  "watermark@ce54ca63": "None/unknown",
+  "commercialUse@85d4503b": "Ideogram claims no ownership of output (can be used if you follow the terms)",
+  "signup@24f2badf": "New users cannot generate for free (existing accounts only)",
+  "korea@9614672b": "Yes",
+  "notes@8bd68d5d": "Free credits for new accounts were abolished as of 2026-11-26 — confirmed in the official docs (from search snippets). Existing free accounts and creator-badge accounts keep theirs. This entry is due to be deleted 30 days after it was marked ended (2026-12-09).",
+  "howTo@9a64b1a7": "Sign up at ideogram.ai with a Google or Apple account (Microsoft and email sign-ups get no free credits)",
+  "howTo@891c8327": "Put the text you want in quotation marks in the prompt and select a model (4.0/Auto)",
+  "howTo@0e9ca6ac": "Download the result",
+  "tags@3b183dae": "weekly refill",
+  "tags@f722286b": "login required",
+  "tags@18670403": "text rendering",
+  "tags@ef1fda17": "public gallery",
+  "source@e452a7f2": "Ideogram Docs - Signup and registration (no free credits for new accounts since 2026-11-26)",
+  "source@93d4d40b": "Ideogram Docs - Free plan 30 credits/week (Google and Apple sign-ups only, as checked 2026-10-15)",
+  "source@2ef529dd": "Ideogram Docs (full documentation)"
+}

@@ -1,0 +1,20 @@
+{
+  "headline@1aff4e9e": "LuvVoice free TTS: 10,000 characters a month, 200+ voices in about 70 languages including Korean, commercial use allowed",
+  "description@ff1b8773": "A simple TTS site that turns text pasted in the browser into an audio file. It offers many languages and voices for free and is used for draft YouTube narration and study audio.",
+  "models@25b59932": "200+ voices, 70+ languages (TTS engine not disclosed)",
+  "quota@3b5869e4": "10,000 characters a month (official price list), 200+ voices, 1 cloned voice (500 dedicated credits/month)",
+  "reset@6154acb5": "Monthly",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@f7ef9f81": "Allowed (free column of the official price list: \"Unlimited commercial rights\")",
+  "signup@be6b837d": "Basic conversion appears to work without login (3,000-character input box when not logged in, \"Login for more\"); up to 20,000 characters at a time when logged in or paid",
+  "korea@14189aa8": "Yes (Korean(Korea) voice option, Korean page luvvoice.com/kr)",
+  "notes@d488f42f": "Official price list checked 2026-12-23. Free has ads and captchas, and files are kept for 30 days. The source of the TTS engine is not disclosed.",
+  "howTo@7c739b22": "Go to luvvoice.com",
+  "howTo@360dacf8": "Choose a language and voice and enter text",
+  "howTo@39c7f90f": "Convert and download as MP3",
+  "tags@3485154d": "monthly refill",
+  "tags@06c7ef4c": "multilingual",
+  "tags@78e87a77": "Korean supported",
+  "tags@18d8b9e7": "no login",
+  "source@63147b56": "LuvVoice pricing"
+}

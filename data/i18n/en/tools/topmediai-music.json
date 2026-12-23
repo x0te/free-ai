@@ -1,0 +1,19 @@
+{
+  "headline@b9b77d43": "TopMediai free: a taste of the v6-mini model with a few credits (free limit unclear, effectively a demo)",
+  "description@f1e28abf": "A credit-based platform bundling music, voice and video tools. It supports easy, custom, soundtrack, reference and singer modes and AI covers, but free accounts are limited to the lowest model and low-quality output.",
+  "models@188940ca": "TopMediai v6-mini (model marked as free)",
+  "quota@acceb3ec": "A small amount of free credits — no official figure (5 a day according to past reviews). On the current creation screen v6-mini costs 20 credits per 2 songs, so how many songs you can make for free is unclear",
+  "reset@f277628d": "Daily (reported)",
+  "watermark@a7f43d34": "Yes (watermark on free output, reported)",
+  "commercialUse@157db4ee": "Not allowed (free songs are for personal, non-commercial use)",
+  "signup@345e4634": "Email or Google account",
+  "korea@2b9eeaf3": "Yes (Korean site kr.topmediai.com)",
+  "notes@36db7b5b": "The old free model V3.5 is gone from the model list, which now shows only v6 Pro (70 credits for 2 songs), v6-wild Pro (50) and v6-mini (20). v6-mini is described as \"A free, more efficient version of premium\". Song length is selectable from 30 seconds to 6 minutes. Credits are shared with video and voice tools.",
+  "howTo@37248a57": "Go to AI Music at topmediai.com and sign up",
+  "howTo@8f7d140b": "Enter a prompt or lyrics in Easy or Custom mode",
+  "howTo@e3273904": "Preview or save as MP3 after generating",
+  "tags@840ed9fa": "daily refill",
+  "tags@1f20153a": "watermark",
+  "tags@f722286b": "login required",
+  "tags@b1beab1e": "demo-level"
+}

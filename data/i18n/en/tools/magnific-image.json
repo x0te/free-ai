@@ -1,0 +1,22 @@
+{
+  "platform@a3a4259f": "Magnific (formerly Freepik)",
+  "headline@7770f8b2": "Magnific (formerly Freepik) free: up to about 20 images a day with its own model (Nano Banana, Seedream and others are paid)",
+  "description@1afbab47": "Freepik rebranded as Magnific in April 2026, bringing stock, image, video and audio AI tools together. Paid plans use more than 30 models such as Nano Banana, Seedream, Flux and GPT Image, but free accounts can use only the in-house \"Auto\" model in small daily amounts. It suits personal work that mixes stock assets and AI generation.",
+  "models@6a8f03a7": "Magnific in-house image model (Auto)",
+  "models@a0013edb": "Mystic, etc.",
+  "quota@97b8082e": "Up to about 20 AI images a day with the in-house model + 10 free stock downloads a day",
+  "reset@6b1cfdef": "Daily",
+  "watermark@12ba1fbe": "Unknown (attribution required when using stock)",
+  "commercialUse@8ecce5e0": "Not allowed — personal, non-commercial use only, attribution required",
+  "signup@7184cedc": "Free account (email/Google, etc.), no card needed",
+  "korea@9614672b": "Yes",
+  "notes@8505e77e": "Paid only: all premium models such as Nano Banana Pro/2, Seedream, Flux, GPT Image and Kling. The free plan has no AI credit balance to spend freely and cannot buy more. As of 2026-09-30 the official pricing page (magnific.com/pricing) has no free plan card (starts at Premium $20). However, the official help article \"How can I use the AI tools as a free user?\" and several reviews say free accounts get 20 images a day with the in-house model. freepik.com redirects to magnific.com.",
+  "howTo@742fa570": "Go to magnific.com and sign up for a free account",
+  "howTo@a72adb50": "In AI Image Generator, leave the model on Auto (free) and enter a prompt",
+  "howTo@f3f810a4": "Generate and download within the daily limit (about 20 images)",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@8b07f234": "non-commercial only",
+  "tags@0b70bbed": "in-house model only",
+  "source@0af20847": "Free AI Image Generator | Magnific (FAQ: free plan daily quota)"
+}

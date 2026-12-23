@@ -1,0 +1,21 @@
+{
+  "headline@1a5b26bb": "Tensor.Art free: credits refilled daily (reported 50/day) for images with SD and FLUX community models and LoRAs (watermark reported)",
+  "description@f3e08715": "An image generation site where, as with Civitai and SeaArt, you pick Stable Diffusion and FLUX family models and LoRAs uploaded by users and run them online. Free accounts also get credits refilled daily to make pictures with community models. The cost depends on model, resolution and steps.",
+  "models@ed3789b1": "Community models and LoRAs in the SD 1.5, SDXL and FLUX families (10,000+)",
+  "quota@8582a1ed": "Free credits daily (many reviews say 50 a day, some report 100 — no official figure confirmed). Cost per image depends on model, resolution and steps",
+  "reset@49979ba7": "Daily (reported: every 24 hours)",
+  "watermark@cf0a7c3d": "Visible watermark (reported)",
+  "commercialUse@f9d64b14": "Depends on each model's license (reported — set by each model's license, not the platform)",
+  "signup@99941d7a": "Account sign-up required (no card needed)",
+  "korea@729f3f51": "Unknown (no regional limits mentioned)",
+  "notes@d3b3513a": "Reported for free: maximum resolution 1536×1024, 1–2 tasks at once, images kept 14 days. Complaints about busy servers at peak times are common. Pro from about $9.90 a month with 300 credits a day (reported). The official site blocks bots (Cloudflare), so we could not check it directly.",
+  "howTo@3296fbfc": "Sign up at tensor.art.",
+  "howTo@96d3e4b4": "Pick a checkpoint or LoRA from the model list and click \"Run\".",
+  "howTo@7b60b4de": "Keeping resolution and steps low lets you make more with the daily credits.",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@d04728b6": "community models",
+  "tags@1f20153a": "watermark",
+  "source@191abbba": "Tensor.Art Review 2026 (aisotools — free credits renewed daily, commercial use per model license)",
+  "source@24999eed": "Tensor Art (Tools for Humans — free 50 credits a day, 24-hour reset, watermark on free output, max 1536×1024)"
+}

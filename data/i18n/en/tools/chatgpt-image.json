@@ -1,0 +1,18 @@
+{
+  "headline@5f1fa806": "ChatGPT Images 2.5 → available to free accounts (about 2–3 images a day reported)",
+  "description@9dd6c79c": "Make images in the ChatGPT chat and revise them several times. Images 2.5, released September 8, 2026, is up to 50% faster than 2.0, keeps people from reference photos more consistent, and can now draw from a sketch. It is strong at posters and infographics with text.",
+  "quota@bbeb2eef": "OpenAI does not publish a free figure. Community reports say about 2–3 images per rolling 24 hours. Text chat has been unlimited since August 2026, but images have a separate limit",
+  "reset@908c8742": "Rolling (refills at the time shown in the app's message, not at midnight)",
+  "watermark@b9044a44": "No visible watermark. Includes C2PA metadata and an invisible watermark",
+  "commercialUse@5a9954fc": "Under OpenAI's terms, rights to the output belong to the user (commercial use allowed if you follow the policies)",
+  "signup@3a92a065": "OpenAI account (email, Google, Apple, etc.)",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@b605682d": "Free users may be slower within the limit, with waits at peak times. Image generation with advanced reasoning (Thinking) and high-resolution options is more generous on paid plans. Some reports describe the free image limit as weekly. One test in 2026-10 reported a free account generating more than 20 images in a day with no limit message (it varies widely, and there is no official figure).",
+  "howTo@095fd80d": "Log in at chatgpt.com and go to the \"Images\" menu on the left, or type \"make an image\" in the chat",
+  "howTo@e020daff": "Describe the scene, style and text you want in detail, attaching a photo or sketch if needed",
+  "howTo@c92d583f": "Select the result, add instructions to refine it, then download",
+  "tags@132511ed": "small limit",
+  "tags@f722286b": "login required",
+  "tags@78e87a77": "Korean supported",
+  "tags@d7998a8a": "commercial use"
+}

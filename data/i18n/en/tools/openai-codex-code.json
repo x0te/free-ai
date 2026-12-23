@@ -1,0 +1,18 @@
+{
+  "headline@84742308": "Free ChatGPT account → light coding tasks with Codex in the ChatGPT desktop app (GPT-6 Luna at Standard speed, limit not published)",
+  "description@21ffe8e8": "Codex, OpenAI's coding agent, reads and edits code and runs commands in a desktop app, CLI, IDE extension and on the web (cloud). The official pricing information includes Codex in the ChatGPT Free plan, but free users are limited to \"quick coding tasks\" with GPT-6 Luna in the ChatGPT desktop app. The free limit is not published, and many say it is hit quickly on the first real task, so treat it as a taste.",
+  "quota@2a6b4066": "Figure not published. The official pricing page describes it only as for trying \"quick coding tasks\", and free users reportedly cannot buy extra usage",
+  "reset@ac3b81d9": "Unknown (paid plans have a 5-hour window + weekly limit; no official figure for free users)",
+  "watermark@5207bb2a": "Not applicable (code generation)",
+  "commercialUse@3832d435": "Unknown (no explicit ban)",
+  "signup@3dd01935": "ChatGPT account",
+  "korea@9614672b": "Yes",
+  "notes@6b3082ba": "Official pricing: Free and Go get only GPT-6 Luna (Standard speed) in the ChatGPT desktop app, rolling out gradually. Codex CLI, the IDE extension, web (cloud) tasks, automatic code review and Slack integration are described for Plus and above, and free users are reported to have no CLI access. Image generation inside Codex is not available for free either",
+  "howTo@09d777bf": "Log in with a free account at chatgpt.com",
+  "howTo@25383593": "Install the ChatGPT desktop app and open Codex (rolling out gradually to free users)",
+  "howTo@24ed4e5e": "Open a working folder and start with a simple edit",
+  "tags@0250bcd8": "coding agent",
+  "tags@1efa0404": "limit not published",
+  "tags@f703083e": "trial",
+  "tags@f722286b": "login required"
+}

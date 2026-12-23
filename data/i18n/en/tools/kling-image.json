@@ -1,0 +1,21 @@
+{
+  "headline@a025a179": "Kling images: per official pricing the free (Basic) plan has no monthly credits, and daily credits are a subscriber benefit — do not count on free generation",
+  "description@6e20ff3f": "A video and image generation platform by China's Kuaishou. It is known for its video models, but Kling Image 3.0 also supports cinematic realistic images, consistent characters from references and storyboards. You can turn the images straight into videos.",
+  "quota@8d8ff172": "Officially: Basic has no monthly credits, and daily credits are for subscribers. The 66 daily credits mentioned earlier could not be found in the official pricing",
+  "reset@d27e7347": "Unknown",
+  "watermark@2c1c7962": "Visible watermark (Kling logo)",
+  "commercialUse@f26ca991": "Not allowed (free plan is for personal use only)",
+  "signup@e4809fb3": "Email, Google, etc.",
+  "korea@6382b7ad": "Yes (global version)",
+  "notes@3a81373c": "Checked 2026-12-23: Basic (free) in the plan table on the official blog has no monthly credits and is non-commercial, and the official pricing page lists daily free credits as a subscriber benefit (Daily Free Credits for Subscribers). Many outside articles still say 66 credits a day, so check the actual amount on the credits screen after logging in.",
+  "howTo@944e3f85": "Sign up at kling.ai (formerly klingai.com/global)",
+  "howTo@74b69be7": "Select Kling Image 3.0 in the AI Images menu",
+  "howTo@29050cb9": "Enter a prompt or reference and generate (check the credit cost)",
+  "tags@f722286b": "login required",
+  "tags@1f20153a": "watermark",
+  "tags@4af0e691": "non-commercial",
+  "tags@de946e62": "works with video",
+  "source@bd4acb1e": "Kling membership pricing",
+  "source@a21a74df": "Kling credit guide (plan table)",
+  "source@8f363497": "Conflicting reports on the Kling AI free plan (no daily Basic credits vs 66/day)"
+}

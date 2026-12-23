@@ -1,0 +1,21 @@
+{
+  "headline@24b2e5dd": "Perplexity free: AI search with sources once you log in; a small number of advanced searches and deep research runs a day",
+  "description@f70452e0": "An AI search engine that searches the web and answers with sources (citations). You can type a question on the first screen, but must log in to see the answer. Free accounts are limited to the basic model, with daily limits on advanced search and deep research. It also offers a free AI browser, Comet (Windows, macOS, mobile).",
+  "models@e95d0571": "Basic search model (model choice needs Pro or higher)",
+  "quota@c1f1a291": "Basic search is effectively unlimited; advanced (Pro) search and deep research are limited to a small number a day — exact numbers are not officially published (check your account screen)",
+  "reset@6b1cfdef": "Daily",
+  "watermark@acb4a24f": "None (text output)",
+  "commercialUse@4eab51b1": "Unknown (check Perplexity's terms)",
+  "signup@0d6b65a4": "Google/Apple/email account (on 2026-12-23 asking without login was blocked with \"Sign in to continue\")",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@0a305c48": "Choosing a model yourself, Labs (making documents and apps) and higher deep research limits need Pro ($20) or above. The free Pro offer through Korean carrier SKT has changed its conditions several times, so check the carrier's notices.",
+  "howTo@9f423eff": "Log in at perplexity.ai with Google, Apple or email",
+  "howTo@8f06db55": "Enter a question → check the originals through the source links in the answer",
+  "howTo@38343303": "Use deep research mode within the daily limit",
+  "tags@4f7b5907": "cites sources",
+  "tags@f722286b": "login required",
+  "tags@840ed9fa": "daily refill",
+  "tags@78e87a77": "Korean supported",
+  "tags@fd30093c": "AI search",
+  "source@9ca82657": "How to use Perplexity: search modes, checking sources and plans - Juniappa Blog (Korean)"
+}

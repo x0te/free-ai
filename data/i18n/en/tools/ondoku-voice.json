@@ -1,0 +1,21 @@
+{
+  "platform@e3af0c23": "Ondoku (音読さん)",
+  "headline@264e1b86": "Ondoku: 1,000 characters a month of TTS without signing up / 5,000 with a free account, MP3 download — commercial use allowed with credit",
+  "description@e071ca86": "A web TTS service widely used in Japan, with voices in about 80 languages including Korean and results straight as MP3. It can also read text inside images and has a Chrome extension. Under the terms, free accounts too can publish and use the audio if they show the service name and link.",
+  "models@95aa6b53": "Ondoku speech synthesis (multilingual neural voices, engine not disclosed)",
+  "quota@b5e3ae9a": "1,000 characters a month without login, 5,000 with a free account",
+  "reset@330c7ed1": "Monthly (free accounts reset every 30 days from sign-up)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@e3cb43fd": "Allowed (conditional) — free accounts must show the \"Ondoku\" name and site link when publishing or distributing. Some uses, such as broadcast programs and audio content for distribution, need the business plan",
+  "signup@6179de56": "No login needed (email to sign up)",
+  "korea@13cab13b": "Yes (Korean UI and Korean voices)",
+  "notes@40dff26b": "Only 1 free account per person. Paid (from ¥980 a month) needs no credit. 5,000 characters a month is about one short video.",
+  "howTo@7c231534": "Go to ondoku3.com/ko (1,000 characters a month without signing up)",
+  "howTo@3bcd29a1": "Choose the language \"한국어 (대한민국)\" (Korean) and a voice, and adjust speed and pitch",
+  "howTo@f1f843a8": "Enter text → convert and download as MP3 (5,000 characters a month with a free account)",
+  "tags@18d8b9e7": "no login",
+  "tags@5dbb598f": "monthly refill",
+  "tags@78e87a77": "Korean supported",
+  "tags@0cef5a96": "commercial with attribution",
+  "source@8349753a": "Korean text reading software | Ondoku (5,000 characters with free sign-up, MP3 download)"
+}

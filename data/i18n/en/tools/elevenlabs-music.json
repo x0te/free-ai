@@ -1,0 +1,19 @@
+{
+  "headline@b3dc98b1": "ElevenLabs Music free: 10,000 credits a month ≈ about 11 minutes of music (3–5 songs), personal use only",
+  "description@4aaf995e": "The composition model from ElevenLabs, known for voice AI, trained on data licensed from record labels and publishers. It makes vocal and instrumental songs from prompts alone with section-by-section editing, and Music v2.5 became the default model on September 11, 2026. Free credits are shared with other features such as TTS and sound effects.",
+  "quota@f08f9410": "10,000 credits a month (a pool shared by all features) → about 11 minutes, 3–5 songs if used only for music",
+  "reset@6154acb5": "Monthly",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@053c01e1": "Not allowed — free is for personal, non-commercial use only; the commercial license starts with Starter ($6/month)",
+  "signup@b67a530a": "Email or Google account",
+  "korea@020fda6e": "Yes (but Korean is not listed among the music model's supported languages)",
+  "notes@722f3fac": "Songs from 3 seconds to 5 minutes. Using credits for TTS and sound effects leaves less for music. Names of specific artists or songs are not allowed.",
+  "howTo@0c48b76d": "Sign up at elevenlabs.io and select Music in the left menu",
+  "howTo@9eb673d2": "Enter the genre, mood and lyrics you want and set the length",
+  "howTo@2a65e32d": "Edit by section after generating, then download (personal use)",
+  "tags@5dbb598f": "monthly refill",
+  "tags@5c8cae84": "vocal songs",
+  "tags@b3684aee": "licensed training data",
+  "tags@f722286b": "login required",
+  "tags@c18759b8": "no commercial use"
+}

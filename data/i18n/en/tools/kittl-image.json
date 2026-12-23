@@ -1,0 +1,22 @@
+{
+  "headline@ddf1590d": "100 tokens once at sign-up → about 10–20 images (800px, personal use)",
+  "description@571bbaa5": "A design editor for T-shirts, logos and posters with image generation added. The free plan has no time limit, but AI tokens are given only once at sign-up. AI images made for free are public in the Kittl community.",
+  "models@86b83ef1": "Model name not disclosed (Standard image model on free)",
+  "quota@c2e008d8": "100 tokens given once. The pricing page says up to 20 images or 1 video, while the token help page says up to 10 standard images",
+  "reset@c6c36b04": "Once at sign-up (no refill)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@24ac0b27": "Not allowed (personal use only)",
+  "signup@887eeb07": "Kittl account",
+  "korea@a5b9ea3c": "The site opens in Korea (sign-up step not checked)",
+  "notes@5b70bbf4": "Export up to 800px, 72dpi PNG/JPG; up to 5 projects. The free plan help page also says up to 100 images, so the official documents disagree on the number.",
+  "howTo@01aaa041": "Sign up at kittl.com.",
+  "howTo@0cb3ceb8": "Open AI image generation in the editor and check the tokens per model.",
+  "howTo@c57698cc": "Put the image in your design and export as PNG or JPG.",
+  "tags@becc78b7": "once at sign-up",
+  "tags@1d0acaa4": "design integration",
+  "tags@ef1fda17": "public gallery",
+  "tags@4af0e691": "non-commercial",
+  "source@4954cc0a": "Kittl pricing (official)",
+  "source@b502022a": "Kittl free plan guide (official)",
+  "source@cb9c5247": "Kittl token guide (official)"
+}

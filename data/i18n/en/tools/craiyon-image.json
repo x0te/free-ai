@@ -1,0 +1,18 @@
+{
+  "platform@dfbe835e": "Craiyon (formerly DALL·E mini)",
+  "headline@53bd3deb": "Craiyon: free image generation without an account (limited quantity, watermark, commercial use allowed with attribution)",
+  "description@44c5b704": "A free image generation site that began as \"DALL·E mini\" in 2021. You can use it right away without an account, but free images carry a watermark and are public, and you have to wait when it is busy. High-quality models are paid only, so it is for light experiments.",
+  "quota@00774510": "A limited number of free images (official wording, figure not published). Editing your own photos, upscaling, SVG and video need credits",
+  "reset@0b613c21": "Unknown (ad-supported, queue-based)",
+  "watermark@6f11adbd": "Visible watermark (official)",
+  "commercialUse@73fcb9e3": "Allowed (official: free users are asked to credit craiyon.com)",
+  "signup@d59d780a": "No login needed (official: no account needed)",
+  "korea@d27e7347": "Unknown",
+  "notes@611ec2c4": "Official page checked 2026-12-23. Free images are public.",
+  "howTo@43b7b47e": "Go to craiyon.com (no sign-up needed).",
+  "howTo@938aa6c7": "Enter a prompt, choose a style and generate.",
+  "howTo@63f0178c": "Download the image you like (watermark included).",
+  "tags@18d8b9e7": "no login",
+  "tags@1f20153a": "watermark",
+  "tags@eb189282": "ads"
+}

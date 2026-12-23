@@ -1,0 +1,19 @@
+{
+  "headline@ff1f9518": "Meta AI app and Vibes app → generate and remix short AI videos free (official limit not published)",
+  "description@da6e13e6": "Meta's short-form feed just for AI video. You can make video from text, bring photos to life, and remix other people's AI videos with a different style or music. Results can be shared straight to Instagram and Facebook Stories/Reels, and it was split off into its own app in February 2026.",
+  "quota@f2529b52": "Free (official daily limit and clip length not published). Planned: basic use free + extra monthly credits with a subscription",
+  "reset@d27e7347": "Unknown",
+  "watermark@feb4cd7c": "AI label in metadata; a visible AI mark may be added when shared publicly",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@1d3ee688": "Meta account (Facebook/Instagram)",
+  "korea@69f9ccde": "Unknown (Meta AI and Vibes availability differs by country; official availability in Korea not confirmed)",
+  "notes@a2f1c34b": "Used in the Meta AI app, on meta.ai, and in the standalone Vibes app (being tested in some countries). Aspect ratios 1:1, 9:16, 16:9.",
+  "howTo@cb078827": "Open the Meta AI app or meta.ai and log in with a Meta account",
+  "howTo@b158f7c8": "In the Vibes tab choose \"Create\" (or \"Remix\" a video in the feed)",
+  "howTo@467b941f": "Enter a prompt or photo, generate, and share to Instagram/Facebook",
+  "tags@c01ff744": "completely free",
+  "tags@f722286b": "login required",
+  "tags@62c4066b": "remix",
+  "tags@91aa30ed": "short-form",
+  "tags@a2383d13": "region limits"
+}

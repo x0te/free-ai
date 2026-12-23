@@ -1,0 +1,19 @@
+{
+  "platform@7fde4167": "Claude (free plan)",
+  "headline@dd9f3fbb": "Free → coding chats with Sonnet 5.5 within a 5-hour limit, and mini web apps made and shared with Artifacts (Claude Code is paid)",
+  "description@4bea0ef4": "On Claude's free plan you can write and debug code in chat, and run web apps, games and charts made with Artifacts right beside the chat. You can publish an Artifact by link or remix other people's, and create and edit files through code execution. Claude Code, the terminal coding agent, is only for paid plans, Pro and up.",
+  "quota@5f8d5ef3": "Usage limit per 5 hours (message count varies with length and attachments; no official figure published)",
+  "reset@d5cf53a7": "Every 5 hours (rolling)",
+  "watermark@5207bb2a": "Not applicable (code generation)",
+  "commercialUse@3832d435": "Unknown (no explicit ban)",
+  "signup@b67a530a": "Email or Google account",
+  "korea@9614672b": "Yes",
+  "notes@d7868a50": "Free users get only Sonnet and Haiku (Opus is paid). No Claude Code or Claude Cowork. Chat data is used for training by default and can be turned off in settings",
+  "howTo@1bcef54b": "Go to claude.ai and sign up with an email or Google account",
+  "howTo@f6671e79": "Describe the app or tool you want, and the code and running preview are generated as an Artifact",
+  "howTo@f0a6b6a7": "Edit by chatting, then share a link with Publish",
+  "tags@f2d32a79": "5-hour refill",
+  "tags@9b3edba9": "mini apps",
+  "tags@78e87a77": "Korean supported",
+  "tags@f722286b": "login required"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@f261d859": "Free → 1 million tokens a month (up to 300,000 a day) + unlimited website hosting and DB",
+  "description@4669dbf1": "An app builder that runs a real development environment (WebContainer) in the browser, makes full-stack apps from prompts and hosts them right away. The free plan also supports public and private projects, databases and website hosting. It is token based, so note that each request uses more as your project grows.",
+  "models@803d8ccd": "Bolt agent",
+  "quota@d0688530": "1 million tokens a month, up to 300,000 a day. Simple apps are possible, but even one small MVP can take several million tokens",
+  "reset@dacedc13": "Daily (daily limit) + monthly (monthly limit), no rollover",
+  "watermark@27b01cc6": "Bolt branding on published sites",
+  "commercialUse@3832d435": "Unknown (no explicit ban)",
+  "signup@5ca6a33a": "Email, Google or GitHub account",
+  "korea@9614672b": "Yes",
+  "notes@14049431": "Free users get no custom domain, 10MB file uploads and about 333,000 web requests a month",
+  "howTo@b868a771": "Go to bolt.new and sign up",
+  "howTo@bbeab6ce": "Enter the app you want and the code and preview are generated",
+  "howTo@817c53b6": "Publish to a free hosting address with Deploy",
+  "tags@93c03f6f": "app builder",
+  "tags@cc0bedc6": "vibe coding",
+  "tags@840ed9fa": "daily refill",
+  "tags@fa6966b9": "free hosting",
+  "tags@4dbb5243": "branding shown",
+  "tags@f722286b": "login required"
+}

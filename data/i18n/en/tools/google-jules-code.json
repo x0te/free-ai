@@ -1,0 +1,18 @@
+{
+  "headline@e6dd5115": "No new tasks (read-only); service ends December 31, 2026",
+  "description@47a931cc": "Google's asynchronous coding agent. It is now read-only, so you can only view past tasks, and Google has announced that the service ends on December 31, 2026. Check any records you need before then.",
+  "quota@22140a19": "Ended (new tasks cannot be assigned; previously 15 free tasks a day)",
+  "reset@cafdc61b": "Ended",
+  "watermark@5207bb2a": "Not applicable (code generation)",
+  "commercialUse@3832d435": "Unknown (no explicit ban)",
+  "signup@f2774c7f": "Google account + linked GitHub account",
+  "korea@9614672b": "Yes",
+  "notes@04f0663d": "Past sessions can be viewed read-only until December 31, 2026. The official limits page still shows the old free limits.",
+  "howTo@4978abbc": "Check your past tasks at jules.google.com before December 31, 2026.",
+  "tags@840ed9fa": "daily refill",
+  "tags@3f4e7e16": "asynchronous agent",
+  "tags@1e6a7fb4": "GitHub integration",
+  "tags@ac645eec": "PR automation",
+  "tags@f722286b": "login required",
+  "source@149fe57a": "Jules shutdown notice (official screen)"
+}

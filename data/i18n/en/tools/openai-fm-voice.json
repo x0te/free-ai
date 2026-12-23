@@ -1,0 +1,19 @@
+{
+  "headline@d5e49c6f": "Free without login — generate and download gpt-4o-mini-tts voices right away with \"vibe\" instructions",
+  "description@0d925f11": "A TTS demo site released by OpenAI: choose a voice and add tone instructions (Vibe) such as \"calm support agent\" or \"sports commentator\" to have it read a sentence. You can listen and save without signing up, so it is good for testing voice tones. It can read Korean sentences too (at the level of Whisper's supported languages).",
+  "quota@0fa59aff": "Free trial without login (no official limit published; too many requests may be blocked)",
+  "reset@d27e7347": "Unknown",
+  "watermark@7b5e0ecf": "None (unknown)",
+  "commercialUse@fcdd00d0": "Unknown — under OpenAI's usage policy you must tell listeners that the voice is AI-generated",
+  "signup@596d88e9": "No login needed",
+  "korea@9614672b": "Yes",
+  "notes@28b98478": "As a demo site it does not suit long scripts or bulk generation. It has bot protection (Vercel security check), so open it in a browser. The source code is public under MIT.",
+  "howTo@d3587c88": "Go to openai.fm (no sign-up needed)",
+  "howTo@5b8a9786": "Choose a voice and a Vibe (tone) preset, or write your own instructions",
+  "howTo@6e10318f": "Enter a Korean script → listen with Play and save with Download",
+  "tags@18d8b9e7": "no login",
+  "tags@98a1bf67": "unlimited",
+  "tags@78e87a77": "Korean supported",
+  "tags@ac9d7edf": "demo",
+  "source@672478eb": "Text to speech | OpenAI API (mentions OpenAI.fm)"
+}

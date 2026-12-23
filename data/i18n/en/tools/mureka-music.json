@@ -1,0 +1,20 @@
+{
+  "headline@8f107b6d": "Mureka free: 50 Gold a day → up to 4 songs a day with the V7.5-all model (no downloads or commercial use)",
+  "description@73b73e6d": "An AI composition service affiliated with China's Kunlun Tech that makes vocal songs up to 5 minutes, supporting lyrics in 10 languages including Korean. Paid plans use the latest models such as V9.5, V9, V8 and O2, but free is only a taste with the V7.5 model.",
+  "models@db62e81b": "Mureka V9.5 (shows 1 free trial)",
+  "quota@6c73485b": "50 free Gold a day → up to 4 songs with the default model V7.5-all (official FAQ). The latest V9.5 in the creation panel shows \"1 Free\" (appears to be one free trial). Shared queue, 2 songs at once",
+  "reset@00107487": "Daily (unused Gold expires that day)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@623b78bf": "Not allowed — on the free plan downloads (subscribers only), commercial rights, extend, remix and stems are all locked",
+  "signup@70c4f3ad": "Account required (Google, etc.)",
+  "korea@8ab7e9b2": "Yes (Korean lyrics and UI supported)",
+  "notes@5e2bc21b": "Free is for listening on the site — official FAQ: \"downloading is a subscriber-only feature\". 20 extra Gold per invited friend. Higher models such as V9, V8, O2 and V7.6 are Pro only. V9.5 launched 8/31. The Chinese version (mureka.cn) may have different policies.",
+  "howTo@448238db": "Go to mureka.ai and log in",
+  "howTo@15031ecc": "Enter lyrics (Korean works) and a style, or set a reference",
+  "howTo@6e8bdde5": "Play the song on the site (downloads are paid)",
+  "tags@840ed9fa": "daily refill",
+  "tags@5c8cae84": "vocal songs",
+  "tags@78e87a77": "Korean supported",
+  "tags@d17511f4": "no downloads",
+  "tags@c18759b8": "no commercial use"
+}

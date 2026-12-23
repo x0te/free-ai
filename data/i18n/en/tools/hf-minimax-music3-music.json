@@ -1,0 +1,19 @@
+{
+  "headline@d012b4c0": "MiniMax Music 3 (Hugging Face): free demo of an open model for vocal songs up to 5 minutes",
+  "description@802eb31b": "The official demo of MiniMax-Music3, a composition model that China's MiniMax released with open weights on August 13, 2026. Enter lyrics and a music description and it makes a complete song (32kHz stereo) of up to 5 minutes, composed, arranged and mixed. It drew so much attention that dozens of derivative Spaces appeared in the community right after release.",
+  "quota@700eb390": "Hugging Face ZeroGPU quota: 2 GPU minutes a day without login, 5 with a free account (a few songs a day depending on length)",
+  "reset@501bd4c9": "Daily (resets 24 hours after first GPU use)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@59c1d92f": "Conditionally allowed — MiniMax-Music3 Community License: commercial products must show \"MiniMax-Music3\", separate permission is needed above $20 million annual revenue, and AI-generated content must be disclosed",
+  "signup@6e868ec8": "No login needed (login raises the quota)",
+  "korea@682514db": "Yes (quality of Korean lyrics unconfirmed)",
+  "notes@1ab2d926": "Examples are mainly English and Chinese. You can also use Music-3.0 on the MiniMax Audio website (minimax.io/audio/music) with 10,000 free credits a month (about 33 songs, shared with TTS) (separate entry). The MiniMax Music API for developers is marked discontinued. Running locally takes about 24GB VRAM (8GB class possible with offloading).",
+  "howTo@ece49d20": "Go to huggingface.co/spaces/MiniMaxAI/MiniMax-Music3",
+  "howTo@fafde92c": "Enter lyrics and a description of the song style (genre, tempo, vocals)",
+  "howTo@d6e2bf72": "Play and download the WAV result",
+  "tags@15a0c464": "open source",
+  "tags@18d8b9e7": "no login",
+  "tags@5c8cae84": "vocal songs",
+  "tags@88400991": "new",
+  "tags@90913dad": "conditional commercial use"
+}

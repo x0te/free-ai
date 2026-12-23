@@ -1,0 +1,18 @@
+{
+  "headline@de778682": "Gemini 3.8 Flash TTS free with just a Google account — 130+ languages (including Korean), two-speaker dialogue, no charge (only a request limit)",
+  "description@fb729920": "In the speech generation (Generate speech) playground of Google AI Studio you can use the latest Gemini TTS models for free. Gemini 3.8 Flash TTS, launched September 23, 2026, lets you direct the tone of each line, insert vocal events such as laughs and sighs, and generate a dialogue with up to 2 speakers in one go. You can also call it from code with a free-tier API key.",
+  "quota@d43e68c3": "On the free tier, both input and output of Gemini 3.8 Flash TTS / 3.8 Flash-Lite TTS / 3.1 Flash TTS Preview are \"free\". Per-minute and daily request limits are shown only in the AI Studio console per project (no public table) — community members report very low free TTS limits (e.g. the 3.1 Flash TTS \"limit: 3\" error)",
+  "reset@ffbd2e17": "Daily (daily request limit) + per-minute limit",
+  "watermark@87bc6203": "SynthID (inaudible watermark) only",
+  "commercialUse@92685018": "Unclear — free-tier input and output are used to improve Google products. The paid tier is recommended for commercial services",
+  "signup@116943e5": "Google account",
+  "korea@fbcf9a2c": "Yes (Korean is in the list of supported languages)",
+  "notes@2e1fb43f": "Gemini 2.5 Pro Preview TTS is not on the free tier. 3.8 Flash TTS input is limited to 8,192 tokens. 30 basic voices + an extended voice library (2,000+), voice design and voice cloning (needs a 30-second sample + spoken consent) — cloning is not offered in some regions (EEA, UK, India, etc.), and how much of it the free tier covers is unknown.",
+  "howTo@b2015b0e": "Go to aistudio.google.com and log in with a Google account",
+  "howTo@e5951a00": "Select Generate speech in the left menu and set the model to Gemini 3.8 Flash TTS",
+  "howTo@f60b71b0": "Enter style instructions and a Korean script (set Speaker 1/2 for a two-person dialogue) → Run → download the audio",
+  "tags@840ed9fa": "daily refill",
+  "tags@78e87a77": "Korean supported",
+  "tags@f722286b": "login required",
+  "tags@705ddf10": "multi-speaker"
+}

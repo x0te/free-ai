@@ -1,0 +1,20 @@
+{
+  "headline@e5079e92": "10 free a month → generate models for 3D printing and download STL or OBJ (non-commercial)",
+  "description@f287a1ff": "A site that uses AI to make models for 3D printers. Free accounts can make up to 10 a month at basic resolution and download them as STL and OBJ. Text-to-CAD mode, high resolution and commercial use are paid.",
+  "models@9c90259c": "Model name not disclosed",
+  "quota@1a3aaa1f": "10 basic AI generations a month",
+  "reset@6154acb5": "Monthly",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@fd969b14": "Not allowed (commercial rights start with paid plans)",
+  "signup@b3a9eb16": "Google account / email, no card needed",
+  "korea@a5b9ea3c": "The site opens in Korea (sign-up step not checked)",
+  "notes@8897de9d": "Basic resolution and standard queue. Text-to-CAD, printing design tools and GLB/PLY export are paid.",
+  "howTo@f55e8da0": "Sign up at printpal.io.",
+  "howTo@39a54c1b": "Describe the model you want or add an image, then generate.",
+  "howTo@52df45ed": "Download it as STL or OBJ and check it in your slicer.",
+  "tags@5dbb598f": "monthly refill",
+  "tags@6ca6b935": "3D printing",
+  "tags@c70ebcad": "no card needed",
+  "tags@4af0e691": "non-commercial",
+  "source@008bedf9": "PrintPal pricing (official)"
+}

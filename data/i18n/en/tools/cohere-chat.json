@@ -1,0 +1,17 @@
+{
+  "headline@1ee8f2f9": "Cohere free trial key: just sign up for 1,000 calls a month across all models, including Command A and Command A Reasoning (Chat 20 a minute)",
+  "description@796dea66": "The developer dashboard of Canada's Cohere, which gives you a free trial API key as soon as you sign up. The trial key works with all models and APIs, including the Command A family, and you can test them like a chat in the dashboard playground. Trial keys are for prototypes and testing.",
+  "quota@67f22bbf": "Trial key: 1,000 API calls a month, Chat models 20 a minute (Command A, A+, Reasoning, Vision, Translate, R family, North Mini Code). Embeddings 2,000 inputs a minute, speech recognition 5 a minute",
+  "reset@6154acb5": "Monthly",
+  "watermark@d58fa73a": "None",
+  "commercialUse@4848ad61": "Not allowed (trial keys are for testing and prototypes; commercial use needs a paid production key)",
+  "signup@c621dba9": "Cohere account sign-up, no card needed",
+  "korea@9614672b": "Yes",
+  "notes@a0826942": "New model variants such as Command A Reasoning are limited to 1,000 calls a month even with a production key, the same as a trial key. No community source found yet.",
+  "howTo@efeefb6b": "Sign up at dashboard.cohere.com (a trial key is issued automatically)",
+  "howTo@ef4042c3": "Select a model such as Command A in Playground and chat",
+  "howTo@c8885629": "Copy the trial key from the API Keys menu and connect it to other apps",
+  "tags@5dbb598f": "monthly refill",
+  "tags@c70ebcad": "no card needed",
+  "tags@f722286b": "login required"
+}

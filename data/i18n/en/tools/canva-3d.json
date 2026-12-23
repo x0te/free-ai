@@ -1,0 +1,21 @@
+{
+  "headline@0b15f6f8": "Up to 20 AI uses a month (resets on the 1st) → make designs, copy and images; after that you can keep going if you wait",
+  "description@2b09ca64": "A set of AI features built into the design platform Canva. You can make presentations, social media images and charts from a prompt, write copy with Magic Write, generate images, or split a flat image into layers with Magic Layers. A free account gets about 20 uses a month across Standard and Premium AI tools combined.",
+  "models@449143a3": "Canva image generation",
+  "quota@c7e41648": "Up to 20 uses a month across Standard and Premium AI tools combined (an estimate that varies with task complexity). Past the limit, you can keep using Standard and Premium tools, with only a short wait between generations",
+  "reset@11a89cf3": "Monthly (1st at 00:00 UTC = 9 a.m. Korea time)",
+  "watermark@34140f18": "Unknown (Canva does not mention a visible watermark on its own AI output)",
+  "commercialUse@893267e2": "Mostly allowed (subject to Canva's content license and AI terms)",
+  "signup@6c3efefa": "Canva account (email, Google, etc.)",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@7d406f23": "Ultra AI tools (Canva AI 2.0 conversational design, AI video clip generation, etc.) and Affinity premium AI are not available for free. Background removal, Magic Resize and similar tools are Pro only. Check usage in Settings → Billing → AI usage.",
+  "howTo@a3d23034": "Sign up at canva.com and open the Canva AI input box on the home screen.",
+  "howTo@e1f89da8": "Ask for something like \"make a presentation\" or \"generate a poster image\" (Korean works), or use Magic Write.",
+  "howTo@dafe1c4f": "Refine the result in the editor and download it. Check your remaining AI usage in Settings → Billing.",
+  "tags@5dbb598f": "monthly refill",
+  "tags@f722286b": "login required",
+  "tags@78e87a77": "Korean supported",
+  "tags@9484a47c": "design",
+  "tags@6f2fdfea": "presentation",
+  "source@a5d671d6": "Canva Pricing (official)"
+}

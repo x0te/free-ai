@@ -1,0 +1,19 @@
+{
+  "headline@0e306bd3": "Generating and regenerating are free; pay 1 credit ($1.5) per model only when you download",
+  "description@1612f6c6": "A web service by Hyper3D, maker of Rodin, known for high-quality 3D asset generation. The free plan is \"pay by result\", so you can generate and regenerate until you like the outcome. You have to buy credits to download, though, so it is closer to a way to check quality than a fully free service.",
+  "quota@389d7b68": "Generating and regenerating are free (preview before confirming). Downloading costs 1 credit = $1.5, paid directly. 10 private assets; output from legacy models can be exported",
+  "reset@5bc0c70d": "Unknown (the free plan has no monthly credits)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@2b4eb636": "Unknown (the official FAQ points to paid and enterprise plans for commercial uses such as games, ads and 3D printing)",
+  "signup@83da9a5b": "Account sign-up required",
+  "korea@9614672b": "Yes",
+  "notes@237b14b9": "Getting the latest output effectively requires payment. The paid Creator plan is $30 a month (about 60 models). A discounted education plan is available.",
+  "howTo@066adcc8": "Sign up for free at hyper3d.ai.",
+  "howTo@8c8e7e97": "Generate a model from an image or text, and regenerate for free if you do not like it.",
+  "howTo@e1350dd0": "Pay credits to download only the results you want.",
+  "tags@f722286b": "login required",
+  "tags@c8aae5f8": "free preview",
+  "tags@36780f44": "paid download",
+  "tags@dfda6373": "image to 3D",
+  "source@85c4918c": "Hyper3D Pricing (official)"
+}

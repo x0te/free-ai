@@ -1,0 +1,22 @@
+{
+  "platform@e7378c33": "Arena (formerly LMArena)",
+  "headline@b7b158ea": "Arena free: use the latest frontier models free in battle, side-by-side and direct modes (there are no paid plans at all)",
+  "description@67338cbc": "A model comparison platform that began as UC Berkeley's Chatbot Arena and was renamed \"Arena\" (arena.ai) in January 2026. In battle mode you get answers from two anonymous models and vote; in Direct mode you choose a model and chat. Unreleased stealth models are often mixed in anonymously, so it is a place to try new models first, for free.",
+  "models@136718e4": "Text models listed on Arena in general (Battle: compare 2 anonymous models / Direct: choose yourself)",
+  "models@5b7576a5": "Many recent models including GPT, Gemini, Claude, Grok and DeepSeek",
+  "quota@25f3e0a4": "Free. No daily limit is published as a number; there are only rate limits per model and for chat overall. If a session reaches its token limit, you need to open a new chat",
+  "reset@58cc3635": "Unknown (rate limits lift after some time)",
+  "watermark@1f889a8e": "Not applicable (text)",
+  "commercialUse@3e3b553e": "Unknown — chats may be de-identified and shared in public research datasets and with model providers",
+  "signup@be1fbcab": "Google or email account required (on 2026-12-23 asking without login was blocked by a \"Log In or Create Account\" window)",
+  "korea@9614672b": "Yes",
+  "notes@ebe12de9": "Arena states that it offers no paid service that removes limits. Only battle mode votes count toward the leaderboard. It also offers an Agent mode for coding (GitHub connection, introduced on its blog in 2026-08). It advises against entering sensitive information.",
+  "howTo@a516990c": "Log in to arena.ai with Google or email",
+  "howTo@26994bd4": "Choose Battle / Side by Side / Direct at the top",
+  "howTo@9da7b59f": "Choose a model in Direct, or compare answers from two anonymous models in Battle and vote",
+  "tags@9caae35a": "free",
+  "tags@f722286b": "login required",
+  "tags@ae42dd3d": "latest model",
+  "tags@563cb249": "model comparison",
+  "tags@71945e03": "data sharing caution"
+}

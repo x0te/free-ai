@@ -1,0 +1,22 @@
+{
+  "headline@2b32367e": "Manus free: 300 credits a day (reset at 9 a.m. Korea time, capped at 1,500 a month) + 1,000 credits at sign-up (reported) → research and documents with the Manus 2.0 Lite agent",
+  "description@2f2075be": "A general-purpose AI agent that carries out web research and makes documents, slides and websites on its own. The free plan includes Chat mode and Manus 2.0 Lite in Agent mode, with a fresh 300 credits every day. Daily credits do not roll over, and free users can spend at most 1,500 daily credits a month.",
+  "models@caa24d43": "Chat mode",
+  "models@df038ec2": "Manus 2.0 Lite (Agent mode, for free daily credits only)",
+  "quota@b5c3382f": "300 credits a day (reset to 300 at midnight UTC = 9 a.m. Korea time, no rollover). Free users can spend at most 1,500 daily credits a month. Daily credits work only for Manus 2.0 Lite. New sign-ups reportedly get 1,000 credits (free credits do not expire). 1 concurrent task, 2 scheduled automations",
+  "reset@62eec841": "Daily (monthly cap of 1,500 credits) + 1,000 credits once at sign-up (reported)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@47697f40": "Manus account sign-up",
+  "korea@9614672b": "Yes",
+  "notes@f599c6b4": "Costs vary with task complexity, and the company itself describes the amount as \"for simple questions\". Since the free promotion for a new model ended in late August, users have complained that credits run out quickly. Credits are used in this order: event > daily > monthly > add-on > free credits. Pro starts at $20/month.",
+  "howTo@2a08a592": "Sign up at manus.im",
+  "howTo@1a5f1b4e": "Request a task with Manus 2.0 Lite in Agent mode (uses daily credits)",
+  "howTo@7a8d76ec": "300 credits refill every day at 9 a.m. Korea time (unused daily credits are lost)",
+  "tags@840ed9fa": "daily refill",
+  "tags@1f6871f8": "sign-up bonus",
+  "tags@475d33c7": "agent",
+  "tags@f722286b": "login required",
+  "source@78ae8f72": "Rules for credits consumption (free daily credits capped at 1,500 a month)",
+  "source@60a2fc72": "Will my daily refresh credits accumulate or reset? (reset at midnight UTC)"
+}

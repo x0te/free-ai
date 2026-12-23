@@ -1,0 +1,20 @@
+{
+  "headline@a5b9fa7c": "Pollinations: free credits earned from quests → FLUX, Z-Image, MAI Image 2.7 and more (Nano Banana, Seedream and others are paid only)",
+  "description@c0292013": "An open-source multimodal generation API and web playground. It used to allow unlimited calls without a key, but now uses Pollen credits ($1≈1 Pollen). Free Pollen from quests and tiers can be used on models that are not paid-only, and it is popular with developers and bot makers.",
+  "quota@60e81008": "Completing quests gives free credits (Quest). Regular free grants could not be confirmed. They work only on models that are not paid-only, and the price per image is 0.002 Pollen for MOSS Image and FLUX.1 Schnell, 0.004 for Z-Image Turbo, 0.005 for FLUX.2 Klein 4B, and 0.03 for FLUX 1.1 Pro and Kontext Pro",
+  "reset@1dfc308b": "Unknown (quest rewards, not a regular grant)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@bd0e2940": "Sign up at enter.pollinations.ai (API key)",
+  "korea@9614672b": "Yes",
+  "notes@a45babee": "Models and prices are from the official model API as of 2026-12-23. Current quests and reward amounts are visible only after login, so we could not check them.",
+  "howTo@61fb429d": "Sign up at enter.pollinations.ai",
+  "howTo@af412d5c": "Complete quests in the Quests dashboard and claim Quest Pollen",
+  "howTo@6f9202d3": "Choose a model that is not paid-only in the API (gen.pollinations.ai) or a web app linked to your Pollinations account (BYOP), then generate",
+  "tags@15a0c464": "open source",
+  "tags@f722286b": "login required",
+  "tags@a09f5c60": "credit-based",
+  "source@c91a904e": "Pollinations help",
+  "source@540498e3": "Pollinations image model API",
+  "source@4e1360be": "Pollinations News & FAQ (model change notices)"
+}

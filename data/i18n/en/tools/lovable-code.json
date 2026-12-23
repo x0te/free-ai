@@ -1,0 +1,21 @@
+{
+  "headline@d0ad76be": "Free → 5 credits a day (up to 30 a month) + 20 Cloud credits a month, publish free on lovable.app",
+  "description@d21ba210": "A leading vibe coding app builder that makes web apps just from a conversation and publishes them right away. It sets up everything from the frontend to login and database (Lovable Cloud) at once and can export code to GitHub. Free credits are on the small side, so it is for testing ideas and trying it out rather than building a real product.",
+  "models@088d4ff1": "Lovable agent",
+  "quota@0b27623a": "5 build credits a day (up to 30 a month), 20 Cloud credits a month, 4 credits a month for in-app AI features. Revising one feature several times uses 3–4 credits",
+  "reset@cb276c4f": "Daily (midnight UTC, 9 a.m. Korea time) / stops for the month once you reach 30 credits",
+  "watermark@60191f01": "Lovable badge on published apps",
+  "commercialUse@3832d435": "Unknown (no explicit ban)",
+  "signup@5ca6a33a": "Email, Google or GitHub account",
+  "korea@9614672b": "Yes",
+  "notes@bb329368": "Free users cannot buy extra credits or use a custom domain. Because of the 30-credit monthly cap, daily use usually runs out on the 6th day",
+  "howTo@0a627192": "Go to lovable.dev and sign up",
+  "howTo@8b08d4bb": "Describe the app you want in the input box on the first screen",
+  "howTo@fa512759": "Check the preview, make edits, then publish to a lovable.app address with Publish",
+  "tags@93c03f6f": "app builder",
+  "tags@cc0bedc6": "vibe coding",
+  "tags@840ed9fa": "daily refill",
+  "tags@5ebdfb92": "free publishing",
+  "tags@a2a9b53f": "badge",
+  "tags@f722286b": "login required"
+}

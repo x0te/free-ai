@@ -13,10 +13,14 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // ── 검사: 틀림(error)은 넣지 않고, 의심(warn)은 넣되 알린다 ─────────────────
 const placeholders = (s) => [...new Set([...s.matchAll(/\{(\w+)/g)].map((m) => m[1]))].sort().join();
 const UNIT = { 백: 100, 천: 1e3, 만: 1e4, 억: 1e8 };
-// 원문의 숫자. 1만 → 10000 도 허용한다
+// 원문의 숫자. 1만 → 10,000, 100만 → 1 million 도 맞는 것으로 본다. 말로 옮기는 일이 많은 "9월"·"1회"·"2배"는 세지 않는다
 function numbers(s) {
   const out = [];
-  for (const m of s.replace(/(\d),(?=\d{3})/g, '$1').matchAll(/(\d+(?:\.\d+)?)\s?([백천만억])?/g)) out.push(m[2] ? [m[1], String(Math.round(m[1] * UNIT[m[2]]))] : [m[1]]);
+  for (const m of s.replace(/(\d),(?=\d{3})/g, '$1').matchAll(/(\d+(?:\.\d+)?)\s?([백천만억])?(월(?!드)|회|장|명|개|번|배|건|종|곳)?/g)) {
+    if (!m[2] && ((m[3] === '월' && m[1] <= 12) || (m[3] && m[1] <= 2))) continue;
+    const n = m[2] ? Math.round(m[1] * UNIT[m[2]]) : 0;
+    out.push(m[2] ? [m[1], String(n), String(n / 1e6), String(n / 1e9)] : [m[1]]);
+  }
   return out;
 }
 export function checkText(field, src, text, lang) {

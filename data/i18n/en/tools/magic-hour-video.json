@@ -1,0 +1,23 @@
+{
+  "headline@f43e79ef": "Magic Hour free: 300 credits at sign-up + 100 credits per daily claim (total number of claims capped), lip-sync and video tools at 480p",
+  "description@f89ccf47": "A collection of template-style AI video tools such as face swap, lip-sync, image-to-video and video translation. You get 300 credits at sign-up and can claim 100 more each day, but the total number of claims per account is capped. Free output is mostly 480p.",
+  "models@e2f71181": "LTX-2.3 (UGC ads, free at 480p)",
+  "models@eb3c69d8": "AI Music Video Generator (free at 480p)",
+  "models@0c33ce57": "Template tools such as face swap, lip-sync and video translation",
+  "quota@b25edcdd": "300 credits at sign-up + 100 credits per daily claim (official FAQ, total claims capped per account). The official August changelog also mentions 1 free AI UGC ad video a day (LTX 2.3, 480p, up to 3 seconds)",
+  "reset@05321b1d": "Once at sign-up + daily claim (capped number)",
+  "watermark@9a6022f0": "May have a visible watermark (official FAQ: free video and audio output may include a watermark, images do not)",
+  "commercialUse@fc2942fe": "Appears not allowed (the official price list describes commercial rights as a paid plan benefit)",
+  "signup@86de22fa": "Account sign-up (some tools work without signing up — official \"No signup required\")",
+  "korea@25557664": "Unknown (the pricing page shows Korean won)",
+  "notes@58e79a66": "Official pricing page checked 2026-12-23. Credits do not expire. Lip-sync, video extension and captions are 480p on free, and video and audio may include a watermark. Some tools can be tried without signing up.",
+  "howTo@02dd091c": "Sign up at magichour.ai (no card needed)",
+  "howTo@7c93bd9c": "In AI UGC Ad Generator, upload an image of a person and enter a script",
+  "howTo@8cdc8001": "Make a video of up to 3 seconds with LTX 2.3 480p (1 a day)",
+  "tags@840ed9fa": "daily refill",
+  "tags@1f20153a": "watermark",
+  "tags@f69edf4b": "low resolution",
+  "tags@1efa0404": "limit not published",
+  "tags@f722286b": "login required",
+  "source@51dc36c9": "Magic Hour pricing and FAQ"
+}

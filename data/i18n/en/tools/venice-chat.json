@@ -1,0 +1,20 @@
+{
+  "headline@099ce94e": "Venice free: 10 text prompts + 15 images a day — a privacy-minded AI that does not store chats on its servers",
+  "description@9021c43b": "An AI platform aimed at privacy and being uncensored, which keeps chats only in your browser and not on its servers. Free accounts get 10 text prompts and 15 image generations a day with the base open models. Video and music generation and higher (frontier) models need paid credits.",
+  "models@84026e34": "Base open models (for the free plan)",
+  "quota@2688ac4b": "10 text prompts + 15 image prompts a day (base models only)",
+  "reset@6b1cfdef": "Daily",
+  "watermark@7f85fb86": "Not applicable (text). Images carry a Venice watermark (removed on paid plans)",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@96f82049": "Account sign-up required (Sign up for free)",
+  "korea@aaa54200": "Appears to work",
+  "notes@62a9c56e": "Chat history is stored in the browser, so clearing browser data deletes it. Because the models are uncensored there is an adult content filter setting (Mature Filter) — use with care. From Pro at $18/month, text is unlimited and images are 1,000 a day.",
+  "howTo@793a45ec": "Sign up for free at venice.ai",
+  "howTo@ac6b94d4": "Chat in text mode (10 a day)",
+  "howTo@6e664c96": "Switch to image mode to generate (15 a day, watermarked)",
+  "tags@840ed9fa": "daily refill",
+  "tags@15fb0349": "privacy",
+  "tags@7eb2e059": "image generation",
+  "tags@f722286b": "login required",
+  "source@c067e793": "Venice FAQs (watermark removal, chat history stored in the browser)"
+}

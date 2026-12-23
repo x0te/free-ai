@@ -1,0 +1,19 @@
+{
+  "headline@f1e7aacd": "MiniMax Audio music: 10,000 free credits a month ≈ about 33 Music-3.0 songs (credits shared with TTS)",
+  "description@42dd3872": "The composition feature of MiniMax Audio, MiniMax's voice and music website, using the Music-3.0 model released in August. You can enter lyrics yourself or have them generated, and make instrumentals and covers (by uploading audio). Credits are shared with TTS and voice cloning on the same account.",
+  "quota@32ff0060": "Official price list: 10,000 free credits a month (\"Monthly Gift\") ≈ about 33 songs (shared with TTS — fewer songs if you use it for voice)",
+  "reset@ace85da1": "Monthly (given on login — the terms call them \"limited-time free credits\", subject to change)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@4a546385": "Conditional — the price list says \"songs made during the free period may be used commercially\". The FAQ mentions a \"14-day free period\", so this may cover only songs made within 14 days of signing up",
+  "signup@49c3f33c": "Email/Google account",
+  "korea@682514db": "Yes (quality of Korean lyrics unconfirmed)",
+  "notes@3d6a56bc": "Free has standard generation speed. The price list does not separately say whether free accounts can download. The Music API for developers is marked discontinued. The open-weight version can be tried without login in the MiniMax-Music3 Space on Hugging Face (separate entry).",
+  "howTo@fd3f2506": "Go to minimax.io/audio and log in (free credits given)",
+  "howTo@5ae4406c": "Select Music in the left menu → enter lyrics or choose Instrumental, then describe the style (upload audio for a cover)",
+  "howTo@048e0eb0": "Play and save the song",
+  "tags@5dbb598f": "monthly refill",
+  "tags@5c8cae84": "vocal songs",
+  "tags@f722286b": "login required",
+  "tags@90913dad": "conditional commercial use",
+  "tags@88400991": "new"
+}

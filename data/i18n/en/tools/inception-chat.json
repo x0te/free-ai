@@ -1,0 +1,22 @@
+{
+  "headline@14301e1b": "Inception gives new accounts 100 million free tokens (no billing details needed) → use the current Mercury 3 API (Mercury 2 and 2.5 are closed to new users)",
+  "description@6db6e8b5": "The API platform of Inception Labs, which makes Mercury, a diffusion-based language model. Since October 8 it gives each new account 100 million free tokens (previously 10 million), and you can get an API key without billing details. There is also Mercury Chat for trying it in the browser.",
+  "models@81a6673a": "Mercury 3 (diffusion language model)",
+  "quota@02a83c55": "100 million tokens once per new account (no billing details needed). Free-tier rate limits were also raised 10x (figures not published). After they run out, you must add billing details",
+  "reset@6cb80b53": "Once at sign-up",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@aa7ca511": "Inception platform account sign-up, no card needed",
+  "korea@d27e7347": "Unknown",
+  "notes@1a484e53": "This is mainly an API service, not a general chat app (you need code or an OpenAI-compatible client). Mercury Chat (chat.inceptionlabs.ai) is offered for browser trials, but its free limit is not confirmed. No validity period is announced for the 100 million tokens. Per the official models page, Mercury 2 and 2.5 are no longer offered to new users and Mercury 3 is the current main model. Documents differ on whether the 100 million tokens are per account or per API key.",
+  "howTo@3fd1ea44": "Sign up at platform.inceptionlabs.ai and get an API key",
+  "howTo@d9ce3ba6": "Enter the base URL https://api.inceptionlabs.ai/v1 and your key in an OpenAI-compatible client",
+  "howTo@7ec5c44e": "Select the current Mercury 3 as the model (for browser trials, use chat.inceptionlabs.ai)",
+  "tags@becc78b7": "once at sign-up",
+  "tags@c70ebcad": "no card needed",
+  "tags@9b67a5be": "ultra-fast",
+  "tags@f722286b": "login required",
+  "source@be23b759": "Models - Inception Docs (Mercury 2 and 2.5 closed to new users, Mercury 3 current)",
+  "source@fa3ab2aa": "Mercury 2: 10x free tokens (Inception blog, 100 million tokens per new API key)",
+  "source@e59aefe0": "Models - Inception Docs (Mercury 2.5 pricing)"
+}

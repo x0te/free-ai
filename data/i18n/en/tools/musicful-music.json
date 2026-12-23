@@ -1,0 +1,22 @@
+{
+  "headline@3122094a": "Musicful free: a few credits a day for songs with the V1.0 model + 1 trial of the latest V3.0 (no downloads, listening only)",
+  "description@63c77a01": "An AI music site that makes songs from text, lyrics or humming, with about 100 styles and music video generation. Korean communities say paid V3.0 rivals Suno and Mureka even for Korean lyrics, but free users get only the old V1.0.",
+  "models@d22facd7": "Musicful V1.0 (free)",
+  "models@540adba5": "Musicful V3.0 (shows 1 free trial)",
+  "quota@55261eea": "A small amount of free credits a day (exact figure not published). The latest V3.0 shows \"1 Free\" on the creation screen (appears to be one free trial)",
+  "reset@6b1cfdef": "Daily",
+  "watermark@b3324846": "Yes (reported)",
+  "commercialUse@c656c669": "Not allowed (commercial use of free songs is prohibited — \"commercial use allowed\" in the official FAQ appears to refer to paid, downloadable songs)",
+  "signup@c78c0b78": "Email or Google account, no card needed",
+  "korea@311357c4": "Yes (Korean lyrics supported)",
+  "notes@4d8a5afe": "No downloads for free (reported). Model list: V3.0, V2.0, V1.5X, V1.5, V1.0; higher models are paid except for the trial. You can earn more credits with \"Earn Free Credits\" in Growth Center. Even the cheap Basic subscription does not allow commercial use, and songs are deleted after 7 days (community report). Where the model comes from (its own or another company's) is not disclosed.",
+  "howTo@f58eab50": "Go to musicful.ai and sign up",
+  "howTo@dd124d97": "In AI Music Generator, enter text or lyrics or upload humming",
+  "howTo@50a45a22": "Listen to free songs on the site",
+  "tags@840ed9fa": "daily refill",
+  "tags@1f20153a": "watermark",
+  "tags@d17511f4": "no downloads",
+  "tags@f722286b": "login required",
+  "source@b6874b93": "Comparing music made with Suno and Musicful (DC Inside Suno AI board, Korean)",
+  "source@3e598526": "Musicful official site"
+}

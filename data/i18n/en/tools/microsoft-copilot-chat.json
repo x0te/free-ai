@@ -1,0 +1,21 @@
+{
+  "headline@a19c956a": "Microsoft Copilot free: chat, Bing search and image generation (Deep Research and AI podcasts are no longer free)",
+  "description@3f85213e": "Microsoft's free AI assistant, available on the web, Windows, Edge and mobile. The GPT-5-based Smart mode moves between quick answers and deeper reasoning (Think Deeper) depending on the question, and Bing web search (with source links), image generation and voice chat are supported for free. On August 18, 2026 the consumer Copilot and Microsoft 365 Copilot apps were merged, ending free Deep Research, AI podcasts, group chat, Copilot Labs and the Mico character; the follow-up to deep research (Researcher) is now for paid Microsoft 365 Premium only.",
+  "models@bd5b6ff3": "GPT-5 family (Smart mode)",
+  "quota@11915425": "Official figures not published (\"standard usage\", limited at busy times). Chat, web answers, image generation and voice are free. Paid plans (Microsoft 365 Personal/Family/Premium) add priority at busy times, Researcher and more",
+  "reset@c61bb292": "Unknown (dynamic limit based on capacity)",
+  "watermark@acb4a24f": "None (text output)",
+  "commercialUse@8616d947": "Unknown (check the Microsoft Services Agreement)",
+  "signup@9504297d": "Microsoft account login required (on 2026-12-23 only a login prompt appeared without login)",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@3e3705c2": "2026-08-18: free Deep Research, AI podcasts, group chat, Copilot Labs and Mico ended (existing research reports can be viewed in chat history). The merged app rolled out in mid-August on mobile and web and mid-September on Windows and Mac, and supports switching between personal and work accounts. File uploads are reported at up to 20 per chat and 50MB per file (as of 2025). Copilot inside Office apps such as Word and Excel is paid.",
+  "howTo@35ca7e31": "Log in with a Microsoft account at copilot.microsoft.com or in the Copilot app",
+  "howTo@45d5bbeb": "Enter a question or ask for an image",
+  "howTo@6e138412": "For complex questions, choose Smart/Think Deeper mode",
+  "tags@f722286b": "login required",
+  "tags@2444d1ed": "web search",
+  "tags@1efa0404": "limit not published",
+  "tags@78e87a77": "Korean supported",
+  "source@cdbfcd3c": "Copilot plans for individuals",
+  "source@63e1a10a": "Microsoft Copilot - Wikipedia (August 2026 announcement merging consumer and M365 Copilot)"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@2da6c624": "Hugging Face Spaces: free open models (FLUX.2, Qwen-Image, Z-Image) — 5 ZeroGPU minutes a day (2 without login)",
+  "description@ad5ccd65": "In official demos (Spaces) uploaded by the model makers themselves, you can run the latest open image models such as FLUX.2, Qwen-Image and Z-Image-Turbo for free. They use shared GPUs (ZeroGPU), so there is a daily limit on GPU time.",
+  "quota@39fbd633": "ZeroGPU daily GPU time: 2 minutes without login, 5 minutes with a free account (PRO 40 minutes). Each image takes a few seconds to tens of seconds, so roughly several to several dozen images a day depending on the model (estimate)",
+  "reset@ba221991": "Every 24 hours after first GPU use",
+  "watermark@cc3c8474": "None (varies by Space)",
+  "commercialUse@5af4d437": "Depends on the model license (e.g. the FLUX dev family is non-commercial, Qwen-Image is Apache 2.0)",
+  "signup@7b55042d": "No login needed (login raises the limit)",
+  "korea@9614672b": "Yes",
+  "notes@1b75c1e5": "The more quota you have left, the higher your queue priority. Space owners may change hardware or stop a Space. As of 2026-09-29 we confirmed official Spaces such as black-forest-labs/FLUX.2-dev, Qwen/Qwen-Image and Tongyi-MAI/Z-Image-Turbo were running.",
+  "howTo@7d6d81de": "Search for a model name (e.g. Z-Image-Turbo, Qwen-Image, FLUX.2-dev) at huggingface.co/spaces",
+  "howTo@fe42d5b4": "Open a Space by an official organization (black-forest-labs, Qwen, Tongyi-MAI)",
+  "howTo@7b257fe1": "Log in with a free account and generate, using 5 GPU minutes a day",
+  "tags@840ed9fa": "daily refill",
+  "tags@18d8b9e7": "no login",
+  "tags@15a0c464": "open source",
+  "tags@8103e666": "no watermark"
+}

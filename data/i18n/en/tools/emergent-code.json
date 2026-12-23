@@ -1,0 +1,23 @@
+{
+  "headline@b4c15d93": "Emergent free: 10 credits a month for a taste of building web and mobile apps (reviews say one simple app takes 50 credits or more)",
+  "description@e545411b": "An agentic app builder that makes web and mobile apps from prompts. The free plan includes all core features and LLM integration, but with only 10 credits a month it is closer to a way to test and make small edits. Hosting private projects and buying extra credits start with paid plans.",
+  "models@34553dc8": "Uses higher models automatically (official: \"Instant access to the most advanced models\")",
+  "quota@f86a5a8d": "10 credits a month. Reviews report 25–40 credits for a login feature, 35–60 for Stripe integration, and 50–100 or more for a simple app. The free plan cannot buy extra credits",
+  "reset@6154acb5": "Monthly",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@bbe59bd5": "Emergent account sign-up, no card needed (reported)",
+  "korea@aaa54200": "Appears to work",
+  "notes@582ced03": "Hosting private projects starts with Standard ($20/month, 100 credits). A third party reports that keeping a deployment running costs 50 credits a month. Credit use is high, so finishing an app for free is difficult.",
+  "howTo@1daaf915": "Sign up at emergent.sh",
+  "howTo@1b61aaac": "Describe the app you want in a prompt",
+  "howTo@55bf6e53": "Ask for edits in small steps while watching your remaining credits",
+  "tags@5dbb598f": "monthly refill",
+  "tags@93c03f6f": "app builder",
+  "tags@cc0bedc6": "vibe coding",
+  "tags@c70ebcad": "no card needed",
+  "tags@f722286b": "login required",
+  "tags@bca8fb9f": "low limit",
+  "source@8a10cdc7": "Emergent Free Plan 2026 (CostBench: no card needed, credit use reviews)",
+  "source@1e9fc212": "Emergent AI review (Preuve, free credits reset monthly)"
+}

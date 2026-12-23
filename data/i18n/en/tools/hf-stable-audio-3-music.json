@@ -1,0 +1,19 @@
+{
+  "headline@c0f56d56": "Stable Audio 3 (Hugging Face): free demo for vocal-free background music and sound effects, small-scale commercial use allowed",
+  "description@1c4e3c93": "The official demo of the Stable Audio 3.0 family (trained on licensed and CC data), which Stability AI released on May 20, 2026. You can choose the Medium and Small Music models for music and Small SFX for sound effects. It does not make songs with vocals but is strong at instrumentals and sound effects for video, games and podcasts.",
+  "quota@90b626a0": "Hugging Face ZeroGPU quota: 2 GPU minutes a day without login, 5 with a free account",
+  "reset@501bd4c9": "Daily (resets 24 hours after first GPU use)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@c37c1932": "Conditionally allowed — Stability AI Community License: individuals and companies with under $1 million annual revenue may use output commercially",
+  "signup@6e868ec8": "No login needed (login raises the quota)",
+  "korea@9614672b": "Yes",
+  "notes@2ad9e995": "No vocals or lyrics (instrumentals and sound effects only). Small makes up to about 2 minutes, Medium up to 6 min 20 s. The official site stableaudio.com also has a free plan, as its pricing FAQ says \"the free plan renews on the 1st of each month\" (the number of free credits is not in the price list; reviews say 50 a month).",
+  "howTo@61a24d32": "Go to huggingface.co/spaces/stabilityai/stable-audio-3",
+  "howTo@61d5cf73": "Choose a model (Medium / Small Music / Small SFX), then enter an English prompt and length",
+  "howTo@a7bb1b7a": "Play and download the audio",
+  "tags@15a0c464": "open source",
+  "tags@18d8b9e7": "no login",
+  "tags@d711948d": "instrumental",
+  "tags@9c24201a": "sound effects",
+  "tags@90913dad": "conditional commercial use"
+}

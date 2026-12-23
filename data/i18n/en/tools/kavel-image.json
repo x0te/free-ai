@@ -1,0 +1,22 @@
+{
+  "platform@ee7096ba": "Kavel (images)",
+  "headline@9c7ad828": "20 credits at sign-up + 100 credits a week for checking in → about 4 images + 20 a week",
+  "description@e19adfe5": "The image feature of the video and image generation site Kavel. The official information says your first image can be made without an account, and logging in gives sign-up and check-in credits. Free images have a small mark in the corner.",
+  "models@8f073060": "Nano Banana 2 Lite (photo editing)",
+  "quota@0ab1e35d": "20 credits at sign-up (once, stated as up to 4 images) + 100 credits a week for checking in",
+  "reset@f76dc332": "Weekly check-in refill + once at sign-up",
+  "watermark@3e3cd6db": "Visible watermark (small mark in the corner)",
+  "commercialUse@5e3d4db6": "Not allowed (output from free and check-in credits is for personal use)",
+  "signup@0a46d115": "Google account / email code (stated that the first image needs no account)",
+  "korea@a5b9ea3c": "The site opens in Korea (sign-up step not checked)",
+  "notes@d918bb3b": "The image count is calculated from the official statement (20 credits = up to 4 images). Credits are shared with video. This is a new service run by an individual.",
+  "howTo@7212e3e8": "Choose Image at kavel.ai.",
+  "howTo@9c3df963": "Log in with Google or email to receive credits.",
+  "howTo@76fd6049": "Enter a prompt, check the credit cost, then generate.",
+  "tags@3b183dae": "weekly refill",
+  "tags@660ceb47": "daily check-in",
+  "tags@1f20153a": "watermark",
+  "tags@51e303d8": "shared credits",
+  "source@1099beeb": "Kavel pricing (official)",
+  "source@75690e07": "Kavel terms of service (official)"
+}

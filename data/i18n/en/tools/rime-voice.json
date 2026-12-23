@@ -1,0 +1,20 @@
+{
+  "headline@83396ff0": "$50 of free usage a month → about 1,000 minutes of Coda v2 voice or about 1,600 minutes of Mist v3 (no Korean)",
+  "description@83e2790a": "A speech synthesis API made for phone support and voice agents. Sign up without a card and you can use $50 worth a month on any model. It supports English, Spanish, Japanese and others but has no Korean voices.",
+  "quota@5c35abca": "$50 of usage a month. Per minute: Mist v3 $0.03, Coda v2 $0.05, Prism $0.08",
+  "reset@6bef8c74": "Monthly (any balance does not roll over)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@27a819d5": "Email sign-up, no card needed",
+  "korea@a5b9ea3c": "The site opens in Korea (sign-up step not checked)",
+  "notes@e29b8df3": "No Korean support. Coda covers 10 languages: English, Spanish, Portuguese, Japanese, French, German, Arabic, Italian, Hindi and Dutch. 1 minute is calculated as about 1,000 characters.",
+  "howTo@fd233d71": "Sign up free at rime.ai.",
+  "howTo@c3500eba": "Choose a model and voice for your language.",
+  "howTo@5fac9fa7": "Make audio in the dashboard or by API.",
+  "tags@5dbb598f": "monthly refill",
+  "tags@c70ebcad": "no card needed",
+  "tags@7f1bc61f": "generous free limit",
+  "source@79871f23": "Rime pricing (official)",
+  "source@1a280355": "Rime voice and language list (official)",
+  "source@f2a30699": "80aj (about a Linux.do post): Rime $50 free a month"
+}

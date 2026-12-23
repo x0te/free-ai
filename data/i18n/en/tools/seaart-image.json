@@ -1,0 +1,20 @@
+{
+  "headline@cc6744f0": "SeaArt free: generate with community models on 130 stamina a day (about 21 images)",
+  "description@0f935db4": "A large generation platform gathering thousands of community models and LoRAs, ComfyUI workflows and \"AI apps\". Stamina refills daily and there are task rewards, so it is good for steady free use. There are also AI apps based on Nano Banana 2/Pro and GPT Image 2.",
+  "models@24357c52": "Community models and LoRAs in the SD and Flux families",
+  "quota@04b2de36": "Basic (free) users get 130 stamina a day. Per the official pricing page that is about 21 images, and doing tasks (Task Center) adds reward credits",
+  "reset@6b1cfdef": "Daily",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@585112b1": "Email/Google/Discord account",
+  "korea@9614672b": "Yes",
+  "notes@4bed56a2": "Generation uses stamina first, then credits if short. Free means standard quality, standard speed (about 1 minute per image, about 3 minutes per video) and about 2 tasks at once. High-quality mode, fast channel, private generation, unlimited generation and the full model library are SVIP only. The \"150 stamina\" in the official guide is an old figure. We could not confirm whether Nano Banana-based AI apps can be used with free stamina.",
+  "howTo@e52995b5": "Sign up at seaart.ai",
+  "howTo@6a6db030": "Choose a model/LoRA in Create and generate (uses stamina)",
+  "howTo@ce3132dd": "Earn extra credits with Task Center tasks",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@d04728b6": "community models",
+  "source@f45718f0": "SeaArt guide",
+  "source@acd083b5": "SeaArt Mall (pricing/benefits page)"
+}

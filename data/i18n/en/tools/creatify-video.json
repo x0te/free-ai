@@ -1,0 +1,21 @@
+{
+  "headline@23e03d1c": "Creatify: 10 credits a month on a free account → two 15-second AI avatar ad videos a month (or 20 image ads), watermark",
+  "description@f186b2a1": "A service specialized in ad videos: enter a product link or image and it does the script, AI avatar and editing automatically. The free plan also gives 10 credits a month with 300 AI actors and 40 ad templates. Videos have a watermark.",
+  "models@51beb8af": "Creatify AI avatars (300 AI actors)",
+  "models@ae335a97": "10 premium AI models (which ones not disclosed)",
+  "quota@53555f93": "10 credits a month. Official: up to 2 video ads or 20 image ads. Avatar videos and video ads cost 5 credits per 15 seconds (rounded up) → 2 fifteen-second videos. 300 AI actors, 10 premium AI models, 40 ad templates",
+  "reset@70f97ae6": "Monthly (unused credits are valid for 2 months)",
+  "watermark@a7775146": "Visible watermark (official: videos rendered on the free plan are watermarked)",
+  "commercialUse@6f4e47cc": "Unknown (the FAQ says \"creations belong to the user\", but says nothing specific about the free plan)",
+  "signup@31db3bd8": "Account sign-up",
+  "korea@d27e7347": "Unknown",
+  "notes@318c72ca": "Manual edits such as captions and cuts to exported videos are free and unlimited; only AI regeneration uses credits. Free credits do not carry over to a paid plan. Paid from 55 credits a month.",
+  "howTo@a81447b4": "Sign up at creatify.ai (10 credits a month)",
+  "howTo@f69dc98f": "Enter a product URL or image and choose an AI actor and template",
+  "howTo@46e396b2": "Keep it within 15 seconds, render and download (watermark included)",
+  "tags@5dbb598f": "monthly refill",
+  "tags@1f20153a": "watermark",
+  "tags@27eeb981": "avatar",
+  "tags@caada8b3": "few credits",
+  "tags@f722286b": "login required"
+}
