@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-23",
-    "summary": "공식 페이지를 브라우저로 직접 열어 48개 항목 재확인. Ollama Cloud·HuggingChat·Bing Video Creator 무료 종료, Gemini 앱 무료 Nano Banana 3, Bing 이미지 로그인 없이 하루 5장 반영. 여러 나라 커뮤니티와 공식 페이지에서 새 항목 17개 추가",
+    "summary": "공식 페이지를 브라우저로 직접 열어 48개 항목 재확인. Ollama Cloud·HuggingChat·Bing Video Creator 무료 종료, Gemini 앱 무료 Nano Banana 3, Bing 이미지 로그인 없이 하루 5장 반영. 여러 나라 커뮤니티와 공식 페이지에서 새 항목 17개 추가. Reve·remove.bg·Soundful·AI21·Jules 무료 종료와 Marble 종료 예정 반영",
     "items": [
       {
         "type": "new",
@@ -87,6 +87,81 @@
         "type": "new",
         "id": "printpal-3d",
         "text": "PrintPal — 무료 월 10회 → 3D 프린팅용 모델 생성, STL·OBJ 내려받기 (비상업)"
+      },
+      {
+        "type": "ended",
+        "id": "google-jules-code",
+        "text": "Jules — 읽기 전용으로 바뀌어 무료 작업 종료, 서비스는 2026년 12월 31일 종료"
+      },
+      {
+        "type": "update",
+        "id": "marble-3d",
+        "text": "World Labs Marble — 2027년 1월 8일 종료 공지, 새 계정 가입 중단"
+      },
+      {
+        "type": "ended",
+        "id": "soundful-music",
+        "text": "Soundful — Soundful Studio 일반 공개 중단으로 무료 종료"
+      },
+      {
+        "type": "update",
+        "id": "rovo-dev-code",
+        "text": "Rovo Dev — 단독 제품 종료 예정 공지(종료일 미정, 최소 60일 전 안내)"
+      },
+      {
+        "type": "ended",
+        "id": "ai21-chat",
+        "text": "AI21 Studio — 가입 화면이 사라져 $10 무료 체험 종료로 처리"
+      },
+      {
+        "type": "update",
+        "id": "chatgpt-for-kakao-chat",
+        "text": "ChatGPT for Kakao — 청년 Plus 2개월 무료 행사 페이지가 없어져 이벤트 표시 삭제"
+      },
+      {
+        "type": "ended",
+        "id": "reve-image",
+        "text": "Reve — 2026년 9월 27일 이미지 생성 서비스 종료를 뒤늦게 확인해 반영"
+      },
+      {
+        "type": "fix",
+        "id": "raphael-image",
+        "text": "Raphael AI — \"로그인 없이 무제한\"을 \"비로그인은 하루 무료분까지\"로 정정"
+      },
+      {
+        "type": "fix",
+        "id": "kimi-chat",
+        "text": "Kimi — 한국에서 쓰는 주소를 kimi.ai(한국어·+82·Google 로그인)로 정정"
+      },
+      {
+        "type": "fix",
+        "id": "tencent-yuanbao-image",
+        "text": "Tencent Yuanbao — 로그인 수단이 WeChat·+86 휴대폰·QQ뿐임을 명시"
+      },
+      {
+        "type": "ended",
+        "id": "removebg-3d",
+        "text": "remove.bg — 2026년 12월 1일 Canva로 이전하며 무료 배경 제거 종료"
+      },
+      {
+        "type": "update",
+        "id": "cursor-code",
+        "text": "Cursor — Grok Build로 이름이 바뀌고 요금제가 Grok 구독으로 통합"
+      },
+      {
+        "type": "update",
+        "id": "codebuddy-code",
+        "text": "CodeBuddy — WorkBuddy Code로 이름 변경, 대화 보상 30크레딧이 출석 하루 25크레딧으로 바뀜"
+      },
+      {
+        "type": "update",
+        "id": "hunyuan3d-3d",
+        "text": "Tencent HY 3D — 새 주소 hy3d.tencent.ai, 스케치·토폴로지 기능은 3D Studio로 통합"
+      },
+      {
+        "type": "fix",
+        "id": "hf-ace-step-music",
+        "text": "ACE-Step 1.5 — Space 주소가 ACE-Music/Ace-Step-v1.5로 이동해 갱신"
       },
       {
         "type": "update",

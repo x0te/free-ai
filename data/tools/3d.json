@@ -600,21 +600,19 @@
     "models": [
       "remove.bg 배경 제거"
     ],
-    "headline": "로그인 없이 배경 제거 무제한(미리보기 최대 0.25MP), 가입하면 고해상도 1크레딧",
-    "description": "사진을 올리면 몇 초 만에 배경을 지워 주는 대표적인 배경 제거 서비스입니다. 웹에서 저해상도 미리보기 결과는 언제나 무료이고, 원본 해상도(최대 50MP)로 받으려면 크레딧이 필요합니다. 쇼핑몰 썸네일이나 프로필 사진처럼 작은 이미지에는 무료 버전만으로도 충분합니다.",
+    "headline": "무료 종료: 2026년 12월 1일 Canva로 이전, 배경 제거는 유료 플랜 기능",
+    "description": "로그인 없이 배경을 지워 주던 서비스입니다. 2026년 12월 1일 Canva로 옮기면서 단독 사이트가 닫혔고, 기존 주소는 Canva 배경 제거 소개 화면으로 넘어갑니다. Canva 도움말은 배경 제거를 유료 플랜 기능으로 안내합니다.",
     "freeTier": {
-      "quota": "웹 미리보기 이미지(최대 0.25MP, 예: 625×400) 무료·무제한. 처음 가입해 로그인하면 고해상도 다운로드 1크레딧 제공",
-      "reset": "무제한 (미리보기), 가입 시 1회 (고해상도 크레딧)",
+      "quota": "종료 (이전에는 저해상도 결과 무료·무제한)",
+      "reset": "종료",
       "watermark": "없음 (미리보기는 해상도만 제한)",
       "commercialUse": "불가 (무료·비로그인 결과는 개인 용도만. 상업 이용은 구독이나 크레딧으로 받은 원본 해상도 이미지에만 허용)",
-      "signup": "로그인 불필요 (미리보기)",
+      "signup": "불가 (Canva로 이동)",
       "korea": "가능",
-      "notes": "데스크톱 앱·API는 월 50회 무료 미리보기가 있고, 그 이상은 미리보기에도 크레딧이 차감됨(기존 안내 0.25크레딧). 원본 해상도는 최대 50MP"
+      "notes": "남은 remove.bg 크레딧은 2026년 12월 1일 소멸했고 셀프서비스 API도 같은 날 끝났다. Canva 소개 화면에는 \"무료로 써 보기\" 문구가 있지만 무료 계정의 횟수는 확인하지 못했다."
     },
     "howTo": [
-      "remove.bg 에 접속해 이미지를 업로드하거나 붙여넣습니다.",
-      "배경이 자동으로 지워지면 'Download'로 미리보기 해상도 결과를 무료로 받습니다.",
-      "고해상도가 필요하면 가입해서 받은 1크레딧으로 'Download HD'를 누릅니다."
+      "remove.bg는 더 이상 쓸 수 없습니다."
     ],
     "tags": [
       "무제한",
@@ -624,36 +622,25 @@
       "비상업"
     ],
     "confidence": "high",
-    "status": "active",
-    "lastVerified": "2026-12-01",
+    "status": "ended",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "Is remove.bg free? (remove.bg Help)",
-        "url": "https://www.remove.bg/help/a/is-remove-bg-free-",
+        "title": "remove.bg의 Canva 이전 안내(공식)",
+        "url": "https://www.canva.com/help/removebg-migrated-to-canva/",
         "type": "official",
-        "date": "2026-09"
+        "date": "2026-12"
       },
       {
-        "title": "Can I use remove.bg for commercial purposes? (remove.bg Help)",
-        "url": "https://www.remove.bg/help/a/can-i-use-remove-bg-for-commercial-purposes",
+        "title": "Canva 배경 제거(공식)",
+        "url": "https://www.canva.com/features/background-remover/",
         "type": "official",
-        "date": "2026-09"
-      },
-      {
-        "title": "remove.bg Pricing & Credits FAQ (공식)",
-        "url": "https://www.remove.bg/pricing",
-        "type": "official",
-        "date": "2026-09"
-      },
-      {
-        "title": "What is the maximum image resolution / file size? (remove.bg Help)",
-        "url": "https://www.remove.bg/help/a/what-is-the-maximum-image-resolution-file-size",
-        "type": "official"
+        "date": "2026-12"
       }
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "unlimited",
       "watermark": "none",
@@ -666,7 +653,7 @@
     "category": "3d",
     "platform": "Tencent HY 3D (Hunyuan 3D Global)",
     "vendor": "Tencent",
-    "url": "https://3d.hunyuanglobal.com/",
+    "url": "https://hy3d.tencent.ai/",
     "logo": "hunyuan3d",
     "logoDomain": "3d.hunyuanglobal.com",
     "models": [
@@ -680,14 +667,14 @@
       "reset": "매일",
       "watermark": "불명",
       "commercialUse": "불명 (웹 서비스 약관 확인 필요. 텐센트는 '상업용 품질 에셋'이라고 홍보)",
-      "signup": "계정 가입 필요",
+      "signup": "이메일 가입",
       "korea": "불명 (웹 접속 가능 여부는 확인되지 않음. 참고로 오픈소스 Hunyuan3D 2.1 라이선스는 한국을 이용 지역에서 제외함)",
-      "notes": "OBJ·GLB 출력, Unity·Unreal·Blender 연동 지원. 기업용 Tencent Cloud API는 가입 시 200크레딧이 별도로 제공됨. 3.1 버전은 2026년 1월 글로벌 플랫폼에 적용됨."
+      "notes": "기능을 3D Studio 한곳으로 모으는 중이다. 실험실의 3D Smart Topology와 Sketch to 3D는 내려가고 3D Studio의 형상 생성·리토폴로지·텍스처 메뉴에서 쓴다. 하루 20회 한도는 로그인해야 보여 이번에 다시 확인하지 못했다. OBJ·GLB 출력. 기업용 API는 별도."
     },
     "howTo": [
-      "3d.hunyuanglobal.com 에 접속해 가입하거나 로그인합니다.",
-      "텍스트 프롬프트를 입력하거나 이미지·스케치(멀티뷰 가능)를 업로드합니다.",
-      "생성된 모델을 미리 보고, 필요하면 토폴로지·텍스처를 다듬은 뒤 GLB/OBJ로 내려받습니다."
+      "hy3d.tencent.ai에서 이메일로 가입하거나 로그인합니다.",
+      "3D Studio에서 텍스트나 이미지를 넣어 모델을 만듭니다.",
+      "필요하면 토폴로지·텍스처를 다듬고 GLB나 OBJ로 내려받습니다."
     ],
     "tags": [
       "매일충전",
@@ -700,6 +687,12 @@
     "status": "active",
     "lastVerified": "2026-11-24",
     "sources": [
+      {
+        "title": "HY 3D Global 기능 통합 공지(공식 화면)",
+        "url": "https://hy3d.tencent.ai/",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Tencent Announces Global Launch of Hunyuan 3D Engine",
         "url": "https://www.tencent.com/en-us/articles/2202235.html",
@@ -726,7 +719,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "daily",
       "watermark": "unknown",
@@ -875,21 +868,20 @@
     "models": [
       "Marble (월드 모델)"
     ],
-    "headline": "무료 계정 → 걸어 다닐 수 있는 3D 월드 최대 4개 생성 (텍스트·이미지·360° 파노라마)",
-    "description": "페이페이 리(Fei-Fei Li)가 세운 World Labs의 월드 모델 서비스로, 텍스트나 사진 한 장으로 탐험 가능한 3D 공간(가우시안 스플랫/메시)을 만듭니다. 무료 플랜은 기본 생성만 체험할 수 있고 편집·내보내기는 유료입니다. 2026년 9월 28일 AMD가 World Labs를 약 82억 달러에 인수하기로 발표했지만, Marble과 무료 플랜을 어떻게 할지는 아직 밝히지 않았습니다.",
+    "headline": "2027년 1월 8일 종료 예정: 새 가입 불가, 기존 무료 계정만 그때까지 사용",
+    "description": "World Labs의 월드 모델 서비스로, 텍스트나 사진 한 장으로 탐험 가능한 3D 공간을 만듭니다. 2027년 1월 8일에 서비스와 API를 끝낸다고 공지했고 새 계정은 이미 만들 수 없습니다. 후속 서비스 Atlas가 atlas.worldlabs.ai에 열렸습니다.",
     "freeTier": {
       "quota": "월드 생성 최대 4회 (공식 문서). 기본 이미지 1장 생성이 약 1,580크레딧이고, 무료 크레딧은 7,000으로 보고됨",
       "reset": "매월 (보고됨)",
       "watermark": "불명",
       "commercialUse": "불가 (생성 월드의 상업적 권리는 Pro·Max 유료 플랜에만 명시)",
-      "signup": "계정 가입 필요",
+      "signup": "새 계정 가입 불가 (기존 계정만)",
       "korea": "가능 (보고됨)",
-      "notes": "무료 플랜에서는 멀티 이미지·영상·3D 레이아웃 입력, 월드 편집, 내보내기, 커뮤니티 월드 다운로드가 모두 불가. 크레딧 추가 구매도 유료 플랜만 가능. AMD 인수는 2026년 말 종료 예정이라 서비스 정책이 바뀔 수 있음."
+      "notes": "월드 파일(스플랫·메시·파노라마)은 2027년 2월 28일까지 직접 링크로만 남고 이후 계정 내용이 삭제된다. 무료 플랜은 편집·내보내기 불가. Atlas의 무료 조건은 확인하지 못했다."
     },
     "howTo": [
-      "marble.worldlabs.ai 에 접속해 가입합니다.",
-      "텍스트 프롬프트나 이미지 1장, 또는 360° 파노라마를 입력합니다.",
-      "생성된 3D 월드를 브라우저에서 둘러봅니다 (내보내기는 유료)."
+      "기존 계정으로 marble.worldlabs.ai에 로그인합니다.",
+      "남길 월드가 있으면 2027년 1월 8일 전에 받아 둡니다."
     ],
     "tags": [
       "로그인필요",
@@ -898,10 +890,16 @@
       "체험용",
       "인수이슈"
     ],
-    "confidence": "medium",
-    "status": "active",
-    "lastVerified": "2026-11-27",
+    "confidence": "high",
+    "status": "limited",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Marble 종료 공지(공식 화면)",
+        "url": "https://marble.worldlabs.ai/",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Subscriptions & billing - Marble (World Labs Docs)",
         "url": "https://docs.worldlabs.ai/marble/support/account-billing",
@@ -929,12 +927,16 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "monthly",
       "watermark": "unknown",
       "login": true,
       "commercial": false
+    },
+    "endNotice": {
+      "date": "2027-01-08",
+      "text": "Marble과 Marble API 종료. 이후 월드를 만들거나 열거나 내려받을 수 없음"
     }
   },
   {
