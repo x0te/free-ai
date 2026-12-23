@@ -1,0 +1,36 @@
+/* 하려는 일로 고르기 (scripts/pick.mjs). 홈과 /pick/ 에서만 불러온다 */
+.pick-h { font-size: 15px; margin: 18px 0 8px; }
+.pick-presets { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.pick-presets a { display: flex; justify-content: space-between; align-items: center; gap: 8px; height: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--radius); font-size: 14px; line-height: 1.4; word-break: keep-all; }
+.pick-presets a:hover { text-decoration: none; border-color: var(--muted); }
+.pick-presets a[aria-current] { border-color: var(--accent); background: var(--accent-soft); }
+.pick-presets b { flex: none; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.pick-form { margin-top: 26px; }
+.pick-line { display: grid; grid-template-columns: 56px 1fr; gap: 10px; padding-block: 6px; }
+.pick-line > span { font-size: 13px; color: var(--muted); padding-top: 5px; }
+.pick-line > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.pick-line .chip { padding: 5px 12px; }
+.pick-line .chip:disabled { opacity: 0.4; cursor: not-allowed; text-decoration: line-through; }
+.pick-out { margin-top: 26px; scroll-margin-top: 104px; }
+.js .pick-out:not(.is-ready) { display: none; } /* 고르기 전에 전체 목록이 번쩍 보이지 않게 */
+.pick-out > h2 { font-size: 17px; margin: 0; padding-bottom: 8px; border-bottom: 1px solid var(--fg); outline: none; }
+.pick-list { list-style: none; margin: 0; padding: 0; }
+.pick-item { border-bottom: 1px solid var(--line); }
+.pick-item > a { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; padding: 12px 2px; }
+.pick-item > a:hover { text-decoration: none; background: var(--soft); }
+.pick-item p { margin: 2px 0 0; font-size: 14px; }
+.pick-item dl { margin: 6px 0 0; display: grid; gap: 3px; font-size: 13px; color: var(--muted); }
+.pick-item dl div { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 8px; }
+.pick-item dt { font-weight: 600; }
+.pick-item dd { margin: 0; overflow-wrap: anywhere; }
+.pick-unknown { margin-top: 18px; }
+.pick-unknown summary { cursor: pointer; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius); font-size: 14px; }
+.pick-unknown summary:hover { border-color: var(--muted); }
+.pick-unknown > p { font-size: 13px; margin: 10px 0 4px; }
+@media (max-width: 720px) { .pick-presets { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) {
+  .pick-presets a { padding: 8px 10px; font-size: 13.5px; }
+  .pick-line { grid-template-columns: 1fr; gap: 4px; }
+  .pick-line .chip { padding-block: 7px; }
+  .pick-out { scroll-margin-top: 52px; }
+}

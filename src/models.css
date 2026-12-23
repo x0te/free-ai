@@ -1,0 +1,44 @@
+/* 모델별 비교표 (scripts/models.mjs). /models/ 에서만 불러온다 */
+.mt-jump { display: flex; flex-wrap: wrap; gap: 6px; padding-block: 12px 4px; }
+.mt-jump a { font-size: 13px; padding: 3px 10px; border: 1px solid var(--line); border-radius: 99px; }
+.mt-jump a:hover { text-decoration: none; border-color: var(--muted); }
+.mt-jump b { color: var(--muted); font-weight: 600; }
+.is-filtering .mt-jump { display: none; }
+.board h3 { font-size: 15.5px; margin: 0 0 6px; }
+.board h3 span { font-size: 13px; font-weight: 400; color: var(--muted); }
+.mt-model { display: block; padding: 0; border: 0; margin-top: 26px; scroll-margin-top: 176px; }
+.mt-singles { margin-top: 32px; }
+.mt-singles:not(:has(.model-item:not([hidden]))) { display: none; }
+.mt { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 13px; line-height: 1.5; }
+.mt th, .mt td { padding: 9px 8px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); font-weight: 400; }
+.mt thead th { background: var(--soft); color: var(--muted); font-size: 12px; font-weight: 600; padding-block: 6px; white-space: nowrap; }
+.mt thead th:nth-child(1) { width: 158px; }
+.mt thead th:nth-child(3) { width: 62px; }
+.mt thead th:nth-child(4) { width: 74px; }
+.mt thead th:nth-child(5) { width: 72px; }
+.mt thead th:nth-child(6) { width: 62px; }
+.mt thead th:nth-child(7) { width: 56px; }
+.mt tbody th a { display: flex; gap: 7px; font-weight: 600; overflow-wrap: anywhere; }
+.mt tbody th .badge { display: inline-block; margin: 4px 4px 0 0; }
+.mt tbody tr:hover { background: var(--soft); }
+.mt .logo { width: 20px; height: 20px; border-radius: 5px; }
+.mt td { font-variant-numeric: tabular-nums; }
+.mt-quota { overflow-wrap: anywhere; }
+.mt-names { display: block; font-weight: 600; }
+.mt-unk { color: var(--muted); }
+tr.model-item { display: table-row; }
+/* 5개만 펼침 (scripts/models.mjs SINGLES) */
+.js:not(.is-filtering) .mt-limited:not(.is-open) tbody tr:nth-child(n+6) { display: none; }
+
+/* 좁은 화면: 한 사이트가 카드 하나 */
+@media (max-width: 720px) {
+  .mt, .mt tbody { display: block; }
+  .mt thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .mt tbody tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 8px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .mt tbody th, .mt tbody td { padding: 0; border: 0; width: auto; }
+  .mt tbody th { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 14.5px; }
+  .mt tbody th .badge { margin: 0; }
+  .mt tbody .mt-quota { grid-column: 1 / -1; font-size: 14px; }
+  .mt td:not(.mt-quota)::before { content: attr(data-l) " "; color: var(--muted); font-size: 12px; }
+}
+@media (max-width: 560px) { .mt-model { scroll-margin-top: 108px; } }
