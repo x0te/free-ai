@@ -2023,5 +2023,71 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "id": "free-ai-site-music",
+    "category": "music",
+    "platform": "Free.ai",
+    "vendor": "Muddy Holdings LLC",
+    "access": "wrapper",
+    "logo": "free-ai-site",
+    "logoDomain": "free.ai",
+    "url": "https://free.ai/music/",
+    "models": [
+      "비공개 (모델 이름 확인 안 됨)"
+    ],
+    "headline": "로그인 없이 하루 6,000토큰 → 약 1곡, 무료 계정은 하루 30,000토큰 → 약 6곡 (곡당 약 5,000토큰)",
+    "description": "분위기와 악기를 글로 적으면 음악을 만들어 주는 도구입니다. 가사를 넣거나 반주만 만들 수 있고 빠르기도 정할 수 있습니다. 매일 충전되는 무료 토큰을 이미지·채팅과 함께 나눠 씁니다.",
+    "freeTier": {
+      "quota": "로그인 없이 하루 6,000토큰(약 1곡), 이메일 인증 계정 하루 30,000토큰(약 6곡). 곡당 약 5,000토큰부터",
+      "reset": "매일 (UTC 0시 = 한국 오전 9시, 이월 안 됨)",
+      "watermark": "없음",
+      "commercialUse": "가능 (공식 도구 페이지 \"Commercial use OK\")",
+      "signup": "로그인 불필요 (하루 6,000토큰). 이메일 인증 계정이면 하루 30,000토큰",
+      "korea": "가능 (공식: 전 세계 제공)",
+      "notes": "하루 토큰은 채팅·이미지·음악·음성이 함께 나눠 씀. 영상 생성은 유료 계정 전용. 3~10분 긴 곡은 가입해야 하며 약 9,000~23,000토큰. 요금 페이지에는 곡당 약 2,000토큰으로도 적혀 있어 만들기 전에 화면의 토큰 표시를 확인."
+    },
+    "flags": {
+      "reset": "daily",
+      "watermark": "none",
+      "login": false,
+      "commercial": true
+    },
+    "howTo": [
+      "free.ai/music 열기 (가입 없이 가능)",
+      "장르·악기·분위기를 적고 길이 고르기",
+      "표시된 토큰을 확인하고 생성한 뒤 WAV로 내려받기"
+    ],
+    "tags": [
+      "매일충전",
+      "로그인불필요",
+      "워터마크없음",
+      "카드불필요"
+    ],
+    "confidence": "medium",
+    "sources": [
+      {
+        "title": "Free.ai 음악 생성기",
+        "url": "https://free.ai/music/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Free.ai 토큰 안내",
+        "url": "https://free.ai/tokens/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Free.ai 요금제",
+        "url": "https://free.ai/pricing/",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ],
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23"
   }
 ]
