@@ -1,0 +1,21 @@
+{
+  "platform@e3af0c23": "Ondoku (音読さん)",
+  "headline@264e1b86": "Ondoku : TTS de 1 000 caractères par mois sans inscription / 5 000 avec inscription gratuite, téléchargement MP3 — usage commercial possible avec mention de la source",
+  "description@e071ca86": "Service TTS web très utilisé au Japon : voix dans plus de 80 langues, dont le coréen, et résultat directement en MP3. Il lit aussi le texte contenu dans une image et propose une extension Chrome. Selon les conditions, un compte gratuit peut publier et exploiter les voix générées en mentionnant le nom du service et un lien.",
+  "models@95aa6b53": "Synthèse vocale Ondoku (voix neuronales multilingues, moteur non communiqué)",
+  "quota@b5e3ae9a": "1 000 caractères par mois sans connexion, 5 000 avec inscription gratuite",
+  "reset@330c7ed1": "Chaque mois (compte gratuit : remise à zéro tous les 30 jours à partir de l’inscription)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@e3cb43fd": "Autorisé (sous conditions) — un compte gratuit doit mentionner le nom « 音読さん » (Ondoku) et le lien du site en cas de publication ou de diffusion. Certains usages, comme les émissions de télévision ou les contenus audio destinés à la distribution, exigent l’offre professionnelle",
+  "signup@6179de56": "Sans connexion (e-mail pour l’inscription)",
+  "korea@13cab13b": "Oui (interface et voix en coréen)",
+  "notes@40dff26b": "1 seul compte gratuit par personne. Pas de mention de la source en payant (à partir de 980 ¥ par mois). 5 000 caractères par mois correspondent à environ 1 courte vidéo.",
+  "howTo@7c231534": "Allez sur ondoku3.com/ko (1 000 caractères par mois sans inscription)",
+  "howTo@3bcd29a1": "Choisissez la langue « 한국어 (대한민국) » (coréen, Corée du Sud) et une voix, puis réglez vitesse et hauteur",
+  "howTo@f1f843a8": "Saisissez un texte → convertissez, puis téléchargez le MP3 (5 000 caractères par mois avec inscription gratuite)",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@0cef5a96": "commercial avec mention de la source",
+  "source@8349753a": "Logiciel de lecture de textes en coréen | Ondoku (5 000 caractères avec inscription gratuite, téléchargement MP3)"
+}

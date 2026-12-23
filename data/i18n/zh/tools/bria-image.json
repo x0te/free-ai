@@ -1,0 +1,19 @@
+{
+  "headline@cdc51a5c": "免费方案 100 次（仅一次）→ Fibo 图像生成约 100 张，无需绑卡",
+  "description@c56c068d": "以色列 Bria 的开发者平台，使用仅以获得授权的数据训练的图像模型 Fibo。通过 API、SDK、MCP 调用图像生成、编辑和背景移除。免费方案可试用全部功能，最多 100 次。",
+  "quota@a5c19b94": "共 100 次免费生成（API 调用）。每分钟 10 次请求",
+  "reset@150832e1": "注册时一次（没有每月补充的说明）",
+  "watermark@eb4512e8": "没有关于可见标识的说明。包含 C2PA 信息和隐形水印",
+  "commercialUse@746ac7f4": "不明（价目表没有单独说明免费方案的商用条件）",
+  "signup@9fa2a19b": "需要账号，无需绑卡",
+  "korea@b8dfedec": "不明（没有是否在韩国提供的说明）",
+  "notes@5094662a": "100 次为图像生成和编辑等所有调用的合计。采用队列方式，可能比付费慢。",
+  "howTo@ba544f10": "在 bria.ai/pricing 通过 Try for free 注册",
+  "howTo@df5c1bb5": "在 Bria Console 创建 API 令牌",
+  "howTo@cf698e94": "在文档的 Quickstart 示例中填入令牌，调用 image/generate",
+  "tags@1cec932f": "注册积分",
+  "tags@c70ebcad": "无需绑卡",
+  "source@80e0f6cb": "Bria 价格方案",
+  "source@a8d354fa": "Bria 开发者文档",
+  "source@8683d820": "Bria 请求上限"
+}

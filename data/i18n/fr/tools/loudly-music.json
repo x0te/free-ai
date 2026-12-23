@@ -1,0 +1,21 @@
+{
+  "headline@d913a5d4": "Loudly : 1 morceau téléchargeable par jour avec un compte gratuit (morceaux gratuits de 0,5 minute, qualité de base), non commercial",
+  "description@299e6336": "Générateur de Loudly, société berlinoise de musique IA : choisissez genre, ambiance et durée, ou décrivez un morceau, pour créer une musique libre de redevances. Remixeur, création de samples, séparation des pistes et mastering sont aussi proposés. L’offre gratuite s’utilise sans carte bancaire, mais durée et téléchargements sont très limités.",
+  "models@fc5d0bf1": "Modèle Loudly",
+  "quota@c696b3f5": "Création de morceaux « limitée » (nombre non communiqué, 25 par mois selon un comparateur externe), préécoute de 0,5 minute, 1 téléchargement par jour",
+  "reset@df7e2d80": "Chaque jour (1 téléchargement)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@4ecbd0fa": "Interdit — gratuit pour usage non commercial (monétisation et diffusion à partir de Personal, 8 $/mois)",
+  "signup@7975e9db": "E-mail (vérification de l’e-mail nécessaire pour télécharger)",
+  "korea@0ba4e528": "Oui (site étranger, aucune restriction de pays indiquée)",
+  "notes@d6992528": "Qualité audio de base, séparation des pistes en quantité limitée. La grille officielle mentionnant « 0.5 minutes song previews », les résultats gratuits semblent limités à 30 secondes. La FAQ officielle indique « 15 morceaux créés par jour au maximum » en gratuit (25 par mois selon un tiers : contradiction).",
+  "howTo@e40478c9": "Inscrivez-vous sur loudly.com avec « Start Free Now », puis vérifiez votre e-mail",
+  "howTo@3ea2605d": "Dans AI Music Generator ou Text to Music, indiquez genre et ambiance, puis générez",
+  "howTo@8f8dd2aa": "Téléchargez en MP3 dans la limite de 1 par jour",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@4af0e691": "non commercial",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@d711948d": "instrumental",
+  "tags@e8b594b1": "téléchargements limités"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@8844f348": "Muse Image、PGv3 → Playground 免费每 3 小时最多 10 张 + 高级模型每月 3 次",
+  "description@5d1b3ee9": "把基于模板的平面设计和 AI 图像生成结合起来的服务。免费账号也能持续用自研和基础模型生成，每月还能试用几次 Nano Banana、GPT Image 2/2.5、Seedream 等高级模型。免费方案也允许商用。",
+  "quota@b5325b25": "每 3 小时最多 10 张（滚动，对比表中标为 PGv3 5 张）+ 每月 3 积分（Muse Image、Nano Banana、GPT Image 2/2.5、Seedream 共用，1 张 1 积分）",
+  "reset@876a70fe": "滚动 3 小时 / 高级积分为每月",
+  "watermark@d27e7347": "不明",
+  "commercialUse@b7f1afb8": "可以（含免费在内的所有方案均为全球免版税许可）",
+  "signup@e4809fb3": "邮箱、Google 等",
+  "korea@9614672b": "可用",
+  "notes@06ced4a9": "免费用户的 Auto 默认模型为 Muse Image。免费版每天限下载 2 次（设计文件），高峰时段速度较慢，用完额度后有等待时间。禁止使用多个账号。免费版不能使用 Nano Banana Pro。",
+  "howTo@c1b91ff4": "注册 playgroundai.com（原 playground.com）",
+  "howTo@6bbdc267": "在 Create 中选择模型（Auto/PGv3 或每月 3 次的高级模型）并输入提示词",
+  "howTo@959615a5": "把结果用于模板和设计，或保存（免费版每天下载 2 次）",
+  "tags@256d72a1": "按小时刷新",
+  "tags@f722286b": "需要登录",
+  "tags@d7998a8a": "可商用",
+  "tags@6be53367": "模板"
+}

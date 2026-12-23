@@ -1,0 +1,22 @@
+{
+  "headline@3122094a": "Musicful gratuit : quelques crédits par jour pour créer avec le modèle V1.0 + 1 essai du dernier V3.0 (sans téléchargement, écoute seule)",
+  "description@63c77a01": "Site de musique IA qui crée des morceaux à partir de texte, de paroles ou d’un fredonnement, avec une centaine de styles et la création de clips. Selon la communauté coréenne, le V3.0 payant rivalise avec Suno et Mureka pour les paroles en coréen, mais le gratuit se limite à l’ancien V1.0.",
+  "models@d22facd7": "Musicful V1.0 (gratuit)",
+  "models@540adba5": "Musicful V3.0 (1 essai gratuit indiqué)",
+  "quota@55261eea": "Quelques crédits gratuits par jour (chiffre exact non communiqué). L’écran de création affiche « 1 Free » pour le dernier V3.0 (1 essai gratuit, semble-t-il)",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@b3324846": "Oui (selon des retours)",
+  "commercialUse@c656c669": "Interdit (usage commercial des morceaux gratuits interdit — le « usage commercial possible » de la FAQ officielle semble viser les morceaux payants téléchargeables)",
+  "signup@c78c0b78": "Compte e-mail ou Google, sans carte bancaire",
+  "korea@311357c4": "Oui (paroles en coréen acceptées)",
+  "notes@4d8a5afe": "Pas de téléchargement en gratuit (selon des retours). Modèles : V3.0, V2.0, V1.5X, V1.5, V1.0 ; hors essai, les modèles supérieurs sont payants. « Earn Free Credits » dans Growth Center donne des crédits supplémentaires. Même l’abonnement Basic à bas prix interdirait l’usage commercial et supprimerait les morceaux après 7 jours (selon la communauté). Origine des modèles (maison ou tiers) non communiquée.",
+  "howTo@f58eab50": "Allez sur musicful.ai et inscrivez-vous",
+  "howTo@dd124d97": "Dans AI Music Generator, saisissez un texte ou des paroles, ou importez un fredonnement",
+  "howTo@50a45a22": "Écoutez les morceaux gratuits sur le site",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@1f20153a": "filigrane",
+  "tags@d17511f4": "téléchargement impossible",
+  "tags@f722286b": "connexion requise",
+  "source@b6874b93": "Comparaison de musiques créées avec Suno et Musicful (DC Inside, forum Suno AI)",
+  "source@3e598526": "Site officiel de Musicful"
+}

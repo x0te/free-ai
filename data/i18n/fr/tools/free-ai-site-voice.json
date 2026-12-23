@@ -1,0 +1,20 @@
+{
+  "headline@eb77ec45": "6 000 tokens par jour sans connexion → environ 1 100 caractères ; 30 000 avec un compte gratuit → environ 5 audios de 1 000 caractères",
+  "description@d8bee3f7": "Outil qui lit un texte avec des modèles vocaux ouverts comme Kokoro. On peut régler vitesse et hauteur et télécharger en WAV ou MP3. Les tokens gratuits rechargés chaque jour sont partagés avec les images et le chat.",
+  "quota@557ebef3": "6 000 tokens par jour sans connexion (environ 1 100 caractères), 30 000 par jour avec un compte à l’e-mail vérifié (environ 5 fois 1 000 caractères). 500 tokens par génération + 5 par caractère",
+  "reset@3424af0e": "Chaque jour (0 h UTC = 9 h, heure de Corée, sans report)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@a0d036d0": "Autorisé (page officielle de l’outil : « Commercial use OK »)",
+  "signup@9bdf7554": "Sans connexion (6 000 tokens par jour). 30 000 par jour avec un compte à l’e-mail vérifié",
+  "korea@2ebb4fd3": "Oui (officiel : disponible dans le monde entier)",
+  "notes@a96f2411": "Tokens quotidiens partagés entre chat, images, musique et voix. Génération vidéo réservée aux comptes payants. Nombre de caractères calculé avec Kokoro ; les voix avancées coûtent plus cher. En choisissant le coréen comme langue, 4 voix sont proposées (MeloTTS, etc.). Qualité en coréen non vérifiée. Création d’une voix Kokoro sans connexion vérifiée le 2026-12-23.",
+  "howTo@2b43ddf0": "Ouvrez free.ai/tts (possible sans inscription)",
+  "howTo@e7a57088": "Collez votre texte, passez la langue de la voix en coréen, puis choisissez une voix",
+  "howTo@a418ba4f": "Vérifiez les tokens affichés, générez, puis téléchargez",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@8103e666": "sans filigrane",
+  "tags@c70ebcad": "sans carte bancaire",
+  "source@954b228e": "Présentation des tokens Free.ai",
+  "source@622bd0f3": "Tarifs Free.ai"
+}

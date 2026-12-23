@@ -1,0 +1,22 @@
+{
+  "platform@ee7096ba": "Kavel (images)",
+  "headline@9c7ad828": "20 crédits à l’inscription + 100 crédits de présence par semaine → environ 4 images + 20 par semaine",
+  "description@e19adfe5": "Fonction image de Kavel, un site de génération de vidéos et d’images. Selon le site, la première image peut être créée sans compte ; en vous connectant, vous recevez des crédits d’inscription et de présence. Les images gratuites portent une petite marque dans un coin.",
+  "models@8f073060": "Nano Banana 2 Lite (retouche photo)",
+  "quota@0ab1e35d": "20 crédits à l’inscription (une fois, jusqu’à 4 images selon le site) + 100 crédits par semaine en pointant",
+  "reset@f76dc332": "Recharge hebdomadaire par pointage + une fois à l’inscription",
+  "watermark@3e3cd6db": "Filigrane visible (petite marque dans un coin)",
+  "commercialUse@5e3d4db6": "Interdit (résultats obtenus avec les crédits gratuits ou de présence : usage personnel)",
+  "signup@0a46d115": "Compte Google / code par e-mail (première image sans compte selon le site)",
+  "korea@a5b9ea3c": "Le site s’ouvre depuis la Corée (étape d’inscription non vérifiée)",
+  "notes@d918bb3b": "Nombre d’images calculé selon l’indication officielle (20 crédits = 4 images au maximum). Crédits partagés avec la vidéo. Service récent géré par un particulier.",
+  "howTo@7212e3e8": "Sur kavel.ai, choisissez Image.",
+  "howTo@9c3df963": "Connectez-vous avec Google ou un e-mail pour recevoir des crédits.",
+  "howTo@76fd6049": "Saisissez un prompt, vérifiez le coût en crédits, puis générez.",
+  "tags@3b183dae": "recharge hebdomadaire",
+  "tags@660ceb47": "pointage quotidien",
+  "tags@1f20153a": "filigrane",
+  "tags@51e303d8": "crédits partagés",
+  "source@1099beeb": "Tarifs Kavel (officiel)",
+  "source@75690e07": "Conditions d’utilisation de Kavel (officiel)"
+}

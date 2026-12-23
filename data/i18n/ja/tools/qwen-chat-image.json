@@ -1,0 +1,19 @@
+{
+  "headline@ec0e2f18": "Qwen-Image → Qwen Chatでサブスクリプションなしに無料で生成・編集",
+  "description@9255367f": "AlibabaのチャットボットQwen Chatで「Image Generation」を選び、画像を作って編集できます。Qwen-Imageは、長い文章や中国語・英語の文字を画像に正確に入れるのが得意です。Qwen Chatには有料の契約プランがありません。",
+  "models@56ec9b32": "Qwen-Image系",
+  "quota@5fa49d1f": "無料（契約プランなし）。公式の1日の上限は公開されていない",
+  "reset@d27e7347": "不明",
+  "watermark@d27e7347": "不明",
+  "commercialUse@ed8dd938": "不明（Qwen Chatの規約に従う）",
+  "signup@e4809fb3": "メール、Googleなど",
+  "korea@9614672b": "可",
+  "notes@d2c74388": "Qwen ChatにどのバージョンのQwen-Imageが入っているかは明記されていない。最新のオープンウェイトモデルQwen-Image 2.1は2026年9月20日に公開された。混雑時は待ち時間が発生したり、速度が制限されたりする場合がある。",
+  "howTo@2e267fda": "chat.qwen.aiを開いてログイン",
+  "howTo@1b96031b": "入力欄のモードで「Image Generation」（画像生成）を選択",
+  "howTo@41277c37": "プロンプトを入力するか、画像をアップロードして編集を依頼",
+  "tags@9caae35a": "無料",
+  "tags@f722286b": "ログイン必要",
+  "tags@18670403": "文字レンダリング",
+  "source@dc751bdb": "Qwen-Image: Crafting with Native Text Rendering（Qwen Chatで「Image Generation」を選択）"
+}

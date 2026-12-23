@@ -1,0 +1,19 @@
+{
+  "platform@7fde4167": "Claude（無料プラン）",
+  "headline@dd9f3fbb": "無料 → Sonnet 5.5で5時間単位の上限内のコーディング会話、ArtifactsでミニWebアプリを制作・共有（Claude Codeは有料）",
+  "description@4bea0ef4": "Claudeの無料プランでは、会話でコードを書いてデバッグし、Artifacts機能で作ったWebアプリ・ゲーム・グラフをチャットの横ですぐ実行できます。作ったArtifactはリンクで公開したり、他の人のものをリミックスしたりでき、コード実行によるファイルの生成・編集も可能です。ただし、ターミナルのコーディングエージェントであるClaude CodeはPro以上の有料プラン専用です。",
+  "quota@5f8d5ef3": "5時間単位の使用量上限（メッセージ数は長さ・添付によって変動、公式の数値は非公開）",
+  "reset@d5cf53a7": "5時間ごと（ローリング）",
+  "watermark@5207bb2a": "該当なし（コード生成）",
+  "commercialUse@3832d435": "不明（明示的な禁止なし）",
+  "signup@b67a530a": "メールまたはGoogleアカウント",
+  "korea@9614672b": "可",
+  "notes@d7868a50": "無料はSonnet・Haikuのみ（Opusは有料）。Claude Code・Claude Coworkは不可。会話データは初期設定で学習に使われ、設定でオフにできる",
+  "howTo@1bcef54b": "claude.aiを開き、メールまたはGoogleアカウントで登録",
+  "howTo@f6671e79": "作りたいアプリ・ツールを説明すると、Artifactとしてコードと実行画面が生成される",
+  "howTo@f0a6b6a7": "会話で修正し、Publishでリンクを共有",
+  "tags@f2d32a79": "5時間ごと補充",
+  "tags@9b3edba9": "ミニアプリ",
+  "tags@78e87a77": "韓国語対応",
+  "tags@f722286b": "ログイン必要"
+}

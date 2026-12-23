@@ -1,0 +1,21 @@
+{
+  "headline@24b2e5dd": "Perplexity 免费版：登录后可用附来源的 AI 搜索，高级搜索和深度研究每天少量",
+  "description@f70452e0": "提问后会搜索网页并附上来源（引用）回答的 AI 搜索引擎。首页可以输入问题，但要看到回答必须登录。免费账号限用基础模型，高级搜索和深度研究每天有用量限制。还提供免费的 AI 浏览器 Comet（Windows、macOS、手机）。",
+  "models@e95d0571": "基础搜索模型（选择模型需 Pro 及以上）",
+  "quota@c1f1a291": "基础搜索实际上不限量，高级（Pro）搜索和深度研究每天少量 — 确切次数官方未公开（在账号页面查看）",
+  "reset@6b1cfdef": "每日",
+  "watermark@acb4a24f": "无（文字输出）",
+  "commercialUse@4eab51b1": "不明（需查看 Perplexity 条款）",
+  "signup@0d6b65a4": "Google/Apple/邮箱账号（2026-12-23 未登录提问会被“Sign in to continue”拦住）",
+  "korea@4c16e314": "可用（支持韩语）",
+  "notes@0a305c48": "自选模型、Labs（生成文档/应用）和更高的深度研究额度需 Pro（$20）及以上。与 SKT 合作的免费 Pro 福利条件多次变动，需查看运营商公告。",
+  "howTo@9f423eff": "在 perplexity.ai 用 Google、Apple 或邮箱登录",
+  "howTo@8f06db55": "输入问题 → 通过回答中的来源链接核对原文",
+  "howTo@38343303": "深度研究模式可在每天的限定次数内使用",
+  "tags@4f7b5907": "附来源",
+  "tags@f722286b": "需要登录",
+  "tags@840ed9fa": "每日刷新",
+  "tags@78e87a77": "支持韩语",
+  "tags@fd30093c": "AI 搜索",
+  "source@9ca82657": "Perplexity 使用方法：搜索模式、来源核对与方案整理 - “준이아빠”博客"
+}

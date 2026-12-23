@@ -1,0 +1,21 @@
+{
+  "headline@26a05fdb": "Qwen Chatの動画生成 → 契約なしで無料、1日数本程度（公式の上限は非公開、ユーザー報告では約4本）",
+  "description@b12dfd57": "AlibabaのチャットボットQwen Chatの「Video Generation」メニューで、テキストや画像を入れて短い動画を作ります。エンジンは同じ会社のWan動画モデル系列です。Qwen Chatには有料の契約プランがないため、ログインするだけで無料で使えます。",
+  "models@c1611637": "Wan系列（バージョンは非公開）",
+  "quota@163166cf": "無料（公式の1日の上限は非公開）。ユーザー報告では、1日約4本で上限に達するか、連続6〜7本以降に速度が落ちるソフト制限",
+  "reset@78f3229a": "不明（1日単位のソフト上限と報告）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@ed8dd938": "不明（Qwen Chatの規約に従う）",
+  "signup@e4809fb3": "メール、Googleなど",
+  "korea@73dc2116": "可（Web版）",
+  "notes@ee852a4f": "動画の長さは約5秒と報告。どのWanバージョンが使われているかは明記されていない。最新のWan 3.0の全機能（30秒・文書入力）はWan公式サイト（create.wan.video）で。上限の報告は2025〜2026年のユーザー投稿に基づくため、現在と異なる場合がある。",
+  "howTo@9c1680ae": "chat.qwen.aiを開き、メール・Googleでログイン",
+  "howTo@26787646": "入力欄の下の「Video Generation」を選択",
+  "howTo@e2d1e956": "シーンを説明するか画像をアップロードして動画を生成",
+  "tags@9caae35a": "無料",
+  "tags@1efa0404": "上限非公開",
+  "tags@f722286b": "ログイン必要",
+  "source@27afc519": "Qwen Chat（Image Generation / Video Generationメニュー）",
+  "source@146ceedc": "Just got FREE access to QWEN AI Video generation!（DEV Community、1日4本の上限を報告）",
+  "source@64962b09": "Qwen AI Video Review 2026（Filmora）— 約5秒のクリップ"
+}

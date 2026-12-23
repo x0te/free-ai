@@ -1,0 +1,18 @@
+{
+  "headline@27de3efa": "Genspark 免费：每天 100 积分（免费会员 50% 折扣），可用 Veo、Kling、Seedance 等 14+ 模型 — 但用完每个账号的“终身免费额度”后停止每日补充",
+  "description@f63d1c5e": "Genspark 是超级智能体型 AI 工作空间，在 AI Video 智能体中可从 Veo 3.1、Seedance 2.x、Kling V3、MiniMax H3、PixVerse V6 等 14 个以上模型中选择，或由 MOA 自动选择。官方页面说明免费会员每天可以 50% 折扣价获得 100 积分。韩国用户很多，也有韩语页面。",
+  "quota@dd06f72a": "免费会员每天 100 积分（官方：“at a 50% discount”）。但免费账号有终身（lifetime）免费积分上限，用完后停止每日补充（总量未公开）。各模型的视频单价未公开，按说明因模型而异可做“多个”",
+  "reset@44dec397": "每日（达到账号终身上限后停止）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@ab1a2032": "遵循各模型条款（官方 FAQ）",
+  "signup@41dc7c90": "Google、Microsoft、Apple、邮箱账号",
+  "korea@4c16e314": "可用（支持韩语）",
+  "notes@6669c43a": "官方积分指南：“Free accounts have a lifetime allowance of free credits. Once your account has used its lifetime allowance, the daily free refill stops”。与幻灯片、深度研究等其他功能共用积分。视频是最贵的任务，高价模型（Veo 3.1、Seedance 2.5）用 100 积分可能连 1 个都做不了。页面仍标有 Sora，但因 API 已于 2026-09-24 终止，推测无法使用。",
+  "howTo@4c4f3a1e": "注册 genspark.ai",
+  "howTo@e22b2de7": "选择 AI Video（智能体）后自选模型，或由 MOA 自动选择",
+  "howTo@d8a0c2c5": "输入提示词 → 确认生成前显示的积分",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@adf47889": "多模型",
+  "tags@78e87a77": "支持韩语"
+}

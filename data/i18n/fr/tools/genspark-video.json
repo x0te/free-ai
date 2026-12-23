@@ -1,0 +1,18 @@
+{
+  "headline@27de3efa": "Genspark gratuit : 100 crédits par jour (50 % de remise pour les membres gratuits) pour plus de 14 modèles, dont Veo, Kling et Seedance — mais la recharge s’arrête une fois la « limite gratuite à vie » du compte épuisée",
+  "description@f63d1c5e": "Espace de travail IA fondé sur un super agent. Son agent AI Video propose plus de 14 modèles (Veo 3.1, Seedance 2.x, Kling V3, MiniMax H3, PixVerse V6, etc.) au choix ou sélectionnés automatiquement par MOA. La page officielle annonce 100 crédits par jour à prix réduit de 50 % pour les membres gratuits. Beaucoup d’utilisateurs coréens et une page en coréen.",
+  "quota@dd06f72a": "100 crédits par jour pour les membres gratuits (officiel : « at a 50% discount »). Mais un compte gratuit a une limite de crédits à vie (lifetime) : une fois épuisée, la recharge quotidienne s’arrête (total non communiqué). Coût par modèle vidéo non communiqué, « plusieurs » vidéos selon le modèle",
+  "reset@44dec397": "Chaque jour (arrêt une fois la limite à vie du compte atteinte)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@ab1a2032": "Selon les conditions de chaque modèle (FAQ officielle)",
+  "signup@41dc7c90": "Compte Google, Microsoft, Apple ou e-mail",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@6669c43a": "Guide officiel des crédits : « Free accounts have a lifetime allowance of free credits. Once your account has used its lifetime allowance, the daily free refill stops ». Crédits partagés avec les diapositives, la recherche approfondie, etc. La vidéo étant la tâche la plus chère, 100 crédits peuvent ne pas suffire à 1 vidéo avec un modèle coûteux (Veo 3.1, Seedance 2.5). La page cite encore Sora, probablement inutilisable depuis la fin de l’API le 2026-09-24.",
+  "howTo@4c4f3a1e": "Inscrivez-vous sur genspark.ai",
+  "howTo@e22b2de7": "Choisissez AI Video (agent), puis un modèle précis ou la sélection automatique MOA",
+  "howTo@d8a0c2c5": "Saisissez un prompt → vérifiez le coût en crédits affiché avant la génération",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@adf47889": "multimodèle",
+  "tags@78e87a77": "disponible en coréen"
+}

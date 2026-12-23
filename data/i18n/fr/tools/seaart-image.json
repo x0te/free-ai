@@ -1,0 +1,20 @@
+{
+  "headline@cc6744f0": "SeaArt gratuit : 130 points d’endurance par jour (environ 21 images) pour générer avec les modèles de la communauté",
+  "description@0f935db4": "Grande plateforme de génération réunissant des milliers de modèles et LoRA de la communauté, des workflows ComfyUI et des « applications IA ». L’endurance se recharge chaque jour et des missions rapportent des récompenses, ce qui convient à un usage gratuit régulier. On y trouve aussi des applications IA fondées sur Nano Banana 2/Pro et GPT Image 2.",
+  "models@24357c52": "Modèles et LoRA communautaires des familles SD et Flux",
+  "quota@04b2de36": "Utilisateurs Basic (gratuit) : 130 points d’endurance par jour, soit environ 21 images selon la page tarifaire officielle ; les missions (Task Center) rapportent des crédits en plus",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@585112b1": "Compte e-mail/Google/Discord",
+  "korea@9614672b": "Oui",
+  "notes@4bed56a2": "La génération utilise d’abord l’endurance, puis les crédits. En gratuit : qualité et vitesse standard (environ 1 minute par image, 3 minutes par vidéo), environ 2 tâches simultanées. Mode haute qualité, canal rapide, génération privée ou illimitée et bibliothèque complète des modèles sont réservés à SVIP. Les « 150 points d’endurance » du guide officiel sont un ancien chiffre. Nous n’avons pas pu vérifier si les applications IA fondées sur Nano Banana sont utilisables avec l’endurance gratuite.",
+  "howTo@e52995b5": "Inscrivez-vous sur seaart.ai",
+  "howTo@6a6db030": "Dans Create, choisissez un modèle/LoRA et générez (endurance décomptée)",
+  "howTo@ce3132dd": "Gagnez des crédits avec les missions du Task Center",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@d04728b6": "modèles de la communauté",
+  "source@f45718f0": "Guide SeaArt",
+  "source@acd083b5": "SeaArt Mall (page des tarifs et avantages)"
+}

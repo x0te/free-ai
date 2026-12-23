@@ -1,0 +1,20 @@
+{
+  "headline@546136e5": "YuE2-3B (Hugging Face) : modèle ouvert, démo gratuite paroles→chanson et reprises (non commercial)",
+  "description@0439529d": "Démo communautaire gratuite de YuE2-3B, modèle de composition open source publié le 9 septembre 2026. À partir d’un prompt de style et de paroles, il crée des chansons en stéréo 48kHz, et gère aussi les reprises d’un morceau existant et les modifications en plusieurs étapes. En deux semaines, plusieurs Spaces dérivés sont apparus, comme la conversion fredonnement→chanson.",
+  "quota@d5d60aa0": "Quota Hugging Face ZeroGPU : 2 minutes de GPU par jour sans connexion, 5 minutes avec un compte gratuit (génération longue : environ 1 à 3 morceaux par jour, estimation)",
+  "reset@501bd4c9": "Chaque jour (remise à zéro 24 heures après la première utilisation du GPU)",
+  "watermark@caeb2d9b": "Aucun (modèle open source, aucune mention de filigrane)",
+  "commercialUse@2aba4014": "Interdit — CC BY-NC 4.0 (non commercial)",
+  "signup@6e868ec8": "Sans connexion (quota plus élevé avec connexion)",
+  "korea@c22b0c29": "Oui (documentation centrée sur l’anglais et le chinois, coréen non mentionné)",
+  "notes@205ea1c1": "Space géré par la communauté (mrfakename), pouvant s’arrêter sans préavis. En local, GPU de 24 Go conseillé ; environ 71 secondes par morceau sur une RTX 4090.",
+  "howTo@7c2d55c8": "Allez sur huggingface.co/spaces/mrfakename/yue2-3b",
+  "howTo@e03a4479": "Saisissez un prompt de style (genre, ambiance) et les paroles (en distinguant verse/chorus)",
+  "howTo@116bf25d": "Écoutez le résultat et téléchargez-le (usage non commercial)",
+  "tags@15a0c464": "open source",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@5c8cae84": "chansons avec voix",
+  "tags@88400991": "nouveau",
+  "tags@4af0e691": "non commercial",
+  "source@19f678d6": "m-a-p/YuE2-3B (fiche du modèle sur Hugging Face)"
+}

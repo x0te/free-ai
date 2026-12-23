@@ -1,0 +1,19 @@
+{
+  "headline@eb7175d1": "Coverr : 1 000 crédits IA par mois avec un compte gratuit → environ 1 vidéo Veo 3.1 Lite par mois (ou 2 à 5 images Nano Banana)",
+  "description@1d605ca8": "AI Studio de Coverr, connu pour ses vidéos de stock gratuites. Même un compte gratuit reçoit 1 000 crédits IA par mois ; selon la grille officielle, le modèle vidéo accessible en gratuit est Veo 3.1 Lite. Une fonction « Recreate » permet aussi de recréer un clip de stock avec l’IA.",
+  "models@26ba9e00": "Nano Banana 2 / 2 Lite / Pro (images)",
+  "quota@4d2bc450": "1 000 crédits IA par mois (colonne Free de la grille officielle). Équivalences officielles : environ 1 vidéo Veo 3.1 Lite par mois, environ 2 images Nano Banana 2, 5 Nano Banana 2 Lite ou 2 Nano Banana Pro. Pour les autres modèles vidéo (Kling 3.0, LTX, Wan, etc.), la case gratuite est vide (à partir de l’offre payante Basic)",
+  "reset@8c1dc6b3": "Chaque mois (renouvelé à chaque cycle de facturation)",
+  "watermark@aaf695d4": "Inconnu (le tableau comparatif du blog de Coverr indique « Watermark: No », à vérifier pour chaque modèle)",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@31db3bd8": "Création de compte",
+  "korea@d27e7347": "Inconnu",
+  "notes@39a6d861": "Crédits remboursés automatiquement en cas d’échec. Téléchargement illimité, à part, des vidéos et musiques de stock gratuites. Offre payante Basic à partir de 20 000 crédits par mois pour 4,20 $ (en annuel).",
+  "howTo@8090f44a": "Inscrivez-vous sur coverr.co, puis ouvrez AI Studio",
+  "howTo@8d6d729f": "Parmi les modèles vidéo, choisissez Veo 3.1 Lite et saisissez un prompt (ou Recreate depuis un clip de stock)",
+  "howTo@9438a254": "Téléchargez le résultat — crédits gratuits renouvelés 1 fois par mois",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@caada8b3": "peu de crédits",
+  "tags@f722286b": "connexion requise",
+  "source@5e29287e": "Free AI Video Credits 2026: Coverr vs Runway vs Pollo.ai (blog Coverr)"
+}

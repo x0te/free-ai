@@ -1,0 +1,19 @@
+{
+  "headline@7073b0ab": "Gratuit → 50 crédits par mois (Claude Sonnet 4.5, modèles à poids ouverts comme Qwen3 Coder Next), sans carte bancaire",
+  "description@5dab331f": "IDE IA d’AWS guidé par les spécifications (spec-driven) : il rédige d’abord les exigences, la conception et la liste des tâches, puis l’agent réalise étape par étape. IDE et Kiro CLI sont proposés, et Claude Sonnet 4.5 est accessible même en gratuit. Adapté si vous préférez un développement structuré au vibe coding improvisé.",
+  "quota@790e7d66": "50 crédits par mois (décomptés par 0,01). Coefficients par modèle : Claude Sonnet 4.5 ×1,3, Auto ×1, GLM-5 ×0,5, DeepSeek 3.2 et MiniMax M2.5 ×0,25, MiniMax M2.1 ×0,15, Qwen3 Coder Next ×0,05 ; les modèles à poids ouverts durent donc bien plus longtemps. Limite de débit (rate limit) et quota hebdomadaire s’appliquent aussi",
+  "reset@b0185b49": "Chaque mois (au début du mois de facturation, sans report)",
+  "watermark@5207bb2a": "Sans objet (génération de code)",
+  "commercialUse@3832d435": "Inconnu (pas d’interdiction explicite)",
+  "signup@3b439cac": "Google, GitHub ou AWS Builder ID (sans carte bancaire)",
+  "korea@2a428b3f": "Oui (signalé, non confirmé)",
+  "notes@19d10512": "Le bonus de bienvenue de 500 crédits (14 jours) a été supprimé le 2026-05-08 et remplacé par « 20 dollars de crédits au premier passage au payant (carte requise) » (les inscrits antérieurs gardent leurs crédits non utilisés). En gratuit, pas de modèles premium (Claude Opus et Sonnet 5, GPT-5.6, etc.) ni de Kiro Web. Les requêtes gratuites sont traitées dans la région États-Unis. Selon la documentation officielle de facturation, un essai de 500 crédits serait proposé depuis le 2026-11-01 lors du premier passage du gratuit au payant (suppose le passage au payant, carte requise).",
+  "howTo@72edb5e7": "Téléchargez l’IDE sur kiro.dev (ou installez Kiro CLI)",
+  "howTo@e32d85cb": "Connectez-vous avec Google, GitHub ou AWS Builder ID",
+  "howTo@9bf10ef1": "En mode Spec, décrivez la fonction voulue, puis avancez en validant les exigences et la liste de tâches générées",
+  "tags@bcd8aeb4": "guidé par les spécifications",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@f722286b": "connexion requise",
+  "source@a8d604d3": "Models - Kiro Docs (modèles et coefficients par offre)"
+}

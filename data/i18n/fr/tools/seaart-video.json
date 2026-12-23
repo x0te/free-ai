@@ -1,0 +1,21 @@
+{
+  "headline@deec0fb5": "SeaArt gratuit : 130 points d’endurance par jour — insuffisant pour une vidéo type Wan 3.0 (300), mais environ 4 par jour au maximum en « vidéo standard » économique (30) (filigrane)",
+  "description@4c41c3a3": "Communauté créative pour images, vidéos et chat avec des personnages ; le menu vidéo met en avant Seedance 2.5, MiniMax H3, Kling, etc. et des modèles maison. Un compte gratuit reçoit chaque jour de l’endurance (crédits), mais selon des tests, une vidéo haute résolution coûte autant que des dizaines d’images de base. Nous n’avons pas pu vérifier officiellement quels modèles vidéo sont accessibles en gratuit.",
+  "models@91336962": "Modèle vidéo standard de SeaArt (économique, nom non communiqué)",
+  "models@97c94b89": "Wan 3.0 (300 points d’endurance par vidéo — au-delà de la limite gratuite)",
+  "models@6e6f3d8b": "Seedance 2.5, MiniMax H3, Kling 3.0 (en pratique impossibles avec la limite gratuite)",
+  "quota@a2258ab0": "130 points d’endurance par jour (officiel). À 30 crédits la « vidéo standard » du tableau officiel, environ 4 par jour au maximum ; selon l’équivalence officielle des offres (1 vidéo Wan 3.0 = 300 points), 0 en gratuit. Si l’endurance manque, les crédits détenus sont utilisés",
+  "reset@4333a2f6": "Chaque jour (endurance valable le jour même)",
+  "watermark@9d0c4a29": "Filigrane visible (téléchargement vidéo sans filigrane réservé à l’offre payante SVIP)",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@50ca1f61": "Compte SeaArt (e-mail, Google, etc.)",
+  "korea@9614672b": "Oui",
+  "notes@5f0f60f0": "FAQ officielle : 130 points d’endurance gratuits ≈ environ 21 images. Vidéo haute qualité et vidéo avec première/dernière image payantes. Coût en endurance par modèle affiché seulement dans l’écran de génération (pas de liste publique). Selon un test tiers, une vidéo coûte 260 à 1 300 points. « Seedance 2.5 illimité » (jusqu’au 4/10) sur la page Mall est un pass à acheter, sans rapport avec les comptes gratuits.",
+  "howTo@e52995b5": "Inscrivez-vous sur seaart.ai",
+  "howTo@927a4a67": "Dans Make Videos, choisissez un modèle (vérifiez l’endurance affichée)",
+  "howTo@ea7b1a34": "Générez dans la limite de l’endurance du jour",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@68718210": "communauté",
+  "source@1e162dd2": "SeaArt Mall (offres et endurance)"
+}

@@ -1,0 +1,22 @@
+{
+  "headline@8a1655f6": "Pippit (vidéo marketing de CapCut) : crédits quotidiens avec un compte gratuit (quantité non communiquée, environ 80 par jour selon des retours) → une vidéo Seedance 2.5 720p de 5 secondes coûtant environ 185 crédits, le gratuit permet peu de vidéos",
+  "description@5bf89d9c": "Outil de vidéo marketing de ByteDance, créateur de CapCut : donnez un lien produit ou une photo, et Video Agent réalise automatiquement une publicité pour la vente en ligne ou les réseaux sociaux. L’offre gratuite donne chaque jour des crédits sans carte bancaire, avec Video Agent, le remix de vidéos virales et les photos parlantes IA. Mais la quantité quotidienne n’est pas publiée et Seedance 2.5 coûte cher : le nombre de vidéos gratuites est faible.",
+  "models@d10ff652": "Video Agent (création automatique de vidéos marketing)",
+  "models@9b9a5d11": "Photos parlantes IA",
+  "quota@cdc6a99f": "Crédits gratuits quotidiens (la grille officielle indique seulement « Get free daily credits », quantité non communiquée). Les tests divergent : 80 crédits par jour (mesuré en 2026-08) ou 150 par semaine. Seedance 2.5 720p : 37 crédits par seconde (blog officiel de Pippit, 21/9, tarif annuel) → environ 185 crédits pour 5 secondes",
+  "reset@f48686b6": "Chaque jour (quantité non communiquée)",
+  "watermark@0a0dbd6c": "Filigrane visible, semble-t-il (retrait à partir de l’offre payante Starter)",
+  "commercialUse@9c911269": "Inconnu (la mise à disposition de modèles et de contenus commerciaux est mentionnée)",
+  "signup@f641de45": "Inscription (sans carte bancaire)",
+  "korea@c798d59e": "Oui (la page tarifaire officielle s’affiche en wons)",
+  "notes@dedc24a8": "Selon un test, une vidéo avec un modèle avancé peut coûter plusieurs centaines de crédits. Offre payante Starter à partir de 1 575 crédits par mois (142 834 KRW en annuel). Service et crédits distincts de CapCut (capcut-video) et de Dreamina (dreamina-video).",
+  "howTo@039c7aca": "Allez sur pippit.capcut.com et inscrivez-vous (sans carte bancaire)",
+  "howTo@7af58cf7": "Donnez à Video Agent un lien produit, une photo ou une idée",
+  "howTo@a9dc180f": "Vérifiez les crédits restants et générez une vidéo courte (s’il en manque, attendez la recharge du lendemain)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@1f20153a": "filigrane",
+  "tags@475d33c7": "agent",
+  "tags@1efa0404": "limite non communiquée",
+  "tags@f722286b": "connexion requise",
+  "source@10a5a978": "Synthèse Pippit Pricing (CapCut Guide, cite 37 crédits par seconde pour Seedance 2.5 720p)"
+}

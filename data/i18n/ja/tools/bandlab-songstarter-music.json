@@ -1,0 +1,20 @@
+{
+  "headline@6980c5a9": "BandLab SongStarter: 無料・無制限のAI伴奏アイデア生成 → MIDIトラックとして開き、BandLab Studioで編集（ロイヤリティフリー）",
+  "description@5948d97c": "世界で1億人以上が使う無料のオンラインDAW、BandLabに入っているAI作曲アイデア生成ツールです。ジャンル（11種）を選ぶと、アイデアごとに3種類の伴奏（ビート・メロディー・コード）を作り、雰囲気（Bright・Chill・Moody）・音の高さ・テンポを変えて何度でも再生成できます。選んだアイデアは編集可能なMIDIトラックとしてStudioで開かれ、385種以上のバーチャル楽器で完成曲に仕上げられます。",
+  "models@acca1275": "SongStarter（BandLab独自AI）",
+  "quota@67de8739": "無制限（公式:「unlimited, royalty-free musical ideas」）。1つのアイデアにつき3種類の構成を提供、再生成無制限",
+  "reset@98a1bf67": "無制限",
+  "watermark@d1a77ca9": "なしとみられる（MIDIトラックとして開き、Studioで自分でミックスダウン）",
+  "commercialUse@cc91d0f2": "可と報告 — 公式ページに「ロイヤリティフリー」の表記、レビューでは個人・商用利用可と紹介",
+  "signup@c80194e3": "BandLabアカウント（Googleなど）— Studioでの編集・保存にはログインが必要",
+  "korea@749792c2": "可（UIは韓国語非対応）",
+  "notes@c7ba49f8": "完成曲ではなく、短い伴奏のスケッチ（ボーカルなし）を作り、Studioで続けて作業する方式。ジャンル: Acoustic Pop、Ambient、Drift Phonk、Hip Hop、House、Latin、Lofi、Pop、R&B、Retrowave、Trap。Web・モバイルアプリの両方に対応。",
+  "howTo@9efd70d6": "bandlab.com/songstarterを開く → ジャンルを選んでGenerate",
+  "howTo@b14d7b7d": "3種類の結果から選び、雰囲気・音の高さ・テンポを変えて再生成",
+  "howTo@34a4a56a": "BandLabにログインし、StudioでMIDIトラックとして開いて編集・書き出し",
+  "tags@98a1bf67": "無制限",
+  "tags@f722286b": "ログイン必要",
+  "tags@d711948d": "インスト曲",
+  "tags@1d6ff4c4": "ロイヤリティフリー",
+  "tags@c01ff744": "完全無料"
+}

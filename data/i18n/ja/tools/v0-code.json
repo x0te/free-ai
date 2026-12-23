@@ -1,0 +1,21 @@
+{
+  "headline@5b212039": "無料 → 登録時1回5ドル分のクレジット（報告）+ 1日7メッセージ、Vercelにすぐデプロイ",
+  "description@b97d1dcd": "Vercelが作ったAIアプリ・UIビルダーで、React/Next.jsベースの画面とフルスタックアプリをプロンプトから生成します。デザインモードで画面を直接整え、GitHub同期、Vercelへのワンクリックデプロイに対応する、開発者に使いやすいツールです。無料は1日のメッセージ数が少ないため、短いUI試作に向いています。",
+  "models@2a371cd9": "v0モデル",
+  "quota@36a46d17": "新規登録時に5ドル相当のクレジット1回（従来の「毎月5ドル」から10月初めに変更されたと価格追跡サイトが報告、公式確認が必要）+ 1日7メッセージの制限",
+  "reset@6beac729": "登録時1回（クレジット、報告）/ 毎日（メッセージ）",
+  "watermark@5207bb2a": "該当なし（コード生成）",
+  "commercialUse@3832d435": "不明（明示的な禁止なし）",
+  "signup@942f80ea": "Vercelアカウント（メール、GitHubなど）",
+  "korea@9614672b": "可",
+  "notes@33bedb09": "無料は共有プロジェクト不可。Design Mode・GitHub同期・Vercelデプロイは無料でも利用可",
+  "howTo@3fc523b7": "v0.appを開き、Vercelアカウントでログイン",
+  "howTo@bbee6ee3": "作りたい画面やアプリを説明",
+  "howTo@45d77710": "結果を修正し、DeployでVercelにデプロイするか、GitHubに同期",
+  "tags@93c03f6f": "アプリビルダー",
+  "tags@5bac21fb": "UI生成",
+  "tags@1f6871f8": "登録ボーナス",
+  "tags@7160f0c6": "Vercelデプロイ",
+  "tags@f722286b": "ログイン必要",
+  "source@e3b31ffc": "UsagePricing — v0 Freeクレジットの1回限りへの変更記録"
+}

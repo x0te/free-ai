@@ -1,0 +1,17 @@
+{
+  "headline@ed72c103": "WaveSpeedAI 免费：新用户一次性 $1 积分 → 5 个 MiniMax H3 5 秒或 4 个 Wan 3.0 5 秒视频（Veo 3.1 Fast 等部分高级模型可能不能用体验积分）",
+  "description@cd89b847": "WaveSpeedAI 是按秒计费提供 Seedance、Veo、Kling、Wan、MiniMax 等最新视频模型的 API/Playground 聚合平台。无需绑卡的新注册账号可获 $1 免费积分，因此能按公开的每秒单价准确算出可做几秒。在网页 Playground 中不写代码也能使用。",
+  "quota@23fbc107": "新注册送 $1 免费积分（仅限符合资格的账号）。官方最低单价：MiniMax H3 $0.04/秒（→25 秒，5 秒 5 个），Wan 3.0 $0.05/秒（→20 秒，5 秒 4 个），Kling 3.0 Std $0.084/秒（→11.9 秒），Veo 3.1 Fast $0.10/秒（→10 秒），Seedance 2.0 $0.12/秒（→8.3 秒），Seedance 2.5 $0.18/秒（→5.5 秒）",
+  "reset@6cb80b53": "注册时一次",
+  "watermark@b3583a0a": "不明（API 输出原始文件）",
+  "commercialUse@cdb5516b": "不明（需查看各模型条款）",
+  "signup@fbe1a15d": "邮箱/Google 账号，无需信用卡",
+  "korea@9614672b": "可用",
+  "notes@d5cfdf29": "官方 FAQ：“Some premium models may not be available with trial credits”→ Veo 3.1 Fast、Seedance 等可能不能用体验积分。价格为最低分辨率的标价。偏向开发者，界面较简单。之后需预付充值。",
+  "howTo@0390e409": "注册 wavespeed.ai（无需绑卡，$1 积分）",
+  "howTo@87ab7f5b": "在 Models 中选择 veo3.1-fast、minimax-h3、wan-3.0 等，打开 Playground",
+  "howTo@04c88c52": "把长度（秒）设短一些再生成 — 按每秒单价扣除",
+  "tags@1f6871f8": "注册奖励",
+  "tags@ede25838": "一次性",
+  "tags@c70ebcad": "无需绑卡"
+}

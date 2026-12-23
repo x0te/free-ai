@@ -1,0 +1,19 @@
+{
+  "headline@009103e8": "无需登录每天 6,000 token，免费账号每天 30,000 token → Qwen4 35B 回答约 15~60 次",
+  "description@d5d394dd": "汇集多种 AI 的网站提供的聊天功能。自行运营的 Qwen4 35B 可用每日补充的免费 token，无需注册即可使用。GPT、Claude、Gemini 等外部模型标注为需要付费 token。",
+  "quota@f16292d3": "无需登录每天 6,000 token，邮箱验证账号每天 30,000 token。每次回答约 500~2,000 token（官方价格页面）",
+  "reset@3424af0e": "每日（UTC 0 点 = 韩国上午 9 点，不结转）",
+  "watermark@6d654a85": "无（文本）",
+  "commercialUse@a0d036d0": "可以（官方工具页面“Commercial use OK”）",
+  "signup@9bdf7554": "无需登录（每天 6,000 token）。邮箱验证账号为每天 30,000 token",
+  "korea@2ebb4fd3": "可用（官方：全球提供）",
+  "notes@e918b508": "每日 token 由聊天、图像、音乐、语音共用。视频生成仅限付费账号。次数为计算值，token 说明页面写着短消息约 100 token，实际可能更多。2026-12-23 确认无需登录即可得到回答。",
+  "howTo@e5156ec9": "打开 free.ai/chat（无需注册）",
+  "howTo@27e5499e": "保持模型为 Qwen4 35B 并提问",
+  "howTo@8ffcd934": "想用更多，可注册并验证邮箱，每天获得 30,000 token",
+  "tags@840ed9fa": "每日刷新",
+  "tags@18d8b9e7": "无需登录",
+  "tags@c70ebcad": "无需绑卡",
+  "source@954b228e": "Free.ai token 说明",
+  "source@622bd0f3": "Free.ai 价格方案"
+}

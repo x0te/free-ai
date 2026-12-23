@@ -1,0 +1,36 @@
+{
+  "url": "https://free.ai/music/",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "만들 음악의 장르, 악기, 분위기를 적으세요.",
+          "fill": "textarea:not(#lyrics):not([name*=recaptcha])",
+          "value": "잔잔한 피아노와 어쿠스틱 기타, 비 오는 날 카페 분위기"
+        }
+      ],
+      "settle": 1000
+    },
+    {
+      "acts": [
+        {
+          "text": "엔진은 ACE-Step 그대로 두고 길이를 고르세요. 남은 토큰이 모자란 길이에는 자물쇠가 붙습니다.",
+          "mark": [
+            "#music-model",
+            "#duration"
+          ]
+        }
+      ],
+      "settle": 500
+    },
+    {
+      "acts": [
+        {
+          "text": "필요한 토큰을 확인하고 음악 생성을 누르세요. 이 화면은 그날 토큰을 이미 쓴 상태라 버튼이 흐리게 나옵니다.",
+          "mark": "#submit-btn"
+        }
+      ]
+    }
+  ]
+}

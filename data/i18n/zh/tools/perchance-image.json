@@ -1,0 +1,19 @@
+{
+  "headline@39626a91": "Perchance：无需登录和积分，完全不限量免费（据报告为 Flux 系列的 Chroma 模型）",
+  "description@ac24b56a": "不用登录、没有每日积分、也没有水印，几秒钟就能一次生成多张的“真正不限量”生成工具。画质不及最新商用模型，但用来画创意草图或大量生成角色毫无限制，因此一直出现在 2026 年的免费推荐名单中。",
+  "models@b08d8c46": "Chroma（基于 FLUX.1 Schnell，社区报告）",
+  "quota@3b3f9cf9": "不限量 — 没有每日积分和次数限制，可批量生成",
+  "reset@98a1bf67": "不限量",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d142f9a4": "不明（未写明）",
+  "signup@596d88e9": "无需登录",
+  "korea@9614672b": "可用",
+  "notes@d5653f6d": "有社区报告称官方 text-to-image 插件使用基于 Flux Schnell 的开放模型 Chroma（Perchance Lemmy）。画质低于 Nano Banana、Seedream 等最新模型。有分辨率限制（据报告约 512×768）。靠广告运营。社区制作的各个生成器页面后端可能不同。",
+  "howTo@4ddff566": "打开 perchance.org/ai-text-to-image-generator",
+  "howTo@aae9190c": "选择提示词和风格",
+  "howTo@d8e4c5e2": "反复点击生成按钮 — 可无限制地继续生成",
+  "tags@98a1bf67": "不限量",
+  "tags@18d8b9e7": "无需登录",
+  "tags@8103e666": "无水印",
+  "tags@65bf675a": "开放模型"
+}

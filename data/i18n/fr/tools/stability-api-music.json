@@ -1,0 +1,18 @@
+{
+  "headline@37263395": "25 crédits une fois à l’inscription → 3 morceaux Stable Audio 3.0 de 6 minutes au maximum",
+  "description@bbd671d4": "L’API officielle de Stability AI pour développeurs. Un nouveau compte reçoit 25 crédits, et une génération Stable Audio 3.0 en coûte 8. On crée musiques et effets sonores à partir d’un texte ou d’un fichier audio.",
+  "quota@3b81bb43": "25 crédits une fois. Stable Audio 3.0 et 2.5 : 8 crédits par génération → 3 fois",
+  "reset@6cb80b53": "Une fois à l’inscription",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@867a67cd": "Inconnu (conditions à vérifier)",
+  "signup@1c18491f": "Compte Stability AI",
+  "korea@a5b9ea3c": "Le site s’ouvre depuis la Corée (étape d’inscription non vérifiée)",
+  "notes@14ae974d": "S’utilise par API. 6 minutes au maximum par morceau avec 3.0, 3 minutes avec 2.5. Un Signature Model coûte 2 crédits de plus chacun.",
+  "howTo@6031930b": "Inscrivez-vous sur platform.stability.ai.",
+  "howTo@f0f3e96a": "Vérifiez les 25 crédits et la clé API dans l’écran du compte.",
+  "howTo@76292164": "Envoyez un prompt à l’API Stable Audio 3.0 pour recevoir un morceau.",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@05d7919e": "pour développeurs",
+  "tags@526f8b3a": "crédits gratuits",
+  "source@25d32f63": "Tarifs de l’API Stability AI (officiel)"
+}

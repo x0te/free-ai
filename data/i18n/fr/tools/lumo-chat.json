@@ -1,0 +1,21 @@
+{
+  "headline@5e11af50": "Proton Lumo : questions immédiates sans connexion (limité) ; avec un compte gratuit, plus de questions, chats conservés 7 jours, quelques images et 1 projet",
+  "description@a8884ef5": "Assistant IA respectueux de la vie privée créé par l’entreprise suisse Proton. On peut poser des questions sur lumo.proton.me sans compte ; un compte Proton gratuit permet d’en poser davantage et de garder l’historique. Les conversations des utilisateurs connectés sont stockées avec un chiffrement à accès zéro.",
+  "models@86916d00": "Combinaison de modèles open source (noms non communiqués)",
+  "models@f37c5142": "Modèle Max (limité en gratuit)",
+  "quota@4c84b4a8": "Invité (sans connexion) : nombre de questions limité, historique non enregistré. Compte gratuit : messages, modèle Max et images limités (chiffres non communiqués), historique conservé 7 jours, 1 projet, recherche web et envoi de petits fichiers",
+  "reset@f0e8745b": "Inconnu (limite hebdomadaire selon un tiers)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@29f5e752": "Sans connexion (un compte Proton gratuit augmente les limites et enregistre l’historique)",
+  "korea@1807af22": "Oui (le coréen n’est pas mentionné dans la liste officielle des langues)",
+  "notes@193d90ff": "Aucun nombre de messages sur la page officielle. Lumo Plus à 9,99 $/mois (119,88 $ par an) : chats et projets illimités.",
+  "howTo@8ac26d19": "Allez sur lumo.proton.me et posez votre question (sans connexion)",
+  "howTo@c1d8d42f": "Pour aller plus loin, connectez-vous avec un compte Proton gratuit",
+  "howTo@9c250391": "Au besoin, activez la recherche web avant de poser votre question",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@60ca1b27": "protection de la vie privée",
+  "source@623595a1": "Getting started with Lumo (usage limité sans compte, historique de 7 jours avec un compte gratuit)",
+  "source@f7918bff": "Test de Lumo AI by Proton (limite hebdomadaire de questions pour les invités)"
+}

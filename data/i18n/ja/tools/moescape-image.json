@@ -1,0 +1,19 @@
+{
+  "platform@44914cce": "Moescape（旧Yodayo）",
+  "headline@28e69057": "Moescape（旧Yodayo）無料: 登録100 + 毎日50の無料通貨でアニメ風画像を生成",
+  "description@785aca69": "アニメファン向けのAIアート・キャラクターチャットプラットフォームで、Stable Diffusion・Flux・Illustrious-XL系のアニメモデル数千種をモデルハブから選んで使えます。毎日無料の通貨を受け取り、生成に使います。",
+  "models@46c6f21d": "SD・Flux・Illustrious-XL系のアニメモデル",
+  "quota@77fcd8a3": "新規登録時に100 + 毎日受け取れる50（サイト内通貨）、クエスト・マイルストーン（例: いいね・コレクション1,000件ごとに150）で追加獲得",
+  "reset@705b3141": "毎日（受け取り型 — 期限内に使わないと失効）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@49c3f33c": "メール/Googleアカウント",
+  "korea@9614672b": "可",
+  "notes@759288e6": "1枚あたりの消費量はモデル・設定によって異なり、公開ページでは確認できなかった。アニメ・イラスト特化で、実写・文字レンダリング向けの最新モデル（Nano Bananaなど）の提供有無は未確認。",
+  "howTo@4f7bbd60": "moescape.aiに登録",
+  "howTo@dc8da269": "毎日の無料通貨を受け取り",
+  "howTo@8bf002e4": "Model Hubでアニメモデルを選んで生成",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@b2cb55e9": "アニメ特化"
+}

@@ -1,0 +1,22 @@
+{
+  "platform@191c6446": "Atoms (ex-MGX)",
+  "vendor@67c9ecae": "DeepWisdom (équipe MetaGPT)",
+  "headline@e4f0bff0": "Atoms gratuit : 15 crédits rechargés chaque jour, 25 par mois au maximum — une équipe d’agents IA crée votre application web",
+  "description@82d262c0": "Service hébergé de l’équipe DeepWisdom, à l’origine du projet open source MetaGPT, renommé de MGX en Atoms. Plusieurs agents IA (conception, développement, vérification) collaborent pour créer une application web. Les crédits gratuits se rechargent chaque jour, mais le plafond mensuel est bas : c’est surtout pour un essai léger.",
+  "models@124ccb5c": "Inconnu (choisi automatiquement par l’équipe d’agents)",
+  "quota@293f71b2": "Mention officielle « 15 per day / 25 per month » — soit, semble-t-il, 15 crédits par jour et 25 par mois au maximum. Selon des tests, environ 2 Go de stockage et 2 projets cloud inclus",
+  "reset@2a268779": "Chaque jour (plafond de 25 crédits par mois)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@665b2cbc": "Inscription à un compte atoms.dev, sans carte bancaire (selon des tests)",
+  "korea@d27e7347": "Inconnu",
+  "notes@dcb80e40": "Des utilisateurs disent avoir perdu des crédits à cause d’erreurs de build. Pro à partir de 20 $/mois (100 crédits), Max à partir de 100 $/mois. Le framework open source MetaGPT (MIT) est gratuit séparément.",
+  "howTo@3db38139": "Inscrivez-vous sur atoms.dev",
+  "howTo@e9f857f0": "Décrivez l’application voulue : l’équipe d’agents la conçoit et la réalise",
+  "howTo@4316a439": "Demandez des modifications dans la limite de 15 crédits par jour",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@93c03f6f": "création d’applications",
+  "tags@a8a86837": "multi-agents",
+  "tags@f722286b": "connexion requise",
+  "tags@bca8fb9f": "limite basse"
+}

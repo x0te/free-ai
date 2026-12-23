@@ -1,0 +1,22 @@
+{
+  "headline@23e90cb4": "MiniMax Code pour ordinateur : 400 points par pointage quotidien (1 000 les jours 4 et 7), 4 000 points par semaine → pour le code, la recherche, les documents et les images (coût par tâche non communiqué)",
+  "description@a4100fe7": "Agent IA de bureau de MiniMax (macOS, Windows, et aussi une CLI), avec un mode code et un mode travail. Pointer chaque jour dans l’application rapporte des points, utilisables pour le code, la recherche approfondie, les présentations, les images, les vidéos, etc. Pour un usage régulier, l’offre principale est l’abonnement M Plan (fondé sur le Token Plan).",
+  "models@4d876a9f": "Modèles gérés par MiniMax (étendue gratuite inconnue)",
+  "models@1eafa4af": "H3 et le reste de la gamme : certaines offres payantes",
+  "quota@7a221749": "400 points par pointage quotidien, 1 000 les jours 4 et 7 (4 000 points pour une semaine complète). Points valables 30 jours à compter de leur obtention. Conversion en utilisation et coût par tâche non publiés",
+  "reset@8f1080c4": "Chaque jour (pointage)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@06407c68": "Compte MiniMax (connexion après installation de l’application)",
+  "korea@7ef2957a": "Semble possible (version internationale agent.minimax.io)",
+  "notes@7f7284cd": "La documentation officielle ne précise pas quels modèles sont accessibles en gratuit (elle renvoie à l’application pour les tarifs et limites). Selon une source non officielle, les points de présence ont été doublés (×2) du 28/9 au 7/10. Clé API MiniMax personnelle ou modèles d’autres fournisseurs (BYOK) possibles.",
+  "howTo@40d4509b": "Installez l’application de bureau MiniMax Code depuis agent.minimax.io et connectez-vous",
+  "howTo@f48335a8": "Pointez chaque jour dans l’application pour cumuler des points",
+  "howTo@da0503e1": "En mode Coding, reliez un dossier de projet et confiez une tâche",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@660ceb47": "pointage quotidien",
+  "tags@0250bcd8": "agent de code",
+  "tags@f722286b": "connexion requise",
+  "source@688c71ad": "Tarifs et crédits MiniMax Code",
+  "source@e8df87c9": "MiniMax Code (AI Wiki : points de présence gratuits et offres)"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@8be5781d": "Runway 免费：注册一次性送 125 积分 → 约 6 张 Nano Banana Pro 2K 图像（每张 20 积分，据报告）— 据报告免费账号不能做视频，只能做图像",
+  "description@781f34fb": "用以 AI 视频工具闻名的 Runway 的免费方案生成图像。注册后一次性获得 125 积分，且不会过期。自 2026 年 8 月起，官方价目表的免费模型列表改为笼统表述，之后的测试文章报告称免费账号可以制作 Nano Banana Pro 图像，但视频会要求升级。",
+  "models@c3bb2c2b": "Nano Banana Pro（据报告）",
+  "models@4433a698": "Gen-4 Image · Gen-4 Image Turbo（免费能否使用不明）",
+  "quota@1a2d78ef": "注册一次性送 125 积分（官方，不过期、不补充）。测试报告（2026-08）：Nano Banana Pro 2K 每张 20 积分 → 约 6 张。按官方价目表单价，Gen-4 Image 1080p 为 8 积分（→ 约 15 张），Gen-4 Image Turbo 为 2 积分（→ 约 62 张），但免费账号能否使用未核实",
+  "reset@db2aad42": "注册时一次（不过期、不补充）",
+  "watermark@44e522ee": "不明（测试报告称 2K 预览没有水印。官方价目表的“无水印”为付费 Standard 项目）",
+  "commercialUse@d27e7347": "不明",
+  "signup@b67a530a": "邮箱或 Google 账号",
+  "korea@9614672b": "可用",
+  "notes@426be1cc": "2026-08-05 官方价目表免费方案的模型列表（Gen-4 Turbo、Gen-4 Text-to-Image、Gemini 3 Pro 等）改为“A selection of generative creative models”（pricingsaas 跟踪）。同月的测试文章报告称 Seedance 2 视频生成被“需要 Standard 方案”拦住。也有报告称部分账号显示 500 积分，实际余额以账号页面为准。存储空间 5GB。",
+  "howTo@a47d7e36": "在 runway.com 注册（发放 125 积分）。",
+  "howTo@667a7db1": "在图像生成工具中选择可用模型，并确认扣除的积分。",
+  "howTo@b52b1447": "积分用完后需要付费方案。",
+  "tags@becc78b7": "注册时一次",
+  "tags@f722286b": "需要登录",
+  "tags@adf47889": "多模型",
+  "source@32a324c3": "Runway 价目表",
+  "source@993c8d68": "Runway Free Plan 2026: It Makes Images, Not Video（Marc Andrews，Nano Banana Pro 2K 20 积分测试）"
+}

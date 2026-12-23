@@ -1,0 +1,18 @@
+{
+  "headline@86fd2435": "FLORA gratuit : utilisation plafonnée à 2,50 $ (environ 17 images Nano Banana 2) + agent FAUNA illimité",
+  "description@fb4fbfff": "Outil créatif sur canevas où l’on relie des modèles de texte, d’image et de vidéo sous forme de nœuds. L’offre gratuite permet d’essayer le canevas et l’agent assistant FAUNA, avec un nombre limité de générations.",
+  "models@c7bafe2c": "Nano Banana 2 et autres modèles de texte et d’image",
+  "quota@7af840af": "17 générations gratuites au maximum. Selon la note officielle, calcul fondé sur 0.151 $ en moyenne par image Nano Banana 2, avec un plafond total de 2,50 $. 3 projets actifs ; FAUNA (agent assistant) gratuit et illimité",
+  "reset@37657c0c": "Inconnu (la note parle d’un « plafond d’utilisation totale de 2,50 $ », ce qui semble unique, mais un renouvellement mensuel n’est ni confirmé ni exclu)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@49c3f33c": "Compte e-mail/Google",
+  "korea@9614672b": "Oui",
+  "notes@a298b1f5": "En gratuit, modèles de texte et d’image uniquement (pas de vidéo). Téléchargement et export possibles. Tous les modèles, API/MCP et collaboration en temps réel à partir de Starter (18 $/poste/mois).",
+  "howTo@7566a046": "Inscrivez-vous sur flora.ai",
+  "howTo@1adbea81": "Dans un nouveau canevas, ajoutez un nœud image et choisissez un modèle",
+  "howTo@701e9bc3": "Générez dans la limite de 17 fois",
+  "tags@4fa635b5": "nombre limité",
+  "tags@f722286b": "connexion requise",
+  "tags@570eabc5": "canevas à nœuds"
+}

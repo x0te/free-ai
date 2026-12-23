@@ -1,0 +1,21 @@
+{
+  "headline@e091e810": "LTX Studio gratuit : 800 crédits une fois à l’inscription → images Z-Image + essai vidéo LTX-2.5 (licence personnelle, filigrane)",
+  "description@8711346a": "Studio de production vidéo IA de Lightricks, qui réunit images, storyboards et vidéos. L’offre gratuite donne une fois 800 crédits à l’inscription, avec le modèle d’image Z-Image et les modèles vidéo maison LTX-2.5 et 2.3. Les modèles externes comme Nano Banana, FLUX.2 Pro, ChatGPT Images, Veo et Kling sont payants.",
+  "models@9e8a2405": "Z-Image (modèle d’image de l’offre gratuite)",
+  "models@25aca8dc": "LTX-2.5 · LTX-2.3 (vidéo)",
+  "quota@8055c47e": "800 crédits une fois à l’inscription (grille officielle : « Free $0 Forever — 800 credits (one time) »). Modèles gratuits : Z-Image pour les images, LTX-2.5 et LTX-2.3 pour la vidéo. Coût par image non communiqué officiellement (à voir avec le solde en haut de l’application), crédits partagés avec la vidéo",
+  "reset@6cb80b53": "Une fois à l’inscription",
+  "watermark@30274e47": "Filigrane visible, semble-t-il (« No watermarking » figure parmi les offres payantes)",
+  "commercialUse@8d0cde7d": "Interdit (licence personnelle en gratuit — ni activité commerciale, ni marketing, ni travail rémunéré)",
+  "signup@73b84559": "Inscription (sans carte bancaire, « No billing »)",
+  "korea@894d9917": "Oui (KR figure parmi les pays de l’offre gratuite sur la page tarifaire officielle)",
+  "notes@9dea30cb": "Nano Banana 2 et Pro, FLUX.2 Pro, ChatGPT Images 2.0, Veo 3.1, Kling et Seedance réservés au payant. L’offre gratuite n’existe que dans certains pays (ailleurs, seul « Start now » s’affiche). Outils inclus : storyboard, contrôle de caméra, Flows (automatisation par nœuds), audio→vidéo, etc.",
+  "howTo@439a19d7": "Inscrivez-vous sur ltx.io/studio avec « Start for free » (800 crédits).",
+  "howTo@ba811f01": "Dans la génération d’images, saisissez un prompt avec le modèle Z-Image.",
+  "howTo@48ce6ed5": "Les mêmes crédits servent aux vidéos LTX-2.5 : si vous visez surtout les images, économisez-les.",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@f722286b": "connexion requise",
+  "tags@1f20153a": "filigrane",
+  "tags@4af0e691": "non commercial",
+  "tags@9dedc36c": "aussi pour la vidéo"
+}

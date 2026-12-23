@@ -1,0 +1,21 @@
+{
+  "headline@a025a179": "Kling 图像：按官方价目表，免费（Basic）没有每月积分，每日积分是订阅者福利 — 基本不能指望免费生成",
+  "description@6e20ff3f": "中国快手的视频和图像生成平台。虽以视频模型闻名，但 Kling Image 3.0 也支持电影感的写实图像、基于参考图的人物一致性和分镜生成。做好的图像可以直接接着做成视频。",
+  "quota@8d8ff172": "官方标注：Basic 没有每月积分，每日积分面向订阅者。以前说明的每天 66 积分，在官方价目表中未能确认",
+  "reset@d27e7347": "不明",
+  "watermark@2c1c7962": "有可见水印（Kling 徽标）",
+  "commercialUse@f26ca991": "不可以（免费方案仅限个人用途）",
+  "signup@e4809fb3": "邮箱、Google 等",
+  "korea@6382b7ad": "可用（国际版）",
+  "notes@3a81373c": "2026-12-23 核实：官方博客方案表的 Basic（免费）没有每月积分且为非商用，官方价目表把每日免费积分写作订阅者福利（Daily Free Credits for Subscribers）。外部文章仍有不少介绍为每天 66 积分，请登录后在积分页面查看实际发放量。",
+  "howTo@944e3f85": "注册 kling.ai（原 klingai.com/global）",
+  "howTo@74b69be7": "在 AI Images 菜单中选择 Kling Image 3.0",
+  "howTo@29050cb9": "输入提示词或参考图并生成（留意积分消耗量）",
+  "tags@f722286b": "需要登录",
+  "tags@1f20153a": "有水印",
+  "tags@4af0e691": "非商用",
+  "tags@de946e62": "可接续视频",
+  "source@bd4acb1e": "Kling 会员价目表",
+  "source@a21a74df": "Kling 积分说明（方案表）",
+  "source@8f363497": "关于 Kling AI 免费方案的报道相互矛盾（Basic 没有每日积分 vs 每天 66）"
+}

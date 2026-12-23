@@ -1,0 +1,20 @@
+{
+  "headline@7aae4436": "Modèles gratuits (:free) d’OpenRouter : 50 requêtes par jour sur une vingtaine de modèles, dont Nemotron 3 Ultra, Inkling et Qwen3.8 (chat web et API)",
+  "description@27703d37": "Routeur qui réunit des centaines de LLM derrière une seule API et une seule interface de chat. Les modèles gratuits, dont l’identifiant se termine par « :free », s’utilisent sans carte bancaire dans le chat web ou par l’API. Les nouveautés et les modèles furtifs y sont souvent proposés gratuitement en premier.",
+  "quota@e83e066b": "50 requêtes par jour et 20 par minute, tous modèles gratuits confondus (1 000 requêtes par jour si vous avez déjà acheté au moins 10 $ de crédits au total)",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@1f889a8e": "Sans objet (texte)",
+  "commercialUse@934ae9ff": "Selon la licence du modèle et les conditions du fournisseur",
+  "signup@b3dbfb80": "Compte e-mail, Google ou GitHub (sans carte bancaire pour les modèles gratuits)",
+  "korea@9614672b": "Oui",
+  "notes@6b4e969f": "La liste des modèles gratuits change souvent (environ 14 à 21 au 2026-09-29). Certains fournisseurs gratuits indiquent utiliser les entrées et sorties pour l’entraînement (Poolside Laguna, Liquid LFM, etc.). OpenRouter lui-même n’enregistre pas les prompts par défaut. Le modèle furtif Space Bunny Alpha s’est révélé être MiniMax M3.1 Flash, et sa période gratuite est terminée (vérifié le 23/10).",
+  "howTo@9e0af857": "Inscrivez-vous sur openrouter.ai",
+  "howTo@5b376b12": "Dans Models, filtrez par prix « Free » ou choisissez un modèle « :free »",
+  "howTo@158f2a96": "Discutez directement dans l’écran Chat ou créez une clé API",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f6f0b0ec": "nouveaux modèles",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@f722286b": "connexion requise",
+  "source@e925b625": "awesome-free-models (revérifié le 2026-09-27)",
+  "source@8663e664": "Space Bunny Alpha:free — annonce de la fin de la période gratuite | OpenRouter"
+}

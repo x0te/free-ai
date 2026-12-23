@@ -1,0 +1,21 @@
+{
+  "headline@2fe8d21e": "Kling, vidéo : selon la grille officielle, l’offre gratuite (Basic) n’a pas de crédits mensuels et les crédits quotidiens sont réservés aux abonnés — difficile de compter sur une génération gratuite",
+  "description@a661d149": "Service vidéo de l’entreprise chinoise Kuaishou, apprécié pour ses mouvements et la qualité image→vidéo. Les comptes gratuits recevaient autrefois 66 crédits par jour, mais la grille officielle présente désormais les crédits quotidiens comme un avantage d’abonné. Si des crédits apparaissent après l’inscription, vous ne pouvez essayer que dans cette limite.",
+  "quota@6e1ccc84": "Mention officielle : Basic sans crédits mensuels, crédits quotidiens pour les abonnés. Les 66 crédits par jour annoncés auparavant (environ 2 vidéos 3.0 720p de 5 secondes) n’apparaissent pas dans la grille officielle",
+  "reset@d27e7347": "Inconnu",
+  "watermark@363e6088": "Filigrane visible",
+  "commercialUse@6d26ec9e": "Interdit (usage commercial des résultats gratuits interdit)",
+  "signup@b67a530a": "E-mail ou compte Google",
+  "korea@9614672b": "Oui",
+  "notes@3a81373c": "Vérifié le 2026-12-23 : dans le tableau des offres du blog officiel, Basic (gratuit) n’a pas de crédits mensuels et est non commercial, et la grille officielle présente les crédits quotidiens comme un avantage d’abonné (Daily Free Credits for Subscribers). Beaucoup d’articles externes parlent encore de 66 crédits par jour : vérifiez la quantité réelle dans l’écran des crédits après connexion.",
+  "howTo@5004e020": "Connectez-vous à kling.ai et vérifiez la quantité réelle dans l’écran des crédits",
+  "howTo@0c77af05": "Si vous avez des crédits, vérifiez le coût en 720p, 5 secondes, sans audio, puis générez",
+  "howTo@7fde0f77": "Avec 0 crédit, aucune génération gratuite n’est possible",
+  "tags@1f20153a": "filigrane",
+  "tags@f722286b": "connexion requise",
+  "tags@c18759b8": "usage commercial interdit",
+  "tags@e1cef8bc": "file d’attente",
+  "source@bd4acb1e": "Tarifs des abonnements Kling",
+  "source@a21a74df": "Présentation des crédits Kling (tableau des offres)",
+  "source@8f363497": "Informations contradictoires sur l’offre gratuite de Kling AI (pas de crédits quotidiens en Basic ou 66/jour)"
+}

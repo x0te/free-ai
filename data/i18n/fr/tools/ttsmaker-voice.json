@@ -1,0 +1,21 @@
+{
+  "headline@c9c08bfa": "TTSMaker : TTS gratuit sans connexion, 20 000 caractères par semaine (certaines voix illimitées), coréen pris en charge et usage commercial gratuit",
+  "description@4b8c801a": "Site gratuit de synthèse vocale (TTS) utilisable dans le navigateur sans inscription. On choisit parmi plusieurs langues et voix, dont le coréen ; la FAQ officielle précise que les fichiers téléchargés peuvent servir commercialement. Un mode à plusieurs voix permet aussi de créer des dialogues.",
+  "models@d55e82f4": "Moteur vocal TTSMaker (moteur non communiqué)",
+  "quota@2873f952": "20 000 caractères par semaine (illimité pour certaines voix marquées « Unlimited »). De 200 à 20 000 caractères par conversion selon la voix",
+  "reset@a07c1033": "Chaque semaine",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@7ba58816": "Autorisé — FAQ officielle : usage commercial gratuit, sans autorisation particulière (dans le respect des lois locales)",
+  "signup@596d88e9": "Sans connexion",
+  "korea@929777ac": "Oui (voix coréennes proposées)",
+  "notes@5d1e2303": "Les voix illimitées sont surtout en anglais. Davantage de caractères avec Pro. Expression des émotions plus monotone que les modèles récents (ElevenLabs, etc.).",
+  "howTo@3735e169": "Allez sur ttsmaker.com (sans inscription)",
+  "howTo@a4b5b066": "Passez la langue sur « 한국어 » (coréen) et choisissez une voix",
+  "howTo@7f8130d0": "Saisissez un texte → convertissez, puis téléchargez le fichier audio",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@3b183dae": "recharge hebdomadaire",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@d7998a8a": "usage commercial autorisé",
+  "source@45bf0eab": "TTSMaker, outil gratuit de synthèse vocale en ligne (gratuit même pour un usage commercial)",
+  "source@d0ecdc58": "DC Inside, forum montage vidéo — comparatif de TTS gratuits (TTSmaker 500 caractères au maximum)"
+}

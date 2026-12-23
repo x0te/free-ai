@@ -1,0 +1,22 @@
+{
+  "headline@e0e78655": "ZCode, essai gratuit de 5 jours pour les nouveaux inscrits : quota quotidien de GLM-5.3 et GLM-5-Turbo (5 millions de tokens par jour en juillet selon la presse) ; ensuite, GLM Coding Plan nécessaire",
+  "description@321f3ad7": "Agent de code de bureau officiel pour GLM (macOS, Windows, bêta Linux), créé par l’entreprise chinoise Z.ai (Zhipu). L’application est gratuite ; en reliant un compte Z.ai au premier lancement, un nouvel utilisateur reçoit un essai de 5 jours avec un quota quotidien de GLM-5.3 et GLM-5-Turbo. Ensuite, il faut un abonnement GLM Coding Plan (18 $ par mois au tarif normal, à partir de 12,6 $ avec la remise actuelle) ou votre propre clé API.",
+  "quota@2dc1bd04": "Essai de 5 jours pour les nouveaux utilisateurs, avec un quota quotidien de GLM-5.3 et GLM-5-Turbo (en juillet 2026, 5 millions de tokens par jour selon la presse : 3 millions pour GLM-5.2 + 2 millions pour GLM-5-Turbo ; chiffres actuels non confirmés officiellement)",
+  "reset@23157a88": "Une fois à l’inscription (essai de 5 jours, quota quotidien pendant l’essai)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@38c7b903": "Compte Z.ai (international ; un compte BigModel de Chine continentale peut aussi être relié)",
+  "korea@dd3bd65c": "Oui (service international de Z.ai)",
+  "notes@b5bf4222": "Les conditions d’essai ne figurent pas sur la page tarifaire officielle mais viennent de tests (l’essai de 5 jours est confirmé dans un article mis à jour le 6 octobre). On ne sait pas si une carte est requise. Clé API personnelle et modèles d’autres fournisseurs possibles. Les offres payantes décomptent des points, à moitié prix en heures creuses et le week-end.",
+  "howTo@686141d9": "Installez l’application de bureau depuis zcode.z.ai",
+  "howTo@4b2268f3": "Au premier lancement, reliez un compte Z.ai (début de l’essai de 5 jours)",
+  "howTo@804ed732": "Pendant l’essai, travaillez avec GLM-5.3 ou GLM-5-Turbo",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@690e16bc": "version d’essai",
+  "tags@0250bcd8": "agent de code",
+  "tags@f722286b": "connexion requise",
+  "source@d786fba3": "Page officielle de ZCode (prix de GLM Coding Plan)",
+  "source@a34340e0": "A deep dive into ZCode (Flavio Copes, mis à jour le 2026-10-06 : essai de 5 jours pour les nouveaux)",
+  "source@64065bf1": "Zcode Review (Bitdoze : essai de 5 jours, 5M de tokens par jour)",
+  "source@fa336321": "Z.ai lance ZCode, un agent de code pour GLM-5.2 (Digital Today)"
+}

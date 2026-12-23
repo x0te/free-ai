@@ -1,0 +1,18 @@
+{
+  "headline@de778682": "只需 Google 账号即可免费使用 Gemini 3.8 Flash TTS — 130 多种语言（含韩语）、双人对话语音，费用 0 元（仅有请求次数上限）",
+  "description@fb729920": "可在 Google AI Studio 的语音生成（Generate speech）Playground 中免费使用最新 Gemini TTS 模型。2026 年 9 月 23 日发布的 Gemini 3.8 Flash TTS 可逐句指定演绎语气，插入笑声、叹息等语音事件，还能一次生成最多 2 位说话人的对话。也可用免费层级 API 密钥直接在代码中调用。",
+  "quota@d43e68c3": "免费层级中 Gemini 3.8 Flash TTS / 3.8 Flash-Lite TTS / 3.1 Flash TTS Preview 的输入和输出均“免费”。每分钟和每日请求次数上限按项目显示在 AI Studio 控制台（没有公开表格）— 社区报告称 TTS 免费额度很低（例：3.1 Flash TTS“limit: 3”错误）",
+  "reset@ffbd2e17": "每日（每日请求次数上限）+ 每分钟上限",
+  "watermark@87bc6203": "仅 SynthID（听不见的水印）",
+  "commercialUse@92685018": "不明确 — 免费层级的输入和输出会用于改进 Google 产品。商业服务建议使用付费层级",
+  "signup@116943e5": "Google 账号",
+  "korea@fbcf9a2c": "可用（韩语在支持语言列表中）",
+  "notes@2e1fb43f": "Gemini 2.5 Pro Preview TTS 不提供免费层级。3.8 Flash TTS 输入限 8,192 token。有 30 种基础语音 + 扩展语音库（2,000 多种）、声音设计和声音克隆（需 30 秒样本 + 语音同意）功能 — 克隆在部分地区（EEA、英国、印度等）不提供，免费层级的提供范围不明。",
+  "howTo@b2015b0e": "打开 aistudio.google.com，用 Google 账号登录",
+  "howTo@e5951a00": "在左侧菜单选择 Generate speech（语音生成），模型设为 Gemini 3.8 Flash TTS",
+  "howTo@f60b71b0": "输入风格指示和韩语脚本（双人对话设置 Speaker 1/2）→ Run → 下载音频",
+  "tags@840ed9fa": "每日刷新",
+  "tags@78e87a77": "支持韩语",
+  "tags@f722286b": "需要登录",
+  "tags@705ddf10": "多说话人"
+}

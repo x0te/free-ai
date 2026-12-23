@@ -1,0 +1,11 @@
+{
+  "url": "https://free.ai/chat/",
+  "end": "done",
+  "shots": [
+    { "acts": [
+      { "text": "질문을 적으세요. 모델은 Qwen4 35B 그대로 둡니다.", "fill": "#chat-input", "value": "하늘이 파란 이유를 한 문장으로 알려 줘" },
+      { "text": "보내기 버튼을 누르세요.", "click": "#chat-submit" }
+    ], "settle": 15000 },
+    { "acts": [{ "text": "로그인하지 않아도 답이 나옵니다." }] }
+  ]
+}

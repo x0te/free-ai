@@ -1,0 +1,19 @@
+{
+  "headline@850621a9": "MusicGPT gratuit : 500 crédits par mois → environ 10 morceaux avec le modèle v7 (50 crédits de plus par téléchargement)",
+  "description@d7f37f47": "Service de composition IA doté de son propre modèle : chansons à partir d’un prompt ou de paroles, et outils annexes comme les effets sonores. L’offre gratuite se dit « une vraie génération, pas une démo », mais durée, qualité audio et usage commercial sont limités.",
+  "models@ff317fe3": "MusicGPT v7 (modèle gratuit)",
+  "quota@9cabb95c": "500 crédits par mois. L’offre payante Plus indiquant 5 000 crédits = 100 morceaux par mois, soit environ 50 crédits par morceau → environ 10 morceaux en gratuit. Chaque téléchargement coûtant 50 crédits de plus en gratuit, créer et télécharger revient à environ 5 morceaux",
+  "reset@6714a8d7": "Chaque mois (crédits non utilisés non reportés)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@75f3a818": "Interdit (l’offre gratuite n’inclut ni licence de téléchargement ni usage commercial ; à partir de Plus)",
+  "signup@1b6bd7f2": "E-mail ou compte social comme Google (sans compte : simple préécoute)",
+  "korea@9614672b": "Oui",
+  "notes@5aab2181": "Vitesse de génération Medium, 2 générations simultanées, téléchargement en qualité MP3. En payant (Plus à partir de 9,99 $/mois) : modèle v7 Pro, téléchargements illimités sans frais et usage commercial. La limite « 2 minutes par morceau gratuit » d’anciens tests n’apparaît plus dans la grille officielle.",
+  "howTo@9753b703": "Allez sur musicgpt.com et inscrivez-vous avec « Get MusicGPT Free »",
+  "howTo@e6972a6f": "Saisissez un prompt ou des paroles, puis générez",
+  "howTo@519e4b7c": "N’enregistrez en MP3 que les morceaux qui vous plaisent (50 crédits par téléchargement, usage personnel)",
+  "tags@3485154d": "recharge mensuelle",
+  "tags@5c8cae84": "chansons avec voix",
+  "tags@f722286b": "connexion requise",
+  "tags@c18759b8": "usage commercial interdit"
+}

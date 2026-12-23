@@ -1,0 +1,20 @@
+{
+  "headline@07c0d197": "Adobe Firefly 免费：每天免费生成（数量未公开）Luma Ray3.14 短视频 — Veo 3.1、Kling 3.0、Runway 需付费积分",
+  "description@7924b123": "Firefly 是在同一工作区使用 Adobe 自研模型和 Google Veo、Kling、Runway、Luma 等合作模型的服务。自 2026 年 8 月 20 日起，没有方案也能“每天免费生成”图像、视频和音频，官方价格页面写明免费模型为 Nano Banana（图像）和 Luma Ray3.14（视频）。每天几个并未公开。",
+  "quota@59656c53": "每日免费生成额度（数值未公开）— 说明视频可用 Luma Ray3.14",
+  "reset@6b1cfdef": "每日",
+  "watermark@ea99a43d": "不明（Firefly 成果会附带 Content Credentials 元数据）",
+  "commercialUse@98308d20": "不明（Adobe 只说明 Firefly 自研模型的成果商用安全）",
+  "signup@f1c9c618": "Adobe ID（免费账号）",
+  "korea@70acd91c": "可用（提供韩语页面）",
+  "notes@0d50be84": "付费专用（消耗积分）：Veo 3.1 / Veo 3.1 Fast、Kling 3.0、Runway Gen-4.5、Firefly Video 等。Standard（每月 $9.99）2,000 积分 = 约 40 个 5 秒视频。付费方案的“不限量生成”特惠不适用于免费账号。",
+  "howTo@bf4746f6": "打开 firefly.adobe.com → 用免费 Adobe 账号登录",
+  "howTo@246d83cb": "在 Video > Generate Video 中把模型选为 Luma Ray3.14",
+  "howTo@10902c5b": "用提示词或图片生成（每日免费额度用完后次日补充）",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@78e87a77": "支持韩语",
+  "tags@2eaa6691": "新免费层级",
+  "source@f3c9c297": "Adobe Firefly 价格方案（Not ready to buy a plan? … free daily generations … Nano Banana and Luma Ray3.14）",
+  "source@e35415fc": "Adobe Firefly AI Video Generator（合作模型 Veo 3.1 Fast、Ray3.14、Runway Gen-4.5、Kling 3.0）"
+}

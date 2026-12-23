@@ -1,0 +1,19 @@
+{
+  "headline@571d5d18": "Gratuit → complétion Tab et Command illimités + agent Gemini dans une limite hebdomadaire de base, CLI incluse (Claude exclu du gratuit)",
+  "description@125b3005": "Plateforme de développement de Google centrée sur les agents : un IDE, Antigravity CLI (agy) pour le terminal et un gestionnaire d’agents. Elle a absorbé Gemini CLI en juin 2026. Claude Sonnet et Opus 4.6 ainsi que gpt-oss-120b ont été retirés de l’offre individuelle gratuite le 2 novembre ; leur successeur Claude 5.5 est réservé aux offres payantes (Pro, Ultra), et le gratuit utilise donc les modèles Gemini. L’agent établit un plan, modifie plusieurs fichiers et vérifie le résultat dans le navigateur, ce qui convient bien au vibe coding.",
+  "quota@a126719e": "Complétion Tab et requêtes Command illimitées ; modèles d’agent Gemini : « limite hebdomadaire de base » (chiffre non communiqué). La communauté évoque environ 20 requêtes d’agent par jour",
+  "reset@e00dde07": "Chaque semaine (renouvellement toutes les 5 heures en payant)",
+  "watermark@5207bb2a": "Sans objet (génération de code)",
+  "commercialUse@3832d435": "Inconnu (pas d’interdiction explicite)",
+  "signup@116943e5": "Compte Google",
+  "korea@526f5ec7": "Oui (l’interface en coréen nécessite l’installation du Korean Language Pack)",
+  "notes@4203ec2f": "La limite dépend de la charge de traitement, pas du nombre de prompts, et les modèles Gemini puisent dans une réserve commune (Flash s’épuise moins vite que Pro). En gratuit, ni achat de crédits IA ni dépassement. Google précise que « les limites ne sont pas garanties » et a réduit plusieurs fois la limite gratuite depuis le lancement en novembre 2025",
+  "howTo@8ac65529": "Téléchargez l’application Windows/macOS/Linux sur antigravity.google",
+  "howTo@37aadd2d": "Connectez-vous avec un compte Google personnel et choisissez l’offre Individual (gratuite)",
+  "howTo@bfac123a": "Dans le gestionnaire d’agents, choisissez un modèle (Gemini 3.1 Pro, etc.) et confiez une tâche",
+  "howTo@654380fc": "Pour le terminal, installez Antigravity CLI (agy) et connectez-vous avec le même compte",
+  "tags@0250bcd8": "agent de code",
+  "tags@4ddfa9d5": "recharge hebdomadaire",
+  "tags@f722286b": "connexion requise",
+  "source@4536243c": "Tout sur Google Antigravity : conditions gratuites et comparaison avec Claude Code"
+}

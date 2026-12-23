@@ -1,0 +1,19 @@
+{
+  "headline@49cf8e0c": "Duck.ai 免费：无需注册，与 Claude 4.5 Haiku、GPT-5.4 mini 等 6 个模型匿名聊天 + 简单图像生成",
+  "description@f0f41aba": "DuckDuckGo 推出的注重隐私的 AI 聊天。无需账号就能选用多家公司的模型，对话记录保存在自己的设备上而非服务器。最近在韩国社区（Clien）也作为“免费多模型网站”再次受到关注。",
+  "quota@c8804b5b": "免费 — 有每日使用上限，但数值未公开（付费 Plus/Pro 可提高额度并使用更高级模型）",
+  "reset@003932fa": "每日（推测）",
+  "watermark@87fc1f1d": "不适用（文字）/ 图像不明",
+  "commercialUse@71c6e5f5": "不明（遵循各模型提供商的条款）",
+  "signup@596d88e9": "无需登录",
+  "korea@bdd0d839": "可用（可用韩语对话）",
+  "notes@36433469": "对话记录保存在本地设备而非服务器。支持简单的图像生成。付费专用：GPT-5.6 Terra、Claude Sonnet 4.6（Plus），Claude Opus 4.8、GPT-5.6 Sol（Pro，额度为 Plus 的 2 倍）。",
+  "howTo@aa9e164b": "打开 duck.ai（或 DuckDuckGo 应用）",
+  "howTo@5b8ba189": "在顶部选择模型",
+  "howTo@ce5bff18": "直接对话 — 记录保存在浏览器本地",
+  "tags@18d8b9e7": "无需登录",
+  "tags@f130c4ef": "匿名",
+  "tags@adf47889": "多模型",
+  "tags@9caae35a": "免费",
+  "source@29b6b29b": "DuckDuckGo AI 免费网站（Clien 实用网站版）"
+}

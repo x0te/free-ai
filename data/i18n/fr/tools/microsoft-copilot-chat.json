@@ -1,0 +1,21 @@
+{
+  "headline@a19c956a": "Microsoft Copilot gratuit : chat, recherche Bing et génération d’images (sans Deep Research ni podcasts IA)",
+  "description@3f85213e": "L’assistant IA gratuit de Microsoft, disponible sur le web, Windows, Edge et mobile. Son mode Smart, fondé sur GPT-5, alterne entre réponses rapides et raisonnement approfondi (Think Deeper) selon la difficulté. La recherche web Bing (avec liens vers les sources), la génération d’images et la conversation vocale sont gratuites. Le 18 août 2026, Copilot grand public et l’application Microsoft 365 Copilot ont fusionné : Deep Research gratuit, podcasts IA, chats de groupe, Copilot Labs et le personnage Mico ont été supprimés, et la fonction de recherche approfondie qui leur succède (Researcher) est réservée à l’offre payante Microsoft 365 Premium.",
+  "models@bd5b6ff3": "Famille GPT-5 (mode Smart)",
+  "quota@11915425": "Chiffres officiels non communiqués (« utilisation standard », limitée en cas d’affluence). Chat, réponses web, génération d’images et voix gratuits. Les offres payantes (Microsoft 365 Personal/Family/Premium) ajoutent la priorité en cas d’affluence, Researcher, etc.",
+  "reset@c61bb292": "Inconnu (limite dynamique selon la capacité)",
+  "watermark@acb4a24f": "Aucun (sortie texte)",
+  "commercialUse@8616d947": "Inconnu (conditions des services Microsoft à vérifier)",
+  "signup@9504297d": "Connexion à un compte Microsoft requise (le 2026-12-23, sans connexion, seul l’écran de connexion s’affichait)",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@3e3705c2": "Fin de Deep Research gratuit, des podcasts IA, des chats de groupe, de Copilot Labs et de Mico le 2026-08-18 (les anciens rapports de recherche restent consultables dans l’historique). L’application fusionnée a été déployée mi-août sur mobile et web, mi-septembre sur Windows et Mac, avec bascule entre comptes personnel et professionnel. Envoi de fichiers : jusqu’à 20 par conversation et 50 Mo par fichier selon des retours (2025). Copilot dans Word, Excel et les autres applications Office est payant.",
+  "howTo@35ca7e31": "Connectez-vous avec un compte Microsoft sur copilot.microsoft.com ou dans l’application Copilot",
+  "howTo@45d5bbeb": "Posez une question ou demandez une image",
+  "howTo@6e138412": "Pour les questions complexes, choisissez le mode Smart/Think Deeper",
+  "tags@f722286b": "connexion requise",
+  "tags@2444d1ed": "recherche web",
+  "tags@1efa0404": "limite non communiquée",
+  "tags@78e87a77": "disponible en coréen",
+  "source@cdbfcd3c": "Offres Copilot pour les particuliers",
+  "source@63e1a10a": "Microsoft Copilot - Wikipedia (annonce de la fusion de Copilot grand public et M365 Copilot, août 2026)"
+}

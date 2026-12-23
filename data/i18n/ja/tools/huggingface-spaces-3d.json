@@ -1,0 +1,22 @@
+{
+  "platform@e82aeafd": "Hugging Face Spaces（TRELLIS.2 · Hunyuan3D-2.1デモ）",
+  "vendor@9220f67f": "Microsoft / Tencent（Hugging Faceホスティング）",
+  "headline@b470b0d1": "ログインすると1日GPU 5分（未ログインは2分）→ TRELLIS.2で画像→3Dを無料生成",
+  "description@e76bbc4d": "Microsoftがオープンソースで公開した4Bパラメータの画像→3DモデルTRELLIS.2を、Hugging Faceの公式デモで無料で使えます。最大1536³解像度のPBRテクスチャ付きアセットを作ってGLBでダウンロードでき、モデルがMITライセンスなので成果物も比較的自由に活用できます。同じZeroGPUの割り当てで、TencentのHunyuan3D-2.1公式Spaceも使えます。",
+  "quota@dc16ca60": "ZeroGPUの1日あたりGPU時間: 未ログイン2分、無料アカウント5分（すべてのZeroGPU Spaceで共通）。1回の生成にかかる時間は解像度・設定によって変わり、1日に数回から十数回程度と推定",
+  "reset@5aec4e95": "毎日（最初にGPUを使った時点から24時間後）",
+  "watermark@d58fa73a": "なし",
+  "commercialUse@5a684d00": "TRELLIS.2はMITライセンスのため可。Hunyuan3D-2.1はTencentのコミュニティライセンスに従い、韓国は利用地域から除外されている",
+  "signup@b06f697e": "ログイン不要（Hugging Faceアカウントでログインすると割り当てが増加）",
+  "korea@5480f10e": "可（TRELLIS.2の場合）。Hunyuan3D-2.1はライセンス上、韓国が利用地域から除外されている",
+  "notes@9b6000cc": "2026-09-29時点で、両SpaceともZeroGPUで稼働中（RUNNING）。利用者が集中すると待機列ができ、残りの割り当てが少ないほど順番が後ろになる。透明背景のPNGを入れると良い結果になりやすい。PROアカウントは1日40分。",
+  "howTo@7993290d": "huggingface.co/spaces/microsoft/TRELLIS.2を開きます（割り当てを増やすにはHugging Faceにログイン）。",
+  "howTo@2f89a158": "背景がすっきりした（できれば透明な）画像をアップロードし、Generateを押します。",
+  "howTo@fbe91d0e": "3Dプレビューを確認し、GLBで書き出します。割り当てを使い切ったら24時間後にまた利用します。",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@15a0c464": "オープンソース",
+  "tags@dfda6373": "画像→3D",
+  "tags@d7998a8a": "商用利用可",
+  "source@eb47462c": "Tencent Hunyuan 3D 2.1 License（Territory条項）"
+}

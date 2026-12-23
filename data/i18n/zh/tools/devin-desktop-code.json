@@ -1,0 +1,21 @@
+{
+  "platform@ea484a73": "Devin Desktop（原 Windsurf）",
+  "headline@9bf67845": "免费 → Tab 自动补全和行内编辑不限量 + 智能体按每日、每周“轻量”配额",
+  "description@9b8f9472": "人气 AI 编辑器 Windsurf 于 2026 年 6 月 2 日更名为 Devin Desktop。在同一 IDE 中新增 Agent Command Center 作为默认界面，可像看板一样管理本地和云端智能体会话。免费方案的自动补全和行内编辑不限量，适合当作轻量的 AI 辅助编辑器。",
+  "models@389bc046": "免费提供的部分模型（有限）",
+  "quota@7b05af08": "Tab 自动补全和行内编辑不限量，智能体编程有“轻量”的每日、每周配额（数值未公开），模型选择受限",
+  "reset@38757be6": "每日/每周自动更新（2026 年 3 月由积分制改为配额制）",
+  "watermark@5207bb2a": "不适用（代码生成）",
+  "commercialUse@3832d435": "不明（没有明确禁止）",
+  "signup@b67a530a": "邮箱或 Google 账号",
+  "korea@9614672b": "可用",
+  "notes@5fc2b7d7": "据报告，配额用完后仍可继续使用部分不扣配额的模型。Cascade 于 2026-07-01 结束，由 Devin Local 取代。windsurf.com 会重定向到 devin.ai",
+  "howTo@d9619d3b": "在 devin.ai 下载 Devin Desktop（原有的 Windsurf 会自动更新）",
+  "howTo@f7638b4f": "用免费账号登录",
+  "howTo@6c4c24f9": "在编辑器中使用 Tab 自动补全，智能体任务在 Agent Command Center 中下达",
+  "tags@56772507": "AI 编辑器",
+  "tags@0aad509c": "自动补全不限量",
+  "tags@840ed9fa": "每日刷新",
+  "tags@da94025f": "更名",
+  "tags@f722286b": "需要登录"
+}

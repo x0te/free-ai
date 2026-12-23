@@ -1,0 +1,19 @@
+{
+  "headline@88dd4bbf": "Civitai gratuit : Buzz gagnés chaque jour (boost 25 + réactions jusqu’à 100, etc.) pour générer avec les modèles et LoRA de la communauté",
+  "description@b399fdf3": "La plus grande communauté de partage de modèles d’image et de LoRA open source, dont le générateur intégré fait tourner d’innombrables modèles. Sans payer, on accumule des Buzz (la monnaie du site) par la connexion et l’activité quotidiennes.",
+  "models@e1c0dc47": "Checkpoints/LoRA communautaires SDXL et SD1.5",
+  "models@c6041745": "Famille Flux",
+  "quota@20a221f9": "Daily Boost de 25 Buzz par jour (à récupérer dans le générateur) + 2 Buzz par réaction à une image (100 par jour au maximum) + 25 pour la première publication + 1 Buzz par publicité vue (100 par jour au maximum), etc. — environ 150 à 250 Buzz par jour selon l’activité",
+  "reset@0e55d35e": "Chaque jour (UTC)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@209c6af0": "Variable selon la licence de chaque modèle",
+  "signup@585112b1": "Compte e-mail/Google/Discord",
+  "korea@9614672b": "Oui",
+  "notes@d7c9a911": "Le coût en Buzz par image dépend du modèle, de la résolution et des réglages. La génération de contenu sans restriction (adulte) a été déplacée vers civitai.red. Abonnement payant à partir de Bronze 10 $ (10 000 Buzz par mois). Gains selon les réglages de récompenses du code open source de Civitai.",
+  "howTo@cedac8b9": "Inscrivez-vous sur civitai.com",
+  "howTo@fdc12e3c": "Ouvrez Generate en haut, récupérez les Buzz du Daily Boost et réagissez à des images pour en gagner d’autres",
+  "howTo@4369eaa8": "Choisissez un checkpoint/LoRA et générez avec vos Buzz",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@d04728b6": "modèles de la communauté"
+}

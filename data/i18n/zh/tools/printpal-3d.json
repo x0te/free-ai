@@ -1,0 +1,20 @@
+{
+  "headline@e5079e92": "每月免费 10 次 → 生成 3D 打印模型，可下载 STL、OBJ（非商用）",
+  "description@f287a1ff": "用 AI 制作 3D 打印模型的网站。免费账号每月最多可生成 10 次基础分辨率模型，并以 STL 和 OBJ 格式下载。用文字制作 CAD 的模式、高分辨率和商用需付费。",
+  "models@9c90259c": "模型名称未公开",
+  "quota@1a3aaa1f": "每月 10 次基础 AI 生成",
+  "reset@6154acb5": "每月",
+  "watermark@d27e7347": "不明",
+  "commercialUse@fd969b14": "不可以（付费方案起才有商用权）",
+  "signup@b3a9eb16": "Google 账号 / 邮箱，无需绑卡",
+  "korea@a5b9ea3c": "网站在韩国可以打开（注册步骤未核实）",
+  "notes@8897de9d": "基础分辨率和标准队列。Text-to-CAD、打印设计工具、GLB 和 PLY 导出需付费。",
+  "howTo@f55e8da0": "在 printpal.io 注册。",
+  "howTo@39a54c1b": "描述要做的模型，或上传图片来生成。",
+  "howTo@52df45ed": "下载 STL 或 OBJ，在切片软件中检查。",
+  "tags@5dbb598f": "每月刷新",
+  "tags@6ca6b935": "3D 打印",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@4af0e691": "非商用",
+  "source@008bedf9": "PrintPal 价格方案（官方）"
+}

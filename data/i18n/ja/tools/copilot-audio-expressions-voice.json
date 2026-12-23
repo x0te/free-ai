@@ -1,0 +1,17 @@
+{
+  "headline@aa080c0d": "Copilot Audio Expressions: Microsoft MAI-Voiceの表現豊かなナレーションを無料で試せる実験（現在はログインが必要、利用できるかはログイン後に確認）",
+  "description@c422d2d7": "Microsoft Copilot Labsの実験機能で、自社の音声モデルMAI-Voiceを使い、感情のこもったナレーション・ストーリー音声を作ってくれます。自由に演じるEmotiveモード、複数の声で語るStoryモード、原文どおりに読むScriptedモードを提供します。クレジットや有料プランのない無料の実験ツールです。",
+  "quota@111d1517": "無料、クレジットの概念なし（1回約1分前後のMP3、Emotiveモードは約59秒に制限と報告）",
+  "reset@d27e7347": "不明",
+  "watermark@d27e7347": "不明",
+  "commercialUse@a0eb9741": "不明（実験機能）",
+  "signup@9e162fc7": "Microsoft・Apple・Googleアカウントでのログインが必要（2026-12-23、未ログインではログイン画面のみ表示）",
+  "korea@72ef1b56": "可能性あり — Microsoftの公式モデルページが、MAI-Voice-2（韓国語を含む15以上の言語）を試せる場所としてAudio Expressionsを案内。実際の韓国語の生成品質・UI対応は未確認",
+  "notes@c8d18fc2": "Emotive・Story・Scriptedの3つのモード。MAI-Voice-2はMAI Playground（playground.microsoft.ai、米国限定と報告）とMicrosoft Foundry（Azure Speech）でも提供。",
+  "howTo@f5156815": "copilot.microsoft.com/labs/audio-expressionでログイン",
+  "howTo@7bdc2351": "Emotive / Story / Scriptedモードから選択",
+  "howTo@48c039df": "スクリプトを入力 → 声・スタイルを選択 → 生成後にMP3をダウンロード",
+  "tags@f722286b": "ログイン必要",
+  "tags@eec8e4a6": "実験機能",
+  "tags@ebda85de": "英語中心"
+}

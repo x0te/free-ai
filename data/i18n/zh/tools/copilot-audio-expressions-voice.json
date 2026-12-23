@@ -1,0 +1,17 @@
+{
+  "headline@aa080c0d": "Copilot Audio Expressions：免费试验 Microsoft MAI-Voice 表现型旁白（现在需要登录，能否使用请登录后查看）",
+  "description@c422d2d7": "Microsoft Copilot Labs 的实验功能，用自研语音模型 MAI-Voice 制作富有情感的旁白和故事语音。提供自由演绎的 Emotive 模式、用多种声音讲故事的 Story 模式，以及照原文朗读的 Scripted 模式。这是没有积分和付费方案的免费实验工具。",
+  "quota@111d1517": "免费，没有积分概念（每次约 1 分钟左右的 MP3，据报告 Emotive 模式限约 59 秒）",
+  "reset@d27e7347": "不明",
+  "watermark@d27e7347": "不明",
+  "commercialUse@a0eb9741": "不明（实验功能）",
+  "signup@9e162fc7": "需要登录 Microsoft、Apple 或 Google 账号（2026-12-23 未登录时只显示登录页面）",
+  "korea@72ef1b56": "有可能 — Microsoft 官方模型页面将 Audio Expressions 介绍为 MAI-Voice-2（支持包括韩语在内的 15 多种语言）的体验入口。实际韩语生成质量和界面支持未核实",
+  "notes@c8d18fc2": "Emotive、Story、Scripted 3 种模式。MAI-Voice-2 也在 MAI Playground（playground.microsoft.ai，据报告仅限美国）和 Microsoft Foundry（Azure Speech）中提供。",
+  "howTo@f5156815": "在 copilot.microsoft.com/labs/audio-expression 登录",
+  "howTo@7bdc2351": "选择 Emotive / Story / Scripted 模式之一",
+  "howTo@48c039df": "输入脚本 → 选择声音和风格 → 生成后下载 MP3",
+  "tags@f722286b": "需要登录",
+  "tags@eec8e4a6": "实验功能",
+  "tags@ebda85de": "以英语为主"
+}

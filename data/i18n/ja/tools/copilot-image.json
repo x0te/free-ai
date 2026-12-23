@@ -1,0 +1,18 @@
+{
+  "headline@ea6e80eb": "MAI-Image系 → Copilotチャットで無料生成（上限は非公開、「あとでもう一度」方式）",
+  "description@113a2019": "Microsoft CopilotのアプリとWebで、会話しながら画像を作れます。Microsoftは2026年6月、Nano Banana ProよりArenaスコアが高いと紹介した自社モデルMAI-Image-2.5を公開し、CopilotとBingに順次適用しています。以前のDesignerの画像生成機能もCopilot側に統合されつつあります。",
+  "quota@97f1e890": "公式の数値は非公開。以前の「1日15ブースト」の仕組みはCopilotではなくなり、上限に達すると「アップグレードするか、あとでもう一度」という案内が出る",
+  "reset@8235cca3": "不明（容量による）",
+  "watermark@abccc364": "不明（コンテンツ資格情報のメタデータを含む可能性）",
+  "commercialUse@889ceab0": "不明（Microsoftの規約に従う）",
+  "signup@059dbfb4": "Microsoftアカウントでのログインが必要",
+  "korea@4c16e314": "可（韓国語対応）",
+  "notes@0bb4b124": "Copilot内でどの画像モデルが使われるかは、画面にはっきり表示されない場合がある。高速生成の回数をはっきり知りたいなら、Bing Image Creatorのほうが上限が分かりやすい。",
+  "howTo@31e89f69": "copilot.microsoft.comまたはCopilotアプリを開いてログイン",
+  "howTo@8be23d9d": "チャットに「〜の画像を描いて」と入力",
+  "howTo@a5f1f56a": "結果の画像をダウンロードするか、追加の指示で修正",
+  "tags@1efa0404": "上限非公開",
+  "tags@78e87a77": "韓国語対応",
+  "tags@2acd491f": "ログイン推奨",
+  "source@cdbfcd3c": "Copilot個人向け料金プラン"
+}

@@ -1,0 +1,20 @@
+{
+  "headline@83396ff0": "50 $ d’utilisation gratuite par mois → environ 1 000 minutes de voix Coda v2 ou 1 600 de Mist v3 (pas de coréen)",
+  "description@83e2790a": "API de synthèse vocale conçue pour les centres d’appels et les agents vocaux. Même sans carte bancaire, l’inscription donne 50 $ d’utilisation par mois sur tous les modèles. Anglais, espagnol, japonais, etc. sont pris en charge, mais il n’y a pas de voix coréenne.",
+  "quota@5c35abca": "50 $ d’utilisation par mois. Par minute : Mist v3 0,03 $, Coda v2 0,05 $, Prism 0,08 $",
+  "reset@6bef8c74": "Chaque mois (montant restant non reporté)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@27a819d5": "Inscription par e-mail, sans carte bancaire",
+  "korea@a5b9ea3c": "Le site s’ouvre depuis la Corée (étape d’inscription non vérifiée)",
+  "notes@e29b8df3": "Coréen non pris en charge. Coda : 10 langues (anglais, espagnol, portugais, japonais, français, allemand, arabe, italien, hindi, néerlandais). 1 minute correspond à environ 1 000 caractères.",
+  "howTo@fd233d71": "Inscrivez-vous gratuitement sur rime.ai.",
+  "howTo@c3500eba": "Choisissez un modèle et une voix adaptés à votre langue.",
+  "howTo@5fac9fa7": "Créez la voix depuis le tableau de bord ou par API.",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@7f1bc61f": "limite généreuse",
+  "source@79871f23": "Tarifs Rime (officiel)",
+  "source@1a280355": "Liste des voix et langues Rime (officiel)",
+  "source@f2a30699": "80aj (présentation d’un message Linux.do) : Rime, 50 $ gratuits par mois"
+}

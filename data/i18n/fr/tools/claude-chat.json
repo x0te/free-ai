@@ -1,0 +1,21 @@
+{
+  "headline@13d354b8": "Claude gratuit : Sonnet 5.5 par défaut, limite par session de 5 heures",
+  "description@7f3fcf8d": "L’assistant IA d’Anthropic, fort en rédaction, en analyse et en explication de code. Claude Sonnet 5.5, sorti le 28 septembre 2026, est le modèle de l’offre gratuite (auparavant Sonnet 5, depuis le 30 juin). La plupart des fonctions, comme la recherche web, l’analyse de fichiers, l’exécution de code, les artefacts et la création de fichiers, sont ouvertes gratuitement. Le nombre de messages n’est pas fixe : la limite porte sur des sessions glissantes de 5 heures.",
+  "quota@675b0979": "Nombre de messages non communiqué. Limite par session glissante de 5 heures (environ 15 à 40 messages selon les mesures de la communauté ; épuisée plus vite avec de longs documents ou des outils, réduite en cas de forte demande)",
+  "reset@6f75de8e": "Toutes les 5 heures (pas de limite hebdomadaire pour l’offre gratuite selon des retours)",
+  "watermark@acb4a24f": "Aucun (sortie texte)",
+  "commercialUse@9c311907": "Selon les conditions grand public d’Anthropic, les droits sur les résultats sont transférés à l’utilisateur — usage commercial possible (sous réserve de la politique d’utilisation)",
+  "signup@7b8bc124": "E-mail ou compte Google (sans carte bancaire)",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@98da7e5c": "Contexte de 200K, 5 projets au maximum. Le choix du modèle supérieur (Opus 5.5), Claude Code et les fonctions de recherche approfondie sont réservés aux offres payantes.",
+  "howTo@3f5d66fd": "Allez sur claude.ai ou installez l’application Claude",
+  "howTo@7f920855": "Inscrivez-vous par e-mail ou avec un compte Google (sans carte bancaire)",
+  "howTo@f8df3520": "Posez votre question dans une nouvelle conversation — pièces jointes et recherche web disponibles",
+  "howTo@7c1b0b14": "Quand le message de limite s’affiche, revenez après le délai indiqué (5 heures au maximum)",
+  "tags@ae42dd3d": "dernier modèle",
+  "tags@7c400bb1": "réinitialisation toutes les 5 h",
+  "tags@f722286b": "connexion requise",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@12f2eadf": "analyse de fichiers",
+  "source@e5d0d339": "Jusqu’où va Claude gratuit ? - blog Junyiappa (en coréen)"
+}

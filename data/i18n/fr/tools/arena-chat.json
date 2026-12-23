@@ -1,0 +1,22 @@
+{
+  "platform@e7378c33": "Arena (ex-LMArena)",
+  "headline@b7b158ea": "Arena gratuit : les derniers modèles de pointe en mode duel, côte à côte ou direct (aucune offre payante n’existe)",
+  "description@67338cbc": "Plateforme de comparaison de modèles issue de Chatbot Arena (UC Berkeley), renommée « Arena » (arena.ai) en janvier 2026. En mode Battle, deux modèles anonymes répondent et vous votez ; en mode Direct, vous choisissez un modèle et discutez avec lui. Des modèles non encore sortis y apparaissent souvent de façon anonyme : c’est l’un des premiers endroits où essayer gratuitement les nouveautés.",
+  "models@136718e4": "L’ensemble des modèles texte d’Arena (Battle : comparaison de 2 modèles anonymes / Direct : choix direct)",
+  "models@5b7576a5": "De nombreux modèles récents : GPT, Gemini, Claude, Grok, DeepSeek, etc.",
+  "quota@25f3e0a4": "Gratuit. Pas de limite quotidienne chiffrée publiée, seulement des limites de débit (rate limit) par modèle et pour l’ensemble du chat. Quand une session atteint sa limite de tokens, il faut ouvrir une nouvelle conversation",
+  "reset@58cc3635": "Inconnu (la limite de débit est levée après un certain temps)",
+  "watermark@1f889a8e": "Sans objet (texte)",
+  "commercialUse@3e3b553e": "Inconnu — les conversations, dépersonnalisées, peuvent être partagées dans des jeux de données de recherche publics et avec les fournisseurs de modèles",
+  "signup@be1fbcab": "Compte Google ou e-mail requis (le 2026-12-23, une question sans connexion était bloquée par la fenêtre « Log In or Create Account »)",
+  "korea@9614672b": "Oui",
+  "notes@ebe12de9": "Arena précise qu’il ne vend pas de service supprimant les limites. Seuls les votes du mode Battle comptent dans le classement. Un mode Agent pour le code (relié à GitHub, présenté sur le blog en 2026-08) est aussi proposé. Il est recommandé de ne pas saisir de données sensibles.",
+  "howTo@a516990c": "Connectez-vous à arena.ai avec Google ou un e-mail",
+  "howTo@26994bd4": "Choisissez en haut le mode Battle / Side by Side / Direct",
+  "howTo@9da7b59f": "En Direct, choisissez le modèle voulu ; en Battle, comparez les réponses de deux modèles anonymes puis votez",
+  "tags@9caae35a": "gratuit",
+  "tags@f722286b": "connexion requise",
+  "tags@ae42dd3d": "dernier modèle",
+  "tags@563cb249": "comparaison de modèles",
+  "tags@71945e03": "attention au partage des données"
+}

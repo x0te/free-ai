@@ -1,0 +1,17 @@
+{
+  "headline@a9be74a6": "Vheer無料: ログインなしでVheer Qualityで画像を生成・ダウンロード、透かしなし",
+  "description@a3fae90f": "登録なしでブラウザですぐ使える画像生成・編集サイトです。有料プランとクレジットがなくなって「100%無料」に変わり、モデルは独自のVheer Quality 1つに整理されました。",
+  "quota@5e01dfdf": "無料（回数の上限は公式ページにない）",
+  "reset@e7d77a94": "不明（上限の表記なし）",
+  "watermark@3957f4a5": "なし（公式の案内）",
+  "commercialUse@9d04e471": "可と案内（公式FAQ:「can be used for commercial purposes, depending on the licensing options」）",
+  "signup@1a8a15d8": "ログイン不要（履歴の保存はログイン）",
+  "korea@9614672b": "可",
+  "notes@14febb9b": "2026-12-23に未ログインで1K画像1枚を実際に生成して確認。画面に広告あり。",
+  "howTo@770b48e9": "vheer.com/ai-text-to-imageを開く",
+  "howTo@d8dd52b5": "プロンプトを入力し、Generateをクリック（最大約2分）",
+  "howTo@83fd5212": "結果をすぐにダウンロード（未ログインの結果は保存されない）",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@8103e666": "透かしなし",
+  "source@0018e974": "Vheer テキスト→画像"
+}

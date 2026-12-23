@@ -1,0 +1,20 @@
+{
+  "platform@00adebfa": "Mistral Vibe（旧Le Chat）",
+  "headline@69cab3b2": "Mistral Vibe（旧Le Chat）無料: 会話・Web検索・画像生成 + 月$10分のAPIクレジットまで",
+  "description@0b9c5ef9": "フランスのMistral AIのチャットボットLe Chatが、2026年5月末に「Vibe」へ改名し、業務（Work）・コーディング（Code）・チャット（Chat）モードを備えた統合エージェントに刷新されました。無料プランでも、Web・モバイルでの会話、Web検索、画像生成、100以上のコネクター、制限付きのコーディングセッションを使え、毎月$10相当のAPIクレジットが提供されます。欧州企業のため、プライバシー保護の面で好まれることもあります。",
+  "quota@b76f73c0": "メッセージ・Web検索は制限付き（具体的な数値は非公開）、画像生成可、コーディングセッション制限、月$10分のAPIクレジット",
+  "reset@ab040ed6": "不明（APIクレジットは毎月）",
+  "watermark@acb4a24f": "なし（テキスト出力）",
+  "commercialUse@01bc0525": "可 — 公式ヘルプによるとVibeの入力・出力はユーザーの所有で、Mistralは出力の著作権を主張しない",
+  "signup@bfa644f1": "メール/Google/Appleアカウント",
+  "korea@9614672b": "可",
+  "notes@06ba6f80": "Pro（$14.99/月、学生$5.99）は、より多くのメッセージ・検索・画像と終日のコーディングを提供。既存の会話・設定・サブスクリプションはVibeに自動移行。",
+  "howTo@b4c60f2e": "chat.mistral.aiを開くか、Vibe（旧Le Chat）アプリをインストール",
+  "howTo@0205a5e6": "アカウント登録後、Chatモードで会話",
+  "howTo@256b5c2b": "Web検索・画像生成は入力欄のツールから選択",
+  "tags@da94025f": "リブランディング",
+  "tags@7eb2e059": "画像生成",
+  "tags@15cf8267": "APIクレジット",
+  "tags@f722286b": "ログイン必要",
+  "tags@dbd7d66c": "欧州"
+}

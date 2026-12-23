@@ -1,0 +1,22 @@
+{
+  "headline@14301e1b": "Inceptionの新規アカウントに1億トークン無料（支払い情報不要）→ 現行のMercury 3 APIを利用（Mercury 2・2.5は新規ユーザー不可）",
+  "description@6db6e8b5": "拡散（diffusion）方式の言語モデルMercuryを開発するInception LabsのAPIプラットフォームです。10月8日から新規アカウントごとに1億トークンを無料で付与し（従来は1千万）、支払い情報なしでAPIキーを受け取って使えます。ブラウザで試せるMercury Chatも別にあります。",
+  "models@81a6673a": "Mercury 3（拡散型言語モデル）",
+  "quota@02a83c55": "新規アカウントに1回1億トークン（支払い情報不要）。無料枠の速度制限も10倍に引き上げ（数値は未公開）。使い切った後は支払い情報の登録が必要",
+  "reset@6cb80b53": "登録時1回",
+  "watermark@d58fa73a": "なし",
+  "commercialUse@d27e7347": "不明",
+  "signup@aa7ca511": "Inceptionプラットフォームのアカウント登録、カード不要",
+  "korea@d27e7347": "不明",
+  "notes@1a484e53": "API中心のサービスで、通常のチャットアプリではない（コードかOpenAI互換クライアントが必要）。Mercury Chat（chat.inceptionlabs.ai）はブラウザでの体験用と案内されているが、無料の上限は未確認。1億トークンの有効期間は告知なし。公式モデルページによると、Mercury 2・2.5は新規ユーザーには提供されなくなり、Mercury 3が現行の主力モデル。1億トークンがアカウント単位かAPIキー単位かは、文書によって表現が異なる。",
+  "howTo@3fd1ea44": "platform.inceptionlabs.aiで登録し、APIキーを発行",
+  "howTo@d9ce3ba6": "OpenAI互換クライアントにbase URL https://api.inceptionlabs.ai/v1 とキーを入力",
+  "howTo@7ec5c44e": "モデルは現行のMercury 3を選択（ブラウザでの体験はchat.inceptionlabs.ai）",
+  "tags@becc78b7": "登録時1回",
+  "tags@c70ebcad": "カード不要",
+  "tags@9b67a5be": "超高速",
+  "tags@f722286b": "ログイン必要",
+  "source@be23b759": "Models - Inception Docs（Mercury 2・2.5は新規ユーザー不可、Mercury 3が現行）",
+  "source@fa3ab2aa": "Mercury 2: 10x free tokens（Inceptionブログ、新規APIキーごとに1億トークン）",
+  "source@e59aefe0": "Models - Inception Docs（Mercury 2.5の価格）"
+}

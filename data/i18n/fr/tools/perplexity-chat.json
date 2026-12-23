@@ -1,0 +1,21 @@
+{
+  "headline@24b2e5dd": "Perplexity gratuit : recherche IA avec sources après connexion, quelques recherches avancées et approfondies par jour",
+  "description@f70452e0": "Moteur de recherche IA qui cherche sur le web et répond en citant ses sources. On peut saisir une question dès la page d’accueil, mais il faut se connecter pour voir la réponse. Le compte gratuit est limité au modèle de base, et les recherches avancées et approfondies sont plafonnées chaque jour. Comet, son navigateur IA gratuit (Windows, macOS, mobile), est également proposé.",
+  "models@e95d0571": "Modèle de recherche de base (choix du modèle à partir de Pro)",
+  "quota@c1f1a291": "Recherche de base pratiquement illimitée ; quelques recherches avancées (Pro) et approfondies par jour — nombre exact non communiqué (à voir dans le compte)",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@acb4a24f": "Aucun (sortie texte)",
+  "commercialUse@4eab51b1": "Inconnu (conditions de Perplexity à vérifier)",
+  "signup@0d6b65a4": "Compte Google/Apple/e-mail (le 2026-12-23, une question sans connexion était bloquée par « Sign in to continue »)",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@0a305c48": "Choix du modèle, Labs (création de documents/applications) et limites plus élevées de recherche approfondie à partir de Pro (20 $). L’offre Pro gratuite en partenariat avec l’opérateur coréen SKT a changé plusieurs fois de conditions : vérifiez l’annonce de l’opérateur.",
+  "howTo@9f423eff": "Connectez-vous sur perplexity.ai avec Google, Apple ou un e-mail",
+  "howTo@8f06db55": "Posez une question → vérifiez l’original grâce aux liens vers les sources",
+  "howTo@38343303": "Utilisez le mode de recherche approfondie dans la limite quotidienne",
+  "tags@4f7b5907": "sources citées",
+  "tags@f722286b": "connexion requise",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@fd30093c": "recherche IA",
+  "source@9ca82657": "Utiliser Perplexity : modes de recherche, vérification des sources, offres - blog Junyiappa (en coréen)"
+}

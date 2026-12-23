@@ -1,0 +1,20 @@
+{
+  "headline@1aff4e9e": "LuvVoice, TTS gratuit : 10 000 caractères par mois, plus de 200 voix dans environ 70 langues dont le coréen, usage commercial autorisé",
+  "description@ff1b8773": "Site TTS simple : collez un texte dans le navigateur pour obtenir aussitôt un fichier audio. Ses nombreuses langues et voix gratuites servent aux ébauches de narration YouTube et aux supports d’apprentissage.",
+  "models@25b59932": "Plus de 200 voix · plus de 70 langues (moteur TTS non communiqué)",
+  "quota@3b5869e4": "10 000 caractères par mois (grille officielle), plus de 200 voix, 1 voix clonée (500 crédits/mois dédiés)",
+  "reset@6154acb5": "Chaque mois",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@f7ef9f81": "Autorisé (colonne gratuite de la grille officielle : « Unlimited commercial rights »)",
+  "signup@be6b837d": "La conversion de base semble possible sans connexion (champ de 3 000 caractères sans compte, « Login for more ») ; jusqu’à 20 000 caractères par conversion avec connexion/abonnement",
+  "korea@14189aa8": "Oui (voix Korean(Korea) proposée, page en coréen luvvoice.com/kr)",
+  "notes@d488f42f": "Grille officielle vérifiée le 2026-12-23. En gratuit, publicités et captcha ; fichiers conservés 30 jours. Origine du moteur TTS non communiquée.",
+  "howTo@7c739b22": "Allez sur luvvoice.com",
+  "howTo@360dacf8": "Choisissez langue et voix, puis saisissez un texte",
+  "howTo@39c7f90f": "Convertissez, puis téléchargez le MP3",
+  "tags@3485154d": "recharge mensuelle",
+  "tags@06c7ef4c": "multilingue",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@18d8b9e7": "sans connexion",
+  "source@63147b56": "Tarifs LuvVoice"
+}

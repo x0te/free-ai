@@ -1,0 +1,21 @@
+{
+  "platform@9df45036": "Gemini Notebook（原 NotebookLM）",
+  "headline@fb716175": "免费账号 → 把资料变成播客：AI 音频概览每天 3 个 + 视频概览每天 3 个（支持韩语）",
+  "description@aa28ca84": "上传 PDF、网页、YouTube 等资料，就会生成由两位 AI 主持人对话的播客式“音频概览”。2026 年 7 月 16 日由 NotebookLM 更名为 Gemini Notebook，9 月起采用 Gemini 3.8 Flash TTS。可选择深入探究、摘要、评论、辩论等形式，并以韩语生成。",
+  "quota@8b5ff397": "音频概览每天 3 个，视频概览每天 3 个，聊天每天 50 次，笔记本 100 个，每个笔记本 50 个来源，Deep Research 每月 10 次。免费版不提供电影感视频",
+  "reset@f32e8ca3": "每日（据报告从首次使用起按 24 小时计算）",
+  "watermark@b8b9bb6b": "音频带 SynthID 等隐形水印。韩国居民生成的图像和视频会自动加上可见水印",
+  "commercialUse@1ef289c1": "不明（个人学习和研究用工具）",
+  "signup@116943e5": "Google 账号",
+  "korea@6516a3f7": "可用（支持韩语音频和视频概览）",
+  "notes@24c56a3d": "原来的 notebooklm.google.com 链接会自动跳转到 notebook.google.com。付费可提高额度（Plus 6 个/天，Pro 20 个/天）。韩国、印度、越南会自动加上可见水印，只有 Pro/Ultra 可以解除。",
+  "howTo@21e8843c": "打开 notebook.google.com，用 Google 账号登录",
+  "howTo@4f2d4502": "新建笔记本 → 添加 PDF、链接、YouTube 等来源",
+  "howTo@1bd66fa4": "在 Studio 面板选择“AI 오디오 개요”（AI 音频概览）或视频概览，在自定义设置中指定韩语和形式后生成",
+  "tags@840ed9fa": "每日刷新",
+  "tags@78e87a77": "支持韩语",
+  "tags@f722286b": "需要登录",
+  "tags@6e8d8b9b": "播客",
+  "source@54687aee": "Upgrade Gemini Notebook - Gemini Notebook Help（使用额度表）",
+  "source@5741ff6b": "NotebookLM 视频概览及 AI 音频概览更新（Google 韩国博客）"
+}

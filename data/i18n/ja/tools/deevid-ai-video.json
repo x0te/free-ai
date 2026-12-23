@@ -1,0 +1,20 @@
+{
+  "headline@51eb6c1c": "DeeVid AI: 登録時に20クレジット1回 → 基本モデルの動画約4本（公式の案内、透かしあり）",
+  "description@3c32ef8b": "画像・テキストから動画を作り、テンプレート・AIアバター・音楽生成にも対応するAI動画サイトです。Veo 3.1、Sora 2、Kling、Hailuo、Wanなど複数のモデルを1つのクレジットで選べます。新規登録者に20クレジットを1回付与し、公式FAQはこれを動画約4本分と案内しています。",
+  "models@fe926715": "DeeVid基本モデル",
+  "quota@df27cd64": "登録時に20クレジット1回（公式FAQ:「approximately 4 videos」）。有料Liteが200クレジット ≈ 動画40本と表記されているため、基本の動画1本は約5クレジット。Veo 3.1・Sora 2などの上位モデルは消費量がより多く、モデルごとの消費表は非公開",
+  "reset@6cb80b53": "登録時1回",
+  "watermark@9b99d96b": "見える透かしあり（公式FAQ: 無料ユーザーが生成した動画に透かし）",
+  "commercialUse@2fc78b5b": "不明（FAQはAI生成動画の商用利用が可能とするが、有料プランの特典に「Full Commercial Use」を別途表記）",
+  "signup@31db3bd8": "アカウント登録",
+  "korea@d27e7347": "不明",
+  "notes@0cfbaedf": "有料はLite 月200クレジット（年払い$120）から、720p出力。Web・iOS・Androidアプリで同じアカウントを利用可能。",
+  "howTo@9a97ce5f": "deevid.aiを開いて登録（20クレジット付与）",
+  "howTo@bdca9f84": "AI Video Generatorで画像をアップロードするかプロンプトを入力し、基本モデルを選択",
+  "howTo@6fcb965f": "生成した動画をダウンロード（透かし入り）",
+  "tags@becc78b7": "登録時1回",
+  "tags@1f20153a": "透かしあり",
+  "tags@adf47889": "マルチモデル",
+  "tags@caada8b3": "クレジット少量",
+  "tags@f722286b": "ログイン必要"
+}

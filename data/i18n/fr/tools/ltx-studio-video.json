@@ -1,0 +1,20 @@
+{
+  "headline@60e8a60d": "LTX Studio : 800 crédits une fois à l’inscription → vidéos avec les modèles maison LTX-2.5 et LTX-2.3 (coût par vidéo variable selon durée et résolution, non communiqué officiellement)",
+  "description@f9822a1a": "Studio de production vidéo IA de Lightricks, bâti autour de son propre modèle vidéo LTX-2. Storyboard, contrôle de la caméra, audio→vidéo et conversion SDR→HDR sont réunis sur un seul écran. L’offre gratuite donne 800 crédits une seule fois, sans moyen de paiement, et n’ouvre que les modèles LTX maison et le modèle d’image Z-Image (Veo 3.1, Kling 3.0, Seedance 2.0, etc. sont payants).",
+  "models@7bf090ba": "Z-Image (images)",
+  "quota@5093b08b": "800 crédits une fois à l’inscription (grille officielle : « 800 credits (one time) »). Les crédits, anciennement « secondes de calcul », sont décomptés selon le traitement utilisé et varient donc avec le modèle, la durée et la résolution. Coût par vidéo absent de la page officielle. Modèles gratuits : vidéo LTX-2.5 et LTX-2.3, images Z-Image",
+  "reset@b8746574": "Une fois à l’inscription (sans recharge)",
+  "watermark@e51dab2a": "Filigrane visible, semble-t-il (« No watermarking » figure parmi les avantages de l’offre payante Lite)",
+  "commercialUse@5d3fa495": "Interdit (licence personnelle — pas d’usage professionnel, marketing ou rémunéré)",
+  "signup@09934705": "Création de compte (sans moyen de paiement, officiel : « No billing »)",
+  "korea@b50fd40c": "Oui (KR figure dans la liste des pays où le site officiel affiche l’offre gratuite)",
+  "notes@3db283d6": "Plans de 3 à 20 secondes (20 secondes au maximum avec LTX-2), plusieurs clips pouvant être enchaînés sur la timeline. Selon un test, le coût prévu n’est pas affiché avant la génération : mieux vaut commencer par une durée courte et une basse résolution. Offres payantes à partir de 8 000 crédits par mois pour 15 $ (12 $ en annuel). Dans certains pays, l’offre gratuite n’est pas affichée du tout.",
+  "howTo@e7e0b001": "Allez sur ltx.studio et inscrivez-vous (800 crédits offerts)",
+  "howTo@04b51738": "Dans un nouveau projet, choisissez un modèle gratuit (LTX-2.3 ou LTX-2.5), puis saisissez un prompt ou une image de départ",
+  "howTo@c0b0239c": "Surveillez le solde de crédits en haut, commencez par des plans courts et téléchargez-les",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@1f20153a": "filigrane",
+  "tags@c18759b8": "usage commercial interdit",
+  "tags@0b2cd718": "modèle maison",
+  "tags@f722286b": "connexion requise"
+}

@@ -1,0 +1,22 @@
+{
+  "headline@38f54825": "Fin prévue du produit autonome (date non fixée) : pour l’instant, 350 crédits gratuits par mois et par site Jira",
+  "description@80bda8fd": "Agent de code IA d’Atlassian, utilisable dans le terminal, l’extension VS Code et la revue de code. Atlassian a annoncé la fin du produit autonome et le transfert de ses fonctions vers l’abonnement Jira. La date de fin sera communiquée au moins 60 jours à l’avance, et le service reste utilisable comme aujourd’hui jusque-là.",
+  "models@f8c1f5d4": "Inconnu (modèle choisi automatiquement par Atlassian)",
+  "quota@ab9703ac": "350 crédits par mois pour 1 utilisateur et par site Jira où Rovo Dev Free est activé (estimation officielle : environ 2 à 8 revues de code ou 1 à 10 tâches CLI). Une fois épuisés, arrêt jusqu’au prochain cycle de facturation",
+  "reset@e131bc15": "Chaque mois (selon le cycle de facturation)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@c05d8b7c": "Compte Atlassian + membre d’un site Jira où Rovo Dev Free est activé",
+  "korea@aaa54200": "Semble possible",
+  "notes@3919786f": "La date de fin n’est pas encore annoncée. Nous n’avons pas pu vérifier si une part gratuite subsistera après le passage à Jira. Les 350 crédits gratuits proviennent d’une information antérieure, non revérifiée cette fois-ci.",
+  "howTo@4e149a24": "Avec un compte Atlassian, rejoignez un site Jira où Rovo Dev Free est activé",
+  "howTo@cfc7a6dd": "Installez Rovo Dev CLI ou l’extension VS Code, puis connectez-vous",
+  "howTo@c7ec5009": "Vérifiez les crédits restants dans l’écran d’utilisation de Rovo Dev",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@0250bcd8": "agent de code",
+  "tags@c0614364": "relié à Jira",
+  "tags@f722286b": "connexion requise",
+  "source@7415c0c5": "FAQ sur la fin de Rovo Dev (officiel)",
+  "source@17e50903": "Token limits and usage in Rovo Dev CLI (limites de la bêta)",
+  "source@7f2fee6b": "Explication des 350 crédits gratuits de Rovo Dev (issoh, en japonais)"
+}

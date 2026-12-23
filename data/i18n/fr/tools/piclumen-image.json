@@ -1,0 +1,22 @@
+{
+  "headline@d81bad6a": "PicLumen gratuit : 10 Lumen par jour → environ 10 images par jour avec le modèle de base, puis génération lente en mode Relax (filigrane, non commercial)",
+  "description@3fb2c3df": "Site de création d’images et de vidéos IA réunissant modèles maison et externes. L’offre gratuite Basic reçoit chaque jour des Lumen (crédits) ; selon la FAQ officielle, une fois les Lumen épuisés, on peut continuer en mode Relax, à faible priorité. Les images gratuites ne peuvent pas servir à un usage commercial.",
+  "models@cf6351ee": "Modèles PicLumen (Realistic, Anime, etc.)",
+  "models@d6a109e1": "Seedance 2.5 · Wan 3.0 · GPT-Image-2.5, etc. (coût élevé en crédits payants, étendue gratuite inconnue)",
+  "quota@124daa0f": "Basic (gratuit) : 10 Lumen par jour (FAQ officielle : « receive 10 Lumens per day »). D’après la grille, 750 Lumen ≈ 750 images → environ 1 Lumen par image avec le modèle de base, soit environ 10 images par jour. Une fois les Lumen épuisés, génération possible en mode Relax (faible priorité) (FAQ officielle, modèles PicLumen)",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@106407b8": "Filigrane visible (la « génération sans filigrane » est payante selon la grille ; les tests concordent)",
+  "commercialUse@2ea49b6c": "Interdit (FAQ officielle : « Basic: No commercial use rights »)",
+  "signup@eca50e9b": "Inscription requise (e-mail/Google)",
+  "korea@aaa54200": "Semble possible",
+  "notes@f9a5a3b4": "En gratuit : mode Normal, avec une limite de génération quotidienne distincte (chiffre non communiqué). La grille et la FAQ divergent sur l’application du mode Relax aux comptes gratuits : à vérifier. Lumen non utilisés non reportés. Inviter un ami donne des Lumen bonus aux deux.",
+  "howTo@3a8e9af8": "Inscrivez-vous sur piclumen.com.",
+  "howTo@1b4abfb2": "Dans Text to Image, choisissez un modèle PicLumen et générez (environ 1 Lumen par image).",
+  "howTo@9b926785": "Une fois les Lumen épuisés, la génération se fait en mode Relax, avec attente.",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@1f20153a": "filigrane",
+  "tags@4af0e691": "non commercial",
+  "source@2d6d0b30": "PicLumen FAQ (Basic(Free) plan: 10 Lumens per day, mode Relax après épuisement des Lumen)",
+  "source@8df558d6": "PicLumen Alternative (Pixo — 10 Lumen gratuits par jour, filigrane)"
+}

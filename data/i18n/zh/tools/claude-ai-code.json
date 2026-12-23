@@ -1,0 +1,19 @@
+{
+  "platform@7fde4167": "Claude（免费方案）",
+  "headline@dd9f3fbb": "免费 → 在每 5 小时的额度内用 Sonnet 5.5 进行编程对话，用 Artifacts 制作和分享迷你网页应用（Claude Code 需付费）",
+  "description@4bea0ef4": "Claude 免费方案可以通过对话编写和调试代码，并用 Artifacts 功能在聊天旁直接运行做出的网页应用、游戏和图表。做好的 Artifact 可以通过链接发布，也可以改编他人的作品，还能通过代码执行生成和编辑文件。不过终端编程智能体 Claude Code 仅限 Pro 及以上的付费方案。",
+  "quota@5f8d5ef3": "每 5 小时的用量上限（消息数随长度和附件变化，官方未公布数值）",
+  "reset@d5cf53a7": "每 5 小时（滚动）",
+  "watermark@5207bb2a": "不适用（代码生成）",
+  "commercialUse@3832d435": "不明（没有明确禁止）",
+  "signup@b67a530a": "邮箱或 Google 账号",
+  "korea@9614672b": "可用",
+  "notes@d7868a50": "免费版只有 Sonnet 和 Haiku（Opus 需付费）。不能使用 Claude Code、Claude Cowork。对话数据默认用于训练，可在设置中关闭",
+  "howTo@1bcef54b": "打开 claude.ai，用邮箱或 Google 账号注册",
+  "howTo@f6671e79": "描述想做的应用或工具，就会以 Artifact 形式生成代码和运行画面",
+  "howTo@f0a6b6a7": "通过对话修改后，用 Publish 分享链接",
+  "tags@f2d32a79": "5 小时刷新",
+  "tags@9b3edba9": "迷你应用",
+  "tags@78e87a77": "支持韩语",
+  "tags@f722286b": "需要登录"
+}

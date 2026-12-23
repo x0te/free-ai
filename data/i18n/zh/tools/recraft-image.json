@@ -1,0 +1,20 @@
+{
+  "headline@052ed434": "Recraft 免费账号 → 每天补充 30 积分（依据官方文档，仅限个人、非商业用途）",
+  "description@13b078b8": "专注生成矢量（SVG）插画、图标、徽标和样机的设计用 AI。可用风格库和自制风格产出统一的品牌图形。免费方案只能使用 Recraft 自研模型。",
+  "quota@3c283940": "每天 30 积分（官方文档）。各模型和选项的扣除量请在界面查看。过去标注的“每种风格每天 3 次”在官方文档中未能确认",
+  "reset@6b1cfdef": "每日",
+  "watermark@d27e7347": "不明",
+  "commercialUse@6b3d1c87": "不可以（免费方案的图像归 Recraft 所有，仅限个人使用）",
+  "signup@e4809fb3": "邮箱、Google 等",
+  "korea@9614672b": "可用",
+  "notes@369cef4f": "免费图像全部公开到社区图库，且不能同时生成。Nano Banana、Seedream、GPT Image、Flux 等外部模型为付费（Basic 及以上）专用。每积分可生成多少张未能确认。",
+  "howTo@3375cf46": "注册 recraft.ai 后打开项目",
+  "howTo@ce03b16e": "选择风格（矢量、图标、照片等）并输入提示词",
+  "howTo@6acd80b8": "把结果导出为 PNG/SVG（个人用途）",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@aaa7c948": "矢量",
+  "tags@4af0e691": "非商用",
+  "tags@ef1fda17": "公开图库",
+  "source@43c58519": "Best free AI image generator（Recraft 条目）"
+}

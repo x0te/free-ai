@@ -1,0 +1,22 @@
+{
+  "headline@2b32367e": "Manus 免费：每天 300 积分（韩国时间上午 9 点重置，每月上限 1,500）+ 注册赠送 1,000 积分（据报告）→ 用 Manus 2.0 Lite 智能体做调研和文档",
+  "description@2f2075be": "能自主完成网页调研、文档、幻灯片、网站制作等任务的通用 AI 智能体。免费方案可使用 Chat 模式和 Agent 模式的 Manus 2.0 Lite，每天重新补充 300 积分。每日积分不结转，免费用户每月最多只能使用 1,500 每日积分。",
+  "models@caa24d43": "Chat 模式",
+  "models@df038ec2": "Manus 2.0 Lite（Agent 模式，免费每日积分专用）",
+  "quota@b5c3382f": "每天 300 积分（UTC 零点 = 韩国时间上午 9 点重设为 300，不结转）。免费用户每月最多使用 1,500 每日积分。每日积分只能用于 Manus 2.0 Lite。据报告新注册赠送 1,000 积分（免费积分不过期）。同时进行 1 个任务，预约自动化 2 个",
+  "reset@62eec841": "每日（每月上限 1,500 积分）+ 注册时一次性 1,000 积分（据报告）",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d27e7347": "不明",
+  "signup@47697f40": "注册 Manus 账号",
+  "korea@9614672b": "可用",
+  "notes@f599c6b4": "扣除量随任务复杂度变化，官方也说明这是“用于简单提问”的分量。据报告，8 月底新模型免费推广结束后，有用户抱怨积分消耗过快。积分使用顺序：活动 > 每日 > 每月 > 额外购买 > 免费积分。Pro 每月 $20 起。",
+  "howTo@2a08a592": "在 manus.im 注册",
+  "howTo@1a5f1b4e": "在 Agent 模式中用 Manus 2.0 Lite 提交任务（使用每日积分）",
+  "howTo@7a8d76ec": "每天韩国时间上午 9 点重新补充 300 积分（剩余的每日积分作废）",
+  "tags@840ed9fa": "每日刷新",
+  "tags@1f6871f8": "注册奖励",
+  "tags@475d33c7": "智能体",
+  "tags@f722286b": "需要登录",
+  "source@78ae8f72": "Rules for credits consumption（免费每日积分每月上限 1,500）",
+  "source@60a2fc72": "Will my daily refresh credits accumulate or reset?（UTC 零点重置）"
+}

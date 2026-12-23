@@ -1,0 +1,21 @@
+{
+  "headline@644c210e": "200 crédits par mois → environ 13 modèles 3D (15 crédits par génération HD), 15 exports par mois",
+  "description@db21e92d": "Service qui crée en quelques secondes des modèles 3D pour le jeu à partir de texte ou d’images. L’offre gratuite inclut les outils de base : modèles HD, création et retouche de textures jusqu’en 4K, retopologie. La génération est rapide, ce qui convient aux essais de concept et au prototypage.",
+  "models@d5562b0c": "Tripo (dernier modèle HD)",
+  "quota@8deace06": "200 crédits par mois (environ 13 modèles selon l’indication officielle). Génération HD 15 crédits, texture 10 crédits, rigging automatique 20 crédits",
+  "reset@e131bc15": "Chaque mois (selon le cycle de facturation)",
+  "watermark@aa06105f": "Inconnu (certains tests signalent la présence du logo Tripo)",
+  "commercialUse@03c8dd99": "Interdit. Les modèles gratuits sont publiés (Public) ; l’usage commercial et les modèles privés sont réservés aux offres payantes",
+  "signup@b67a530a": "E-mail ou compte Google",
+  "korea@9614672b": "Oui",
+  "notes@600c9d96": "1 tâche à la fois, file d’attente normale. 15 exports par mois, uniquement pour les créations du modèle H2.5. 10 modèles conservés, historique d’édition de 1 jour, 3 nouveaux essais gratuits, pas de génération par lots.",
+  "howTo@e4dbb400": "Allez sur tripo3d.ai et inscrivez-vous avec un compte Google ou un e-mail.",
+  "howTo@399e6812": "Choisissez Text to 3D ou Image to 3D et saisissez un prompt ou importez une image.",
+  "howTo@fc3cf759": "Vérifiez le résultat, appliquez si besoin textures et retopologie, puis exportez (15 par mois au maximum).",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@f722286b": "connexion requise",
+  "tags@4af0e691": "non commercial",
+  "tags@32b7aa70": "texte→3D",
+  "tags@dfda6373": "image→3D",
+  "source@166f3539": "Tripo AI Pricing (officiel)"
+}

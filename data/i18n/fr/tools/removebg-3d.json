@@ -1,0 +1,20 @@
+{
+  "headline@761e407a": "Fin de la gratuité : transféré vers Canva le 1er décembre 2026, la suppression d’arrière-plan est une fonction payante",
+  "description@7c9e9d56": "Ce service supprimait l’arrière-plan des images sans connexion. Avec son transfert vers Canva le 1er décembre 2026, le site autonome a fermé et l’ancienne adresse renvoie vers la page de présentation de la suppression d’arrière-plan de Canva. L’aide de Canva présente cette suppression comme une fonction des offres payantes.",
+  "models@f0f63aa7": "Suppression d’arrière-plan remove.bg",
+  "quota@72095d0b": "Terminé (auparavant : résultats en basse résolution gratuits et illimités)",
+  "reset@cafdc61b": "Terminé",
+  "watermark@5ee2399d": "Aucun (seule la résolution de l’aperçu est limitée)",
+  "commercialUse@76d50931": "Interdit (les résultats gratuits ou obtenus sans connexion étaient réservés à un usage personnel. L’usage commercial n’était autorisé que pour les images en résolution d’origine obtenues par abonnement ou crédits)",
+  "signup@d3e5681c": "Non (transféré vers Canva)",
+  "korea@9614672b": "Oui",
+  "notes@7e065d6e": "Les crédits remove.bg restants ont expiré le 1er décembre 2026, et l’API en libre-service s’est arrêtée le même jour. La page de Canva affiche une mention « essayer gratuitement », mais nous n’avons pas pu vérifier le nombre d’utilisations d’un compte gratuit.",
+  "howTo@e5d73a2a": "remove.bg n’est plus utilisable.",
+  "tags@98a1bf67": "illimité",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@f8158b8b": "suppression d’arrière-plan",
+  "tags@f69edf4b": "basse résolution",
+  "tags@4af0e691": "non commercial",
+  "source@f450982e": "Annonce du transfert de remove.bg vers Canva (officiel)",
+  "source@bd373e6a": "Suppression d’arrière-plan Canva (officiel)"
+}

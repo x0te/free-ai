@@ -1,0 +1,21 @@
+{
+  "platform@9df45036": "Gemini Notebook（原 NotebookLM）",
+  "headline@88227f2a": "Gemini Notebook（原 NotebookLM）免费版：每天 50 次聊天、3 个音频概览，每月 10 次深度研究",
+  "description@094d8f5c": "上传 PDF、Google 文档、网页链接、YouTube 等自己的资料后，只依据这些资料并附上引用来回答的 AI 研究笔记。2026 年 7 月 16 日由 NotebookLM 更名为“Gemini Notebook”（notebooklm.google.com → notebook.google.com），可免费制作播客式音频概览、视频概览、思维导图、报告、抽认卡、信息图和幻灯片。",
+  "quota@7309dbaa": "100 个笔记本，每个笔记本 50 个来源，每天 50 次聊天、3 个音频概览、3 个视频概览、10 份报告、10 套抽认卡，Deep Research 每月 10 次，信息图和幻灯片有限提供",
+  "reset@f927cf3f": "每日（Deep Research 为每月）",
+  "watermark@acb4a24f": "无（文字输出）",
+  "commercialUse@cb3be371": "按 Google 条款，Google 不主张生成内容的所有权 — 上传资料的版权需另行确认",
+  "signup@116943e5": "Google 账号",
+  "korea@a31d9a9d": "可用（支持韩语音频概览）",
+  "notes@34b2b0ed": "在笔记本内只依据上传的来源回答。从 Gemini 应用中调用笔记本时，可能混入网页搜索等内容。付费版（AI Plus/Pro/Ultra）额度为 2 倍以上。",
+  "howTo@21e8843c": "打开 notebook.google.com，用 Google 账号登录",
+  "howTo@4f2d4502": "新建笔记本 → 添加 PDF、链接、YouTube 等来源",
+  "howTo@d779204d": "通过聊天提问，或在 Studio 中生成音频/视频概览和报告",
+  "tags@840ed9fa": "每日刷新",
+  "tags@bdd66869": "基于来源",
+  "tags@b8333e10": "音频概览",
+  "tags@da94025f": "更名",
+  "tags@78e87a77": "支持韩语",
+  "source@25a7b605": "Gemini Notebook 使用方法 - “준이아빠”博客"
+}

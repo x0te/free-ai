@@ -1,0 +1,21 @@
+{
+  "platform@ea484a73": "Devin Desktop (ex-Windsurf)",
+  "headline@9bf67845": "Gratuit → complétion Tab et édition en ligne illimitées + agent avec un quota « léger » quotidien et hebdomadaire",
+  "description@9b8f9472": "Le 2 juin 2026, l’éditeur IA populaire Windsurf a été renommé Devin Desktop. Le même IDE s’ouvre désormais sur Agent Command Center, qui gère les sessions d’agents locaux et cloud comme un tableau kanban. La complétion et l’édition en ligne étant illimitées en gratuit, il convient bien comme éditeur avec assistance IA légère.",
+  "models@389bc046": "Certains modèles proposés gratuitement (limité)",
+  "quota@7b05af08": "Complétion Tab et édition en ligne illimitées ; code avec agent : quota quotidien et hebdomadaire « léger » (chiffres non communiqués), choix de modèles limité",
+  "reset@38757be6": "Renouvellement automatique quotidien/hebdomadaire (passage des crédits aux quotas en mars 2026)",
+  "watermark@5207bb2a": "Sans objet (génération de code)",
+  "commercialUse@3832d435": "Inconnu (pas d’interdiction explicite)",
+  "signup@b67a530a": "E-mail ou compte Google",
+  "korea@9614672b": "Oui",
+  "notes@5fc2b7d7": "Selon des retours, certains modèles qui ne consomment pas de quota restent utilisables après épuisement. Cascade a pris fin le 2026-07-01, remplacé par Devin Local. windsurf.com redirige vers devin.ai",
+  "howTo@d9619d3b": "Téléchargez Devin Desktop sur devin.ai (Windsurf se met à jour automatiquement)",
+  "howTo@f7638b4f": "Connectez-vous avec un compte gratuit",
+  "howTo@6c4c24f9": "Utilisez la complétion Tab dans l’éditeur et confiez les tâches d’agent dans Agent Command Center",
+  "tags@56772507": "éditeur IA",
+  "tags@0aad509c": "complétion illimitée",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@da94025f": "changement de nom",
+  "tags@f722286b": "connexion requise"
+}

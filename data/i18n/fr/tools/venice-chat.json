@@ -1,0 +1,20 @@
+{
+  "headline@099ce94e": "Venice gratuit : 10 textes + 15 images par jour — une IA axée sur la confidentialité, qui ne stocke pas les conversations sur ses serveurs",
+  "description@9021c43b": "Plateforme d’IA axée sur la confidentialité et l’absence de censure : les conversations restent dans le navigateur et ne sont pas stockées sur un serveur. Avec les modèles ouverts de base, le compte gratuit offre 10 textes et 15 images par jour. La vidéo, la musique et les modèles de pointe nécessitent des crédits payants.",
+  "models@84026e34": "Modèles ouverts de base (Base, pour l’offre gratuite)",
+  "quota@2688ac4b": "10 prompts texte + 15 prompts image par jour (modèles de base uniquement)",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@7f85fb86": "Sans objet (texte). Filigrane Venice sur les images (retiré en payant)",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@96f82049": "Inscription requise (Sign up for free)",
+  "korea@aaa54200": "Semble possible",
+  "notes@62a9c56e": "L’historique est stocké dans le navigateur : il disparaît si vous effacez les données de navigation. Les modèles étant non censurés, un filtre de contenu adulte (Mature Filter) est réglable — à utiliser avec prudence. À partir de Pro à 18 $/mois : textes illimités et 1 000 images par jour.",
+  "howTo@793a45ec": "Inscrivez-vous gratuitement sur venice.ai",
+  "howTo@ac6b94d4": "Discutez en mode texte (10 fois par jour)",
+  "howTo@6e664c96": "Passez en mode image pour générer (15 fois par jour, avec filigrane)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@15fb0349": "confidentialité",
+  "tags@7eb2e059": "génération d’images",
+  "tags@f722286b": "connexion requise",
+  "source@c067e793": "Venice FAQs (retrait du filigrane, historique stocké dans le navigateur)"
+}

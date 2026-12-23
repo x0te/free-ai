@@ -1,0 +1,18 @@
+{
+  "headline@fe70c506": "無料体験終了: AI21 Studioの登録画面がなくなる（2026年12月23日確認）",
+  "description@b706971c": "JambaモデルをWebとAPIで試せたAI21 Labsの開発者プラットフォームです。現在は、スタジオと登録のURLがどちらも、企業向けモデル訓練を紹介する会社のトップページに転送されます。",
+  "quota@55375b34": "終了（以前は登録時に1回$10クレジット）",
+  "reset@cafdc61b": "終了",
+  "watermark@d58fa73a": "なし",
+  "commercialUse@d27e7347": "不明",
+  "signup@9a8e0a6b": "不可（登録URLが会社のトップページへ転送）",
+  "korea@d27e7347": "不明",
+  "notes@de417fa2": "料金ページとドキュメントには$10の無料体験の案内がまだ残っているが、実際には登録できない。終了の告知は見つからなかった。",
+  "howTo@9beb3851": "現在、新規登録はできません。",
+  "tags@becc78b7": "登録時1回",
+  "tags@c70ebcad": "カード不要",
+  "tags@5969679d": "長いコンテキスト",
+  "tags@f722286b": "ログイン必要",
+  "source@62c9e851": "AI21トップページ（スタジオのURLの転送先）",
+  "source@d9297dd9": "Pricing - AI21 Docs（Free trial usage: $10 credit good for three months、playgroundを含む）"
+}

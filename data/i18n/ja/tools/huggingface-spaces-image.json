@@ -1,0 +1,18 @@
+{
+  "headline@2da6c624": "Hugging Face Spaces: オープンモデル（FLUX.2・Qwen-Image・Z-Image）が無料 — ZeroGPU 1日5分（未ログインは2分）",
+  "description@ad5ccd65": "モデルの開発元が直接公開している公式デモ（Space）で、FLUX.2、Qwen-Image、Z-Image-Turboなどの最新オープン画像モデルを無料で動かせます。共有GPU（ZeroGPU）を使うため、1日のGPU使用時間に上限があります。",
+  "quota@39fbd633": "ZeroGPUの1日あたりGPU時間: 未ログイン2分、無料アカウント5分（PROは40分）。1枚に数秒〜数十秒かかり、モデルによって1日数枚〜数十枚程度（推定）",
+  "reset@ba221991": "最初にGPUを使ってから24時間ごと",
+  "watermark@cc3c8474": "なし（Spaceごとに異なる）",
+  "commercialUse@5af4d437": "モデルのライセンスごとに異なる（例: FLUX dev系は非商用ライセンス、Qwen-ImageはApache 2.0）",
+  "signup@7b55042d": "ログイン不要（ログインすると上限が増加）",
+  "korea@9614672b": "可",
+  "notes@1b75c1e5": "残りのクォータが多いほど待機列の優先度が高い。Spaceの所有者がハードウェアを変えたり停止したりする場合がある。2026-09-29時点で、black-forest-labs/FLUX.2-dev、Qwen/Qwen-Image、Tongyi-MAI/Z-Image-Turboなどの公式Spaceの稼働を確認。",
+  "howTo@7d6d81de": "huggingface.co/spacesでモデル名（例: Z-Image-Turbo、Qwen-Image、FLUX.2-dev）を検索",
+  "howTo@fe42d5b4": "公式組織（black-forest-labs、Qwen、Tongyi-MAI）のSpaceを開く",
+  "howTo@7b257fe1": "無料アカウントでログインして生成すると、1日5分のGPUを利用",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@15a0c464": "オープンソース",
+  "tags@8103e666": "透かしなし"
+}

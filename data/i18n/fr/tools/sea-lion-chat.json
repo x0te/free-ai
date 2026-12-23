@@ -1,0 +1,17 @@
+{
+  "headline@fbd00611": "Une simple connexion Google donne 1 clé API d’essai gratuite → SEA-LION v5, 10 appels par minute",
+  "description@67a1978e": "Modèle spécialisé dans les langues d’Asie du Sud-Est, créé par AI Singapore, l’organisme national d’IA de Singapour. Le playground web fournit une clé API d’essai gratuite pour converser, traduire et résumer ; compatible avec OpenAI, elle s’intègre directement aux outils existants.",
+  "quota@b4549f67": "1 clé API d’essai par compte, 10 appels par minute (documentation officielle du 2026-06-04). Total quotidien non communiqué",
+  "reset@83ed9067": "Inconnu (seule la limite par minute est publiée)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@867a67cd": "Inconnu (conditions à vérifier)",
+  "signup@116943e5": "Compte Google",
+  "korea@585f0eb5": "Inconnu (le site s’ouvre depuis la Corée, suite après connexion non vérifiée)",
+  "notes@0844f502": "Modèle conçu pour les langues d’Asie du Sud-Est (indonésien, thaï, vietnamien, etc.) : qualité en coréen non vérifiée. Les modèles disponibles changent souvent ; la liste de l’API fait référence.",
+  "howTo@b101c9eb": "Connectez-vous à playground.sea-lion.ai avec un compte Google.",
+  "howTo@7738f182": "Dans le menu API Key, cliquez sur « Create New Trial API Key » pour créer la clé. Enregistrez-la : elle ne sera plus affichée.",
+  "howTo@6e4cb6ee": "Remplacez l’adresse par https://api.sea-lion.ai/v1 et appelez-la depuis un outil compatible OpenAI.",
+  "tags@6b913bfe": "langues d’Asie du Sud-Est",
+  "tags@f722286b": "connexion requise",
+  "source@811bb57c": "Présentation de l’API SEA-LION (officiel)"
+}

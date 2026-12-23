@@ -1,0 +1,20 @@
+{
+  "headline@7aae4436": "OpenRouter 免费（:free）模型：每天 50 次请求，可用 Nemotron 3 Ultra、Inkling、Qwen3.8 等 20 多种（网页聊天、API）",
+  "description@27703d37": "把数百个 LLM 整合到同一个 API 和聊天界面的路由服务。模型 ID 以“:free”结尾的免费模型无需绑卡，即可通过网页聊天或 API 直接使用。新模型和隐身模型常常先在这里免费开放。",
+  "quota@e83e066b": "免费模型合计每天 50 次、每分钟 20 次请求（累计购买过 $10 以上积分的话，每天 1,000 次请求）",
+  "reset@6b1cfdef": "每日",
+  "watermark@1f889a8e": "不适用（文字）",
+  "commercialUse@934ae9ff": "遵循各模型的许可和提供商条款",
+  "signup@b3dbfb80": "邮箱、Google、GitHub 账号（免费模型无需绑卡）",
+  "korea@9614672b": "可用",
+  "notes@6b4e969f": "免费模型列表随时变动（截至 2026-09-29 约 14~21 种）。部分免费提供商写明会将输入和输出用于训练（Poolside Laguna、Liquid LFM 等）。OpenRouter 自身默认不记录提示词。隐身模型 Space Bunny Alpha 公布身份为 MiniMax M3.1 Flash，隐身免费期已结束（10/23 核实）。",
+  "howTo@9e0af857": "注册 openrouter.ai",
+  "howTo@5b376b12": "在 Models 中用价格“Free”筛选，或选择“:free”模型",
+  "howTo@158f2a96": "在 Chat 页面直接对话，或获取 API 密钥使用",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f6f0b0ec": "新模型",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@f722286b": "需要登录",
+  "source@e925b625": "awesome-free-models（2026-09-27 重新验证）",
+  "source@8663e664": "Space Bunny Alpha:free — 隐身免费期结束说明 | OpenRouter"
+}

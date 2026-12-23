@@ -1,0 +1,18 @@
+{
+  "headline@fe70c506": "免费试用结束：AI21 Studio 的注册页面已消失（2026 年 12 月 23 日核实）",
+  "description@b706971c": "AI21 Labs 的开发者平台，曾可通过网页和 API 试用 Jamba 模型。现在 Studio 和注册网址都会跳转到介绍企业模型训练的公司首页。",
+  "quota@55375b34": "已结束（此前注册时一次性赠送 $10 积分）",
+  "reset@cafdc61b": "已结束",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d27e7347": "不明",
+  "signup@9a8e0a6b": "不可用（注册网址跳转到公司首页）",
+  "korea@d27e7347": "不明",
+  "notes@de417fa2": "价格页面和文档中仍保留 $10 免费试用的说明，但实际上无法注册。未找到单独的结束公告。",
+  "howTo@9beb3851": "目前无法新注册。",
+  "tags@becc78b7": "注册时一次",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@5969679d": "长上下文",
+  "tags@f722286b": "需要登录",
+  "source@62c9e851": "AI21 首页（Studio 网址跳转到此处）",
+  "source@d9297dd9": "Pricing - AI21 Docs（Free trial usage: $10 credit good for three months，含 playground）"
+}

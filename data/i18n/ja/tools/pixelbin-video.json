@@ -1,0 +1,17 @@
+{
+  "headline@9bff3fa3": "Pixelbin無料: 登録時に10クレジット1回 → Seedance 1.0 Lite/Fast動画約1〜5本（公式の単価表記が互いに異なる）",
+  "description@35c313bf": "Pixelbinは、画像編集ツールにVeo・Kling・Hailuo・Seedance・Wan・LTXの動画モデルを加えたクリエイティブプラットフォームです。登録時に10クレジットをもらえますが、料金表からの換算（250クレジット ≈ Seedance Lite 35本）では1本約7クレジットのため、無料ではSeedance Lite 1本ほどが限度です。",
+  "quota@bca71082": "登録時に10クレジット1回。公式のモデル別表: Seedance 1.0 Lite・Fast 2クレジット、Seedance 1.0 Pro 4、Hailuo 02 20、Kling 2.6 30 → 表のとおりならSeedance Lite約5本。しかし同じページのプラン説明（250クレジット = Seedance Lite動画35本）では1本約7クレジット → 約1本",
+  "reset@6cb80b53": "登録時1回",
+  "watermark@2fb978a5": "不明（動画ジェネレーターの紹介ページは「No watermarks」と表記）",
+  "commercialUse@d27e7347": "不明",
+  "signup@49c3f33c": "メール/Googleアカウント",
+  "korea@9614672b": "可",
+  "notes@6703bf88": "公式の単価表記が互いに異なるため、実際の本数はアカウントで確認が必要。表ではVeo 3が10クレジット（Veo 2は35）と書かれており、表記ミスの可能性がある。表の「OpenAI Sora 2」はAPI終了により動作しない可能性。",
+  "howTo@f14a830a": "pixelbin.ioに登録（10クレジット）",
+  "howTo@4f35f78a": "Studio > Video Generatorを選択",
+  "howTo@543cdb2c": "Seedance Liteで短い動画を生成",
+  "tags@1f6871f8": "登録ボーナス",
+  "tags@ede25838": "1回限り",
+  "tags@f722286b": "ログイン必要"
+}

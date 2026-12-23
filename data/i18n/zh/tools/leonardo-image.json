@@ -1,0 +1,19 @@
+{
+  "headline@74fd6725": "Lucid、Phoenix 等 → Leonardo.Ai 免费账号每天 150 代币",
+  "description@aa7ab86d": "被 Canva 收购的图像生成平台。可选择自研模型（Lucid Origin、Phoenix 等）和外部模型，并有角色和风格参考、模型训练、放大、背景移除等众多工具。在游戏资产和插画创作中很受欢迎。",
+  "models@11d71a0d": "Nano Banana 等外部模型",
+  "quota@cfdacade": "每天 150 快速代币（消耗量随模型、分辨率、张数变化，因此没有固定张数）",
+  "reset@6b1cfdef": "每日",
+  "watermark@d27e7347": "不明",
+  "commercialUse@e984043e": "免费用户也获得非独占商用许可。但 Leonardo 拥有图像使用权，且图像会公开",
+  "signup@4c0ca447": "邮箱、Google、Apple 等",
+  "korea@9614672b": "可用",
+  "notes@8afd7da5": "免费方案没有代币结转、充值和慢速（不限量低速）生成。Nano Banana、GPT-Image、Seedream 等外部模型消耗更多代币。免费图像会公开到社区。",
+  "howTo@c20f36a9": "注册 leonardo.ai 后打开应用",
+  "howTo@e435964c": "在 Image Generation 中选择模型（例如 Lucid Origin）、张数和分辨率（查看显示的代币消耗量）",
+  "howTo@88f8b248": "输入提示词生成，需要时放大和编辑",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@d7998a8a": "可商用",
+  "tags@ef1fda17": "公开图库"
+}

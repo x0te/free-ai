@@ -1,0 +1,18 @@
+{
+  "headline@86fd2435": "FLORA 免费：$2.50 用量上限（Nano Banana 2 约 17 张）+ FAUNA 智能体不限量",
+  "description@fb4fbfff": "用节点连接文本、图像、视频模型来搭建工作流的画布型创意工具。免费方案可试用画布和辅助智能体 FAUNA，并进行有限次数的生成。",
+  "models@c7bafe2c": "Nano Banana 2 等文本、图像模型",
+  "quota@7af840af": "免费生成最多 17 次。官方脚注说明按 Nano Banana 2 平均每张 $0.151 计算，总用量上限为 $2.50。可有 3 个活跃项目，FAUNA（辅助智能体）不限量免费",
+  "reset@37657c0c": "不明（脚注写“总用量上限 $2.50”，看起来是一次性，但未写明是否每月更新）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@49c3f33c": "邮箱/Google 账号",
+  "korea@9614672b": "可用",
+  "notes@a298b1f5": "免费版只能用文本和图像模型（不能用视频）。可以下载和导出。全部模型、API/MCP、实时协作从 Starter（每席位每月 $18）起提供。",
+  "howTo@7566a046": "注册 flora.ai",
+  "howTo@1adbea81": "在新画布中添加图像节点并选择模型",
+  "howTo@701e9bc3": "在最多 17 次内生成",
+  "tags@4fa635b5": "次数有限",
+  "tags@f722286b": "需要登录",
+  "tags@570eabc5": "节点画布"
+}

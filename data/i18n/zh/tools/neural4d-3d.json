@@ -1,0 +1,23 @@
+{
+  "headline@e77251f6": "Neural4D 免费：每周 50 积分 → 每周约 5 个（每月约 20 个）无纹理 3D 模型，可生成并下载（OBJ、FBX、GLB、STL），免费成果属公有领域",
+  "description@6f9e4fb7": "用自研 3D 生成模型 Direct3D-S2，从图片或文字生成 3D 网格的服务。输入照片、草图或多视图图片，会重建为封闭（watertight）网格。免费账号可以下载无纹理的模型，但下载含 PBR 纹理的模型和商用所有权需付费。",
+  "quota@0eabb2a1": "每周 50 积分（官方免费生成器页面写明“50 free power per week”）。官方价目表：每次生成 10 积分（纹理 +10、PBR +10）→ 每周约 5 个无纹理模型。价目表免费栏也标注“≈ 20 models per month”，两者一致。注册时另有欢迎积分（数量未公开）",
+  "reset@6db95b60": "每周（注册时的欢迎积分仅一次）",
+  "watermark@691b0e16": "无（官方：免费导出无水印）",
+  "commercialUse@2014b3a5": "不明 — 按价目表 FAQ，免费方案的生成内容归入公有领域，并要求在商业页面注明来源 N4D。私有模型和所有权需付费",
+  "signup@e58d3979": "Google / X / WeChat / 邮箱",
+  "korea@729f3f51": "不明（未提及地区限制）",
+  "notes@131a03dd": "免费版只能下载无纹理（blank）的 .obj、.fbx、.glb、.stl，PBR 纹理需付费（官方免费生成器页面）。任务优先级低（Low）。价目表的免费栏积分仅显示“-”，每周 50 积分依据的是功能介绍页。生成失败会自动退还积分。邀请好友可获额外积分（依据旧版指南）。",
+  "howTo@355b5c8a": "在 neural4d.com 用 Google、X、邮箱等注册。",
+  "howTo@a11444a7": "选择 Image to 3D 或 Text to 3D，输入图片（建议背景简单的单个物体）或提示词生成（每次 10 积分）。",
+  "howTo@dcf4e3b8": "以 OBJ、GLB、STL 等格式下载无纹理的结果（纹理选项需额外积分，且下载需付费）。",
+  "tags@3b183dae": "每周刷新",
+  "tags@f722286b": "需要登录",
+  "tags@dfda6373": "图片转 3D",
+  "tags@32b7aa70": "文字转 3D",
+  "tags@8103e666": "无水印",
+  "tags@8b4b3709": "纹理需付费",
+  "source@ac3a6a54": "Neural4D Pricing（免费 ≈ 每月 20 个模型，生成 10 积分，免费生成内容属公有领域）",
+  "source@965872e0": "Neural4D Free 3D Model Generator（每周 50 积分，免费版下载无纹理模型）",
+  "source@fc695ecf": "How to Use Neural4D（注册时自动发放免费积分）"
+}

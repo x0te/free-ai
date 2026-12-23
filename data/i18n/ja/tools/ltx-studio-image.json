@@ -1,0 +1,21 @@
+{
+  "headline@e091e810": "LTX Studio無料: 登録時に800クレジット1回 → Z-Image画像 + LTX-2.5動画を体験（個人用ライセンス、透かしあり）",
+  "description@8711346a": "LightricksのAI動画制作スタジオで、画像生成からストーリーボード・動画まで1か所で作れます。無料プランは登録時に800クレジットを1回付与し、画像モデルのZ-Imageと独自の動画モデルLTX-2.5・2.3を使えます。Nano Banana・FLUX.2 Pro・ChatGPT Images・Veo・Klingなどの外部モデルは有料です。",
+  "models@9e8a2405": "Z-Image（無料プランの画像モデル）",
+  "models@25aca8dc": "LTX-2.5 · LTX-2.3（動画）",
+  "quota@8055c47e": "登録時に800クレジット1回（公式料金表「Free $0 Forever — 800 credits (one time)」）。無料プランのモデル: 画像はZ-Image、動画はLTX-2.5・LTX-2.3。1枚あたりの消費量は公式非公開（アプリ上部の残高で確認）、動画とクレジットを共有",
+  "reset@6cb80b53": "登録時1回",
+  "watermark@30274e47": "見える透かしありとみられる（有料プランの項目に「No watermarking」）",
+  "commercialUse@8d0cde7d": "不可（無料は個人用ライセンス — 事業・マーケティング・有償の作業は不可）",
+  "signup@73b84559": "アカウント登録（カード不要、「No billing」）",
+  "korea@894d9917": "可（公式料金ページの無料プラン提供国一覧にKRを含む）",
+  "notes@9dea30cb": "Nano Banana 2・Pro、FLUX.2 Pro、ChatGPT Images 2.0、Veo 3.1、Kling、Seedanceは有料プラン専用。無料プランは国別に提供（一覧にない地域は「Start now」のみ表示）。ストーリーボード、カメラコントロール、Flows（ノード自動化）、音声→動画などの制作ツールを含む。",
+  "howTo@439a19d7": "ltx.io/studioの「Start for free」から登録します（800クレジット）。",
+  "howTo@ba811f01": "画像生成でZ-Imageモデルを使い、プロンプトを入れて生成します。",
+  "howTo@48ce6ed5": "同じクレジットでLTX-2.5の動画も作れるので、画像が中心なら動画は控えめに使います。",
+  "tags@becc78b7": "登録時1回",
+  "tags@f722286b": "ログイン必要",
+  "tags@1f20153a": "透かしあり",
+  "tags@4af0e691": "非商用",
+  "tags@9dedc36c": "動画と共用"
+}

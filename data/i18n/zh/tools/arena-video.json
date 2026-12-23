@@ -1,0 +1,20 @@
+{
+  "platform@87ee93fa": "Arena（原 LMArena）Video Arena",
+  "headline@fbfba98d": "Arena Video Arena 免费：每 24 小时生成 2 次，每次对比 2 个匿名最新模型的 5~8 秒视频",
+  "description@6ccda367": "Arena 的视频对战模式。输入提示词（或图片）后，两个匿名视频模型各生成 5~8 秒视频，投票后公开模型名称。虽然不能自选模型，但可以免费体验最新的商用视频模型。",
+  "models@ba18b752": "匿名最新视频模型（仅限对战模式，不能选择模型）",
+  "quota@42fe46ca": "每 24 小时生成 2 次（每次得到 2 个匿名模型的结果 → 2 个视频），视频长 5~8 秒",
+  "reset@730e1dc8": "滚动 24 小时",
+  "watermark@dd4dc380": "不明（遵循模型提供商政策）",
+  "commercialUse@7be91196": "不明 — 以研究和评估为目的的平台",
+  "signup@f33ed1d0": "必须登录",
+  "korea@9614672b": "可用",
+  "notes@f03570ea": "只支持 Battle 模式（不支持 Direct、Side by Side）→ 不能指定模型。生成最长需 10 分钟。官方说明额度可能变动。结果会计入 Text-to-Video、Image-to-Video 排行榜。",
+  "howTo@de79fcf6": "登录 arena.ai",
+  "howTo@ae0222cc": "点击输入框旁的胶片（视频）图标",
+  "howTo@2d1a9aea": "输入提示词 → 对比两个视频并投票后，公开模型名称",
+  "tags@9caae35a": "免费",
+  "tags@f722286b": "需要登录",
+  "tags@435314db": "每天 2 次",
+  "tags@563cb249": "模型对比"
+}
