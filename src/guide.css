@@ -11,8 +11,9 @@
 .guide-shot img { display: block; width: 100%; height: auto; }
 .guide-shots-m .guide-shot { max-width: 390px; }
 .guide-box { position: absolute; border: 3px solid var(--pin); border-radius: 8px; box-shadow: 0 0 0 2px #fff; }
-/* 번호는 테두리 왼쪽 바깥에 두어 누를 글자를 가리지 않는다 */
 .guide-box .guide-n { position: absolute; right: 100%; top: 50%; transform: translateY(-50%); margin-right: 2px; box-shadow: 0 0 0 2px #fff; }
+.guide-box.pin-right .guide-n { right: auto; left: 100%; margin: 0 0 0 2px; }
+.guide-box.pin-corner .guide-n { right: auto; left: -6px; top: 0; margin: 0; }
 .guide-end { margin: 20px 0 0; padding: 10px 14px; border-radius: var(--radius); background: var(--soft); font-size: 14px; }
 @media (max-width: 640px) {
   .guide-wide { display: none; }

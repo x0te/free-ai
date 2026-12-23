@@ -33,6 +33,12 @@ export function loadGuides(root) {
 
 const pct = ([x, y, w, h]) => `left:${x}%;top:${y}%;width:${w}%;height:${h}%`;
 
+// 번호는 테두리 왼쪽 바깥이 기본. 자리가 없으면 오른쪽, 그것도 없으면 왼쪽 위 모서리에 걸친다
+const pinSide = ([x, , w], width) => {
+  const need = (32 / width) * 100;
+  return x >= need ? '' : 100 - x - w >= need ? ' pin-right' : ' pin-corner';
+};
+
 function view(g, v, cls, { esc, url }) {
   let n = 0;
   const shots = g[v].shots.map((s) => {
@@ -40,7 +46,7 @@ function view(g, v, cls, { esc, url }) {
     return `<li><ol class="guide-acts">${acts.map((a) => `<li value="${a.n}"><b class="guide-n" aria-hidden="true">${a.n}</b><span>${esc(a.text)}</span></li>`).join('')}</ol>
 <div class="guide-shot"><img src="${url(`guides/${g.src}/${s.img}`)}" width="${g[v].width}" height="${g[v].height}" loading="lazy" decoding="async" alt="${esc(acts.map((a) => `${a.n}. ${a.text}`).join(' '))}">${acts
       .filter((a) => a.box)
-      .map((a) => `<i class="guide-box" style="${pct(a.box)}" aria-hidden="true"><b class="guide-n">${a.n}</b></i>`)
+      .map((a) => `<i class="guide-box${pinSide(a.box, g[v].width)}" style="${pct(a.box)}" aria-hidden="true"><b class="guide-n">${a.n}</b></i>`)
       .join('')}</div></li>`;
   });
   return `<div class="guide-view ${cls}"><p class="muted">${v === 'd' ? 'PC' : '휴대폰'} 화면 · ${g[v].captured} 캡처</p>
