@@ -15,6 +15,7 @@
 - `scripts/fetch-logos.mjs` — 공식 아이콘 수집
 - `scripts/hot.mjs` — 커뮤니티 언급량(디시·HN·나라별 커뮤니티)으로 화제성 🔥 계산
 - `scripts/collect-community.mjs` — `data/sources/*.json` 의 나라별 커뮤니티에서 무료 AI 새 글 수집 (`community.yml` 이 하루 두 번 `community-feed` 브랜치에 올림)
+- `scripts/collect-reports.mjs` — 아직 처리하지 않은 사이트 제보·댓글 모으기 (`reports.yml` 이 `site-reports` 브랜치에 올림). 처리 기록은 `data/reports.json`
 - `scripts/check-sources.mjs` — 공식 출처를 열어 무료 조건 변화 기록 (`source-check.yml` 이 매일 `source-check` 브랜치에 올림)
 - `scripts/check-daily-update.mjs` — 그날 갱신이 없으면 실패 (`update-watch.yml`, 매일 23시 이후)
 - `docs/communities.md` — 나라별 조사 순서와 검색어
