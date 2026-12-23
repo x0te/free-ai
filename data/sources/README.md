@@ -82,16 +82,19 @@
 
 확인: `npm test` (형식·중복 검사), `npm run community -- --file asia` (그 파일만 실제 수집, 결과는 `.community/`).
 
-## Reddit 켜기
+## Reddit
 
-Reddit 은 공식 API 로만 읽는다. 저장소에 키가 없으면 Reddit 출처만 건너뛰고 나머지는 그대로 수집한다.
+**지금은 검색으로 조사한다.** Reddit 은 robots.txt 로 웹 수집을 금지하고, 공식 API 키는 발급이 안 될 수 있다. 2026-12-23 에 저장소 주인이 앱을 만들려다 `Max clients have been reached` 로 막혔다. 새 API 이용 신청이 닫혔다는 제3자 글도 있으나 공식 안내로 확인하지는 못했다.
 
-1. Reddit 에 로그인해 [Responsible Builder Policy](https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy) 를 읽고 API 이용을 신청한다. 용도는 "공개 서브레딧의 새 글 제목을 하루 두 번 읽어 무료 AI 소식을 찾음, 읽기 전용, AI 학습에 쓰지 않음"처럼 사실대로 적는다. **승인된 뒤에만** 키를 넣는다. 2026년에 Reddit 이 새 API 이용 신청을 줄이고 있다는 보도가 있어, 신청이 안 받아들여질 수 있다.
-2. 승인되면 https://www.reddit.com/prefs/apps 에서 `script` 앱을 만든다. redirect uri 는 `http://localhost` 면 된다. 앱 이름 아래 글자가 client ID, `secret` 이 client secret 이다.
-3. GitHub 저장소 → Settings → Secrets and variables → Actions → New repository secret 으로 넣는다.
-   - `REDDIT_CLIENT_ID`
-   - `REDDIT_CLIENT_SECRET`
-   - `REDDIT_USERNAME` (선택, 권장) — 앱을 만든 계정 이름. Reddit 이 요구하는 User-Agent 의 연락처로 쓴다
-4. Actions → `community` → Run workflow. 요약에 `Reddit` 줄이 "성공"이면 끝이다.
+`reddit-api` 로 적은 서브레딧은 `countries/<나라>.md` 의 "직접 검색할 곳"에 검색어와 함께 나온다. 조사할 때 `reddit free AI video` 처럼 검색한다.
+
+### 나중에 키를 받게 되면
+
+저장소에 키가 있을 때만 공식 API 로 읽는다. 없으면 Reddit 에 아무 요청도 하지 않는다.
+
+1. Reddit 의 [Responsible Builder Policy](https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy) 에 따라 이용 승인을 받는다. 승인된 뒤에만 키를 넣는다.
+2. https://www.reddit.com/prefs/apps 에서 `script` 앱을 만든다. 앱 이름 아래 글자가 client ID, `secret` 이 client secret 이다.
+3. GitHub 저장소 → Settings → Secrets and variables → Actions 에 `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` 을 넣는다. `REDDIT_USERNAME`(앱을 만든 계정 이름)도 넣는 것이 좋다. Reddit 이 요구하는 User-Agent 의 연락처로 쓴다.
+4. Actions → `community` → Run workflow. 요약의 `Reddit` 줄이 "성공"이면 끝이다.
 
 키는 코드나 이슈, 채팅에 적지 않는다. 끄려면 Secrets 를 지운다.

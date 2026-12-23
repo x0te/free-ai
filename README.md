@@ -26,13 +26,7 @@ npm run hot     # 화제성 갱신
 npm run dev     # 빌드 후 http://localhost:4173/
 ```
 
-## Reddit 수집 켜기 (선택)
+## Reddit
 
-Reddit 은 웹 수집을 금지해 공식 API 로만 읽습니다. 저장소 Secrets 에 키가 없으면 Reddit 만 건너뜁니다.
-
-1. Reddit 에서 API 이용을 신청해 승인을 받습니다 (Responsible Builder Policy). 승인 전에는 키를 넣지 않습니다.
-2. https://www.reddit.com/prefs/apps 에서 `script` 앱을 만듭니다.
-3. 이 저장소 Settings → Secrets and variables → Actions 에 `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` 을 넣습니다. `REDDIT_USERNAME`(앱을 만든 계정 이름)도 함께 넣는 것이 좋습니다.
-4. Actions → `community` → Run workflow 로 확인합니다.
-
-자세한 순서는 [data/sources/README.md](data/sources/README.md#reddit-켜기) 에 있습니다.
+Reddit 은 웹 수집을 금지하고 공식 API 키도 발급이 안 될 수 있어(2026-12-23 `Max clients have been reached`), 지금은 검색으로 조사합니다.
+나중에 키를 받으면 저장소 Secrets 에 `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` 을 넣으면 공식 API 수집이 켜집니다. 순서는 [data/sources/README.md](data/sources/README.md#reddit) 에 있습니다.

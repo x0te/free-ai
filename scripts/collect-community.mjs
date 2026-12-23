@@ -86,7 +86,7 @@ function writeReports(out, { sources, results, reddit, hits, stamp, now }) {
   const failed = results.filter((r) => !r.posts.length && r.errors.length);
   const partial = results.filter((r) => r.posts.length && r.errors.length);
   const okCount = results.length - failed.length;
-  const redditLine = { skipped: '키가 없어 건너뜀 (켜는 방법: data/sources/README.md)', ok: '성공', failed: `실패 — ${reddit.reason || '읽은 글 없음'}` }[reddit.status];
+  const redditLine = { skipped: 'API 키가 없어 수집하지 않음 → 검색으로 조사 (`countries/US.md` 아래쪽 참고)', ok: '성공', failed: `실패 — ${reddit.reason || '읽은 글 없음'}` }[reddit.status];
 
   // 나라: 최근 글이 많은 순
   const codes = [...new Set(sources.map((s) => s.country))];
@@ -120,12 +120,15 @@ function writeReports(out, { sources, results, reddit, hits, stamp, now }) {
     const perSource = new Map();
     const shown = list.filter((h) => { const n = (perSource.get(h.source) || 0) + 1; perSource.set(h.source, n); return n <= MAX_PER_SOURCE; }).slice(0, MAX_PER_COUNTRY);
     const search = sources.filter((s) => s.country === c && (s.method === 'search-only' || failed.some((f) => f.name === s.name && f.region === s.region)));
+    // 키가 없거나 실패한 Reddit 은 게시판 이름과 검색어만 한 줄로 안내한다
+    const subs = reddit.status === 'ok' ? [] : sources.filter((s) => s.country === c && s.method === 'reddit-api');
+    const redditSearch = subs.length ? [`- Reddit <https://www.reddit.com/> — 검색어: ${subs[0].query.map((q) => `reddit ${mdText(q, 40)}`).join(' / ')}. 게시판 이름을 붙여도 된다: ${subs.map((s) => mdText(s.name, 30)).join(', ')} (페이지는 직접 열지 않는다)`] : [];
     write(`countries/${c}.md`, [
       `# ${flag(c)} ${countryName(c)} — ${day} (KST)`, '', WARN, '',
       `## 최근 ${HIT_DAYS}일 무료 AI 글 ${list.length}개${shown.length < list.length ? ` (${shown.length}개만 표시)` : ''}`, '',
       ...(shown.length ? shown.map(line) : ['없음']), '',
       '## 직접 검색할 곳 (자동 수집이 안 되는 곳)', '',
-      ...(search.length ? search.map((s) => `- ${mdText(s.name, 80)} <${s.home}> — 검색어: ${s.query.map((q) => mdText(q, 40)).join(' / ')}${s.note ? ` (${mdText(s.note, 120)})` : ''}`) : ['없음']),
+      ...redditSearch, ...(search.length ? search.map((s) => `- ${mdText(s.name, 80)} <${s.home}> — 검색어: ${s.query.map((q) => mdText(q, 40)).join(' / ')}${s.note ? ` (${mdText(s.note, 120)})` : ''}`) : redditSearch.length ? [] : ['없음']),
     ]);
   }
 

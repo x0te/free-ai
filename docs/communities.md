@@ -14,7 +14,7 @@
 
 | 나라 | 파일 | 짧은 검색어 |
 |---|---|---|
-| 🇺🇸 영어권 (Reddit 은 키가 없으면 검색으로) | `US`, `ZZ` | `free`, `free credits`, `no credit card`, `unlimited free`, `reddit free AI video` |
+| 🇺🇸 영어권 (Reddit 은 검색으로) | `US`, `ZZ` | `free`, `free credits`, `no credit card`, `unlimited free`, `reddit free AI video` |
 | 🇨🇳 중국 | `CN` | `免费`, `白嫖`, `注册送积分`, `每日积分`, `限时免费` |
 | 🇰🇷 한국 | `KR` | `무료`, `공짜`, `가입 크레딧`, `무제한` |
 
