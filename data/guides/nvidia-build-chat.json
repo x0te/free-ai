@@ -1,0 +1,20 @@
+{
+  "url": "https://build.nvidia.com/",
+  "dismiss": [
+    "@Confirm My Choices|Reject All|모두 거부|Reject Optional"
+  ],
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Login" }
+      ],
+      "settle": 9000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

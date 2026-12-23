@@ -1,5 +1,8 @@
 {
-  "url": "https://3d.hunyuanglobal.com/",
+  "url": "https://hy3d.tencent.ai/",
+  "dismiss": [
+    "@Got it"
+  ],
   "end": "login",
   "shots": [
     {

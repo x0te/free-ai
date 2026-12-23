@@ -1,0 +1,17 @@
+{
+  "url": "https://www.softr.io/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Start for free" }
+      ],
+      "settle": 16000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

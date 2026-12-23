@@ -1,0 +1,13 @@
+{
+  "url": "https://wavespeed.ai/free-tools/unlimited-ai-video-generator",
+  "end": "done",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "text": "만들 영상을 영어로 적으세요.", "fill": "textarea", "value": "A cat sleeping by the window, watercolor", "clear": true },
+        { "text": "Generate video를 누르세요. 내 PC의 그래픽카드로 만들고, 처음 한 번은 AI 모델(약 5.7GB)을 내려받습니다.", "mark": "button:has-text('Generate video')" }
+      ]
+    }
+  ]
+}

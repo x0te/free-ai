@@ -1,0 +1,52 @@
+{
+  "url": "https://developers.cloudflare.com/workers-ai/",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "text": "왼쪽에서 Models를 누르세요.", "click": "@Models" }
+      ],
+      "settle": 4000
+    },
+    {
+      "on": "d",
+      "acts": [
+        {
+          "text": "쓸 모델 이름을 적으세요.",
+          "fill": "input[type=search], input[type=text], input[placeholder*='earch']",
+          "value": "flux-1-schnell"
+        },
+        {
+          "text": "flux-1-schnell을 누르세요.",
+          "click": "a[href*='/models/flux-1-schnell']"
+        }
+      ]
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Log in" }
+      ],
+      "settle": 5000
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "text": "화면 맨 아래에 있는 Log In을 누르세요.", "click": "@Log In|Log in" }
+      ],
+      "settle": 5000
+    },
+    {
+      "acts": [
+        { "text": "계정이 없으면 Sign up을 누르세요.", "click": "@Sign up" }
+      ],
+      "settle": 5000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

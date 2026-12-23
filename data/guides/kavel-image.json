@@ -1,0 +1,27 @@
+{
+  "url": "https://www.kavel.ai/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "Image를 누르세요.",
+          "click": "button:text-is('Image'):visible, [role=tab]:text-is('Image'):visible"
+        }
+      ],
+      "settle": 1500
+    },
+    {
+      "acts": [
+        { "text": "만들 그림을 영어로 적으세요.", "fill": "textarea", "value": "a cat sleeping by the window, watercolor" },
+        { "click": "@Generate" }
+      ],
+      "settle": 70000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

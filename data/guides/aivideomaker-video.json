@@ -1,0 +1,18 @@
+{
+  "url": "https://aivideomaker.ai/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "text": "만들 영상을 영어로 적으세요.", "fill": "textarea", "value": "a cat sleeping by the window, watercolor" },
+        { "click": "@Create Free AI Video" }
+      ],
+      "settle": 5000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}
