@@ -7,7 +7,7 @@
   "commercialUse@a0d036d0": "Autorisé (page officielle de l’outil : « Commercial use OK »)",
   "signup@9bdf7554": "Sans connexion (6 000 tokens par jour). 30 000 par jour avec un compte à l’e-mail vérifié",
   "korea@2ebb4fd3": "Oui (officiel : disponible dans le monde entier)",
-  "notes@7a624173": "Tokens quotidiens partagés entre chat, images, musique et voix. Génération vidéo réservée aux comptes payants. Les morceaux longs de 3 à 10 minutes exigent une inscription et coûtent environ 9 000 à 23 000 tokens. La page tarifaire indique aussi environ 2 000 tokens par morceau : vérifiez le coût affiché avant de créer. Nous n’avons pas créé de morceau, seulement vérifié le coût affiché sur l’écran officiel.",
+  "notes@7a9c26b8": "Tokens quotidiens partagés entre chat, images, musique et voix. Génération vidéo réservée aux comptes payants. ACE-Step coûte environ 5 000 tokens jusqu’à 1 minute et 7 000 pour 2 minutes : sans connexion, 1 minute au maximum. MiniMax-Music3 : environ 4 000 tokens pour 15 secondes, 6 000 pour 30 secondes. Les morceaux longs de 3 à 10 minutes exigent une inscription et coûtent environ 9 000 à 23 000 tokens. La page tarifaire indique aussi environ 2 000 tokens par morceau : vérifiez le coût affiché avant de créer. Nous n’avons pas créé de morceau, seulement vérifié le coût affiché sur l’écran officiel.",
   "howTo@02b5fdb7": "Ouvrez free.ai/music (possible sans inscription)",
   "howTo@cff4ad61": "Décrivez genre, instruments et ambiance, puis choisissez la durée",
   "howTo@e7c3ac21": "Vérifiez les tokens affichés, générez, puis téléchargez en WAV",

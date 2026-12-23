@@ -7,7 +7,7 @@
   "commercialUse@d27e7347": "Inconnu",
   "signup@11152770": "Compte CLōD (sans carte bancaire)",
   "korea@d27e7347": "Inconnu",
-  "notes@ef1dc16e": "Jusqu’à 8 000 tokens en entrée et 2 000 en sortie par requête gratuite ; au-delà, la requête est facturée. Au 2026-12-23, seuls 3 modèles de texte sont marqués gratuits dans la liste. Les modèles gratuits peuvent changer.",
+  "notes@c3222c73": "Jusqu’à 8 000 tokens en entrée et 2 000 en sortie par requête gratuite. Au-delà, les pages se contredisent : facturation selon la documentation, erreur sans facturation selon la page tarifaire. Celle-ci annonce aussi 5 images et 3 vidéos gratuites par jour, mais nous n’avons pas pu vérifier avec quels modèles. Au 2026-12-23, seuls 3 modèles de texte sont marqués gratuits dans la liste. Les modèles gratuits peuvent changer.",
   "howTo@d3eaea97": "Créez un compte gratuit sur clod.io.",
   "howTo@baaea581": "Créez une clé API dans le tableau de bord.",
   "howTo@cae926d5": "Sur app.clod.io/models, choisissez un modèle marqué Free et appelez-le via api.clod.io/v1.",
