@@ -1,0 +1,20 @@
+{
+  "headline@a5b9fa7c": "Pollinations：用任务获得的免费积分使用 FLUX、Z-Image、MAI Image 2.7 等（Nano Banana、Seedream 等为付费专用）",
+  "description@c0292013": "以开源方式运营的多模态生成 API 和网页 Playground。以前无需密钥即可不限量调用，现在改为 Pollen 积分制（$1≈1 Pollen）。通过任务和等级获得的免费 Pollen 可用于非付费专用的模型，很受开发者和机器人制作者欢迎。",
+  "quota@60e81008": "完成任务可获得免费积分（Quest）。未发现定期免费发放。只能用于非付费专用的模型，每张价格为 MOSS Image、FLUX.1 Schnell 0.002，Z-Image Turbo 0.004，FLUX.2 Klein 4B 0.005，FLUX 1.1 Pro、Kontext Pro 0.03 Pollen",
+  "reset@1dfc308b": "不明（任务奖励型，非定期发放）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@bd0e2940": "注册 enter.pollinations.ai（API 密钥）",
+  "korea@9614672b": "可用",
+  "notes@a45babee": "模型和价格依据 2026-12-23 的官方模型 API。进行中的任务和奖励数量需登录才能看到，未能核实。",
+  "howTo@61fb429d": "注册 enter.pollinations.ai",
+  "howTo@af412d5c": "在 Quests 面板完成任务后领取 Quest Pollen",
+  "howTo@6f9202d3": "在 API（gen.pollinations.ai）或关联 Pollinations 账号（BYOP）的网页应用中，选择非付费专用的模型生成",
+  "tags@15a0c464": "开源",
+  "tags@f722286b": "需要登录",
+  "tags@a09f5c60": "积分制",
+  "source@c91a904e": "Pollinations 帮助文档",
+  "source@540498e3": "Pollinations 图像模型 API",
+  "source@4e1360be": "Pollinations News & FAQ（模型变更公告）"
+}

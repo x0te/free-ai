@@ -1,0 +1,23 @@
+{
+  "platform@998ebdc6": "Vmake（美图）",
+  "headline@a8798800": "Vmake（美图）：免费账号每天 20 积分（当天作废）→ UGC 广告视频智能体和部分视频模型，1080p 带水印（每个视频扣除量未公开）",
+  "description@b98efba9": "中国美图（Meitu）推出的面向电商和社交媒体的 AI 视频工具。免费账号每天获得 20 积分，可用于 Vmake Labs Agent 的 UGC 风格广告视频和部分视频模型。成果以 1080p 导出，但带水印，商用需付费。",
+  "models@2e2f878c": "Vmake Labs Agent（UGC 广告视频）",
+  "models@71f435ee": "免费版仅限部分视频模型（Seedance 2.0、Sora 2、Veo 3.1 从 Plus 起）",
+  "quota@6cee37cf": "每天 20 积分（官方价目表“Get 20 credits daily · Valid for 1 day”）。用于 Vmake Labs Agent 制作 UGC 视频。视频模型免费版为“Limited Models”（Seedance 2.0、Sora 2、Veo 3.1 从 Plus 起）。每个视频的扣除量官方未公开",
+  "reset@0c3e0356": "每日（当天作废）",
+  "watermark@c7b9188e": "有可见水印（官方：免费视频 1080p 导出带水印）",
+  "commercialUse@369c0099": "不可以（官方价目表：商用从 Plus 起）",
+  "signup@31db3bd8": "注册账号",
+  "korea@d27e7347": "不明",
+  "notes@856740b7": "免费版的附加工具有限制，如 AI 缩略图每天 1 个，视频、音频转文字 3 个等。画质提升、去除水印、视频背景移除需付费。付费 Plus 每月 1,000 积分。部分第三方整理称免费导出上限为 720p，分辨率说法不一（11/14 重新核实官方价目表：每天 20 积分、当天作废不变）。",
+  "howTo@29793f81": "注册 vmake.ai（每天 20 积分）",
+  "howTo@38a5b9d5": "在 Vmake Labs Agent 中输入产品图片和想要的广告风格",
+  "howTo@e4353ae2": "在当天积分内生成并下载（积分次日作废）",
+  "tags@840ed9fa": "每日刷新",
+  "tags@1f20153a": "有水印",
+  "tags@c18759b8": "不可商用",
+  "tags@475d33c7": "智能体",
+  "tags@1efa0404": "额度未公开",
+  "tags@f722286b": "需要登录"
+}

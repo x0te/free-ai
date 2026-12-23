@@ -1,0 +1,23 @@
+{
+  "headline@4f9ed3ff": "Kimi 免费版：仅普通聊天免费（据报告为 K2.6），最新的 K3、智能体、深度研究需扣付费会员（每月 ¥49 起）积分",
+  "description@606b089a": "中国 Moonshot AI 的聊天机器人。2026 年 7 月发布的 Kimi K3（100 万 token 上下文，可理解图像和视频）是最新模型，但按官方帮助文档，K3、K3 Agent Swarm、Deep Research、PPT、网站部署、Kimi Code 都是消耗付费会员积分的功能。免费账号主要用于普通聊天；据社区报告，应答的是 K2.6 模型，请求 K3 完整版会被拦截。",
+  "models@2c1752dd": "Kimi K2.6（免费聊天，社区报告）",
+  "models@77df69e3": "Kimi K3（付费会员）",
+  "quota@c2714dd2": "普通聊天免费（具体数值未公开，据社区报告为 K2.6）。K3、智能体、Deep Research、PPT、Kimi Code 需要会员积分",
+  "reset@d27e7347": "不明",
+  "watermark@acb4a24f": "无（文字输出）",
+  "commercialUse@867a67cd": "不明（需查看条款）",
+  "signup@7c1304d0": "kimi.ai：手机号（可用 +82）或 Google 账号",
+  "korea@6dea3055": "可用（kimi.ai 支持韩语界面和 +82 登录。kimi.com 面向中国大陆，用 +86 或微信登录）",
+  "notes@a74211a7": "会员：Andante ¥49 / Moderato ¥99 / Allegretto ¥199 / Allegro ¥699（每月），所有功能共用一个积分池。K3 的 100 万 token 对话为 Allegro 专用。据报告，免费账号的高级请求会被直接拦截而不会降级（zentor，9/24 更新）。2026 年 9 月，Anthropic 指称 Moonshot 涉嫌擅自提取 Claude 的回答。由于是中国企业的服务，输入敏感信息时请谨慎。",
+  "howTo@470593ea": "在韩国请访问 kimi.ai，而不是 kimi.com。",
+  "howTo@0649e53b": "用 Google 账号或 +82 手机号登录。",
+  "howTo@f9c2e1ec": "用默认聊天模型提问，或上传文档。",
+  "tags@531d1e95": "长文档",
+  "tags@65bf675a": "开放模型",
+  "tags@f722286b": "需要登录",
+  "tags@1efa0404": "额度未公开",
+  "source@860f2acc": "Kimi 国际版（官方）",
+  "source@07d55f2c": "Kimi 价格方案",
+  "source@49d16987": "Kimi Membership Plans - Kimi Help Center（K3、K3 Swarm 等消耗会员积分）"
+}

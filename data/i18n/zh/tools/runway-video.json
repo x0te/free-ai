@@ -1,0 +1,19 @@
+{
+  "headline@4cbce8e1": "注册时一次性 125 积分 — 但据报告 8 月以后免费账号不能生成视频，只能做图像（需要核实）",
+  "description@b6aafbed": "同时提供视频编辑工具和生成模型的专业 AI 视频平台。免费账号可用注册时赠送的一次性积分体验 Gen-4 Turbo 图片转视频。没有每日或每月补充，仅供浅尝。",
+  "quota@e7c29d4c": "注册时一次性 125 积分。8 月初价目表的免费模型列表改为“A selection of generative creative models”后，有测试报告称免费账号生成视频时会要求升级 Standard 方案，只能生成图像（Nano Banana Pro 2K 每张 20 积分）",
+  "reset@eb4a5587": "注册时一次（不补充）",
+  "watermark@b1b31d53": "可能带有 Runway 品牌标识/水印（无水印导出需付费）",
+  "commercialUse@d27e7347": "不明",
+  "signup@b67a530a": "邮箱或 Google 账号",
+  "korea@9614672b": "可用",
+  "notes@c25addc8": "此前说明：Gen-4 Turbo（图片转视频）每秒约 5 积分 → 约 25 秒。目前免费账号能否做视频可能因账号而异。3 个编辑项目，存储空间 5GB。",
+  "howTo@dc49e2e1": "注册 runway.com 并登录",
+  "howTo@c220926f": "在 Generate Video 中选择模型 Gen-4 Turbo，上传起始图片",
+  "howTo@618600ec": "以 5 秒长度生成，125 积分约可做 5 个",
+  "tags@becc78b7": "注册时一次",
+  "tags@f722286b": "需要登录",
+  "tags@1522fb1a": "图片转视频",
+  "tags@f703083e": "体验用",
+  "source@32a324c3": "Runway 价目表"
+}

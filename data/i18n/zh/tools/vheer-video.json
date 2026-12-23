@@ -1,0 +1,19 @@
+{
+  "headline@6f9d8e02": "Vheer 免费：登录后图片转视频 5 秒、10 秒，无水印（有每日上限，数值登录后显示）",
+  "description@96c6c4fe": "用一张照片和动作描述制作短视频的网站。付费方案已取消，改为“100% 免费”，但视频须登录才能制作，并新增每日上限。文字转视频和外部高级模型菜单已取消。",
+  "models@550e2ee9": "Vheer Quality（长边 768px）",
+  "quota@4418b381": "图片转视频 5 秒或 10 秒，有每日上限（数值在登录后的页面显示）",
+  "reset@6b1cfdef": "每日",
+  "watermark@95188106": "无（官方：Watermark-free Output）",
+  "commercialUse@fcc0d2f8": "说明为可以（官方页面：“can be used in any professional scenario”）",
+  "signup@91b3f7a5": "需要注册并登录",
+  "korea@9614672b": "可用",
+  "notes@4a9355b0": "2026-12-23 核实官方页面。长边 768 像素。价格页面和文字转视频网址会跳转到其他页面。页面有广告。",
+  "howTo@07ce7199": "在 vheer.com 注册并登录",
+  "howTo@1a98541b": "在 Image to Video 上传照片并描述动作",
+  "howTo@c541ef58": "选择 5 秒或 10 秒生成，在 History 中下载",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@8103e666": "无水印",
+  "source@58e4c13b": "Vheer 图片转视频"
+}

@@ -1,0 +1,22 @@
+{
+  "vendor@2de8f9bc": "World Labs（AMD 拟收购）",
+  "headline@36f019ea": "预计 2027 年 1 月 8 日停止服务：不再接受新注册，仅现有免费账号可用到那时",
+  "description@e2c4993a": "World Labs 的世界模型服务，用文字或一张照片就能生成可探索的 3D 空间。官方已公告服务和 API 将于 2027 年 1 月 8 日终止，新账号现已无法创建。后续服务 Atlas 已在 atlas.worldlabs.ai 上线。",
+  "models@fcc1dd80": "Marble（世界模型）",
+  "quota@35901a55": "最多生成 4 次世界（官方文档）。用 1 张基础图片生成约需 1,580 积分，免费积分据报告为 7,000",
+  "reset@28ce9da2": "每月（据报告）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@79f08fcc": "不可以（生成世界的商业权利仅在 Pro、Max 付费方案中写明）",
+  "signup@4c2239f0": "无法注册新账号（仅限现有账号）",
+  "korea@2a428b3f": "可用（据报告）",
+  "notes@0e232558": "世界文件（splat、网格、全景图）在 2027 年 2 月 28 日之前只能通过直接链接访问，之后账号内容将被删除。免费方案不能编辑和导出。Atlas 的免费条件未能确认。",
+  "howTo@0c1f016d": "用现有账号登录 marble.worldlabs.ai。",
+  "howTo@0ce71064": "如有想保留的世界，请在 2027 年 1 月 8 日之前保存。",
+  "tags@f722286b": "需要登录",
+  "tags@592a67fd": "世界生成",
+  "tags@4af0e691": "非商用",
+  "tags@f703083e": "体验用",
+  "tags@846e59f2": "收购相关",
+  "source@06e8c547": "Marble 停止服务公告（官方页面）",
+  "endNotice@7e04a2ac": "Marble 和 Marble API 停止服务。之后无法创建、打开或下载世界"
+}

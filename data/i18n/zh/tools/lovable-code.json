@@ -1,0 +1,21 @@
+{
+  "headline@d0ad76be": "免费 → 每天 5 积分（每月最多 30）+ 每月 20 Cloud 积分，可免费发布到 lovable.app",
+  "description@d21ba210": "只靠对话就能制作并直接发布网页应用的代表性氛围编程工具。从前端到登录、数据库（Lovable Cloud）一次搭好，还能把代码导出到 GitHub。免费积分偏少，更适合验证想法和体验，而非制作实际产品。",
+  "models@088d4ff1": "Lovable 智能体",
+  "quota@0b27623a": "每天 5 构建积分（每月最多 30），每月 20 Cloud 积分，应用内 AI 功能每月 4 积分。同一功能反复修改几次会消耗 3~4 积分",
+  "reset@cb276c4f": "每日（UTC 零点，韩国时间上午 9 点）/ 达到每月 30 积分后当月停止",
+  "watermark@60191f01": "发布的应用上显示 Lovable 徽章",
+  "commercialUse@3832d435": "不明（没有明确禁止）",
+  "signup@5ca6a33a": "邮箱、Google 或 GitHub 账号",
+  "korea@9614672b": "可用",
+  "notes@bb329368": "免费版不能额外购买积分，也不能使用自定义域名。由于每月上限 30 积分，每天使用通常第 6 天就会用完",
+  "howTo@0a627192": "打开 lovable.dev 并注册",
+  "howTo@8b08d4bb": "在首页输入框描述要做的应用",
+  "howTo@fa512759": "边看预览边修改，然后用 Publish 发布到 lovable.app 地址",
+  "tags@93c03f6f": "应用生成",
+  "tags@cc0bedc6": "氛围编程",
+  "tags@840ed9fa": "每日刷新",
+  "tags@5ebdfb92": "免费发布",
+  "tags@a2a9b53f": "徽章",
+  "tags@f722286b": "需要登录"
+}

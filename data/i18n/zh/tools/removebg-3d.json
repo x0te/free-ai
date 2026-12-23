@@ -1,0 +1,20 @@
+{
+  "headline@761e407a": "免费结束：2026 年 12 月 1 日迁移到 Canva，背景移除成为付费方案功能",
+  "description@7c9e9d56": "曾经无需登录就能去除背景的服务。2026 年 12 月 1 日迁移到 Canva 后，独立网站已关闭，原网址会跳转到 Canva 的背景移除介绍页。Canva 帮助文档说明背景移除是付费方案功能。",
+  "models@f0f63aa7": "remove.bg 背景移除",
+  "quota@72095d0b": "已结束（此前低分辨率结果免费且不限量）",
+  "reset@cafdc61b": "已结束",
+  "watermark@5ee2399d": "无（预览仅限制分辨率）",
+  "commercialUse@76d50931": "不可以（免费和未登录的结果仅限个人用途。只有通过订阅或积分获得的原始分辨率图片才允许商用）",
+  "signup@d3e5681c": "不可用（已迁移至 Canva）",
+  "korea@9614672b": "可用",
+  "notes@7e065d6e": "剩余的 remove.bg 积分已于 2026 年 12 月 1 日作废，自助 API 也在同一天终止。Canva 介绍页上有“免费试用”字样，但免费账号的次数未能确认。",
+  "howTo@e5d73a2a": "remove.bg 已无法使用。",
+  "tags@98a1bf67": "不限量",
+  "tags@18d8b9e7": "无需登录",
+  "tags@f8158b8b": "背景移除",
+  "tags@f69edf4b": "低分辨率",
+  "tags@4af0e691": "非商用",
+  "source@f450982e": "remove.bg 迁移至 Canva 的说明（官方）",
+  "source@bd373e6a": "Canva 背景移除（官方）"
+}

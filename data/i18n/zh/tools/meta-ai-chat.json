@@ -1,0 +1,18 @@
+{
+  "headline@d0310a6f": "Meta AI 免费版：用自研新模型 Muse Spark 取代 Llama，基本使用免费（付费可提高额度）",
+  "description@3414e890": "Meta 在 Instagram、WhatsApp、Messenger 以及独立应用/网页（meta.ai）提供的 AI 助手。2026 年 Meta Superintelligence Labs 的新模型 Muse Spark（4 月发布，7 月 v1.1 正式版）取代了 Llama 4，文字对话和图像生成基本免费。高负载的创作和推理功能有用量限制，可通过付费订阅提高额度。",
+  "quota@13b982ca": "文字和图像生成的基本额度免费（具体数值未公开）。付费订阅（据报告每月 $7.99/$19.99）可扩大每月用量",
+  "reset@d27e7347": "不明",
+  "watermark@cb926fa5": "无（文字输出）/ 生成的图像带 AI 标识",
+  "commercialUse@4abf57ec": "不明（需查看 Meta AI 条款）",
+  "signup@6c726b58": "Meta（Facebook/Instagram）账号",
+  "korea@e117c6a7": "不明（支持语言包含韩语，但未确认是否在韩国正式提供 — 可能有地区限制）",
+  "notes@9c7c3f0c": "提供的国家有限，韩国账号可能看不到该菜单。额度和价格信息来自社区维基，需要核实。",
+  "howTo@2c4522d1": "打开 meta.ai，或安装 Meta AI 应用",
+  "howTo@7bf64e49": "用 Meta 账号（Facebook/Instagram）登录",
+  "howTo@5b1a00c2": "输入对话，或用“制作图像”来生成",
+  "tags@f722286b": "需要登录",
+  "tags@7eb2e059": "图像生成",
+  "tags@a3a7251d": "可能有地区限制",
+  "source@23a2da92": "Meta AI - NamuWiki"
+}

@@ -1,0 +1,15 @@
+{
+  "headline@0914277c": "Agnes AI 免费 API：免费调用文本模型 Agnes 3.0 Flash（官方 Free API，额度未公开）",
+  "description@96f6d1d5": "Agnes AI 通过 API 免费开放文本、图像、视频模型的服务。文本模型为 Agnes 3.0 Flash，适合接入编程智能体或自动化脚本。",
+  "quota@d54e4f71": "以官方 Free API 形式提供（公开页面没有额度数值，有报道称每分钟约 20~30 次）",
+  "reset@6b431acc": "不明（额度未公开）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@867a67cd": "不明（需查看条款）",
+  "signup@94e447d7": "用邮箱等注册后获取 API 密钥，无需绑卡（据报道）",
+  "korea@da671b4c": "不明（没有关于访问限制的报道）",
+  "notes@9fe3a4f4": "2026-12-23 在官方首页确认了整合文本、图像、视频模型的 Free API 菜单。额度和条款需登录才能看到，未能核实。这是开发者 API，没有普通聊天界面。",
+  "howTo@f742607a": "注册 platform.agnes-ai.com 后获取 API 密钥",
+  "howTo@bd020885": "查看控制台显示的免费模型和额度，然后通过 API 调用",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@f722286b": "需要登录"
+}

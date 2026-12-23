@@ -1,0 +1,20 @@
+{
+  "headline@f7df42a9": "Gemini 免费版：只能使用 3.5 Flash-Lite（不能选 Flash、Pro），额度每 5 小时刷新",
+  "description@fc5c75f5": "Google 的 AI 聊天机器人。据报道，自 2026 年 10 月 9 日起，个人免费账号只能使用 Gemini 3.5 Flash-Lite，Flash 和 Pro 已从模型选择中移除（AI Plus 只移除 Pro，AI Pro 则新增 Deep Think）。推理级别（低、中、高）可以选择，但级别越高额度消耗越快。Canvas、Gems、图像生成（Nano Banana）、音频概览等功能的免费提供范围请查看官方帮助文档。",
+  "quota@b419518c": "没有固定消息数，为基于计算量的“标准额度”。自 10/9 起免费版只能使用 Flash-Lite（此前可使用一定量的 Flash 和 Pro）。推理级别越高，消耗额度越多",
+  "reset@9fdd538e": "每 5 小时刷新（达到每周上限后需等到每周重置）",
+  "watermark@03f213e1": "无（文字输出）/ 生成的图像带 SynthID",
+  "commercialUse@846a4633": "按 Google 条款，Google 不主张生成内容的所有权 — 可以商用，但须遵守政策",
+  "signup@116943e5": "Google 账号",
+  "korea@4c16e314": "可用（支持韩语）",
+  "notes@fead7f67": "10/9 的变更依据韩国国内外多家媒体报道，各账号的生效时间可能不同。Deep Research 等高负载功能免费能否使用，官方尚未确认（不明）。免费上下文窗口 32K token（约 50 页，变更前数据）。视频生成、Daily Brief、Gemini Spark、预约任务为付费专用。",
+  "howTo@f14ae25d": "打开 gemini.google.com 或安装 Gemini 应用，用 Google 账号登录",
+  "howTo@30cdd622": "输入问题（免费版固定为 Flash-Lite，可选择推理级别）",
+  "howTo@f00511d6": "达到额度后，5 小时后重新刷新",
+  "tags@f2d32a79": "5 小时刷新",
+  "tags@f722286b": "需要登录",
+  "tags@78e87a77": "支持韩语",
+  "tags@7eb2e059": "图像生成",
+  "tags@2a01f8e1": "模型受限",
+  "source@c8e33a5d": "Gemini 免费版 10 月 9 日起只能用 Flash-Lite - Wikitree"
+}

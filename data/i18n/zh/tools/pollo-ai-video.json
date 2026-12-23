@@ -1,0 +1,18 @@
+{
+  "headline@ef45c50f": "Pollo AI 免费：20 积分可做约 4 个自研 Pollo 2.5 720p 5 秒视频（Seedance 2.5、Veo、Kling 实际上需付费）",
+  "description@5683fd69": "Pollo AI 是汇集 Kling、Veo、Hailuo、Vidu、Seedance 等数十种视频模型和自研 Pollo 模型的聚合平台。免费方案只有 20 积分，按官方价目表，用自研模型 Pollo 2.5（5 秒 5 积分）做 4 个左右是现实的上限。有用户报告称 2026 年起每日登录免费积分已取消。",
+  "quota@49e11320": "免费 20 积分（官方对比表：Pollo 2.5 720p 5 秒 = 5 积分 → 4 个，Pollo 2.0 720p 5 秒 = 10 积分 → 2 个，Seedance 2.5 480p 5 秒 = 30 积分 → 不可用）",
+  "reset@c699a8f3": "看起来是注册时一次 — 按官方 FAQ，免费积分为注册奖励、每日签到、推荐等“奖励积分”（不过期）。“每月 20 积分”只见于部分评测报告",
+  "watermark@eeffeee4": "有可见水印（官方 FAQ：无水印下载需要订阅）",
+  "commercialUse@70cd3092": "不明（免费版实际上供体验用）",
+  "signup@58492f52": "用邮箱/Google 账号注册",
+  "korea@70acd91c": "可用（提供韩语页面）",
+  "notes@5762e0da": "同时进行 1 个任务。付费专用：Seedance 2.5 以及 Veo、Kling 等高价模型（20 积分实际上不够）。应用中有“加入 Discord 送 20 积分”的文字（是否有效未核实）。据报告过去的每日登录和签到积分在 2026 年缩减/取消（Reddit r/generativeAI）。",
+  "howTo@58b24a85": "注册 pollo.ai",
+  "howTo@dff2b266": "在 AI Video Generator 中把模型选为 Pollo 2.5",
+  "howTo@e28e9dc1": "以 5 秒 720p 生成（每个 5 积分）",
+  "tags@1f20153a": "有水印",
+  "tags@f722286b": "需要登录",
+  "tags@0b2cd718": "自研模型",
+  "tags@caada8b3": "积分较少"
+}

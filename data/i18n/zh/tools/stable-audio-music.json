@@ -1,0 +1,22 @@
+{
+  "platform@bbc8bf14": "Stable Audio（网页工作室）",
+  "headline@0fad6b48": "Stable Audio 网页：每月免费 50 积分 → 完整混音（4 积分）约 12 首或多轨（6 积分）约 8 首，仅限非商用",
+  "description@f7a1363b": "Stability AI 的官方音乐生成网页工作室。可用提示词一次生成完整混音（FULL MIX），也可用多轨模式让智能体按乐器分轨录制，再通过添加音轨、重新生成、替换片段来打磨。混音、效果、合并和导出不消耗积分。比起人声歌曲，更擅长配乐和纯音乐。",
+  "models@3f6ba9fc": "Stable Audio 网页工作室模型（版本未公开）",
+  "quota@7b067fe6": "每月 50 积分。按官方文档，FULL MIX 会话起始 4 积分（→ 约 12 首），MULTI-TRACK 6 积分（→ 约 8 首），添加音轨、重新生成、替换片段、延长各 4 积分。价目表标注：“约 12 full-mix 或 8 multi-track generations a month”",
+  "reset@6da67078": "每月（每月 1 日更新，未用部分不结转）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@e20d85fd": "不可以 — 免费版仅限个人、非商业用途（商业许可从 Solo 每月 $12 起）",
+  "signup@27855c4c": "邮箱/社交账号",
+  "korea@6373b6a9": "可用（英文服务，没有国家限制说明）",
+  "notes@362f6a32": "长度可选自动、0:30、1:00、1:30、3:00（付费最长 6 分钟，免费版的最大长度未另行写明）。生成失败不扣积分。Stable Audio DAW 插件也共用积分。客服文档写的是“注册送 50 积分”，标注不一，但价目表 FAQ 写明免费方案每月 1 日更新。",
+  "howTo@3c3eb3a3": "在 stableaudio.com 免费注册",
+  "howTo@c5081aa6": "输入提示词 → 选择 FULL MIX（4 积分）或 MULTI-TRACK（6 积分），选择长度后点击 START",
+  "howTo@6286a1f8": "只重新生成或替换需要的音轨，然后导出混音（免费）",
+  "tags@5dbb598f": "每月刷新",
+  "tags@f722286b": "需要登录",
+  "tags@4af0e691": "非商用",
+  "tags@d711948d": "纯音乐",
+  "tags@69cbc043": "多轨",
+  "source@24b6fc5e": "Stable Audio 使用指南 — What costs credits（FULL MIX 4 · MULTI-TRACK 6）"
+}

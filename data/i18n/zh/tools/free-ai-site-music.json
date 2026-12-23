@@ -1,0 +1,21 @@
+{
+  "headline@b90965f2": "无需登录每天 6,000 token → 约 1 首，免费账号每天 30,000 token → 约 6 首（每首约 5,000 token）",
+  "description@a6a04156": "用文字描述氛围和乐器即可生成音乐的工具。可以加入歌词或只做伴奏，也能设定速度。每日补充的免费 token 与图像、聊天共用。",
+  "quota@d27749be": "无需登录每天 6,000 token（约 1 首），邮箱验证账号每天 30,000 token（约 6 首）。每首约 5,000 token 起",
+  "reset@3424af0e": "每日（UTC 0 点 = 韩国上午 9 点，不结转）",
+  "watermark@d58fa73a": "无",
+  "commercialUse@a0d036d0": "可以（官方工具页面“Commercial use OK”）",
+  "signup@9bdf7554": "无需登录（每天 6,000 token）。邮箱验证账号为每天 30,000 token",
+  "korea@2ebb4fd3": "可用（官方：全球提供）",
+  "notes@7a624173": "每日 token 由聊天、图像、音乐、语音共用。视频生成仅限付费账号。3~10 分钟的长曲需要注册，约 9,000~23,000 token。价格页面也写有每首约 2,000 token，生成前请确认页面显示的 token。我们没有实际制作，只核实了官方页面显示的 token。",
+  "howTo@02b5fdb7": "打开 free.ai/music（无需注册）",
+  "howTo@cff4ad61": "描述类型、乐器和氛围，并选择长度",
+  "howTo@e7c3ac21": "确认显示的 token 后生成，并下载 WAV",
+  "tags@840ed9fa": "每日刷新",
+  "tags@18d8b9e7": "无需登录",
+  "tags@8103e666": "无水印",
+  "tags@c70ebcad": "无需绑卡",
+  "source@1d8c9ed3": "Free.ai 音乐生成器",
+  "source@954b228e": "Free.ai token 说明",
+  "source@622bd0f3": "Free.ai 价格方案"
+}

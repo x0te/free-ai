@@ -1,0 +1,19 @@
+{
+  "headline@d012b4c0": "MiniMax Music 3（Hugging Face）：开放模型，最长 5 分钟人声歌曲免费演示",
+  "description@802eb31b": "中国 MiniMax 于 2026 年 8 月 13 日以开放权重发布的作曲模型 MiniMax-Music3 的官方演示。输入歌词和音乐描述，就能得到作曲、编曲、混音俱全的最长 5 分钟完整歌曲（32kHz 立体声）。发布后立即在社区引发热议，出现了数十个衍生 Space。",
+  "quota@700eb390": "Hugging Face ZeroGPU 配额：未登录每天 2 分钟 GPU，免费账号每天 5 分钟（视歌曲长度每天约几首）",
+  "reset@501bd4c9": "每日（首次使用 GPU 后 24 小时重置）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@59c1d92f": "有条件可以 — MiniMax-Music3 Community License：商业产品须标注“MiniMax-Music3”，年营收超过 2,000 万美元需另行获得许可，须告知为 AI 生成内容",
+  "signup@6e868ec8": "无需登录（登录可增加配额）",
+  "korea@682514db": "可用（韩语歌词质量未核实）",
+  "notes@1ab2d926": "示例以英语和中文为主。在 MiniMax Audio 网页（minimax.io/audio/music）也能用每月 1 万免费积分（约 33 首，与 TTS 共用）使用 Music-3.0（另有条目）。面向开发者的 MiniMax Music API 标注为停用。本地运行约需 24GB 显存（使用卸载时 8GB 级也可以）。",
+  "howTo@ece49d20": "打开 huggingface.co/spaces/MiniMaxAI/MiniMax-Music3",
+  "howTo@fafde92c": "输入歌词和歌曲风格描述（类型、速度、人声）",
+  "howTo@d6e2bf72": "生成后播放并下载 WAV 结果",
+  "tags@15a0c464": "开源",
+  "tags@18d8b9e7": "无需登录",
+  "tags@5c8cae84": "人声歌曲",
+  "tags@88400991": "新增",
+  "tags@90913dad": "有条件商用"
+}

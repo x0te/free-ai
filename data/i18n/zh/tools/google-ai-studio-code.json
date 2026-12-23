@@ -1,0 +1,23 @@
+{
+  "headline@c1ebc1a9": "免费 Google 账号 → 用说话的方式制作全栈网页应用，无需支付方式即可在 Cloud Run 免费部署最多 2 个应用",
+  "description@04282fb7": "Google AI Studio 的 Build（氛围编程）模式是基于浏览器的应用生成工具，用一句话描述想做的应用，Gemini 就会写代码并展示预览。2026 年 3 月的全栈更新增加了 Firebase 登录、Firestore 数据库、多人功能和 Next.js 支持，并承接了 Firebase Studio 的角色。无需安装，也无需付款信息就能直接开始，是门槛最低的免费应用生成工具。",
+  "models@8e5d5e91": "Gemini Flash 系列",
+  "quota@6bfbc15c": "在免费层级额度内，生成和修改应用几乎可以像不限量一样使用（确切数值未公开）。Starter Tier 无需结算账号即可在 Cloud Run 部署最多 2 个服务",
+  "reset@345c43fc": "不明（免费层级配额用尽后改用自己的 API 密钥，额度更新后自动恢复）",
+  "watermark@5207bb2a": "不适用（代码生成）",
+  "commercialUse@ba205e75": "不明（没有明确禁止）。免费层级的输入数据可能用于改进 Google 服务",
+  "signup@09b69168": "Google 账号（Workspace 账号和曾有 GCP 付费记录的账号不能享受免费部署）",
+  "korea@9614672b": "可用",
+  "notes@14d3a873": "据报告，2026 年春季以后 Pro 模型移到付费之后，免费版以 Flash 系列为主。免费部署限单一 Cloud Run 区域。分享应用后，他人的调用会从你的额度中扣除。有报告称负载高时额度会变紧",
+  "howTo@6e8ee8eb": "打开 aistudio.google.com，用 Google 账号登录",
+  "howTo@c9c5f127": "在左侧菜单的 Build（应用）标签页中用韩语描述想做的应用",
+  "howTo@5f1dee80": "边看预览边通过对话修改，需要时添加 Firebase 登录和数据库",
+  "howTo@080ef7e6": "用 Deploy 按钮部署到 Cloud Run，或导出到 GitHub",
+  "tags@cc0bedc6": "氛围编程",
+  "tags@f387c0d8": "全栈",
+  "tags@77637ab7": "免费部署",
+  "tags@f722286b": "需要登录",
+  "tags@78e87a77": "支持韩语",
+  "tags@03b5b700": "无需安装",
+  "source@67d380bb": "Google 更新 AI Studio，帮助业余爱好者氛围编程（AI Times）"
+}

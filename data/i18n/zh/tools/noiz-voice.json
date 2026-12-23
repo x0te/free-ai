@@ -1,0 +1,20 @@
+{
+  "headline@a6f41eb9": "Noiz AI：每天 2,000 积分（据报告）≈ 每天约 2 分钟 TTS + 3 秒声音克隆，非商用",
+  "description@5cd38267": "提供情感表现丰富的 TTS、3 秒样本声音克隆、声音设计和视频配音的语音 AI 服务。还有基于 YuE2 的歌曲制作以及 AI 图像和视频功能。据了解免费账号使用每天补充的积分。",
+  "quota@2ea19ac2": "每天 2,000 积分（外部软件目录的报告，官方价目表未写免费数值）。按官方 Lite 计 10 万积分 ≈ 音频约 100 分钟 → 2,000 积分 ≈ 每天约 2 分钟。每次生成 1,000 字，声音克隆每月 3 个（据报告）",
+  "reset@f277628d": "每日（据报告）",
+  "watermark@fe2137e2": "不明（无水印视频和图像导出需 Pro 及以上）",
+  "commercialUse@fe2d1960": "不可以 — 按官方价目表，仅 Pro（$14.25/月）、Ultra 可商用",
+  "signup@27855c4c": "邮箱/社交账号",
+  "korea@4a496a58": "不明（支持多语言 TTS，界面为英语、中文、日语、西班牙语）",
+  "notes@7859c0f6": "免费演示在页面内有额度，之后转到 TTS 编辑器使用。官方 FAQ 区分“daily”和“monthly”积分，但页面上未能确认免费发放量。",
+  "howTo@2b7f855a": "在 noiz.ai 注册",
+  "howTo@8cc64a1d": "在 Text-to-Speech 中选择语音（或用 3 秒样本克隆声音）后输入文字",
+  "howTo@682e7307": "下载生成结果（积分每日补充）",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@4af0e691": "非商用",
+  "tags@3a17b2f2": "声音克隆",
+  "tags@89aec3a8": "信息矛盾",
+  "source@5265ac7f": "Noiz AI Pricing（Lite 100,000 Credits ≈ 100 min audio，Commercial use 仅 Pro、Ultra）"
+}

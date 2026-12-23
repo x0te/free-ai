@@ -1,0 +1,23 @@
+{
+  "headline@b4c15d93": "Emergent 免费：每月 10 积分，尝试生成网页和手机应用（据使用体验，1 个简单应用需 50 积分以上）",
+  "description@e545411b": "用提示词制作网页和手机应用的智能体式应用生成工具。免费方案也能使用全部核心功能和 LLM 集成，但每月只有 10 积分，更适合小修改和测试。私有项目托管和额外购买积分需付费方案。",
+  "models@34553dc8": "自动使用高级模型（官方：“Instant access to the most advanced models”）",
+  "quota@f86a5a8d": "每月 10 积分。据使用体验报告，登录功能消耗 25~40 积分，Stripe 集成 35~60 积分，简单应用 50~100 积分以上。免费方案不能额外购买积分",
+  "reset@6154acb5": "每月",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d27e7347": "不明",
+  "signup@bbe59bd5": "注册 Emergent 账号，无需绑卡（据报告）",
+  "korea@aaa54200": "看起来可用",
+  "notes@582ced03": "私有项目托管从 Standard（每月 $20，100 积分）起提供。第三方报告称维持部署每月需 50 积分。积分消耗大，很难用免费版做出完整应用。",
+  "howTo@1daaf915": "在 emergent.sh 注册",
+  "howTo@1b61aaac": "用提示词描述要做的应用",
+  "howTo@55bf6e53": "留意剩余积分，分小步提出修改要求",
+  "tags@5dbb598f": "每月刷新",
+  "tags@93c03f6f": "应用生成",
+  "tags@cc0bedc6": "氛围编程",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@f722286b": "需要登录",
+  "tags@bca8fb9f": "额度少",
+  "source@8a10cdc7": "Emergent Free Plan 2026（CostBench：无需绑卡，积分消耗体验）",
+  "source@1e9fc212": "Emergent AI review（Preuve，免费积分每月重置）"
+}

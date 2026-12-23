@@ -1,0 +1,19 @@
+{
+  "headline@1add21e2": "Nano Banana 2 Lite、Nano Banana 2 → 在 Google Flow 中不扣积分免费生成",
+  "description@9bcd866d": "Google 的 AI 视频和图像制作工作室。2026 年 2 月 Whisk 和 ImageFX 并入 Flow，图像生成和编辑也改在 Flow 中进行。官方积分表只把视频模型列为计费对象，图像生成免费。做好的图像可以直接用作 Veo、Gemini Omni 视频的首帧或素材。",
+  "quota@3ba7753c": "图像生成不消耗 Flow 积分（官方积分表没有图像模型，Google 公告称“在 Flow 中图像免费”）。此外，免费账号每天获得 50 积分，用于视频。",
+  "reset@9aed6663": "不限量（图像）/ 视频积分每天 50（以当天首次生成时间为准补充，不结转）",
+  "watermark@cbbe5653": "包含 SynthID（隐形）。关于可见水印的报告不一（有报告称导出时可以选择）",
+  "commercialUse@8d1cfc5d": "可在 Google 条款范围内使用。没有明确禁止免费方案商用（对名人和未成年人有限制）",
+  "signup@4937dbf9": "Google 账号（年满 18 岁）",
+  "korea@29e49bac": "可用（官方支持国家列表包含韩国，支持韩语界面）",
+  "notes@805352a1": "按官方帮助文档，免费默认模型为 Nano Banana 2 Lite（“不计费的默认模型”）。也可选择 Nano Banana 2，而 Nano Banana Pro 是 Ultra 订阅者的默认模型。3 月有社区报告称免费账号使用 Pro 也是 0 积分，但可能因账号和时期而异。免费账号在高峰时段（UTC 14~17 点，韩国时间 23~02 点）可能无法生成视频，但图像生成不受影响。",
+  "howTo@6c0de1b8": "用 Google 账号登录 flow.google.com",
+  "howTo@dccf3857": "新建项目，在提示词窗口点击模型名称并选择“Image”",
+  "howTo@d1a28f70": "选择模型（Nano Banana 2 Lite/2）、比例和输出数量，输入提示词后点击 Generate",
+  "tags@98a1bf67": "不限量",
+  "tags@f722286b": "需要登录",
+  "tags@78e87a77": "支持韩语",
+  "tags@de946e62": "可接续视频",
+  "source@dd9cf5af": "Flow update（合并 Whisk、ImageFX，图像免费）"
+}

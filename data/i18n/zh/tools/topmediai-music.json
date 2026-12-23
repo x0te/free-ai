@@ -1,0 +1,19 @@
+{
+  "headline@b9b77d43": "TopMediai 免费：用少量积分浅尝 v6-mini 模型（免费额度数值不明确，实际上是演示）",
+  "description@f1e28abf": "整合音乐、语音、视频工具的积分制平台。支持简易/自定义/配乐/参考/歌手模式和 AI 翻唱，但免费账号限用最低级模型和低音质输出。",
+  "models@188940ca": "TopMediai v6-mini（标注为免费用的模型）",
+  "quota@acceb3ec": "少量免费积分 — 官方数值未公开（过去评测为每天 5 积分）。目前生成页面显示 v6-mini 每 2 首 20 积分，因此免费可做几首并不明确",
+  "reset@f277628d": "每日（据报告）",
+  "watermark@a7f43d34": "有（免费输出带水印，据报告）",
+  "commercialUse@157db4ee": "不可以（免费歌曲仅限个人非商业用途）",
+  "signup@345e4634": "邮箱、Google 账号",
+  "korea@2b9eeaf3": "可用（韩语网站 kr.topmediai.com）",
+  "notes@36db7b5b": "以前的免费模型 V3.5 已从模型列表消失，只显示 v6 Pro（2 首 70 积分）、v6-wild Pro（50）、v6-mini（20）。v6-mini 的说明是“A free, more efficient version of premium”。歌曲长度可选 30 秒~6 分钟。积分与视频、语音工具共用。",
+  "howTo@37248a57": "打开 topmediai.com AI Music 并注册",
+  "howTo@8f7d140b": "在 Easy 或 Custom 模式中输入提示词或歌词",
+  "howTo@e3273904": "生成后以 MP3 试听/保存",
+  "tags@840ed9fa": "每日刷新",
+  "tags@1f20153a": "有水印",
+  "tags@f722286b": "需要登录",
+  "tags@b1beab1e": "演示级别"
+}

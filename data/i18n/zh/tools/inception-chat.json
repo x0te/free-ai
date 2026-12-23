@@ -1,0 +1,22 @@
+{
+  "headline@14301e1b": "Inception 新账号免费 1 亿 token（无需付款信息）→ 使用现行 Mercury 3 API（新用户不能用 Mercury 2、2.5）",
+  "description@6db6e8b5": "开发扩散（diffusion）式语言模型 Mercury 的 Inception Labs 的 API 平台。自 10 月 8 日起，每个新账号免费赠送 1 亿 token（原为 1000 万），无需付款信息即可获取 API 密钥使用。另有可在浏览器中试用的 Mercury Chat。",
+  "models@81a6673a": "Mercury 3（扩散式语言模型）",
+  "quota@02a83c55": "新账号一次性 1 亿 token（无需付款信息）。免费层级的速率限制也提高 10 倍（数值未公开）。用完后需要登记付款信息",
+  "reset@6cb80b53": "注册时一次",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d27e7347": "不明",
+  "signup@aa7ca511": "注册 Inception 平台账号，无需绑卡",
+  "korea@d27e7347": "不明",
+  "notes@1a484e53": "以 API 为主的服务，不是普通聊天应用（需要代码或兼容 OpenAI 的客户端）。Mercury Chat（chat.inceptionlabs.ai）说明为浏览器体验用，但免费额度未核实。1 亿 token 的有效期未公布。按官方模型页面，Mercury 2、2.5 不再向新用户提供，Mercury 3 是现行主力模型。1 亿 token 是按账号还是按 API 密钥计算，各文档说法不一。",
+  "howTo@3fd1ea44": "在 platform.inceptionlabs.ai 注册后获取 API 密钥",
+  "howTo@d9ce3ba6": "在兼容 OpenAI 的客户端中填入 base URL https://api.inceptionlabs.ai/v1 和密钥",
+  "howTo@7ec5c44e": "模型选择现行的 Mercury 3（浏览器体验请到 chat.inceptionlabs.ai）",
+  "tags@becc78b7": "注册时一次",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@9b67a5be": "超高速",
+  "tags@f722286b": "需要登录",
+  "source@be23b759": "Models - Inception Docs（新用户不能用 Mercury 2、2.5，现行为 Mercury 3）",
+  "source@fa3ab2aa": "Mercury 2: 10x free tokens（Inception 博客，每个新 API 密钥 1 亿 token）",
+  "source@e59aefe0": "Models - Inception Docs（Mercury 2.5 价格）"
+}

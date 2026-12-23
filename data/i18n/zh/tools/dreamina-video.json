@@ -1,0 +1,23 @@
+{
+  "headline@731bc798": "Dreamina 视频：有注册最多 152 积分 + 每日积分，但据报告免费账号生成 Seedance 时会弹出付款窗口（因账号而异，需自行确认）",
+  "description@06c33d81": "字节跳动（CapCut）的 AI 图像和视频生成网站，官方提供 Seedance 视频模型。官方首页说明注册最多送 152 积分和每日免费积分，免费说明文章则写着请在账号中查看免费可用的视频模型。2026 年 8 月有报告称即使还有积分，生成视频时也会弹出订阅付款窗口，因此只能登录后自行确认。",
+  "quota@f9b33715": "注册最多送 152 积分 + 每日免费积分（官方，2026 年 8 月为每天 120，当前数值请在账号中查看）。按付费价目表换算，Seedance 2.0 Fast 每个约 35 积分（1,575 积分 = 45 个）。免费账号能否制作视频，各报告说法不一",
+  "reset@4da727c1": "每日（+ 注册时一次，发放量因账号而异）",
+  "watermark@663f53b3": "有可见水印（付费方案福利包含“去除 Dreamina 水印”）+ 隐形水印",
+  "commercialUse@d27e7347": "不明",
+  "signup@5f860400": "CapCut、TikTok、Google 账号等",
+  "korea@399ff8f0": "不明（有报告称部分地区无法上传参考图）",
+  "notes@315192a9": "2026-12-23 核实官方页面：免费使用并不意味着可用全部模型，去除水印需付费。Seedance 2.6 不限量为付费方案福利。据报告，上传真人面孔和生成受版权保护的角色受到限制。",
+  "howTo@7200fe3f": "打开 dreamina.capcut.com，用 CapCut/Google 账号登录",
+  "howTo@1e615a30": "先在右上角查看今天是否收到免费积分",
+  "howTo@9a6d2363": "用 AI Video → Seedance 2.0 Lite、5 秒、低分辨率试一试；如果弹出订阅付款窗口，说明该账号不能免费生成视频",
+  "tags@1f20153a": "有水印",
+  "tags@f722286b": "需要登录",
+  "tags@51e303d8": "积分共用",
+  "tags@75b04807": "因账号而异",
+  "source@ccc823b8": "Dreamina 首页（免费积分说明）",
+  "source@b66921ee": "Dreamina 价目表",
+  "source@fa1efde3": "Dreamina 免费说明（10/24）",
+  "source@632e5a8a": "Dreamina Reviews - Trustpilot（2026-08-23“False Advertising”：用免费 120 积分生成 Seedance 时弹出付款窗口）",
+  "source@020ef094": "Dreamina 每日积分给多少？好像每个人不一样.. - DC Inside AI 创作版"
+}

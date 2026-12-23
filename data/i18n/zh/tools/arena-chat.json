@@ -1,0 +1,22 @@
+{
+  "platform@e7378c33": "Arena（原 LMArena）",
+  "headline@b7b158ea": "Arena 免费：以对战、并排、直接模式免费使用最新前沿模型（根本没有付费方案）",
+  "description@67338cbc": "由 UC 伯克利的 Chatbot Arena 起步，2026 年 1 月更名为“Arena”（arena.ai）的模型对比平台。对战模式会给出两个匿名模型的回答供你投票，Direct 模式则可选定模型直接对话。常有未发布的隐身模型匿名混入其中，因此是最早能免费试到新模型的地方。",
+  "models@136718e4": "Arena 收录的全部文本模型（对战：对比 2 个匿名模型 / Direct：自己选）",
+  "models@5b7576a5": "GPT、Gemini、Claude、Grok、DeepSeek 等众多最新模型",
+  "quota@25f3e0a4": "免费。没有公布具体数字的每日额度，只有按模型和全部聊天计算的速率限制（rate limit）。单个会话达到 token 上限后需新开聊天",
+  "reset@58cc3635": "不明（速率限制过一段时间后解除）",
+  "watermark@1f889a8e": "不适用（文字）",
+  "commercialUse@3e3b553e": "不明 — 对话可能在去标识化后分享给公开研究数据集和模型提供商",
+  "signup@be1fbcab": "需要 Google 或邮箱账号（2026-12-23 未登录提问会被“Log In or Create Account”窗口拦住）",
+  "korea@9614672b": "可用",
+  "notes@ebe12de9": "Arena 明确表示不提供解除额度的付费服务。只有对战模式的投票会计入排行榜。还提供编程用的 Agent 模式（可关联 GitHub，2026-08 博客介绍）。建议不要输入敏感信息。",
+  "howTo@a516990c": "用 Google 或邮箱登录 arena.ai",
+  "howTo@26994bd4": "在顶部选择 Battle / Side by Side / Direct 模式",
+  "howTo@9da7b59f": "在 Direct 中选择想用的模型，或在 Battle 中对比两个匿名模型的回答后投票",
+  "tags@9caae35a": "免费",
+  "tags@f722286b": "需要登录",
+  "tags@ae42dd3d": "最新模型",
+  "tags@563cb249": "模型对比",
+  "tags@71945e03": "注意数据共享"
+}

@@ -1,0 +1,20 @@
+{
+  "platform@00adebfa": "Mistral Vibe（原 Le Chat）",
+  "headline@d2d3f9fe": "Mistral Vibe（原 Le Chat）→ 免费账号也能在聊天中生成图像（额度未公开，Pro 最多为免费版的 40 倍）",
+  "description@6aa4763e": "法国 Mistral AI 的 AI 助手 Vibe（2026 年 5 月由 Le Chat 更名）可以直接在聊天中制作图像。免费方案也包含图像生成，官方方案页只写明付费 Pro 可制作的图像最多为免费版的 40 倍。2025 年 2 月 Le Chat 改版时，官方宣布用 Black Forest Labs 的 Flux Ultra 生成图像。",
+  "models@310cead6": "FLUX Ultra（Black Forest Labs，依据 2025 年公告）",
+  "quota@a020dbd2": "免费方案包含图像生成。张数未公开（官方方案页只标注“Pro 的图像生成最多为免费版的 40 倍”）",
+  "reset@d27e7347": "不明",
+  "watermark@d27e7347": "不明",
+  "commercialUse@c7a3548e": "可以（按官方帮助文档，Vibe 的输入和输出内容归用户所有，Mistral 不主张输出内容的权利）",
+  "signup@bfa644f1": "邮箱/Google/Apple 账号",
+  "korea@9614672b": "可用",
+  "notes@ce9ee943": "有报告称图像生成比普通对话更快消耗免费用量。官方文档没有再写明目前使用的图像模型（2025 年 2 月公告为 Flux Ultra）。Pro 每月 14.99 美元（学生 5.99 美元）。",
+  "howTo@5e090faa": "打开 chat.mistral.ai，或安装 Vibe（原 Le Chat）应用并注册",
+  "howTo@ab232e6c": "在聊天中输入“帮我画一张……”，或在输入框工具中选择图像生成",
+  "howTo@80a1c360": "下载生成的图像",
+  "tags@f722286b": "需要登录",
+  "tags@d7998a8a": "可商用",
+  "tags@0ba676ae": "聊天机器人",
+  "tags@dbd7d66c": "欧洲"
+}

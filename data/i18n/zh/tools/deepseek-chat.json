@@ -1,0 +1,22 @@
+{
+  "headline@f48e6e68": "DeepSeek 免费：网页和应用无需方案即可使用 V4.1-Flash、V4-Pro 聊天（每日额度未公开）",
+  "description@c6103a68": "中国 DeepSeek 的聊天机器人，在网页和应用中无需方案，注册账号即可使用。2026 年 8 月 13 日 DeepSeek-V4-Pro 正式版上线，12 月 14 日 V4.1-Flash 新版本（1214）应用于应用、网页和 API。可开关推理（DeepThink）和联网搜索，擅长数学和编程问题。",
+  "quota@9d906b85": "免费（网页和应用没有付费方案）。每日额度官方未公开 — 繁忙时可能出现“服务器繁忙”而需要等待",
+  "reset@d088a045": "不限量（官方未公开额度）",
+  "watermark@acb4a24f": "无（文字输出）",
+  "commercialUse@1507b4d2": "不明（需查看 DeepSeek 条款，适用中国法律）",
+  "signup@9788d8ae": "邮箱/手机号/Google 账号",
+  "korea@144daaac": "可用（2025 年韩国个人信息保护委员会检查后，韩国应用商店已恢复下载）",
+  "notes@85c10445": "隐私政策写明服务器位于中国 — 输入工作或个人敏感信息时请谨慎，建议在设置中关闭“为所有人改进模型”。API 需付费。",
+  "howTo@63c6d93d": "打开 chat.deepseek.com，或安装 DeepSeek 应用",
+  "howTo@66a52006": "用邮箱/Google 账号注册",
+  "howTo@2c64ba88": "按需要开关“DeepThink”（推理）和“Search”（网页搜索）后提问",
+  "howTo@534c56b7": "在设置中关闭将数据用于训练的选项",
+  "tags@c01ff744": "完全免费",
+  "tags@a0dc6c24": "推理模式",
+  "tags@f722286b": "需要登录",
+  "tags@b80fc6fd": "注意数据安全",
+  "tags@78e87a77": "支持韩语",
+  "source@01f85a51": "DeepSeek API Docs - Change Log（V4.1-Flash-1214 应用于网页、应用、API）",
+  "source@5f005c8e": "DeepSeek 整理：免费使用范围与数据处理 - “준이아빠”博客"
+}

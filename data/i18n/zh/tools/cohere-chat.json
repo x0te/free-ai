@@ -1,0 +1,17 @@
+{
+  "headline@1ee8f2f9": "Cohere 免费试用密钥：注册即可每月调用 1,000 次 Command A、Command A Reasoning 等全部模型（Chat 每分钟 20 次）",
+  "description@796dea66": "加拿大 Cohere 的开发者控制台，注册后马上获得免费试用（trial）API 密钥。试用密钥可使用包括 Command A 系列在内的所有模型和 API，也能在控制台的 Playground 中像聊天一样测试。试用密钥用于原型和测试。",
+  "quota@67f22bbf": "试用密钥：每月 1,000 次 API 调用，Chat 模型每分钟 20 次（Command A、A+、Reasoning、Vision、Translate、R 系列、North Mini Code）。嵌入每分钟 2,000 条输入，语音识别每分钟 5 次",
+  "reset@6154acb5": "每月",
+  "watermark@d58fa73a": "无",
+  "commercialUse@4848ad61": "不可以（试用密钥用于测试和原型，商用需付费的生产密钥）",
+  "signup@c621dba9": "注册 Cohere 账号，无需绑卡",
+  "korea@9614672b": "可用",
+  "notes@a0826942": "Command A Reasoning 等新模型变体，生产密钥也和试用密钥一样限每月 1,000 次。尚未找到社区来源。",
+  "howTo@efeefb6b": "在 dashboard.cohere.com 注册（自动发放试用密钥）",
+  "howTo@ef4042c3": "在 Playground 中选择 Command A 等模型后对话",
+  "howTo@c8885629": "在 API Keys 菜单复制试用密钥，连接到其他应用",
+  "tags@5dbb598f": "每月刷新",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@f722286b": "需要登录"
+}

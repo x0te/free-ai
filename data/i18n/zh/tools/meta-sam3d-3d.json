@@ -1,0 +1,19 @@
+{
+  "headline@b00baeae": "1 张照片 → 把物体或人物还原成带纹理的 3D，网页演示免费（额度未公开）",
+  "description@c79290c2": "Meta 于 2025 年 11 月发布的 SAM 3D 可以把普通照片中的物体或场景（SAM 3D Objects）、人物的姿态和体型（SAM 3D Body）重建为 3D。可在 Segment Anything Playground 上传自己的图片免费体验，代码和权重已在 GitHub 公开。适合从包含多个物体的实拍照片中只挑出某个物体做成 3D。",
+  "quota@81ab1c5f": "官方使用额度未公开（以网页演示形式免费提供）",
+  "reset@d27e7347": "不明",
+  "watermark@d27e7347": "不明",
+  "commercialUse@47a280e6": "不可以（Segment Anything Playground 是仅限个人、非商业用途的研究演示。开源模型代码和人体参数化模型 MHR 采用单独的许可）",
+  "signup@2df6285d": "不明（使用前需同意 Playground 条款，页面有登录按钮）",
+  "korea@d27e7347": "不明",
+  "notes@5831b4be": "在 Playground 的“Create 3D scenes”（SAM 3D Objects）和“Create 3D bodies”（SAM 3D Body）菜单中使用（2026-09 核实）。由于是研究演示，可能不经通知就变动，也可能有地区限制。想在本地使用，可用 GitHub 的 sam-3d-objects、sam-3d-body 仓库",
+  "howTo@e2006c3f": "打开 aidemos.meta.com/segment-anything/gallery 并同意条款。",
+  "howTo@016811a5": "选择“Create 3D scenes”（物体、场景）或“Create 3D bodies”（人物）。",
+  "howTo@5b4ff02c": "上传图片，点击选中要做成 3D 的对象，然后查看结果。",
+  "tags@1dec2499": "免费演示",
+  "tags@dfda6373": "图片转 3D",
+  "tags@15a0c464": "开源",
+  "tags@ffa68ac0": "研究用",
+  "tags@4af0e691": "非商用"
+}

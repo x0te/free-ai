@@ -1,0 +1,21 @@
+{
+  "headline@742b8fc9": "完全免费 → 每天 400 设计积分 + 15 重新设计积分（1 个简单界面约 3 积分）",
+  "description@32c2a323": "Stitch 是 Google Labs 的 AI 设计工具，用文字、草图或截图生成应用和网页 UI 界面。可在同一画布上制作多个界面，支持可点击原型、导出 HTML/Tailwind 和 React 代码、粘贴到 Figma。由于根本没有付费方案，所有功能都能免费使用，还能把设计交给 AI Studio、Antigravity 继续做成真正的应用。",
+  "quota@668dbc50": "每天 400 设计积分 + 15 重新设计积分（每月约 12,450）。费用按复杂度计算：单页作品集（Gemini 3 Flash）约 3 积分，多界面应用为两位数",
+  "reset@6bdf095a": "每日（UTC 零点，韩国时间上午 9 点）",
+  "watermark@cbb81651": "不适用（UI 设计、代码）",
+  "commercialUse@c1aa32ea": "不明（Google Labs 实验性服务）",
+  "signup@116943e5": "Google 账号",
+  "korea@2a428b3f": "可用（据报告）",
+  "notes@3677119b": "没有付费方案，也不能购买积分（截至 2026 年 9 月）。最初为每月 350 次标准 + 200 次实验生成，2026 年 Stitch 2.0 改为每日积分。2026 年 5 月增加导出到 Antigravity、Netlify",
+  "howTo@ec9bc42d": "打开 stitch.withgoogle.com，用 Google 账号登录",
+  "howTo@24d1bc2a": "选择手机/网页，然后用文字描述想要的界面或上传图片",
+  "howTo@3db4feca": "通过对话修改生成的界面，并连接成原型",
+  "howTo@9872c74b": "粘贴到 Figma，或导出为 HTML、React 代码",
+  "tags@7a8c463f": "UI 设计",
+  "tags@840ed9fa": "每日刷新",
+  "tags@c01ff744": "完全免费",
+  "tags@c75f30ea": "导出到 Figma",
+  "tags@8d3e7506": "导出代码",
+  "tags@f722286b": "需要登录"
+}
