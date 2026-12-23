@@ -1,0 +1,71 @@
+name: source-check
+
+# 공식 출처를 실제로 열어 보고 결과를 source-check 브랜치에 올린다 (매번 커밋 1개로 덮어씀).
+# main 을 건드리지 않으므로 배포가 돌지 않는다. 매일 22시(KST) 조사가 이 결과를 먼저 읽는다.
+
+on:
+  schedule:
+    # 03:23 KST. GitHub 예약이 몇 시간 늦어도 22시 전에 끝나도록 일찍 건다
+    - cron: '23 18 * * *'
+  workflow_dispatch:
+  # 스크립트를 고친 PR 에서는 실행만 해 보고 올리지 않는다
+  pull_request:
+    paths:
+      - scripts/check-sources.mjs
+      - scripts/lib/**
+      - .github/workflows/source-check.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: source-check-${{ github.ref }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: 이전 결과 가져오기
+        run: |
+          mkdir -p prev
+          if git ls-remote --exit-code origin refs/heads/source-check; then
+            git fetch --depth 1 origin source-check
+            git show FETCH_HEAD:state.json > prev/state.json
+          fi
+      - name: 공식 출처 점검
+        # 응답 헤더가 큰 사이트가 있어 한도를 늘린다
+        run: node --max-http-header-size=65536 scripts/check-sources.mjs --out out --prev prev
+      - uses: actions/upload-artifact@v7
+        with:
+          name: source-check
+          path: out/
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: source-check
+          path: out/
+      - name: source-check 브랜치에 올리기
+        working-directory: out
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b source-check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -q -m "source-check: $(TZ=Asia/Seoul date +%F)"
+          git push --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" source-check

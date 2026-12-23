@@ -1,1204 +1,1246 @@
 {
- "updated": "2026-10-15",
+ "updated": "2026-12-23",
  "windowDays": 30,
  "sources": [
   "디시인사이드",
-  "클리앙",
-  "Hacker News"
+  "Hacker News",
+  "해외 등 커뮤니티 16곳"
  ],
  "items": {
   "claude": {
-   "dc": 3940,
-   "clien": 209,
-   "hn": 6871,
-   "score": 0.963
+   "dc": 5396,
+   "hn": 9550,
+   "intl": 128,
+   "score": 0.996
   },
   "gemini": {
-   "dc": 7554,
-   "clien": 204,
-   "hn": 1383,
-   "score": 0.944
+   "dc": 5601,
+   "hn": 2208,
+   "intl": 36,
+   "score": 0.885
   },
   "chatgpt": {
-   "dc": 3000,
-   "clien": 211,
-   "hn": 1809,
-   "score": 0.903
-  },
-  "grok": {
-   "dc": 3076,
-   "clien": 14,
-   "hn": 557,
-   "score": 0.766
+   "dc": 5876,
+   "hn": 1746,
+   "intl": 35,
+   "score": 0.879
   },
   "openai-codex": {
-   "dc": 710,
-   "clien": 38,
-   "hn": 1621,
-   "score": 0.755
+   "dc": 780,
+   "hn": 1310,
+   "intl": 48,
+   "score": 0.781
   },
   "deepseek": {
-   "dc": 1769,
-   "clien": 12,
-   "hn": 1033,
-   "score": 0.75
+   "dc": 1525,
+   "hn": 1832,
+   "intl": 16,
+   "score": 0.772
   },
-  "qwen": {
-   "dc": 826,
-   "clien": 11,
-   "hn": 722,
-   "score": 0.692
+  "grok": {
+   "dc": 1600,
+   "hn": 536,
+   "intl": 10,
+   "score": 0.712
   },
   "google-antigravity": {
-   "dc": 731,
-   "clien": 8,
-   "hn": 179,
-   "score": 0.628
+   "dc": 1453,
+   "hn": 496,
+   "intl": 8,
+   "score": 0.694
+  },
+  "qwen": {
+   "dc": 617,
+   "hn": 916,
+   "intl": 1,
+   "score": 0.592
+  },
+  "kling": {
+   "dc": 1211,
+   "hn": 43,
+   "intl": 6,
+   "score": 0.592
   },
   "suno": {
-   "dc": 1372,
-   "clien": 3,
-   "hn": 27,
-   "score": 0.569
-  },
-  "devin-desktop": {
-   "dc": 213,
-   "clien": 11,
-   "hn": 141,
-   "score": 0.562
-  },
-  "google-ai-studio": {
-   "dc": 608,
-   "clien": 6,
-   "hn": 43,
-   "score": 0.56
-  },
-  "openrouter": {
-   "dc": 115,
-   "clien": 7,
-   "hn": 415,
-   "score": 0.549
-  },
-  "gemini-app-image": {
-   "dc": 619,
-   "clien": 5,
-   "hn": 19,
-   "score": 0.529
-  },
-  "meta-muse": {
-   "dc": 152,
-   "clien": 9,
-   "hn": 96,
-   "score": 0.523
+   "dc": 1149,
+   "hn": 78,
+   "intl": 4,
+   "score": 0.591
   },
   "mistral": {
-   "dc": 116,
-   "clien": 2,
-   "hn": 258,
-   "score": 0.496
+   "dc": 457,
+   "hn": 627,
+   "intl": 2,
+   "score": 0.585
   },
-  "meta-ai": {
-   "dc": 224,
-   "clien": 5,
-   "hn": 34,
-   "score": 0.491
+  "gemini-app-image": {
+   "dc": 1159,
+   "hn": 84,
+   "intl": 3,
+   "score": 0.583
   },
-  "zai": {
-   "dc": 143,
-   "clien": 0,
-   "hn": 465,
-   "score": 0.487
-  },
-  "minimax": {
-   "dc": 207,
-   "clien": 4,
-   "hn": 40,
-   "score": 0.485
+  "meta-muse": {
+   "dc": 2757,
+   "hn": 42,
+   "intl": 0,
+   "score": 0.534
   },
   "opencode": {
-   "dc": 78,
-   "clien": 1,
-   "hn": 513,
-   "score": 0.482
+   "dc": 107,
+   "hn": 626,
+   "intl": 3,
+   "score": 0.525
+  },
+  "minimax": {
+   "dc": 286,
+   "hn": 126,
+   "intl": 2,
+   "score": 0.509
+  },
+  "dreamina-video": {
+   "dc": 379,
+   "hn": 16,
+   "intl": 7,
+   "score": 0.508
   },
   "perplexity": {
-   "dc": 113,
-   "clien": 4,
-   "hn": 49,
-   "score": 0.458
+   "dc": 335,
+   "hn": 168,
+   "intl": 1,
+   "score": 0.505
+  },
+  "devin-desktop": {
+   "dc": 271,
+   "hn": 59,
+   "intl": 2,
+   "score": 0.481
+  },
+  "openrouter": {
+   "dc": 172,
+   "hn": 599,
+   "intl": 0,
+   "score": 0.477
+  },
+  "google-ai-studio": {
+   "dc": 223,
+   "hn": 38,
+   "intl": 1,
+   "score": 0.436
   },
   "chatgpt-image": {
-   "dc": 409,
-   "clien": 0,
-   "hn": 27,
-   "score": 0.45
+   "dc": 140,
+   "hn": 37,
+   "intl": 2,
+   "score": 0.432
+  },
+  "tripo": {
+   "dc": 618,
+   "hn": 10,
+   "intl": 0,
+   "score": 0.412
+  },
+  "kimi": {
+   "dc": 24,
+   "hn": 166,
+   "intl": 3,
+   "score": 0.406
+  },
+  "elevenlabs": {
+   "dc": 102,
+   "hn": 41,
+   "intl": 1,
+   "score": 0.398
+  },
+  "zai": {
+   "dc": 22,
+   "hn": 306,
+   "intl": 1,
+   "score": 0.386
+  },
+  "github-copilot": {
+   "dc": 31,
+   "hn": 58,
+   "intl": 3,
+   "score": 0.384
+  },
+  "meta-ai": {
+   "dc": 276,
+   "hn": 14,
+   "intl": 0,
+   "score": 0.38
+  },
+  "gemini-music": {
+   "dc": 230,
+   "hn": 5,
+   "intl": 1,
+   "score": 0.377
   },
   "gemini-notebook": {
    "dc": 121,
-   "clien": 4,
-   "hn": 10,
-   "score": 0.41
-  },
-  "kimi": {
-   "dc": 83,
-   "clien": 0,
-   "hn": 97,
-   "score": 0.404
-  },
-  "elevenlabs": {
-   "dc": 84,
-   "clien": 1,
-   "hn": 42,
-   "score": 0.402
-  },
-  "kling": {
-   "dc": 129,
-   "clien": 2,
-   "hn": 12,
-   "score": 0.401
-  },
-  "dreamina-video": {
-   "dc": 241,
-   "clien": 0,
-   "hn": 13,
-   "score": 0.397
-  },
-  "canva": {
-   "dc": 61,
-   "clien": 0,
-   "hn": 54,
-   "score": 0.367
-  },
-  "gemini-music": {
-   "dc": 115,
-   "clien": 1,
-   "hn": 6,
-   "score": 0.358
-  },
-  "qwen-chat-image": {
-   "dc": 67,
-   "clien": 0,
-   "hn": 29,
-   "score": 0.352
-  },
-  "pixai": {
-   "dc": 477,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.345
-  },
-  "wrtn": {
-   "dc": 421,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.338
-  },
-  "github-copilot": {
-   "dc": 27,
-   "clien": 0,
-   "hn": 86,
-   "score": 0.338
-  },
-  "world-labs": {
-   "dc": 16,
-   "clien": 4,
-   "hn": 30,
-   "score": 0.335
-  },
-  "kiro": {
-   "dc": 23,
-   "clien": 0,
-   "hn": 54,
-   "score": 0.314
-  },
-  "krea": {
-   "dc": 102,
-   "clien": 0,
-   "hn": 4,
-   "score": 0.314
+   "hn": 7,
+   "intl": 2,
+   "score": 0.374
   },
   "lovable": {
-   "dc": 23,
-   "clien": 0,
-   "hn": 47,
-   "score": 0.309
+   "dc": 28,
+   "hn": 62,
+   "intl": 1,
+   "score": 0.346
   },
-  "adobe-firefly": {
-   "dc": 243,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.308
-  },
-  "google-flow": {
-   "dc": 105,
-   "clien": 0,
-   "hn": 3,
-   "score": 0.308
-  },
-  "huggingface-qwen-image": {
-   "dc": 25,
-   "clien": 0,
+  "canva": {
+   "dc": 44,
    "hn": 29,
-   "score": 0.298
+   "intl": 1,
+   "score": 0.344
   },
-  "grok-imagine-video": {
-   "dc": 83,
-   "clien": 0,
-   "hn": 3,
-   "score": 0.295
-  },
-  "tripo": {
-   "dc": 183,
-   "clien": 0,
+  "pixai": {
+   "dc": 313,
    "hn": 0,
-   "score": 0.292
+   "intl": 1,
+   "score": 0.334
+  },
+  "wrtn": {
+   "dc": 479,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.32
   },
   "meshy": {
-   "dc": 60,
-   "clien": 0,
-   "hn": 3,
-   "score": 0.277
+   "dc": 76,
+   "hn": 15,
+   "intl": 0,
+   "score": 0.316
   },
-  "google-search": {
-   "dc": 35,
-   "clien": 0,
+  "kiro": {
+   "dc": 19,
+   "hn": 40,
+   "intl": 1,
+   "score": 0.313
+  },
+  "krea": {
+   "dc": 80,
+   "hn": 9,
+   "intl": 0,
+   "score": 0.303
+  },
+  "dreamina-image": {
+   "dc": 40,
+   "hn": 4,
+   "intl": 2,
+   "score": 0.302
+  },
+  "google-flow": {
+   "dc": 82,
    "hn": 8,
-   "score": 0.275
+   "intl": 0,
+   "score": 0.301
   },
   "replit": {
-   "dc": 25,
-   "clien": 0,
-   "hn": 10,
-   "score": 0.264
+   "dc": 19,
+   "hn": 25,
+   "intl": 1,
+   "score": 0.298
   },
-  "genspark": {
+  "google-search": {
    "dc": 26,
-   "clien": 2,
-   "hn": 1,
-   "score": 0.249
+   "hn": 14,
+   "intl": 0,
+   "score": 0.26
   },
   "groq": {
-   "dc": 13,
-   "clien": 0,
-   "hn": 19,
-   "score": 0.249
+   "dc": 22,
+   "hn": 18,
+   "intl": 0,
+   "score": 0.259
   },
-  "vrew": {
-   "dc": 50,
-   "clien": 0,
+  "lg-exaone": {
+   "dc": 128,
    "hn": 0,
-   "score": 0.22
+   "intl": 0,
+   "score": 0.252
   },
-  "voicevox": {
-   "dc": 48,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.218
+  "adobe-firefly": {
+   "dc": 76,
+   "hn": 1,
+   "intl": 0,
+   "score": 0.248
   },
-  "hf-yue2-music": {
-   "dc": 19,
-   "clien": 0,
-   "hn": 3,
-   "score": 0.215
+  "grok-imagine-video": {
+   "dc": 38,
+   "hn": 1,
+   "intl": 1,
+   "score": 0.248
   },
-  "microsoft-copilot": {
-   "dc": 8,
-   "clien": 0,
-   "hn": 13,
-   "score": 0.213
+  "google-flow-music": {
+   "dc": 25,
+   "hn": 6,
+   "intl": 0,
+   "score": 0.233
+  },
+  "qwen-chat-image": {
+   "dc": 20,
+   "hn": 8,
+   "intl": 0,
+   "score": 0.23
   },
   "huggingface-spaces-3d": {
-   "dc": 11,
-   "clien": 0,
-   "hn": 7,
-   "score": 0.21
+   "dc": 14,
+   "hn": 14,
+   "intl": 0,
+   "score": 0.229
   },
-  "google-ai-studio-voice": {
-   "dc": 13,
-   "clien": 0,
-   "hn": 5,
-   "score": 0.209
-  },
-  "typecast": {
-   "dc": 32,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.196
+  "huggingface-qwen-image": {
+   "dc": 15,
+   "hn": 8,
+   "intl": 0,
+   "score": 0.216
   },
   "vidu": {
+   "dc": 30,
+   "hn": 2,
+   "intl": 0,
+   "score": 0.214
+  },
+  "world-labs": {
+   "dc": 10,
+   "hn": 4,
+   "intl": 1,
+   "score": 0.213
+  },
+  "typecast": {
    "dc": 28,
-   "clien": 0,
+   "hn": 2,
+   "intl": 0,
+   "score": 0.211
+  },
+  "cursor": {
+   "dc": 56,
    "hn": 0,
-   "score": 0.189
+   "intl": 0,
+   "score": 0.21
+  },
+  "hf-yue2-music": {
+   "dc": 12,
+   "hn": 7,
+   "intl": 0,
+   "score": 0.201
+  },
+  "microsoft-copilot": {
+   "dc": 14,
+   "hn": 5,
+   "intl": 0,
+   "score": 0.199
+  },
+  "udio": {
+   "dc": 21,
+   "hn": 2,
+   "intl": 0,
+   "score": 0.196
+  },
+  "genspark": {
+   "dc": 39,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.191
   },
   "civitai": {
-   "dc": 25,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.182
+   "dc": 18,
+   "hn": 2,
+   "intl": 0,
+   "score": 0.189
   },
-  "fish-audio": {
-   "dc": 5,
-   "clien": 0,
-   "hn": 6,
-   "score": 0.166
+  "aiva": {
+   "dc": 8,
+   "hn": 9,
+   "intl": 0,
+   "score": 0.189
+  },
+  "venice": {
+   "dc": 16,
+   "hn": 2,
+   "intl": 0,
+   "score": 0.183
+  },
+  "pixverse": {
+   "dc": 16,
+   "hn": 0,
+   "intl": 1,
+   "score": 0.183
+  },
+  "meta-ai-image": {
+   "dc": 10,
+   "hn": 4,
+   "intl": 0,
+   "score": 0.177
   },
   "magnific": {
-   "dc": 8,
-   "clien": 0,
-   "hn": 2,
-   "score": 0.16
+   "dc": 24,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.167
+  },
+  "voicevox": {
+   "dc": 14,
+   "hn": 1,
+   "intl": 0,
+   "score": 0.163
+  },
+  "vrew": {
+   "dc": 19,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.155
+  },
+  "base44": {
+   "dc": 4,
+   "hn": 6,
+   "intl": 0,
+   "score": 0.147
   },
   "treblo": {
    "dc": 16,
-   "clien": 0,
    "hn": 0,
-   "score": 0.159
+   "intl": 0,
+   "score": 0.147
   },
-  "ollama": {
-   "dc": 3,
-   "clien": 0,
-   "hn": 9,
-   "score": 0.156
+  "clova-dubbing": {
+   "dc": 16,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.147
   },
-  "runway": {
-   "dc": 9,
-   "clien": 0,
+  "fish-audio": {
+   "dc": 10,
    "hn": 1,
-   "score": 0.152
+   "intl": 0,
+   "score": 0.147
   },
-  "google-flow-music": {
-   "dc": 13,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.148
-  },
-  "viggle": {
-   "dc": 13,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.148
-  },
-  "dreamina-image": {
-   "dc": 12,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.144
-  },
-  "huggingface-spaces-voice": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 10,
-   "score": 0.143
-  },
-  "seaart": {
-   "dc": 11,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.139
-  },
-  "ideogram": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 12,
-   "score": 0.126
-  },
-  "bolt": {
-   "dc": 3,
-   "clien": 0,
-   "hn": 3,
-   "score": 0.125
-  },
-  "huggingface-spaces-image": {
-   "dc": 3,
-   "clien": 0,
-   "hn": 3,
-   "score": 0.125
-  },
-  "udio": {
-   "dc": 8,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.123
-  },
-  "base44": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 5,
-   "score": 0.122
-  },
-  "venice": {
-   "dc": 7,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.116
-  },
-  "google-vids": {
-   "dc": 7,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.116
-  },
-  "clipchamp": {
-   "dc": 7,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.116
-  },
-  "duckai": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 8,
-   "score": 0.113
-  },
-  "hailuo": {
-   "dc": 2,
-   "clien": 1,
-   "hn": 1,
-   "score": 0.111
-  },
-  "arena": {
+  "remove-bg": {
    "dc": 6,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.109
-  },
-  "qoder": {
-   "dc": 5,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.1
-  },
-  "aiva": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 5,
-   "score": 0.1
-  },
-  "copilot-image": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 2,
-   "score": 0.099
+   "hn": 3,
+   "intl": 0,
+   "score": 0.146
   },
   "heygen": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 2,
-   "score": 0.099
-  },
-  "kilo-code": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 4,
-   "score": 0.093
-  },
-  "mureka": {
-   "dc": 4,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.09
+   "dc": 9,
+   "hn": 1,
+   "intl": 0,
+   "score": 0.142
   },
   "hunyuan3d": {
    "dc": 2,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.085
+   "hn": 3,
+   "intl": 1,
+   "score": 0.138
   },
-  "freebuff": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.085
-  },
-  "hf-ace-step-music": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.085
-  },
-  "stability-ai": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.085
-  },
-  "manus": {
-   "dc": 3,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.078
-  },
-  "bandlab": {
-   "dc": 3,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.078
-  },
-  "deevid": {
-   "dc": 3,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.078
-  },
-  "gemini-notebook-voice": {
-   "dc": 3,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.078
-  },
-  "perchance": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 6,
-   "score": 0.066
-  },
-  "bing": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.062
-  },
-  "meta-ai-image": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.062
-  },
-  "tencent-yuanbao": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.062
-  },
-  "leonardo": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.062
-  },
-  "tensor-art": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.062
-  },
-  "pollo-ai": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.062
-  },
-  "clova-dubbing": {
-   "dc": 2,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.062
-  },
-  "cartesia": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.062
-  },
-  "wan": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 4,
-   "score": 0.055
-  },
-  "remove-bg": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.039
+  "huggingface-spaces-image": {
+   "dc": 5,
+   "hn": 3,
+   "intl": 0,
+   "score": 0.138
   },
   "upscayl": {
-   "dc": 1,
-   "clien": 0,
+   "dc": 13,
    "hn": 0,
-   "score": 0.039
+   "intl": 0,
+   "score": 0.137
   },
-  "huggingchat-chat": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.039
+  "arena": {
+   "dc": 8,
+   "hn": 1,
+   "intl": 0,
+   "score": 0.137
   },
-  "cohere": {
-   "dc": 1,
-   "clien": 0,
+  "seaart": {
+   "dc": 12,
    "hn": 0,
-   "score": 0.039
+   "intl": 0,
+   "score": 0.133
+  },
+  "google-ai-studio-voice": {
+   "dc": 7,
+   "hn": 1,
+   "intl": 0,
+   "score": 0.131
+  },
+  "hf-ace-step-music": {
+   "dc": 3,
+   "hn": 4,
+   "intl": 0,
+   "score": 0.125
+  },
+  "poe": {
+   "dc": 9,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.119
+  },
+  "qoder": {
+   "dc": 4,
+   "hn": 2,
+   "intl": 0,
+   "score": 0.119
+  },
+  "stability-ai": {
+   "dc": 4,
+   "hn": 2,
+   "intl": 0,
+   "score": 0.119
+  },
+  "emergent": {
+   "dc": 2,
+   "hn": 5,
+   "intl": 0,
+   "score": 0.116
+  },
+  "recraft": {
+   "dc": 8,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.114
+  },
+  "perchance": {
+   "dc": 2,
+   "hn": 4,
+   "intl": 0,
+   "score": 0.11
+  },
+  "napkin": {
+   "dc": 7,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.108
+  },
+  "felo": {
+   "dc": 7,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.108
+  },
+  "tensor-art": {
+   "dc": 7,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.108
+  },
+  "elevenlabs-music": {
+   "dc": 3,
+   "hn": 0,
+   "intl": 1,
+   "score": 0.108
+  },
+  "hailuo": {
+   "dc": 7,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.108
+  },
+  "huggingface-spaces-voice": {
+   "dc": 3,
+   "hn": 2,
+   "intl": 0,
+   "score": 0.108
   },
   "google-stitch": {
-   "dc": 1,
-   "clien": 0,
+   "dc": 2,
+   "hn": 3,
+   "intl": 0,
+   "score": 0.102
+  },
+  "clipdrop": {
+   "dc": 6,
    "hn": 0,
-   "score": 0.039
+   "intl": 0,
+   "score": 0.101
+  },
+  "playground": {
+   "dc": 6,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.101
+  },
+  "nightcafe": {
+   "dc": 6,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.101
+  },
+  "pollo-ai": {
+   "dc": 6,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.101
+  },
+  "bandlab": {
+   "dc": 5,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.093
+  },
+  "viggle": {
+   "dc": 5,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.093
+  },
+  "clipchamp": {
+   "dc": 5,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.093
+  },
+  "lumo": {
+   "dc": 1,
+   "hn": 4,
+   "intl": 0,
+   "score": 0.089
+  },
+  "hyper3d": {
+   "dc": 4,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.083
+  },
+  "runway": {
+   "dc": 2,
+   "hn": 1,
+   "intl": 0,
+   "score": 0.08
+  },
+  "gamma": {
+   "dc": 3,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.072
   },
   "codebuddy": {
    "dc": 1,
-   "clien": 0,
    "hn": 0,
-   "score": 0.039
-  },
-  "pollinations": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.039
+   "intl": 1,
+   "score": 0.072
   },
   "hf-minimax-music3-music": {
    "dc": 1,
-   "clien": 0,
    "hn": 0,
-   "score": 0.039
+   "intl": 1,
+   "score": 0.072
   },
   "minimax-audio-music": {
    "dc": 1,
-   "clien": 0,
    "hn": 0,
-   "score": 0.039
+   "intl": 1,
+   "score": 0.072
+  },
+  "duckai": {
+   "dc": 0,
+   "hn": 7,
+   "intl": 0,
+   "score": 0.068
+  },
+  "ollama": {
+   "dc": 0,
+   "hn": 6,
+   "intl": 0,
+   "score": 0.064
+  },
+  "canva-image": {
+   "dc": 1,
+   "hn": 1,
+   "intl": 0,
+   "score": 0.059
+  },
+  "mureka": {
+   "dc": 2,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.057
+  },
+  "copilot-image": {
+   "dc": 0,
+   "hn": 4,
+   "intl": 0,
+   "score": 0.053
+  },
+  "freebuff": {
+   "dc": 0,
+   "hn": 3,
+   "intl": 0,
+   "score": 0.045
+  },
+  "hi3d": {
+   "dc": 1,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.036
+  },
+  "manus": {
+   "dc": 1,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.036
+  },
+  "cohere": {
+   "dc": 1,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.036
+  },
+  "kling-image": {
+   "dc": 1,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.036
+  },
+  "leonardo": {
+   "dc": 1,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.036
+  },
+  "moescape": {
+   "dc": 1,
+   "hn": 0,
+   "intl": 0,
+   "score": 0.036
   },
   "capcut": {
    "dc": 1,
-   "clien": 0,
    "hn": 0,
-   "score": 0.039
+   "intl": 0,
+   "score": 0.036
   },
-  "pixverse": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.039
-  },
-  "arena-video": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.039
-  },
-  "qwen-chat-video": {
-   "dc": 1,
-   "clien": 0,
-   "hn": 0,
-   "score": 0.039
-  },
-  "cursor": {
+  "cartesia": {
    "dc": 0,
-   "clien": 0,
    "hn": 2,
-   "score": 0.037
+   "intl": 0,
+   "score": 0.036
   },
-  "inception": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.024
-  },
-  "lumo": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.024
-  },
-  "google-jules": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.024
-  },
-  "v0": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.024
-  },
-  "arena-image": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.024
-  },
-  "aihorde": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 1,
-   "score": 0.024
-  },
-  "clipdrop": {
-   "dc": 0,
-   "clien": 0,
+  "gemini-notebook-voice": {
+   "dc": 1,
    "hn": 0,
-   "score": 0
+   "intl": 0,
+   "score": 0.036
   },
-  "gamma": {
+  "minimax-audio-voice": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
-   "score": 0
-  },
-  "hi3d": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 0,
-   "score": 0
-  },
-  "hyper3d": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 0,
-   "score": 0
+   "intl": 1,
+   "score": 0.036
   },
   "meta-sam3d-3d": {
    "dc": 0,
-   "clien": 0,
-   "hn": 0,
-   "score": 0
+   "hn": 1,
+   "intl": 0,
+   "score": 0.023
   },
-  "napkin": {
+  "inception": {
    "dc": 0,
-   "clien": 0,
-   "hn": 0,
-   "score": 0
+   "hn": 1,
+   "intl": 0,
+   "score": 0.023
+  },
+  "kilo-code": {
+   "dc": 0,
+   "hn": 1,
+   "intl": 0,
+   "score": 0.023
+  },
+  "huggingface-spaces-video": {
+   "dc": 0,
+   "hn": 1,
+   "intl": 0,
+   "score": 0.023
+  },
+  "deevid": {
+   "dc": 0,
+   "hn": 1,
+   "intl": 0,
+   "score": 0.023
   },
   "krea-3d": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "neural4d": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "3daistudio": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "makerworld": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "zoo": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "sorceress-3d": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "chatgpt-for-kakao": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "huggingchat-chat": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "hix": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "monica": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
-   "score": 0
-  },
-  "poe": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "ai21": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "agnes": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "bolt": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "google-ai-studio-code": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "google-jules": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "trae": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
-  "emergent": {
+  "v0": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "atoms": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "rovo-dev": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
-  "canva-image": {
+  "bing": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
-  "kling-image": {
+  "pollinations": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
-  "playground": {
+  "tencent-yuanbao": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
-  "recraft": {
+  "arena-image": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "dzine": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
-   "score": 0
-  },
-  "felo": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "flora": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "imagineart": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "lovart": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "mediaio": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
-   "score": 0
-  },
-  "moescape": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 0,
-   "score": 0
-  },
-  "nightcafe": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "raphael-ai": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "vheer": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "mistral-vibe-image": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "bandicam": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "aihorde": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "piclumen": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "reve": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "ltx-studio": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "easemate": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "myedit": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "craiyon": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
-   "score": 0
-  },
-  "elevenlabs-music": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "elevenlabs-sfx-music": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "mubert": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "musicgpt": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "youtube-dream-track-music": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "musicful": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "topmediai": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "happyshrimp": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "soundverse": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "soundful": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "loudly": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "tunee": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "tad": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "raomusic": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "adobe-firefly-video": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
-  "huggingface-spaces-video": {
+  "google-vids": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "meta-vibes-video": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "youtube-shorts-video": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "arena-video": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "pixelbin": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "wavespeed": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "wan": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "qwen-chat-video": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "coverr": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "creatify": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "aistudios": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "pippit": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "vmake": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "magic-hour": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "genra": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "freebeat": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "copilot-audio-expressions-voice": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "hume": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
-   "score": 0
-  },
-  "minimax-audio-voice": {
-   "dc": 0,
-   "clien": 0,
-   "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "openai-fm": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "vocalremover": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "luvvoice": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "ttsmaker": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "ttsmp3": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "ondoku": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "perso": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "vozo": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
    "score": 0
   },
   "noiz": {
    "dc": 0,
-   "clien": 0,
    "hn": 0,
+   "intl": 0,
+   "score": 0
+  },
+  "tts-ai-voice": {
+   "dc": 0,
+   "hn": 0,
+   "intl": 0,
    "score": 0
   }
  }

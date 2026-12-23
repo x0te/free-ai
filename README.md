@@ -12,7 +12,10 @@
 - `data/changelog.json` — 업데이트 로그
 - `scripts/build.mjs` — 정적 사이트 빌드 (의존성 없음)
 - `scripts/fetch-logos.mjs` — 공식 아이콘 수집
-- `scripts/hot.mjs` — 커뮤니티 언급량(디시·클리앙·HN)으로 화제성 🔥 계산
+- `scripts/hot.mjs` — 커뮤니티 언급량(디시·HN·해외 커뮤니티 피드)으로 화제성 🔥 계산
+- `scripts/check-sources.mjs` — 공식 출처를 열어 무료 조건 변화 기록 (`source-check.yml` 이 매일 `source-check` 브랜치에 올림)
+- `scripts/check-daily-update.mjs` — 그날 갱신이 없으면 실패 (`update-watch.yml`, 매일 23시 이후)
+- `docs/communities.md` — 나라별 커뮤니티 조사표
 - `.github/workflows/deploy.yml` — main 푸시 시 GitHub Pages 배포
 
 ```sh
