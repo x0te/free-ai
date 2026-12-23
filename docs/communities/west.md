@@ -1,12 +1,12 @@
 # 영어권·유럽 커뮤니티와 사이트
 
-2026-12-23 에 확인한 624곳. 주소와 수집 방식은 [data/sources/west.json](../../data/sources/west.json) 에 있고, 형식 설명은 `data/sources/README.md` 에 있다. 이미 `base.json` 에 있는 곳은 여기 다시 적지 않았다.
+2026-12-23 에 확인한 622곳. 주소와 수집 방식은 [data/sources/west.json](../../data/sources/west.json) 에 있고, 형식 설명은 `data/sources/README.md` 에 있다. 이미 `base.json` 에 있는 곳은 여기 다시 적지 않았다.
 
 ## 한눈에 보기
 
 | 나라 | 자동 수집 | 검색으로만 | Reddit |
 |---|---|---|---|
-| 🇺🇸 미국 | 88 | 18 | 78 |
+| 🇺🇸 미국 | 87 | 18 | 78 |
 | 🇬🇧 영국 | 14 | 6 | 3 |
 | 🇨🇦 캐나다 | 5 | 3 | 1 |
 | 🇦🇺 호주 | 11 | 1 | 1 |
@@ -16,30 +16,30 @@
 | 🇦🇹 오스트리아 | 9 | 3 | 2 |
 | 🇨🇭 스위스 | 10 | 5 | 3 |
 | 🇫🇷 프랑스 | 31 | 5 | 6 |
-| 🇧🇪 벨기에 | 6 | 2 | 1 |
+| 🇧🇪 벨기에 | 4 | 4 | 1 |
 | 🇳🇱 네덜란드 | 14 | 4 | 2 |
-| 🇪🇸 스페인 | 18 | 5 | 5 |
+| 🇪🇸 스페인 | 18 | 5 | 4 |
 | 🇮🇹 이탈리아 | 18 | 4 | 4 |
-| 🇵🇹 포르투갈 | 11 | 0 | 2 |
+| 🇵🇹 포르투갈 | 10 | 1 | 2 |
 | 🇵🇱 폴란드 | 19 | 2 | 1 |
-| 🇨🇿 체코 | 13 | 5 | 1 |
+| 🇨🇿 체코 | 12 | 6 | 1 |
 | 🇸🇪 스웨덴 | 10 | 3 | 2 |
 | 🇳🇴 노르웨이 | 5 | 4 | 2 |
 | 🇩🇰 덴마크 | 12 | 2 | 1 |
 | 🇫🇮 핀란드 | 9 | 3 | 2 |
-| 🇮🇸 아이슬란드 | 3 | 3 | 2 |
+| 🇮🇸 아이슬란드 | 2 | 4 | 2 |
 | 🇷🇴 루마니아 | 11 | 4 | 3 |
 | 🇭🇺 헝가리 | 15 | 2 | 3 |
-| 🇬🇷 그리스 | 11 | 5 | 1 |
+| 🇬🇷 그리스 | 10 | 6 | 1 |
 | 🇸🇰 슬로바키아 | 0 | 0 | 1 |
 | 🌐 여러 나라 | 6 | 0 | 0 |
-| **합계** | **390** | **100** | **134** |
+| **합계** | **383** | **106** | **133** |
 
 ## 확인한 방법
 
 - **자동 수집**: 우리 봇 이름으로 robots.txt 를 확인한 뒤 로그인 없이 피드나 공개 API 를 열어, 최근 60일 안의 글이 있는 곳만 넣었다. robots.txt 는 기계로 확인했고 사이트마다 약관을 따로 읽지는 않았다.
-- **검색으로만**: 첫 화면을 직접 열었거나, 직접 접속이 막히면 검색 결과에 그 사이트 글이 나오는 것을 확인했다. 막힌 이유는 `note` 에 있다.
-- **Reddit**: robots.txt 가 전부 금지해 열지 않았다. 공개 통계 사이트(GummySearch, subredditstats)에 페이지가 있는 이름만 넣었다. 회원 수는 예전 수치이고, 지금 글이 활발한지는 확인하지 않았다. API 키가 있어야 수집된다.
+- **검색으로만**: 첫 화면을 직접 열었거나, 직접 접속이 막히면 검색 결과에 그 사이트 글이 나오는 것을 확인했다. GitHub Actions 에서만 막혀 옮긴 곳도 있다. 막힌 이유는 `note` 에 있다.
+- **Reddit**: robots.txt 가 전부 금지해 열지 않았다. 공개 통계 사이트(GummySearch, subredditstats)에 페이지가 있는 이름만 넣었다. 회원 수는 예전 수치이고, 지금 글이 활발한지는 확인하지 않았다. 읽는 방법은 `data/sources/README.md` 에 있다.
 - **Mastodon**: 나라별 서버는 `local=true` 로 그 서버 이용자 글만 받는다. 이 값을 빼면 어느 서버든 같은 세계 글이 나온다. 글에 제목이 없어 RSS 대신 공개 API 를 쓴다.
 
 ## 볼 때 주의할 것
@@ -55,9 +55,10 @@
 검색어: `free AI`, `free credits`, `no credit card`
 
 - **이용자 글 (자동)**: [Hugging Face Forums](https://discuss.huggingface.co/) · [OpenAI Developer Community](https://community.openai.com/) · [Google AI Developers Forum](https://discuss.ai.google.dev/) · [Cursor Community Forum](https://forum.cursor.com/) · [n8n Community](https://community.n8n.io/) · [KVR Audio Forum](https://www.kvraudio.com/forum/) · [Blender Artists](https://blenderartists.org/) · [GenAI Stack Exchange](https://genai.stackexchange.com/) · [Medium #generative-ai](https://medium.com/tag/generative-ai) · [Medium #ai-tools](https://medium.com/tag/ai-tools) · [Tildes](https://tildes.net/) · [MetaFilter](https://www.metafilter.com/) · [ResetEra](https://www.resetera.com/) · [Lemmy.World Technology](https://lemmy.world/c/technology) · [sh.itjust.works LocalLLaMA](https://sh.itjust.works/c/localllama) · [Lemmy.World ChatGPT](https://lemmy.world/c/chatgpt) · [Programming.dev AI](https://programming.dev/c/auai) · [DEV #aitools](https://dev.to/t/aitools) · [Medium #free-ai-tools](https://medium.com/tag/free-ai-tools) · [Medium #ai-video-generator](https://medium.com/tag/ai-video-generator) · [Medium #ai-music](https://medium.com/tag/ai-music) · [Make Community](https://community.make.com/) · [Level1Techs](https://forum.level1techs.com/) · [Vercel Community](https://community.vercel.com/) · [Bubble Forum](https://forum.bubble.io/) · [sigmoid.social #AI](https://sigmoid.social/tags/AI) · [fosstodon.org #AI](https://fosstodon.org/tags/AI)
-- **기사·뉴스레터·도구 소개 (자동)**: [LessWrong](https://www.lesswrong.com/) · [Slashdot](https://slashdot.org/) · [AlternativeTo](https://alternativeto.net/) · [Aixploria (EN)](https://www.aixploria.com/en/) · [BetaList](https://betalist.com/) · [Giveaway of the Day](https://www.giveawayoftheday.com/) · [TechCrunch AI](https://techcrunch.com/category/artificial-intelligence/) · [The Verge AI](https://www.theverge.com/ai-artificial-intelligence) · [Ars Technica AI](https://arstechnica.com/ai/) · [MarkTechPost](https://www.marktechpost.com/) · [9to5Google](https://9to5google.com/) · [Android Authority](https://www.androidauthority.com/) · [BleepingComputer](https://www.bleepingcomputer.com/) · [MakeUseOf](https://www.makeuseof.com/) · [How-To Geek](https://www.howtogeek.com/) · [ZDNET AI](https://www.zdnet.com/topic/artificial-intelligence/) · [Decrypt](https://decrypt.co/) · [Simon Willison](https://simonwillison.net/) · [TestingCatalog](https://www.testingcatalog.com/) · [KDnuggets](https://www.kdnuggets.com/) · [No Film School](https://nofilmschool.com/) · [CineD](https://www.cined.com/) · [gHacks](https://www.ghacks.net/) · [Engadget](https://www.engadget.com/) · [Hugging Face Blog](https://huggingface.co/blog) · [Google AI Blog](https://blog.google/technology/ai/) · [OpenAI News](https://openai.com/news/) · [GitHub Blog AI](https://github.blog/ai-and-ml/) · [GitHub Changelog](https://github.blog/changelog/) · [Ben's Bites](https://www.bensbites.com/) · [The Rundown AI](https://www.therundown.ai/) · [TLDR AI](https://tldr.tech/ai) · [The Neuron](https://www.theneurondaily.com/) · [Latent Space](https://www.latent.space/) · [Last Week in AI](https://lastweekin.ai/) · [Import AI](https://importai.substack.com/) · [Interconnects](https://www.interconnects.ai/) · [One Useful Thing](https://www.oneusefulthing.org/) · [Creative Bloq](https://www.creativebloq.com/ai) · [Gizmodo](https://gizmodo.com.au/) · [ComfyUI Blog](https://blog.comfy.org/) · [Ollama Blog](https://ollama.com/blog) · [MacRumors](https://www.macrumors.com/) · [FreeCodeCamp](https://www.freecodecamp.org/news/) · [Tom's Guide](https://www.tomsguide.com/ai) · [PCWorld](https://www.pcworld.com/) · [Neowin](https://www.neowin.net/) · [Windows Central](https://www.windowscentral.com/) · [Lifehacker](https://lifehacker.com/) · [Unite.AI](https://www.unite.ai/) · [Google Developers Blog](https://developers.googleblog.com/) · [Google Labs](https://blog.google/technology/google-labs/) · [Replicate Blog](https://replicate.com/blog) · [Synthtopia](https://www.synthtopia.com/) · [CDM Create Digital Music](https://cdm.link/) · [Bedroom Producers Blog](https://bedroomproducersblog.com/) · [Digital Trends](https://www.digitaltrends.com/) · [AI Supremacy](https://www.ai-supremacy.com/) · [Mindstream](https://www.mindstream.news/) · [Creators' AI](https://thecreatorsai.com/) · [Hacker News Show HN (AI)](https://news.ycombinator.com/show)
+- **기사·뉴스레터·도구 소개 (자동)**: [LessWrong](https://www.lesswrong.com/) · [Slashdot](https://slashdot.org/) · [AlternativeTo](https://alternativeto.net/) · [Aixploria (EN)](https://www.aixploria.com/en/) · [BetaList](https://betalist.com/) · [Giveaway of the Day](https://www.giveawayoftheday.com/) · [TechCrunch AI](https://techcrunch.com/category/artificial-intelligence/) · [The Verge AI](https://www.theverge.com/ai-artificial-intelligence) · [Ars Technica AI](https://arstechnica.com/ai/) · [MarkTechPost](https://www.marktechpost.com/) · [9to5Google](https://9to5google.com/) · [Android Authority](https://www.androidauthority.com/) · [BleepingComputer](https://www.bleepingcomputer.com/) · [MakeUseOf](https://www.makeuseof.com/) · [How-To Geek](https://www.howtogeek.com/) · [ZDNET AI](https://www.zdnet.com/topic/artificial-intelligence/) · [Decrypt](https://decrypt.co/) · [Simon Willison](https://simonwillison.net/) · [TestingCatalog](https://www.testingcatalog.com/) · [KDnuggets](https://www.kdnuggets.com/) · [No Film School](https://nofilmschool.com/) · [CineD](https://www.cined.com/) · [gHacks](https://www.ghacks.net/) · [Engadget](https://www.engadget.com/) · [Hugging Face Blog](https://huggingface.co/blog) · [Google AI Blog](https://blog.google/technology/ai/) · [OpenAI News](https://openai.com/news/) · [GitHub Blog AI](https://github.blog/ai-and-ml/) · [GitHub Changelog](https://github.blog/changelog/) · [Ben's Bites](https://www.bensbites.com/) · [The Rundown AI](https://www.therundown.ai/) · [TLDR AI](https://tldr.tech/ai) · [The Neuron](https://www.theneurondaily.com/) · [Latent Space](https://www.latent.space/) · [Last Week in AI](https://lastweekin.ai/) · [Interconnects](https://www.interconnects.ai/) · [One Useful Thing](https://www.oneusefulthing.org/) · [Creative Bloq](https://www.creativebloq.com/ai) · [Gizmodo](https://gizmodo.com.au/) · [ComfyUI Blog](https://blog.comfy.org/) · [Ollama Blog](https://ollama.com/blog) · [MacRumors](https://www.macrumors.com/) · [FreeCodeCamp](https://www.freecodecamp.org/news/) · [Tom's Guide](https://www.tomsguide.com/ai) · [PCWorld](https://www.pcworld.com/) · [Neowin](https://www.neowin.net/) · [Windows Central](https://www.windowscentral.com/) · [Lifehacker](https://lifehacker.com/) · [Unite.AI](https://www.unite.ai/) · [Google Developers Blog](https://developers.googleblog.com/) · [Google Labs](https://blog.google/technology/google-labs/) · [Replicate Blog](https://replicate.com/blog) · [Synthtopia](https://www.synthtopia.com/) · [CDM Create Digital Music](https://cdm.link/) · [Bedroom Producers Blog](https://bedroomproducersblog.com/) · [Digital Trends](https://www.digitaltrends.com/) · [AI Supremacy](https://www.ai-supremacy.com/) · [Mindstream](https://www.mindstream.news/) · [Creators' AI](https://thecreatorsai.com/) · [Hacker News Show HN (AI)](https://news.ycombinator.com/show)
 - **Reddit**: r/ChatGPTPromptGenius · r/AI_Tools_Land · r/AIToolsPromptWorkflow · r/GenAI4all · r/aivideos · r/artificial · r/PromptEngineering · r/ChatGPTPro · r/GoogleGeminiAI · r/Anthropic · r/ClaudeCode · r/MistralAI · r/LocalLLM · r/ollama · r/LLMDevs · r/VeoAI · r/VEO3 · r/notebooklm · r/SoraAi · r/ideogramai · r/dalle2 · r/leonardoai · r/weirddalle · r/starryai · r/deepdream · r/sdforall · r/perchance · r/AI_Music · r/TextToSpeech · r/AudioAI · r/speechtech · r/riffusion · r/lovable · r/boltnewbuilders · r/v0_ · r/replit · r/GithubCopilot · r/windsurf · r/Codeium · r/codex · r/opencode · r/Trae_ai · r/kilocode · r/kiroIDE · r/CLine · r/Base44 · r/microsaas · r/AItoolsCatalog · r/AIPromptProgramming · r/sora · r/civitai · r/AdobeFirefly · r/NightCafe · r/nocode · r/coolgithubprojects · r/indiehackers · r/webdev · r/selfhosted · r/opensource · r/blender · r/aiHub · r/aigamedev · r/SillyTavernAI · r/MediaSynthesis · r/AIGeneratedArt · r/capcut · r/machinelearningnews · r/learnmachinelearning · r/HuggingFace · r/chrome_extensions · r/iosapps · r/androidapps · r/software · r/apphookup · r/content_marketing · r/Entrepreneur · r/NewTubers · r/VideoEditing
 - **검색으로만**:
+  - [Import AI](https://importai.substack.com/) — 뉴스레터. 확인 때 최근 글 20개 중 제목에 AI 20개. GitHub Actions 에서는 막힘 (HTTP 403)
   - [Slickdeals](https://slickdeals.net/) — 이용자 할인 정보. 직접 접속은 403, 검색에는 나옴
   - [Indie Hackers](https://www.indiehackers.com/) — 1인 개발자가 새 도구를 소개. 직접 접속은 403, 검색에는 나옴
   - [Toolify](https://www.toolify.ai/free-ai-tools) — 무료 AI 도구 분류 페이지가 따로 있음. 직접 접속은 403
@@ -69,7 +70,6 @@
   - [MicroLaunch](https://microlaunch.net/) — 새 제품 소개. 피드 없음
   - [TinyLaunch](https://www.tinylaunch.com/) — 새 제품 소개. 피드 없음
   - [SaaSHub](https://www.saashub.com/) — 서비스 비교·대안 찾기. 피드 없음
-  - [free-llm.com](https://free-llm.com/free-api) — 무료 LLM API 목록. 카드 필요 여부와 마지막 확인일을 적음
   - [Civitai Articles](https://civitai.com/articles) — 이미지·영상 모델 이용자 글. 피드 없음
   - [AppSumo](https://appsumo.com/) — 무료 배포·평생 이용권 행사. 피드 없음
   - [Hashnode #ai](https://hashnode.com/n/ai) — 개발자 블로그 모음. 피드 주소가 없어짐
@@ -216,10 +216,12 @@ Blog du Modérateur 가 도구별 무료 한도·상업 이용·워터마크를 
 
 검색어: `gratis AI`, `free AI`, `free credits`, `IA gratuite`
 
-- **이용자 글 (자동)**: [BeyondGaming](https://www.beyondgaming.be/) · [mastodon-belgium.be #AI](https://mastodon-belgium.be/tags/AI)
-- **기사·뉴스레터·도구 소개 (자동)**: [ITdaily](https://itdaily.be/) · [Clickx](https://www.clickx.be/) · [Gratis.be](https://www.gratis.be/) · [Techzine Europe](https://www.techzine.eu/)
+- **이용자 글 (자동)**: [mastodon-belgium.be #AI](https://mastodon-belgium.be/tags/AI)
+- **기사·뉴스레터·도구 소개 (자동)**: [ITdaily](https://itdaily.be/) · [Clickx](https://www.clickx.be/) · [Techzine Europe](https://www.techzine.eu/)
 - **Reddit**: r/belgium
 - **검색으로만**:
+  - [BeyondGaming](https://www.beyondgaming.be/) — 이용자 글. 확인 때 최근 글 20개 중 제목에 AI 0개. GitHub Actions 에서는 막힘 (HTTP 403)
+  - [Gratis.be](https://www.gratis.be/) — 기사. 확인 때 최근 글 15개 중 제목에 AI 0개. GitHub Actions 에서는 막힘 (HTTP 403)
   - [TechPulse](https://techpulse.be/) — 기술 매체. 직접 접속은 403, 검색에는 나옴
   - [Bloovi](https://www.bloovi.be/) — 창업·마케팅 매체. 피드 없음
 
@@ -246,7 +248,7 @@ ForoCoches 에 무료 IA 영상·이미지 글이 많지만 VPN·임시 메일�
 
 - **이용자 글 (자동)**: [Menéame](https://www.meneame.net/m/tecnología) · [masto.es #IA](https://masto.es/tags/IA) · [mastodon.social #InteligenciaArtificial](https://mastodon.social/tags/InteligenciaArtificial)
 - **기사·뉴스레터·도구 소개 (자동)**: [ElOtroLado](https://www.elotrolado.net/) · [WWWhat's new](https://wwwhatsnew.com/) · [Hipertextual](https://hipertextual.com/) · [ADSLZone](https://www.adslzone.net/) · [Microsiervos](https://www.microsiervos.com/) · [Computer Hoy](https://computerhoy.20minutos.es/) · [El Chapuzas Informático](https://elchapuzasinformatico.com/) · [Softzone](https://www.softzone.es/) · [HardZone](https://hardzone.es/) · [Linux Adictos](https://www.linuxadictos.com/) · [Gràffica](https://graffica.info/) · [El Androide Libre](https://www.elespanol.com/elandroidelibre/) · [Applesfera](https://www.applesfera.com/) · [Marketing4eCommerce](https://marketing4ecommerce.net/) · [Educación 3.0](https://www.educaciontrespuntocero.com/)
-- **Reddit**: r/InteligenciArtificial · r/programacion · r/es · r/askspain · r/taquerosprogramadores
+- **Reddit**: r/InteligenciArtificial · r/programacion · r/es · r/askspain
 - **검색으로만**:
   - [ForoCoches](https://forocoches.com/) — 스페인 최대 게시판. 무료 IA 영상·이미지 글이 많음. 직접 접속은 403
   - [Mediavida](https://www.mediavida.com/foro/) — 게임·개발 게시판. 직접 접속은 403, 검색에는 나옴
@@ -275,9 +277,10 @@ Pplware·4gnews·TugaTech 기사 위주다. 브라질 글이 함께 걸리므로
 
 검색어: `IA grátis`, `IA gratuita`
 
-- **이용자 글 (자동)**: [ZWAME](https://forum.zwame.pt/)
 - **기사·뉴스레터·도구 소개 (자동)**: [TugaTech](https://tugatech.com.pt/) · [Pplware](https://pplware.sapo.pt/) · [4gnews](https://4gnews.pt/) · [Leak](https://www.leak.pt/) · [SAPO Tek](https://tek.sapo.pt/) · [Mais Tecnologia](https://www.maistecnologia.com/) · [Shifter](https://shifter.pt/) · [Wintech](https://wintech.pt/) · [TecheNet](https://www.techenet.com/) · [Future Behind](https://www.futurebehind.com/)
 - **Reddit**: r/portugal · r/devpt
+- **검색으로만**:
+  - [ZWAME](https://forum.zwame.pt/) — 이용자 글. 확인 때 최근 글 20개 중 제목에 AI 3개. 첫 화면은 자동 접속이 막히지만 집 회선에서는 피드가 열림. GitHub Actions 에서는 막힘 (HTTP 403)
 
 ## 🇵🇱 폴란드
 
@@ -299,9 +302,10 @@ Pepper.pl 이 이 지역에서 가장 빠르다. 무료 AI API 와 한도 변경
 검색어: `AI zdarma`, `umělá inteligence zdarma`
 
 - **이용자 글 (자동)**: [mastodonczech.cz #AI](https://mastodonczech.cz/tags/AI) · [mastodon.social #umelainteligence](https://mastodon.social/tags/umelainteligence)
-- **기사·뉴스레터·도구 소개 (자동)**: [Root.cz](https://www.root.cz/) · [Root.cz zprávičky](https://www.root.cz/zpravicky/) · [AbcLinuxu](https://www.abclinuxu.cz/) · [Živě.cz](https://www.zive.cz/) · [Lupa.cz](https://www.lupa.cz/) · [CzechCrunch](https://cc.cz/) · [Svět Androida](https://www.svetandroida.cz/) · [Cnews](https://www.cnews.cz/) · [Diit](https://diit.cz/) · [Smartmania](https://smartmania.cz/) · [Mobilenet](https://mobilenet.cz/)
+- **기사·뉴스레터·도구 소개 (자동)**: [Root.cz](https://www.root.cz/) · [Root.cz zprávičky](https://www.root.cz/zpravicky/) · [Živě.cz](https://www.zive.cz/) · [Lupa.cz](https://www.lupa.cz/) · [CzechCrunch](https://cc.cz/) · [Svět Androida](https://www.svetandroida.cz/) · [Cnews](https://www.cnews.cz/) · [Diit](https://diit.cz/) · [Smartmania](https://smartmania.cz/) · [Mobilenet](https://mobilenet.cz/)
 - **Reddit**: r/czech
 - **검색으로만**:
+  - [AbcLinuxu](https://www.abclinuxu.cz/) — 소식·기사. 확인 때 최근 글 10개 중 제목에 AI 0개. 첫 화면은 자동 접속이 막히지만 집 회선에서는 피드가 열림. GitHub Actions 에서는 막힘 (HTTP 403)
   - [Webtrh](https://webtrh.cz/) — 웹 제작자·프리랜서 게시판. 피드 없음
   - [itnetwork.cz](https://www.itnetwork.cz/) — 개발 학습 커뮤니티. AI 도구 강좌가 있음. 피드 없음
   - [AI Crunch](https://aicrunch.cz/) — 체코어 AI 뉴스. 피드 없음
@@ -370,9 +374,10 @@ io-tech 게시판이 가장 크고 AI 글타래가 있다. "tekoäly" 로 검색
 
 검색어: `ókeypis gervigreind`, `gervigreind`
 
-- **기사·뉴스레터·도구 소개 (자동)**: [Vísir](https://www.visir.is/) · [mbl.is](https://www.mbl.is/) · [Viðskiptablaðið](https://vb.is/)
+- **기사·뉴스레터·도구 소개 (자동)**: [Vísir](https://www.visir.is/) · [mbl.is](https://www.mbl.is/)
 - **Reddit**: r/Iceland · r/borgartunsbrask
 - **검색으로만**:
+  - [Viðskiptablaðið](https://vb.is/) — 기사. 확인 때 최근 글 150개 중 제목에 AI 10개. 첫 화면은 자동 접속이 막히지만 집 회선에서는 피드가 열림. GitHub Actions 에서는 막힘 (HTTP 403)
   - [Vaktin spjallid.is](https://spjall.vaktin.is/) — 아이슬란드 IT 게시판. 무료 AI API 글이 있음. 직접 접속은 403, 검색에는 나옴
   - [Miðeind](https://mideind.is/) — 아이슬란드어 AI 회사. 피드 없음
   - [Ský](https://www.sky.is/) — 아이슬란드 IT 협회. 피드 없음
@@ -411,9 +416,10 @@ Insomnia.gr 가 가장 크지만 검색으로만 볼 수 있다. Techgear·Unbox
 
 검색어: `δωρεάν AI`, `δωρεάν τεχνητή νοημοσύνη`
 
-- **기사·뉴스레터·도구 소개 (자동)**: [TheLab.gr](https://www.thelab.gr/) · [myphone.gr](https://www.myphone.gr/) · [Techgear](https://www.techgear.gr/) · [Unboxholics](https://unboxholics.com/) · [PCsteps](https://www.pcsteps.gr/) · [SecNews](https://www.secnews.gr/) · [Digital Life](https://www.digitallife.gr/) · [Techmaniacs](https://techmaniacs.gr/) · [CNN Greece Tech](https://www.cnn.gr/tech) · [Techit.gr](https://www.techit.gr/) · [Startupper](https://startupper.gr/)
+- **기사·뉴스레터·도구 소개 (자동)**: [TheLab.gr](https://www.thelab.gr/) · [myphone.gr](https://www.myphone.gr/) · [Techgear](https://www.techgear.gr/) · [Unboxholics](https://unboxholics.com/) · [PCsteps](https://www.pcsteps.gr/) · [SecNews](https://www.secnews.gr/) · [Techmaniacs](https://techmaniacs.gr/) · [CNN Greece Tech](https://www.cnn.gr/tech) · [Techit.gr](https://www.techit.gr/) · [Startupper](https://startupper.gr/)
 - **Reddit**: r/greece
 - **검색으로만**:
+  - [Digital Life](https://www.digitallife.gr/) — 기사. 확인 때 최근 글 25개 중 제목에 AI 3개. GitHub Actions 에서는 막힘 (HTTP 403)
   - [Insomnia.gr](https://www.insomnia.gr/) — 그리스 최대 IT 커뮤니티. 직접 접속은 403, 검색에는 아주 잘 나옴
   - [ADSLgr](https://www.adslgr.com/) — 통신·IT 게시판. 직접 접속은 403, 검색에는 나옴
   - [iGuRu](https://iguru.gr/) — 보안·무료 도구 블로그. robots.txt 가 피드를 금지, 검색에는 나옴

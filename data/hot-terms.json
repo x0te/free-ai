@@ -1723,12 +1723,6 @@
       "Stable Audio"
     ]
   },
-  "zsky": {
-    "ko": [],
-    "en": [
-      "ZSky"
-    ]
-  },
   "free-ai-site": {
     "ko": [],
     "en": [
@@ -1739,12 +1733,6 @@
     "ko": [],
     "en": [
       "Bria AI"
-    ]
-  },
-  "fikra": {
-    "ko": [],
-    "en": [
-      "Fikra Code"
     ]
   },
   "sea-lion": {
@@ -1761,12 +1749,6 @@
       "Typhoon 2.5"
     ]
   },
-  "sarvam": {
-    "ko": [],
-    "en": [
-      "Sarvam AI"
-    ]
-  },
   "publicai": {
     "ko": [],
     "en": [
@@ -1779,18 +1761,6 @@
     "en": [
       "CLōD",
       "clod.io"
-    ]
-  },
-  "gonka-broker": {
-    "ko": [],
-    "en": [
-      "Gonka Broker"
-    ]
-  },
-  "dahl": {
-    "ko": [],
-    "en": [
-      "Dahl Inference"
     ]
   }
 }

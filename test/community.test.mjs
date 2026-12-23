@@ -8,7 +8,7 @@ import { parseJson, collectFeeds, isFreeAiPost, fillUrl } from '../scripts/lib/f
 import { collectReddit, redditUserAgent } from '../scripts/lib/reddit.mjs';
 import { collectArchive } from '../scripts/lib/reddit-archive.mjs';
 import { decodeBody } from '../scripts/lib/http.mjs';
-import { merge, countMentions, canonical } from '../scripts/collect-community.mjs';
+import { merge, countMentions, canonical, fitSummary, SUMMARY_BYTES } from '../scripts/collect-community.mjs';
 
 const src = (x = {}) => ({ name: 'A', country: 'KR', lang: 'ko', method: 'rss', url: ['https://a.example/rss'], home: 'https://a.example/', query: ['무료'], checked: '2026-12-23', ...x });
 
@@ -155,4 +155,20 @@ test('Reddit 아카이브: 서버 장애·429 면 그날 멈추고 다음 날 �
   const r = await collectArchive(subs, {}, { ...on, get: async () => ({ status: 429, body: '' }) });
   assert.deepEqual([r.requests, r.state.stopped], [1, 'HTTP 429 로 중단']);
   assert.equal((await collectArchive(subs, {}, { ...on, get: async () => ({ status: 200, body: '{"data": null}' }) })).requests, 5);
+});
+
+test('summary.md: 글이 많아도 크기 제한을 지키고 나라마다 고르게 담는다', () => {
+  const lines = (c, n) => Array.from({ length: n }, (_, i) => `- 12-23 ${c} ${i} ${'가'.repeat(100)} <https://example.com/${c}/${i}>`);
+  const many = (n) => Array.from({ length: 30 }, (_, i) => ({ title: `나라${i}`, lines: lines(`c${i}`, n), step: i ? 1 : 3, max: i ? 5 : 15 }));
+  const signalHead = ['', '## Reddit', ''];
+  const out = fitSummary({ head: ['# 제목'], groups: many(100), signalHead, signals: lines('r', 50) });
+  const size = Buffer.byteLength(out.join('\n') + '\n');
+  assert.ok(size <= SUMMARY_BYTES && size > SUMMARY_BYTES * 0.9, String(size));
+  assert.equal(out.filter((l) => l.startsWith('### ')).length, 30);
+  assert.ok(out.includes('## Reddit'));
+  assert.ok(out.filter((l) => l.includes(' c0 ')).length > out.filter((l) => l.includes(' c1 ')).length);
+  // 글이 적으면 전부 담고, 신호가 없으면 그 제목도 없다
+  const small = fitSummary({ head: ['# 제목'], groups: many(2).slice(0, 3), signalHead });
+  assert.equal(small.filter((l) => l.startsWith('- ')).length, 6);
+  assert.ok(small.includes('### 나라1 (2개 중 2개)') && !small.includes('## Reddit'));
 });

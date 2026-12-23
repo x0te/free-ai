@@ -190,8 +190,7 @@
     "name": "요즘IT",
     "country": "KR",
     "lang": "ko",
-    "method": "rss",
-    "url": "https://yozm.wishket.com/magazine/feed/",
+    "method": "search-only",
     "home": "https://yozm.wishket.com/magazine/",
     "query": [
       "무료 AI",
@@ -199,8 +198,7 @@
       "가입 크레딧"
     ],
     "checked": "2026-12-23",
-    "hot": false,
-    "note": "피드에 날짜가 없음. 확인 때 AI 제목 16/30건"
+    "note": "피드에 날짜가 없음. 확인 때 AI 제목 16/30건. GitHub Actions 에서는 막힘 (HTTP 405)"
   },
   {
     "name": "뽐뿌 쿠폰게시판",
@@ -220,29 +218,29 @@
     "name": "기글하드웨어",
     "country": "KR",
     "lang": "ko",
-    "method": "rss",
-    "url": "https://gigglehd.com/gg/rss",
+    "method": "search-only",
     "home": "https://gigglehd.com/gg/",
     "query": [
       "무료 AI",
       "공짜",
       "가입 크레딧"
     ],
-    "checked": "2026-12-23"
+    "checked": "2026-12-23",
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
   },
   {
     "name": "벨로그 (velog)",
     "country": "KR",
     "lang": "ko",
-    "method": "rss",
-    "url": "https://v3.velog.io/rss",
+    "method": "search-only",
     "home": "https://velog.io/",
     "query": [
       "무료 AI",
       "공짜",
       "가입 크레딧"
     ],
-    "checked": "2026-12-23"
+    "checked": "2026-12-23",
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
   },
   {
     "name": "서핏",
@@ -294,15 +292,15 @@
     "name": "서버포럼",
     "country": "KR",
     "lang": "ko",
-    "method": "rss",
-    "url": "https://svrforum.com/rss",
+    "method": "search-only",
     "home": "https://svrforum.com/",
     "query": [
       "무료 AI",
       "공짜",
       "가입 크레딧"
     ],
-    "checked": "2026-12-23"
+    "checked": "2026-12-23",
+    "note": "GitHub Actions 에서는 막힘 (피드가 아닌 응답)"
   },
   {
     "name": "벤처스퀘어",
@@ -1572,16 +1570,14 @@
     "name": "gagadget",
     "country": "UA",
     "lang": "uk",
-    "method": "rss",
-    "url": "https://gagadget.com/uk/rss/",
+    "method": "search-only",
     "home": "https://gagadget.com/uk/",
     "query": [
       "безкоштовно ШІ",
       "безкоштовна нейромережа"
     ],
     "checked": "2026-12-23",
-    "hot": false,
-    "note": "확인 때 AI 제목 7/57건"
+    "note": "확인 때 AI 제목 7/57건. GitHub Actions 에서는 막힘 (HTTP 403)"
   },
   {
     "name": "Replace.org.ua (форум програмістів)",
@@ -1600,15 +1596,14 @@
     "name": "Tokar",
     "country": "UA",
     "lang": "uk",
-    "method": "rss",
-    "url": "https://tokar.ua/feed",
+    "method": "search-only",
     "home": "https://tokar.ua/",
     "query": [
       "безкоштовно ШІ",
       "безкоштовна нейромережа"
     ],
     "checked": "2026-12-23",
-    "hot": false
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
   },
   {
     "name": "DEV #ukrainian",
@@ -3833,15 +3828,14 @@
     "name": "رقمي (Raqami TV)",
     "country": "SA",
     "lang": "ar",
-    "method": "rss",
-    "url": "https://www.raqamitv.com/feed/",
+    "method": "search-only",
     "home": "https://www.raqamitv.com/",
     "query": [
       "ذكاء اصطناعي مجاني",
       "مجانا"
     ],
     "checked": "2026-12-23",
-    "hot": false
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
   },
   {
     "name": "Arab News",
@@ -4357,15 +4351,14 @@
     "name": "גאדג'טי Gadgety",
     "country": "IL",
     "lang": "he",
-    "method": "rss",
-    "url": "https://www.gadgety.co.il/feed/",
+    "method": "search-only",
     "home": "https://www.gadgety.co.il/",
     "query": [
       "AI חינם",
       "בינה מלאכותית בחינם"
     ],
     "checked": "2026-12-23",
-    "hot": false
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
   },
   {
     "name": "Rotter",
@@ -4957,15 +4950,14 @@
     "name": "MobilityArena",
     "country": "NG",
     "lang": "en",
-    "method": "rss",
-    "url": "https://mobilityarena.com/feed/",
+    "method": "search-only",
     "home": "https://mobilityarena.com/",
     "query": [
       "free AI",
       "free credits"
     ],
     "checked": "2026-12-23",
-    "hot": false
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
   },
   {
     "name": "Pulse Nigeria",
@@ -5626,15 +5618,14 @@
     "name": "Yabiladi",
     "country": "MA",
     "lang": "fr",
-    "method": "rss",
-    "url": "https://www.yabiladi.com/rss/news.xml",
+    "method": "search-only",
     "home": "https://www.yabiladi.com/",
     "query": [
       "IA gratuite",
       "IA gratuit"
     ],
     "checked": "2026-12-23",
-    "hot": false
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
   },
   {
     "name": "العمق المغربي",

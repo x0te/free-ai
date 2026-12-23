@@ -4,17 +4,17 @@
 
 - **📡 자동 수집**: 공개 RSS·Atom. robots.txt 가 우리 봇에 허용하고, 로그인 없이 글이 나온 곳
 - **🔎 검색 전용**: 피드가 없거나 robots.txt·안내문이 자동 수집을 금지하는 곳. WebSearch 에 사이트 이름과 짧은 검색어로 본다
-- **Reddit**: 이름만 적었다. Reddit 은 열지 않았으므로 서브레딧이 살아 있는지는 확인하지 못했다. 공식 API 로 처음 읽을 때 없는 곳은 지운다
+- **Reddit**: 이름만 적었다. Reddit 은 열지 않았으므로 서브레딧이 살아 있는지는 확인하지 못했다. 수집 결과에서 계속 실패하는 곳은 지운다
 
-이용약관 전문을 사이트마다 읽지는 않았다. robots.txt 의 규칙과 안내문까지만 확인했다. GitHub Actions 에서도 열리는지는 병합 뒤 수집 결과로 확인한다.
+이용약관 전문을 사이트마다 읽지는 않았다. robots.txt 의 규칙과 안내문까지만 확인했다. GitHub Actions 에서 막힌 곳은 검색 전용으로 옮겼다 (2026-12-23 확인).
 
 ## 나라별 수
 
 | 나라 | 📡 자동 | 🔎 검색 | Reddit |
 |---|---|---|---|
-| 🇰🇷 한국 | 30 | 24 | 3 |
+| 🇰🇷 한국 | 26 | 28 | 3 |
 | 🇷🇺 러시아 | 30 | 13 | 3 |
-| 🇺🇦 우크라이나 | 12 | 6 | 1 |
+| 🇺🇦 우크라이나 | 10 | 8 | 1 |
 | 🇰🇿 카자흐스탄 | 9 | 6 | 1 |
 | 🇧🇷 브라질 | 19 | 9 | 2 |
 | 🇲🇽 멕시코 | 9 | 5 | 2 |
@@ -23,26 +23,26 @@
 | 🇨🇱 칠레 | 10 | 3 | 2 |
 | 🇵🇪 페루 | 6 | 6 | 1 |
 | 🇹🇷 터키 | 15 | 7 | 3 |
-| 🇸🇦 사우디 | 5 | 6 | 1 |
+| 🇸🇦 사우디 | 4 | 7 | 1 |
 | 🇦🇪 아랍에미리트 | 8 | 6 | 2 |
 | 🇪🇬 이집트 | 6 | 3 | 1 |
-| 🇮🇱 이스라엘 | 8 | 5 | 2 |
+| 🇮🇱 이스라엘 | 7 | 6 | 2 |
 | 🇮🇷 이란 | 14 | 3 | 2 |
-| 🇳🇬 나이지리아 | 13 | 3 | 1 |
+| 🇳🇬 나이지리아 | 12 | 4 | 1 |
 | 🇰🇪 케냐 | 11 | 3 | 2 |
 | 🇿🇦 남아프리카공화국 | 14 | 2 | 2 |
-| 🇲🇦 모로코 | 11 | 4 | 1 |
+| 🇲🇦 모로코 | 10 | 5 | 1 |
 | 🌍 여러 나라 | 3 | 5 | 0 |
-| **합계** | **252** | **127** | **35** |
+| **합계** | **242** | **137** | **35** |
 
 ## 🇰🇷 한국
 
 AI 전문 매체(AI타임스·AIPOST·더에이아이)와 PyTorchKR·틸노트가 새 소식이 빠르다. 무료 크레딧 후기는 지피터스에 많다. 뽐뿌 쿠폰게시판은 할인 쿠폰이 대부분이라 AI 글만 본다.
 
 - 검색어: `무료 AI`, `공짜`, `가입 크레딧`
-- 📡 커뮤니티: [루리웹 핫딜](https://bbs.ruliweb.com/market/board/1020) · [뽐뿌 쿠폰게시판](https://www.ppomppu.co.kr/zboard/zboard.php?id=coupon) · [기글하드웨어](https://gigglehd.com/gg/) · [벨로그 (velog)](https://velog.io/) · [서핏](https://www.surfit.io/) · [파이토치 한국 사용자 모임](https://discuss.pytorch.kr/) · [서버포럼](https://svrforum.com/) · [다모앙](https://damoang.net/) · [DEV #korean](https://dev.to/t/korean) · [틸노트](https://tilnote.io/)
-- 📡 뉴스·블로그: [디지털투데이](https://www.digitaltoday.co.kr/) · [전자신문](https://www.etnews.com/) · [전자신문 AI](https://www.etnews.com/) · [블로터](https://www.bloter.net/) · [AI타임스](https://www.aitimes.com/) · [인공지능신문](https://www.aitimes.kr/) · [한국경제 IT](https://www.hankyung.com/it) · [플래텀](https://platum.kr/) · [매일경제 IT](https://www.mk.co.kr/news/it/) · [서울경제 IT](https://www.sedaily.com/) · [루리웹 PC 뉴스](https://bbs.ruliweb.com/news/board/1003) · [요즘IT](https://yozm.wishket.com/magazine/) · [ZDNet Korea](https://zdnet.co.kr/) · [벤처스퀘어](https://www.venturesquare.net/) · [AIPOST](https://www.aipostkorea.com/) · [더에이아이](https://www.newstheai.com/) · [테크M](https://www.techm.kr/) · [보안뉴스](https://www.boannews.com/) · [테크42](https://www.tech42.co.kr/) · [디자인나침반](https://designcompass.org/)
-- 🔎 검색 전용: [OKKY](https://okky.kr/) · [지피터스 (GPTers)](https://www.gpters.org/) · [디스콰이엇](https://disquiet.io/) · [커리어리](https://careerly.co.kr/) · [인프런 커뮤니티](https://www.inflearn.com/community/questions) · [AI 코리아 커뮤니티](https://www.aikoreacommunity.com/) · [미코 (meeco)](https://meeco.kr/) · [SLR클럽](https://www.slrclub.com/) · [인벤](https://www.inven.co.kr/) · [82cook](https://www.82cook.com/) · [KBench](https://kbench.com/) · [브런치](https://brunch.co.kr/) · [AI 매터스](https://aimatters.co.kr/) · [바이라인네트워크](https://byline.network/) · [IT동아](https://it.donga.com/) · [ITWorld Korea](https://www.itworld.co.kr/) · [CIO Korea](https://www.cio.com/kr/) · [아웃스탠딩](https://outstanding.kr/) · [테크니들](https://techneedle.com/) · [디지털데일리](https://www.ddaily.co.kr/) · [티타임즈](https://www.ttimes.co.kr/) · [뉴닉](https://newneek.co/) · [위키독스](https://wikidocs.net/) · [아이보스](https://www.i-boss.co.kr/)
+- 📡 커뮤니티: [루리웹 핫딜](https://bbs.ruliweb.com/market/board/1020) · [뽐뿌 쿠폰게시판](https://www.ppomppu.co.kr/zboard/zboard.php?id=coupon) · [서핏](https://www.surfit.io/) · [파이토치 한국 사용자 모임](https://discuss.pytorch.kr/) · [다모앙](https://damoang.net/) · [DEV #korean](https://dev.to/t/korean) · [틸노트](https://tilnote.io/)
+- 📡 뉴스·블로그: [디지털투데이](https://www.digitaltoday.co.kr/) · [전자신문](https://www.etnews.com/) · [전자신문 AI](https://www.etnews.com/) · [블로터](https://www.bloter.net/) · [AI타임스](https://www.aitimes.com/) · [인공지능신문](https://www.aitimes.kr/) · [한국경제 IT](https://www.hankyung.com/it) · [플래텀](https://platum.kr/) · [매일경제 IT](https://www.mk.co.kr/news/it/) · [서울경제 IT](https://www.sedaily.com/) · [루리웹 PC 뉴스](https://bbs.ruliweb.com/news/board/1003) · [ZDNet Korea](https://zdnet.co.kr/) · [벤처스퀘어](https://www.venturesquare.net/) · [AIPOST](https://www.aipostkorea.com/) · [더에이아이](https://www.newstheai.com/) · [테크M](https://www.techm.kr/) · [보안뉴스](https://www.boannews.com/) · [테크42](https://www.tech42.co.kr/) · [디자인나침반](https://designcompass.org/)
+- 🔎 검색 전용: [OKKY](https://okky.kr/) · [지피터스 (GPTers)](https://www.gpters.org/) · [디스콰이엇](https://disquiet.io/) · [커리어리](https://careerly.co.kr/) · [인프런 커뮤니티](https://www.inflearn.com/community/questions) · [AI 코리아 커뮤니티](https://www.aikoreacommunity.com/) · [미코 (meeco)](https://meeco.kr/) · [SLR클럽](https://www.slrclub.com/) · [인벤](https://www.inven.co.kr/) · [82cook](https://www.82cook.com/) · [KBench](https://kbench.com/) · [브런치](https://brunch.co.kr/) · [AI 매터스](https://aimatters.co.kr/) · [바이라인네트워크](https://byline.network/) · [IT동아](https://it.donga.com/) · [ITWorld Korea](https://www.itworld.co.kr/) · [CIO Korea](https://www.cio.com/kr/) · [아웃스탠딩](https://outstanding.kr/) · [테크니들](https://techneedle.com/) · [디지털데일리](https://www.ddaily.co.kr/) · [티타임즈](https://www.ttimes.co.kr/) · [뉴닉](https://newneek.co/) · [위키독스](https://wikidocs.net/) · [아이보스](https://www.i-boss.co.kr/) · [요즘IT](https://yozm.wishket.com/magazine/) · [기글하드웨어](https://gigglehd.com/gg/) · [벨로그 (velog)](https://velog.io/) · [서버포럼](https://svrforum.com/)
 - Reddit: r/hanguk, r/Mogong, r/korea
 
 ## 🇷🇺 러시아
@@ -61,8 +61,8 @@ DOU 가 가장 큰 개발자 커뮤니티지만 robots.txt 부터 403 이라 넣
 
 - 검색어: `безкоштовно ШІ`, `безкоштовна нейромережа`
 - 📡 커뮤니티: [Replace.org.ua (форум програмістів)](https://replace.org.ua/) · [DEV #ukrainian](https://dev.to/t/ukrainian)
-- 📡 뉴스·블로그: [dev.ua](https://dev.ua/) · [HiTech.Expert](https://hitechexpert.top/) · [speka](https://speka.ua/) · [gagadget](https://gagadget.com/uk/) · [Tokar](https://tokar.ua/) · [NV Техно](https://techno.nv.ua/) · [hi-Tech.ua](https://hi-tech.ua/) · [Межа (mezha.net)](https://mezha.net/ua/) · [InternetUA](https://internetua.com/) · [Overclockers.ua](https://www.overclockers.ua/)
-- 🔎 검색 전용: [AIN](https://ain.ua/) · [Highload](https://highload.tech/uk/) · [Vector](https://vctr.media/ua/) · [Медіамейкер](https://mediamaker.me/) · [Linux.org.ua](https://linux.org.ua/) · [WebPromoExperts](https://webpromoexperts.net/blog/)
+- 📡 뉴스·블로그: [dev.ua](https://dev.ua/) · [HiTech.Expert](https://hitechexpert.top/) · [speka](https://speka.ua/) · [NV Техно](https://techno.nv.ua/) · [hi-Tech.ua](https://hi-tech.ua/) · [Межа (mezha.net)](https://mezha.net/ua/) · [InternetUA](https://internetua.com/) · [Overclockers.ua](https://www.overclockers.ua/)
+- 🔎 검색 전용: [AIN](https://ain.ua/) · [Highload](https://highload.tech/uk/) · [Vector](https://vctr.media/ua/) · [Медіамейкер](https://mediamaker.me/) · [Linux.org.ua](https://linux.org.ua/) · [WebPromoExperts](https://webpromoexperts.net/blog/) · [gagadget](https://gagadget.com/uk/) · [Tokar](https://tokar.ua/)
 - Reddit: r/ukraina
 
 ## 🇰🇿 카자흐스탄
@@ -145,8 +145,8 @@ R10.net 의 yapay-zeka 게시판에 무료 도구 글이 가장 많다. Donanım
 عالم التقنية 가 기술 전문이다. 정부 AI 소식은 SDAIA.
 
 - 검색어: `ذكاء اصطناعي مجاني`, `مجانا`, `free AI`, `free credits`
-- 📡 뉴스·블로그: [عالم التقنية](https://www.tech-wd.com/wd/) · [عكاظ (Okaz)](https://www.okaz.com.sa/) · [رقمي (Raqami TV)](https://www.raqamitv.com/) · [Arab News](https://www.arabnews.com/) · [Saudi Shopper](https://www.saudishopper.com.sa/)
-- 🔎 검색 전용: [سوالف سوفت (Swalif)](https://www.swalif.com/) · [سدايا (SDAIA)](https://sdaia.gov.sa/ar/) · [الشرق الأوسط — تقنية المعلومات](https://aawsat.com/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7) · [الاقتصادية](https://www.aleqt.com/) · [الموفر (Almowafir)](https://almowafir.com/) · [Leaders MENA](https://www.leaders-mena.com/)
+- 📡 뉴스·블로그: [عالم التقنية](https://www.tech-wd.com/wd/) · [عكاظ (Okaz)](https://www.okaz.com.sa/) · [Arab News](https://www.arabnews.com/) · [Saudi Shopper](https://www.saudishopper.com.sa/)
+- 🔎 검색 전용: [سوالف سوفت (Swalif)](https://www.swalif.com/) · [سدايا (SDAIA)](https://sdaia.gov.sa/ar/) · [الشرق الأوسط — تقنية المعلومات](https://aawsat.com/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7) · [الاقتصادية](https://www.aleqt.com/) · [الموفر (Almowafir)](https://almowafir.com/) · [Leaders MENA](https://www.leaders-mena.com/) · [رقمي (Raqami TV)](https://www.raqamitv.com/)
 - Reddit: r/saudiarabia
 
 ## 🇦🇪 아랍에미리트
@@ -173,8 +173,8 @@ Let's AI 가 무료 도구 글이 가장 많다. 이스라엘 회사 서비스(B
 
 - 검색어: `AI חינם`, `בינה מלאכותית בחינם`, `free AI`, `free credits`
 - 📡 커뮤니티: [Whatsup (פורומים)](https://whatsup.org.il/)
-- 📡 뉴스·블로그: [Ynet דיגיטל](https://www.ynet.co.il/digital) · [אינטרנט ישראל](https://internet-israel.com/) · [גאדג'טי Gadgety](https://www.gadgety.co.il/) · [Rotter](https://rotter.net/) · [mako דיגיטל](https://www.mako.co.il/nexter) · [וואלה טק](https://tech.walla.co.il/) · [Digital Whisper](https://www.digitalwhisper.co.il/)
-- 🔎 검색 전용: [Let's AI](https://letsai.co.il/) · [Geektime](https://www.geektime.co.il/) · [אנשים ומחשבים (PC)](https://www.pc.co.il/) · [כלכליסט טכנולוגיה](https://www.calcalist.co.il/calcalistech) · [CTech (Calcalist)](https://www.calcalistech.com/ctechnews)
+- 📡 뉴스·블로그: [Ynet דיגיטל](https://www.ynet.co.il/digital) · [אינטרנט ישראל](https://internet-israel.com/) · [Rotter](https://rotter.net/) · [mako דיגיטל](https://www.mako.co.il/nexter) · [וואלה טק](https://tech.walla.co.il/) · [Digital Whisper](https://www.digitalwhisper.co.il/)
+- 🔎 검색 전용: [Let's AI](https://letsai.co.il/) · [Geektime](https://www.geektime.co.il/) · [אנשים ומחשבים (PC)](https://www.pc.co.il/) · [כלכליסט טכנולוגיה](https://www.calcalist.co.il/calcalistech) · [CTech (Calcalist)](https://www.calcalistech.com/ctechnews) · [גאדג'טי Gadgety](https://www.gadgety.co.il/)
 - Reddit: r/Israel, r/ani_bm
 
 ## 🇮🇷 이란
@@ -193,13 +193,13 @@ Nairaland 가 가장 큰 게시판이고, Condia·TechCabal·Nairametrics 가 �
 
 - 검색어: `free AI`, `free credits`
 - 📡 커뮤니티: [DEV #nigeria](https://dev.to/t/nigeria)
-- 📡 뉴스·블로그: [TechCabal](https://techcabal.com/) · [Technext](https://technext24.com/) · [Legit.ng](https://www.legit.ng/business-economy/technology/) · [Condia](https://thecondia.com/) · [Naijaknowhow](https://naijaknowhow.net/) · [TechCity](https://www.techcityng.com/) · [Techeconomy](https://techeconomy.ng/) · [TechBooky](https://www.techbooky.com/) · [Nigeria Communications Week](https://www.nigeriacommunicationsweek.com.ng/) · [Nairametrics Tech](https://nairametrics.com/category/industries/tech-news/) · [MobilityArena](https://mobilityarena.com/) · [Pulse Nigeria](https://www.pulse.ng/)
-- 🔎 검색 전용: [Nairaland](https://www.nairaland.com/programming) · [Techpoint Africa](https://techpoint.africa/) · [Hashnode #nigeria](https://hashnode.com/n/nigeria)
+- 📡 뉴스·블로그: [TechCabal](https://techcabal.com/) · [Technext](https://technext24.com/) · [Legit.ng](https://www.legit.ng/business-economy/technology/) · [Condia](https://thecondia.com/) · [Naijaknowhow](https://naijaknowhow.net/) · [TechCity](https://www.techcityng.com/) · [Techeconomy](https://techeconomy.ng/) · [TechBooky](https://www.techbooky.com/) · [Nigeria Communications Week](https://www.nigeriacommunicationsweek.com.ng/) · [Nairametrics Tech](https://nairametrics.com/category/industries/tech-news/) · [Pulse Nigeria](https://www.pulse.ng/)
+- 🔎 검색 전용: [Nairaland](https://www.nairaland.com/programming) · [Techpoint Africa](https://techpoint.africa/) · [Hashnode #nigeria](https://hashnode.com/n/nigeria) · [MobilityArena](https://mobilityarena.com/)
 - Reddit: r/Nigeria
 
 ## 🇰🇪 케냐
 
-나이로비 개발자 글은 DEV #kenya 에 올라온다. Fikra Code 가 이 나라 서비스다.
+나이로비 개발자 글은 DEV #kenya 에 올라온다.
 
 - 검색어: `free AI`, `free credits`
 - 📡 커뮤니티: [DEV #kenya](https://dev.to/t/kenya)
@@ -223,8 +223,8 @@ MyBroadband 가 가장 크지만 직접 열면 막힌다. 자동 수집은 TechC
 
 - 검색어: `ذكاء اصطناعي مجاني`, `مجانا`, `IA gratuite`, `IA gratuit`
 - 📡 커뮤니티: [DEV #morocco](https://dev.to/t/morocco)
-- 📡 뉴스·블로그: [هسبريس (Hespress)](https://www.hespress.com/) · [Hespress FR](https://fr.hespress.com/) · [Challenge](https://www.challenge.ma/) · [Le Brief](https://www.lebrief.ma/) · [Bladi](https://www.bladi.net/) · [Consonews](https://consonews.ma/) · [Le360](https://fr.le360.ma/) · [Yabiladi](https://www.yabiladi.com/) · [العمق المغربي](https://al3omk.com/) · [Telquel](https://telquel.ma/)
-- 🔎 검색 전용: [Lesinfos.ma](https://www.lesinfos.ma/) · [Industrie du Maroc](https://industries.ma/) · [H24info](https://h24info.ma/) · [كود (Goud)](https://www.goud.ma/)
+- 📡 뉴스·블로그: [هسبريس (Hespress)](https://www.hespress.com/) · [Hespress FR](https://fr.hespress.com/) · [Challenge](https://www.challenge.ma/) · [Le Brief](https://www.lebrief.ma/) · [Bladi](https://www.bladi.net/) · [Consonews](https://consonews.ma/) · [Le360](https://fr.le360.ma/) · [العمق المغربي](https://al3omk.com/) · [Telquel](https://telquel.ma/)
+- 🔎 검색 전용: [Lesinfos.ma](https://www.lesinfos.ma/) · [Industrie du Maroc](https://industries.ma/) · [H24info](https://h24info.ma/) · [كود (Goud)](https://www.goud.ma/) · [Yabiladi](https://www.yabiladi.com/)
 - Reddit: r/Morocco
 
 ## 🌍 여러 나라

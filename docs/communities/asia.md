@@ -4,25 +4,25 @@
 
 - 📡 **자동 수집**: 로그인 없이 열리는 공개 RSS·Atom. robots.txt 가 우리 봇에 허용하는지 확인하고 실제로 글을 읽어 봤다. 약관은 사이트마다 따로 읽지 않았다
 - 🔎 **검색 전용**: 피드가 없거나 robots.txt 가 금지하거나 봇을 막는 곳. 직접 긁지 않고 검색에 걸린 글만 본다
-- **Reddit**: 공식 API 로만 읽는다. 여기서는 Reddit 을 열지 않았고 외부 목록과 검색 결과에서 이름만 확인했다
+- **Reddit**: 읽는 방법은 `data/sources/README.md` 에 있다. 여기서는 Reddit 을 열지 않았고 외부 목록과 검색 결과에서 이름만 확인했다
 
 | 나라 | 📡 자동 수집 | 🔎 검색 전용 | Reddit | 합계 |
 |---|---:|---:|---:|---:|
-| 🇨🇳 중국 | 33 | 26 | 1 | 60 |
+| 🇨🇳 중국 | 32 | 27 | 1 | 60 |
 | 🇯🇵 일본 | 36 | 9 | 1 | 46 |
-| 🇹🇼 대만 | 24 | 6 | 1 | 31 |
-| 🇭🇰 홍콩 | 8 | 7 | 0 | 15 |
-| 🇻🇳 베트남 | 18 | 6 | 1 | 25 |
-| 🇹🇭 태국 | 17 | 5 | 1 | 23 |
-| 🇮🇩 인도네시아 | 17 | 5 | 1 | 23 |
+| 🇹🇼 대만 | 21 | 9 | 1 | 31 |
+| 🇭🇰 홍콩 | 7 | 8 | 0 | 15 |
+| 🇻🇳 베트남 | 17 | 7 | 1 | 25 |
+| 🇹🇭 태국 | 16 | 6 | 1 | 23 |
+| 🇮🇩 인도네시아 | 15 | 7 | 1 | 23 |
 | 🇲🇾 말레이시아 | 12 | 3 | 1 | 16 |
 | 🇵🇭 필리핀 | 17 | 2 | 1 | 20 |
 | 🇸🇬 싱가포르 | 9 | 5 | 1 | 15 |
-| 🇮🇳 인도 | 23 | 7 | 2 | 32 |
-| 🇵🇰 파키스탄 | 14 | 4 | 1 | 19 |
-| 🇧🇩 방글라데시 | 12 | 3 | 1 | 16 |
+| 🇮🇳 인도 | 20 | 9 | 2 | 31 |
+| 🇵🇰 파키스탄 | 13 | 5 | 1 | 19 |
+| 🇧🇩 방글라데시 | 8 | 7 | 1 | 16 |
 | 🌐 여러 나라 | 0 | 1 | 0 | 1 |
-| **합계** | **240** | **89** | **13** | **342** |
+| **합계** | **223** | **105** | **13** | **341** |
 
 ## 🇨🇳 중국
 
@@ -30,7 +30,7 @@
 
 - **주의**: NodeSeek·hostloc·CSDN 에는 계정과 중계 키를 되파는 글이 섞여 있다.
 - **검색어**: `免费 AI`, `白嫖 AI`, `AI 免费额度`, `free AI`, `free AI credits`
-- 📡 **이용자 글**: [掘金](https://juejin.cn/) · [Ruby China](https://ruby-china.org/) · [NodeSeek](https://www.nodeseek.com/) · [HelloGitHub](https://hellogithub.com/) · [DEV #chinese](https://dev.to/t/chinese) · [DecoHack](https://decohack.com/) · [V2EX 추가 노드 (gemini·ai·localllm·cursor)](https://www.v2ex.com/go/gemini) · [TesterHome](https://testerhome.com/) · [LearnKu](https://learnku.com/) · [SegmentFault](https://segmentfault.com/) · [虫部落](https://www.chongbuluo.com/)
+- 📡 **이용자 글**: [掘金](https://juejin.cn/) · [Ruby China](https://ruby-china.org/) · [NodeSeek](https://www.nodeseek.com/) · [HelloGitHub](https://hellogithub.com/) · [DEV #chinese](https://dev.to/t/chinese) · [DecoHack](https://decohack.com/) · [V2EX 추가 노드 (gemini·ai·localllm·cursor)](https://www.v2ex.com/go/gemini) · [TesterHome](https://testerhome.com/) · [LearnKu](https://learnku.com/) · [SegmentFault](https://segmentfault.com/)
 - 📡 **뉴스·블로그·검색 피드**: [IT之家](https://www.ithome.com/) · [量子位](https://www.qbitai.com/) · [雷峰网](https://www.leiphone.com/) · [爱范儿](https://www.ifanr.com/) · [开源中国 OSCHINA](https://www.oschina.net/) · [Solidot](https://www.solidot.org/) · [cnBeta](https://www.cnbeta.com.tw/) · [小众软件](https://www.appinn.com/) · [阮一峰的网络日志](https://www.ruanyifeng.com/blog/) · [月光博客](https://www.williamlong.info/) · [钛媒体](https://www.tmtpost.com/) · [人人都是产品经理](https://www.woshipm.com/) · [什么值得买](https://www.smzdm.com/) · [宝玉的分享](https://baoyu.io/) · [智东西](https://zhidx.com/) · [蓝点网](https://www.landiannews.com/) · [A姐分享](https://www.ahhhhfs.com/) · [站长之家](https://www.chinaz.com/) · [Readhub](https://readhub.cn/) · [虎嗅](https://www.huxiu.com/) · [小互 XiaoHu.AI](https://xiaohu.ai/) · [80aj](https://www.80aj.com/)
 - **Reddit**: r/China
 
@@ -62,6 +62,7 @@
 | [GitHub chatanywhere/GPT_API_free](https://github.com/chatanywhere/GPT_API_free) | 무료 API 안내 저장소. 제3자 중계이므로 단서로만 |
 | [GitHub ruanyf/weekly](https://github.com/ruanyf/weekly) | 이용자가 올린 도구 추천(Issues) |
 | [Telegram ChatGPT / AI新闻聚合](https://t.me/s/AI_News_CN) | 공개 채널 웹 보기 |
+| [虫部落](https://www.chongbuluo.com/) | 이용자 글. GitHub Actions 에서는 막힘 (HTTP 403) |
 
 ## 🇯🇵 일본
 
@@ -90,7 +91,7 @@
 **免費資源網路社群**이 가장 알차다. 무료 서비스만 소개하는 블로그다. **電腦玩物·硬是要學·重灌狂人·電腦學習園地**는 무료 도구 사용기를 자주 올린다. PTT AI 板은 RSS 가 열리지만 전에 GitHub Actions 에서 거부된 적이 있다.
 
 - **검색어**: `免費 AI`, `AI 免費額度`, `free AI`, `free AI credits`
-- 📡 **이용자 글**: [iT 邦幫忙](https://ithelp.ithome.com.tw/) · [PTT MobileComm 板](https://www.ptt.cc/bbs/MobileComm/index.html) · [PTT Soft_Job 板](https://www.ptt.cc/bbs/Soft_Job/index.html) · [PTT AI 板 RSS](https://www.ptt.cc/bbs/AI/index.html) · [PTT Lifeismoney 板](https://www.ptt.cc/bbs/Lifeismoney/index.html)
+- 📡 **이용자 글**: [iT 邦幫忙](https://ithelp.ithome.com.tw/) · [PTT Lifeismoney 板](https://www.ptt.cc/bbs/Lifeismoney/index.html)
 - 📡 **뉴스·블로그·검색 피드**: [iThome 臺灣](https://www.ithome.com.tw/) · [T客邦](https://www.techbang.com/) · [電腦王阿達](https://www.kocpc.com.tw/) · [電腦玩物](https://www.playpcesor.com/) · [重灌狂人](https://briian.com/) · [硬是要學](https://www.soft4fun.net/) · [科技新報](https://technews.tw/) · [巴哈姆特](https://forum.gamer.com.tw/) · [TechOrange 科技報橘](https://techorange.com/) · [瘋先生](https://mrmad.com.tw/) · [綠色工廠](https://www.azofreeware.com/) · [就是教不落](https://steachs.com/) · [果仁](https://applealmond.com/) · [癮科技 Cool3c](https://www.cool3c.com/) · [電腦學習園地 PCRookie](https://pcrookie.com/) · [INSIDE](https://www.inside.com.tw/) · [哇哇3C日誌](https://ez3c.tw/) · [黑暗執行緒](https://blog.darkthread.net/) · [免費資源網路社群](https://free.com.tw/)
 - **Reddit**: r/taiwan
 
@@ -102,6 +103,9 @@
 | [數位時代](https://www.bnext.com.tw/) | 피드 없음 |
 | [自由時報 3C](https://3c.ltn.com.tw/) | 피드 없음 |
 | [台灣人工智慧學校](https://aiacademy.tw/) | 피드가 비어 있음 |
+| [PTT MobileComm 板](https://www.ptt.cc/bbs/MobileComm/index.html) | 이용자 글. GitHub Actions 에서는 막힘 (HTTP 403) |
+| [PTT Soft_Job 板](https://www.ptt.cc/bbs/Soft_Job/index.html) | 이용자 글. GitHub Actions 에서는 막힘 (HTTP 403) |
+| [PTT AI 板](https://www.ptt.cc/bbs/AI/index.html) | 이용자 글. GitHub Actions 에서는 막힘 (HTTP 403) |
 
 ## 🇭🇰 홍콩
 
@@ -109,7 +113,7 @@
 
 - **주의**: 홍콩은 OpenAI·Anthropic·Google 일부 서비스가 막혀 있어 VPN 이야기가 많다. VPN 이 필요한 방법은 싣지 않는다.
 - **검색어**: `免費 AI`, `AI 免費額度`
-- 📡 **뉴스·블로그·검색 피드**: [unwire.hk](https://unwire.hk/) · [PCM](https://www.pcmarket.com.hk/) · [New MobileLife](https://www.newmobilelife.com/) · [Qooah](https://qooah.com/) · [TechRitual](https://www.techritual.com/) · [UNIKO's Hardware](https://unikoshardware.com/) · [TechApple](https://www.techapple.com/) · [HKEPC](https://www.hkepc.com/)
+- 📡 **뉴스·블로그·검색 피드**: [unwire.hk](https://unwire.hk/) · [PCM](https://www.pcmarket.com.hk/) · [New MobileLife](https://www.newmobilelife.com/) · [Qooah](https://qooah.com/) · [TechRitual](https://www.techritual.com/) · [UNIKO's Hardware](https://unikoshardware.com/) · [TechApple](https://www.techapple.com/)
 
 | 🔎 검색 전용 | 메모 |
 |---|---|
@@ -120,6 +124,7 @@
 | [JetSo.com 全民搵著數](https://www.jetso.com/) | 혜택 정보 |
 | [著數網 GetJetso](https://www.getjetso.com/) | 혜택 정보. 피드가 비어 있음 |
 | [HKITBLOG](https://www.hkitblog.com/) | 피드 없음 |
+| [HKEPC](https://www.hkepc.com/) | 언론·블로그 글. 첫 화면은 봇을 막지만 집 회선에서는 피드가 열린다. GitHub Actions 에서는 막힘 (HTTP 403) |
 
 ## 🇻🇳 베트남
 
@@ -128,7 +133,7 @@
 - **주의**: VOZ·Anonyviet 에는 여러 계정으로 한도를 피하는 방법이 올라오기도 한다. 그런 방법은 싣지 않는다.
 - **검색어**: `AI miễn phí`, `free AI`, `free AI credits`
 - 📡 **이용자 글**: [VnReview](https://vnreview.vn/) · [Daynhauhoc](https://daynhauhoc.com/) · [DEV #vietnam](https://dev.to/t/vietnam) · [VOZ Điểm báo](https://voz.vn/f/diem-bao.33/) · [VOZ Phần mềm](https://voz.vn/f/phan-mem.13/)
-- 📡 **뉴스·블로그·검색 피드**: [GenK](https://genk.vn/) · [Quantrimang](https://quantrimang.com/) · [Sforum CellphoneS](https://cellphones.com.vn/sforum/) · [Dân trí Công nghệ](https://dantri.com.vn/cong-nghe.htm) · [Thanh Niên Công nghệ](https://thanhnien.vn/cong-nghe.htm) · [Tuổi Trẻ Công nghệ](https://tuoitre.vn/cong-nghe.htm) · [ITviec Blog](https://itviec.com/blog/) · [Anonyviet](https://anonyviet.com/) · [Znews Công nghệ](https://znews.vn/cong-nghe.html) · [VietTimes](https://viettimes.vn/) · [Blog Chia Sẻ Kiến Thức](https://blogchiasekienthuc.com/) · [VTV Công nghệ](https://vtv.vn/cong-nghe.htm) · [Quantrimang AI](https://quantrimang.com/ai)
+- 📡 **뉴스·블로그·검색 피드**: [GenK](https://genk.vn/) · [Quantrimang](https://quantrimang.com/) · [Sforum CellphoneS](https://cellphones.com.vn/sforum/) · [Dân trí Công nghệ](https://dantri.com.vn/cong-nghe.htm) · [Thanh Niên Công nghệ](https://thanhnien.vn/cong-nghe.htm) · [Tuổi Trẻ Công nghệ](https://tuoitre.vn/cong-nghe.htm) · [ITviec Blog](https://itviec.com/blog/) · [Anonyviet](https://anonyviet.com/) · [Znews Công nghệ](https://znews.vn/cong-nghe.html) · [VietTimes](https://viettimes.vn/) · [VTV Công nghệ](https://vtv.vn/cong-nghe.htm) · [Quantrimang AI](https://quantrimang.com/ai)
 - **Reddit**: r/vietnam
 
 | 🔎 검색 전용 | 메모 |
@@ -139,6 +144,7 @@
 | [Download.vn](https://download.vn/) | 소프트웨어 안내. 피드 없음 |
 | [Taimienphi.vn](https://taimienphi.vn/) | 무료 소프트웨어 안내. 피드 없음 |
 | [Thủ Thuật Phần Mềm](https://thuthuatphanmem.vn/) | 피드 없음 |
+| [Blog Chia Sẻ Kiến Thức](https://blogchiasekienthuc.com/) | 언론·블로그 글. GitHub Actions 에서는 막힘 (HTTP 403) |
 
 ## 🇹🇭 태국
 
@@ -146,7 +152,7 @@
 
 - **검색어**: `AI ฟรี`, `เครดิตฟรี AI`, `free AI`, `free AI credits`
 - 📡 **이용자 글**: [DEV #thai](https://dev.to/t/thai) · [DEV #thailand](https://dev.to/t/thailand)
-- 📡 **뉴스·블로그·검색 피드**: [Beartai](https://www.beartai.com/) · [Techsauce](https://techsauce.co/) · [IT24Hrs](https://www.it24hrs.com/) · [NotebookSPEC](https://notebookspec.com/) · [Flashfly](https://www.flashfly.net/wp/) · [AppDisqus](https://www.appdisqus.com/) · [Skooldio Blog](https://blog.skooldio.com/) · [iMoD](https://www.iphonemod.net/) · [Sanook Hitech](https://www.sanook.com/hitech/) · [TechOffside](https://www.techoffside.com/) · [BorntoDev](https://www.borntodev.com/) · [thumbsup](https://www.thumbsup.in.th/) · [Brand Inside](https://brandinside.asia/) · [somkiat.cc](https://www.somkiat.cc/) · [DroidSans](https://droidsans.com/)
+- 📡 **뉴스·블로그·검색 피드**: [Beartai](https://www.beartai.com/) · [Techsauce](https://techsauce.co/) · [IT24Hrs](https://www.it24hrs.com/) · [NotebookSPEC](https://notebookspec.com/) · [Flashfly](https://www.flashfly.net/wp/) · [AppDisqus](https://www.appdisqus.com/) · [Skooldio Blog](https://blog.skooldio.com/) · [iMoD](https://www.iphonemod.net/) · [Sanook Hitech](https://www.sanook.com/hitech/) · [TechOffside](https://www.techoffside.com/) · [BorntoDev](https://www.borntodev.com/) · [thumbsup](https://www.thumbsup.in.th/) · [Brand Inside](https://brandinside.asia/) · [somkiat.cc](https://www.somkiat.cc/)
 - **Reddit**: r/thailand
 
 | 🔎 검색 전용 | 메모 |
@@ -156,6 +162,7 @@
 | [ThaiSEOBoard](https://www.thaiseoboard.com/) | 웹마스터 포럼. 피드 없음 |
 | [ปันโปร Punpro](https://www.punpro.com/) | 혜택 정보 |
 | [OverclockZone](https://www.overclockzone.com/) | 피드 없음 |
+| [DroidSans](https://droidsans.com/) | 언론·블로그 글. GitHub Actions 에서는 막힘 (HTTP 403) |
 
 ## 🇮🇩 인도네시아
 
@@ -164,7 +171,7 @@
 - **주의**: 목록 글은 1~2년 지난 수치가 많다.
 - **검색어**: `AI gratis`, `kredit gratis AI`, `free AI`, `free AI credits`
 - 📡 **이용자 글**: [DiskusiWebHosting](https://www.diskusiwebhosting.com/) · [Ads.id](https://ads.id/forums/)
-- 📡 **뉴스·블로그·검색 피드**: [DailySocial](https://dailysocial.id/) · [Jagat Review](https://www.jagatreview.com/) · [detikInet](https://inet.detik.com/) · [Antara Tekno](https://www.antaranews.com/tekno) · [CNN Indonesia Teknologi](https://www.cnnindonesia.com/teknologi) · [CNBC Indonesia Tech](https://www.cnbcindonesia.com/tech) · [Dicoding Blog](https://www.dicoding.com/blog/) · [Hybrid.co.id](https://hybrid.co.id/) · [WinPoin](https://winpoin.com/) · [Murdockcruz](https://murdockcruz.com/) · [Liputan6 Tekno](https://www.liputan6.com/tekno) · [Nesabamedia](https://www.nesabamedia.com/) · [Telset](https://telset.id/) · [Gizmologi](https://gizmologi.id/) · [Androbuntu](https://androbuntu.com/)
+- 📡 **뉴스·블로그·검색 피드**: [DailySocial](https://dailysocial.id/) · [Jagat Review](https://www.jagatreview.com/) · [Antara Tekno](https://www.antaranews.com/tekno) · [CNN Indonesia Teknologi](https://www.cnnindonesia.com/teknologi) · [CNBC Indonesia Tech](https://www.cnbcindonesia.com/tech) · [Hybrid.co.id](https://hybrid.co.id/) · [WinPoin](https://winpoin.com/) · [Murdockcruz](https://murdockcruz.com/) · [Liputan6 Tekno](https://www.liputan6.com/tekno) · [Nesabamedia](https://www.nesabamedia.com/) · [Telset](https://telset.id/) · [Gizmologi](https://gizmologi.id/) · [Androbuntu](https://androbuntu.com/)
 - **Reddit**: r/indonesia
 
 | 🔎 검색 전용 | 메모 |
@@ -174,6 +181,8 @@
 | [Kompas Tekno](https://tekno.kompas.com/) | 피드 없음 |
 | [Suara Tekno](https://www.suara.com/tekno) | 피드 없음 |
 | [Codepolitan](https://www.codepolitan.com/) | 개발자 학습 커뮤니티 |
+| [detikInet](https://inet.detik.com/) | 언론·블로그 글. GitHub Actions 에서는 막힘 (robots.txt 확인 실패) |
+| [Dicoding Blog](https://www.dicoding.com/blog/) | 언론·블로그 글. GitHub Actions 에서는 막힘 (HTTP 405) |
 
 ## 🇲🇾 말레이시아
 
@@ -230,8 +239,8 @@
 
 - **주의**: 통신사 결합 무료(Jio·Airtel 등)와 인도 한정 행사는 싣지 않는다.
 - **검색어**: `free AI`, `free AI credits`, `फ्री AI`, `मुफ्त AI`
-- 📡 **이용자 글**: [DEV #india](https://dev.to/t/india) · [TechEnclave](https://techenclave.com/)
-- 📡 **뉴스·블로그·검색 피드**: [Analytics India Magazine](https://analyticsindiamag.com/) · [Analytics Vidhya](https://www.analyticsvidhya.com/blog/) · [Gadgets 360](https://www.gadgets360.com/) · [TechPP](https://techpp.com/) · [Digital Inspiration (labnol)](https://www.labnol.org/) · [Inc42](https://inc42.com/) · [Indian Express Technology](https://indianexpress.com/section/technology/) · [The Hindu Technology](https://www.thehindu.com/sci-tech/technology/) · [Amar Ujala Tech](https://www.amarujala.com/technology) · [FoneArena](https://www.fonearena.com/blog/) · [TelecomTalk](https://telecomtalk.info/) · [Trak.in](https://trak.in/) · [Hindustan Times Tech](https://www.hindustantimes.com/technology) · [Mint AI](https://www.livemint.com/technology) · [News18 Tech](https://www.news18.com/tech/) · [Indian Express AI](https://indianexpress.com/section/technology/artificial-intelligence/) · [Economic Times Tech](https://economictimes.indiatimes.com/tech) · [Guiding Tech](https://www.guidingtech.com/) · [GrabOn Indulge](https://www.grabon.in/indulge/) · [Navbharat Times Tech](https://navbharattimes.indiatimes.com/tech) · [News18 Hindi Tech](https://hindi.news18.com/news/tech/)
+- 📡 **이용자 글**: [DEV #india](https://dev.to/t/india)
+- 📡 **뉴스·블로그·검색 피드**: [Analytics India Magazine](https://analyticsindiamag.com/) · [Analytics Vidhya](https://www.analyticsvidhya.com/blog/) · [Gadgets 360](https://www.gadgets360.com/) · [TechPP](https://techpp.com/) · [Digital Inspiration (labnol)](https://www.labnol.org/) · [Inc42](https://inc42.com/) · [The Hindu Technology](https://www.thehindu.com/sci-tech/technology/) · [Amar Ujala Tech](https://www.amarujala.com/technology) · [FoneArena](https://www.fonearena.com/blog/) · [TelecomTalk](https://telecomtalk.info/) · [Trak.in](https://trak.in/) · [Hindustan Times Tech](https://www.hindustantimes.com/technology) · [Mint AI](https://www.livemint.com/technology) · [News18 Tech](https://www.news18.com/tech/) · [Economic Times Tech](https://economictimes.indiatimes.com/tech) · [Guiding Tech](https://www.guidingtech.com/) · [GrabOn Indulge](https://www.grabon.in/indulge/) · [Navbharat Times Tech](https://navbharattimes.indiatimes.com/tech) · [News18 Hindi Tech](https://hindi.news18.com/news/tech/)
 - **Reddit**: r/india, r/indiandevs
 
 | 🔎 검색 전용 | 메모 |
@@ -241,8 +250,10 @@
 | [MediaNama](https://www.medianama.com/) | robots.txt 가 피드를 금지 |
 | [GeeksforGeeks](https://www.geeksforgeeks.org/) | 피드가 비어 있음 |
 | [Hasgeek](https://hasgeek.com/) | 개발자 행사 커뮤니티 |
-| [Hashnode #ai](https://hashnode.com/n/ai) | 개발자 블로그. 피드 없음 |
 | [Dealsmagnet](https://www.dealsmagnet.com/) | 혜택 정보 |
+| [Indian Express Technology](https://indianexpress.com/section/technology/) | 언론·블로그 글. GitHub Actions 에서는 막힘 (HTTP 403) |
+| [Indian Express AI](https://indianexpress.com/section/technology/artificial-intelligence/) | 언론·블로그 글. GitHub Actions 에서는 막힘 (HTTP 403) |
+| [TechEnclave](https://techenclave.com/) | 이용자 글. GitHub Actions 에서는 막힘 (HTTP 403) |
 
 ## 🇵🇰 파키스탄
 
@@ -251,7 +262,7 @@
 - **주의**: 현지 한정 행사가 많다.
 - **검색어**: `free AI`, `free AI credits`, `مفت اے آئی`
 - 📡 **이용자 글**: [DEV #pakistan](https://dev.to/t/pakistan)
-- 📡 **뉴스·블로그·검색 피드**: [ProPakistani](https://propakistani.pk/) · [TechJuice](https://www.techjuice.pk/) · [Phoneworld](https://www.phoneworld.com.pk/) · [Dawn Tech](https://www.dawn.com/tech) · [ResearchSnipers](https://researchsnipers.com/) · [TechX Pakistan](https://techx.pk/) · [Express News (اردو) Science](https://www.express.pk/science/) · [Startup Pakistan](https://startuppakistan.com.pk/) · [INCPak](https://www.incpak.com/) · [Express Tribune Tech](https://tribune.com.pk/technology) · [Business Recorder Tech](https://www.brecorder.com/technology) · [Digital Pakistan](https://digitalpakistan.pk/) · [ProPakistani Tech](https://propakistani.pk/category/tech-and-telecom/)
+- 📡 **뉴스·블로그·검색 피드**: [ProPakistani](https://propakistani.pk/) · [TechJuice](https://www.techjuice.pk/) · [Phoneworld](https://www.phoneworld.com.pk/) · [Dawn Tech](https://www.dawn.com/tech) · [ResearchSnipers](https://researchsnipers.com/) · [TechX Pakistan](https://techx.pk/) · [Express News (اردو) Science](https://www.express.pk/science/) · [Startup Pakistan](https://startuppakistan.com.pk/) · [Express Tribune Tech](https://tribune.com.pk/technology) · [Business Recorder Tech](https://www.brecorder.com/technology) · [Digital Pakistan](https://digitalpakistan.pk/) · [ProPakistani Tech](https://propakistani.pk/category/tech-and-telecom/)
 - **Reddit**: r/pakistan
 
 | 🔎 검색 전용 | 메모 |
@@ -260,6 +271,7 @@
 | [Gadinsider](https://gadinsider.com/) | 피드가 비어 있음 |
 | [PakGamers](https://www.pakgamers.com/) | 포럼. 피드 없음 |
 | [Geo Urdu](https://urdu.geo.tv/) | 피드가 비어 있음 |
+| [INCPak](https://www.incpak.com/) | 언론·블로그 글. GitHub Actions 에서는 막힘 (HTTP 403) |
 
 ## 🇧🇩 방글라데시
 
@@ -267,8 +279,8 @@
 
 - **주의**: Trickbd 에는 카드 번호 우회(binning)와 계정 공유 글이 섞여 있다. 절대 싣지 않는다.
 - **검색어**: `ফ্রি এআই`, `ফ্রি AI`, `free AI`, `free AI credits`
-- 📡 **이용자 글**: [DEV #bangla](https://dev.to/t/bangla) · [DEV #bangladesh](https://dev.to/t/bangladesh) · [Trickbd](https://trickbd.com/)
-- 📡 **뉴스·블로그·검색 피드**: [Prothom Alo প্রযুক্তি](https://www.prothomalo.com/technology) · [Banglatech24](https://banglatech24.com/) · [The Daily Star Tech](https://www.thedailystar.net/tech-startup) · [TBS Tech](https://www.tbsnews.net/tech) · [Bangla Tribune Tech](https://www.banglatribune.com/tech-and-gadget) · [Jagonews24 প্রযুক্তি](https://www.jagonews24.com/technology) · [Ittefaq](https://www.ittefaq.com.bd/tech) · [Dhaka Tribune](https://www.dhakatribune.com/) · [Dhaka Post Tech](https://www.dhakapost.com/technology)
+- 📡 **이용자 글**: [DEV #bangla](https://dev.to/t/bangla) · [DEV #bangladesh](https://dev.to/t/bangladesh)
+- 📡 **뉴스·블로그·검색 피드**: [Prothom Alo প্রযুক্তি](https://www.prothomalo.com/technology) · [Banglatech24](https://banglatech24.com/) · [The Daily Star Tech](https://www.thedailystar.net/tech-startup) · [TBS Tech](https://www.tbsnews.net/tech) · [Jagonews24 প্রযুক্তি](https://www.jagonews24.com/technology) · [Dhaka Post Tech](https://www.dhakapost.com/technology)
 - **Reddit**: r/bangladesh
 
 | 🔎 검색 전용 | 메모 |
@@ -276,6 +288,10 @@
 | [Techtunes](https://www.techtunes.io/) | 이용자 기술 블로그. 피드가 비어 있음 |
 | [Somewhere in... blog](https://www.somewhereinblog.net/) | 이용자 블로그. 피드 없음 |
 | [bdnews24 টেক](https://bangla.bdnews24.com/tech) | 피드가 비어 있음 |
+| [Bangla Tribune Tech](https://www.banglatribune.com/tech-and-gadget) | 언론·블로그 글. 첫 화면은 봇을 막지만 집 회선에서는 피드가 열린다. GitHub Actions 에서는 막힘 (HTTP 403) |
+| [Ittefaq](https://www.ittefaq.com.bd/tech) | 언론·블로그 글. 첫 화면은 봇을 막지만 집 회선에서는 피드가 열린다. GitHub Actions 에서는 막힘 (HTTP 403) |
+| [Dhaka Tribune](https://www.dhakatribune.com/) | 언론·블로그 글. 첫 화면은 봇을 막지만 집 회선에서는 피드가 열린다. GitHub Actions 에서는 막힘 (HTTP 403) |
+| [Trickbd](https://trickbd.com/) | 이용자 글. 카드 우회·계정 공유 글이 섞여 있다. 공식 무료만 단서로 쓴다. GitHub Actions 에서는 막힘 (HTTP 403) |
 
 ## 🌐 여러 나라
 
