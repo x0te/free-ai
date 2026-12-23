@@ -42,10 +42,12 @@ jobs:
       - name: 수집
         run: node --max-http-header-size=65536 scripts/collect-community.mjs --out out --prev prev
         env:
-          # 키가 없으면 빈 값이 되어 Reddit 만 건너뛴다. PR 에서는 키를 넘기지 않는다
+          # 키가 없으면 빈 값이 되어 공식 API 를 쓰지 않는다. PR 에서는 키를 넘기지 않는다
           REDDIT_CLIENT_ID: ${{ github.event_name != 'pull_request' && secrets.REDDIT_CLIENT_ID || '' }}
           REDDIT_CLIENT_SECRET: ${{ github.event_name != 'pull_request' && secrets.REDDIT_CLIENT_SECRET || '' }}
           REDDIT_USERNAME: ${{ github.event_name != 'pull_request' && secrets.REDDIT_USERNAME || '' }}
+          # 키가 없을 때 쓰는 제3자 아카이브(Arctic Shift). 끄려면 'on' 을 'off' 로 바꾼다. PR 에서는 요청하지 않는다
+          REDDIT_ARCHIVE: ${{ github.event_name != 'pull_request' && 'on' || 'off' }}
       - uses: actions/upload-artifact@v7
         with:
           name: community-feed

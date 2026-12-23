@@ -6,6 +6,7 @@ import path from 'node:path';
 import { loadSources, sourceProblems, countryName, flag } from '../scripts/lib/sources.mjs';
 import { parseJson, collectFeeds, isFreeAiPost, fillUrl } from '../scripts/lib/feeds.mjs';
 import { collectReddit, redditUserAgent } from '../scripts/lib/reddit.mjs';
+import { collectArchive } from '../scripts/lib/reddit-archive.mjs';
 import { decodeBody } from '../scripts/lib/http.mjs';
 import { merge, countMentions, canonical } from '../scripts/collect-community.mjs';
 
@@ -117,4 +118,28 @@ test('Reddit: 키가 없으면 요청하지 않고, 있으면 공식 API 만 쓴
   assert.ok(calls.slice(1).every(([u, ua]) => u.startsWith('https://oauth.reddit.com/') && ua === redditUserAgent('u')));
   const bad = await collectReddit(subs, { env, gap: 0, fetcher: async () => new Response('', { status: 401 }) });
   assert.deepEqual([bad.status, bad.results[0].errors], ['failed', ['로그인 실패 HTTP 401']]);
+});
+
+test('Reddit 아카이브: 켰을 때만, 하루 20번·실행당 10번 안에서, 제목·링크·날짜만', async () => {
+  const now = Date.parse('2026-12-23T12:00:00Z');
+  const subs = Array.from({ length: 30 }, (_, i) => src({ name: `r/s${i}`, method: 'reddit-api', sub: `s${i}`, topic: 'ai', url: undefined }));
+  const on = { env: { REDDIT_ARCHIVE: 'on' }, gap: 0, now };
+  let calls = [];
+  const good = async (u) => { calls.push(u); return { status: 200, body: JSON.stringify({ data: [
+    { id: 'a1', title: 'Free credits this week', created_utc: now / 1000 - 6 * 86400, author: 'x', selftext: 'y' },
+    { id: 'a2', title: 'Free old', created_utc: now / 1000 - 20 * 86400 }, { id: 'a3', title: 'Free nsfw', created_utc: now / 1000, over_18: true }] }) }; };
+  assert.equal((await collectArchive(subs, {}, { ...on, env: {}, get: good })).status, 'off');
+  assert.equal(calls.length, 0);
+  const a = await collectArchive(subs, {}, { ...on, get: good });
+  assert.deepEqual([a.status, a.requests, a.state.used, a.state.next, a.state.hits.length], ['ok', 10, 10, 10, 10]);
+  assert.deepEqual(Object.keys(a.state.hits[0]).sort(), ['country', 'date', 'link', 'source', 'title']);
+  assert.ok(calls.every((u) => !/selftext|author/.test(u)));
+  const b = await collectArchive(subs, a.state, { ...on, get: good });
+  const c = await collectArchive(subs, b.state, { ...on, get: good });
+  assert.deepEqual([b.state.used, c.requests, c.state.used, c.state.hits.length], [20, 0, 20, 20]);
+  assert.equal((await collectArchive(subs, c.state, { ...on, get: good, now: now + 86400e3 })).requests, 10);
+  // 계속 실패하면 게시판마다 재시도 1번, 세 곳에서 멈춘다
+  const d = await collectArchive(subs, {}, { ...on, get: async () => ({ status: 500, body: '' }) });
+  assert.deepEqual([d.status, d.requests, d.tried], ['failed', 6, 3]);
+  assert.equal((await collectArchive(subs, {}, { ...on, get: async () => ({ status: 429, body: '' }) })).requests, 1);
 });

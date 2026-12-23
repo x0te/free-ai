@@ -37,6 +37,7 @@
 | `hot` | 아니오 | `false` 면 화제성(🔥) 집계에서 뺀다. 이용자 글이 아니라 **언론 기사** 피드일 때 쓴다 |
 | `json` | `json` 이면 | 아래 참고 |
 | `sub` | `reddit-api` 면 | 서브레딧 이름 (`aivideo`, `r/` 없이) |
+| `topic` | 아니오 | `reddit-api` 에서 AI 전문 게시판이면 `"ai"`. 제목에 AI 가 없어도 고른다 |
 
 `rss` 와 `atom` 은 같은 해석기로 읽으므로 헷갈리면 아무거나 적어도 된다.
 
@@ -76,7 +77,7 @@
 
 - 로그인 없이 공개된 RSS·Atom·공식 API 만 수집 방식으로 적는다. HTML 목록만 있는 곳은 `search-only`.
 - robots.txt 가 우리 봇(`free-ai-bot`, 묶음이 없으면 `*`)에 그 주소를 금지하면 `search-only`. 수집기도 매번 robots.txt 를 확인하고, 금지면 요청하지 않는다.
-- 봇 차단·로그인·CAPTCHA 는 우회하지 않는다. 브라우저인 척하는 User-Agent 나 비공식 중계(RSSHub, Nitter, 프록시)도 쓰지 않는다.
+- 봇 차단·로그인·CAPTCHA 는 우회하지 않는다. 브라우저인 척하는 User-Agent 나 비공식 중계(RSSHub, Nitter, Redlib, 프록시)도 쓰지 않는다. 예외는 아래 Reddit 아카이브 하나다.
 - Reddit 은 robots.txt 가 전부 금지한다. RSS 나 `.json` 주소를 넣지 말고 `reddit-api` 로 적는다.
 - 집에서는 열려도 GitHub Actions 에서 막히는 곳이 있다. PR 의 `community` 검사 결과에서 실패한 출처를 확인해 `search-only` 로 바꾼다.
 
@@ -84,13 +85,23 @@
 
 ## Reddit
 
-**지금은 검색으로 조사한다.** Reddit 은 robots.txt 로 웹 수집을 금지하고, 공식 API 키는 발급이 안 될 수 있다. 2026-12-23 에 저장소 주인이 앱을 만들려다 `Max clients have been reached` 로 막혔다. 새 API 이용 신청이 닫혔다는 제3자 글도 있으나 공식 안내로 확인하지는 못했다.
+Reddit 은 robots.txt 로 웹 수집을 금지하고, 공식 API 키는 발급이 안 될 수 있다. 2026-12-23 에 저장소 주인이 앱을 만들려다 `Max clients have been reached` 로 막혔다. 새 API 이용 신청이 닫혔다는 제3자 글도 있으나 공식 안내로 확인하지는 못했다. 그래서 이 순서로 본다.
 
-`reddit-api` 로 적은 서브레딧은 `countries/<나라>.md` 의 "직접 검색할 곳"에 검색어와 함께 나온다. 조사할 때 `reddit free AI video` 처럼 검색한다.
+1. 저장소에 키가 있으면 **공식 API** 만 쓴다.
+2. 키가 없으면 **공개 아카이브 Arctic Shift** 에서 제목에 "free"가 들어간 최근 14일 글을 찾는다. `summary.md` 와 `countries/<나라>.md` 의 "Reddit 최근 1~2주 신호"에 나온다.
+3. 어느 쪽이든 **검색**을 함께 쓴다. `countries/<나라>.md` 의 "직접 검색할 곳"에 검색어가 있다 (`reddit free AI video` 등).
+
+### Arctic Shift 주의
+
+- **Arctic Shift 는 Reddit 이 승인한 서비스가 아닌 제3자 아카이브라 언제든 끊길 수 있다.** 실패해도 나머지 수집은 그대로 된다.
+- 글이 며칠 늦게 들어온다 (2026-12-23 에 최신 글이 약 6일 전). 오늘 새 소식으로 쓰지 않고, 화제성 집계에도 넣지 않는다.
+- 제목, 원문 링크, 날짜만 저장하고 14일 뒤 지운다. 본문, 댓글, 작성자는 요청하지도 않는다.
+- 요청은 재시도를 합쳐 하루 20번까지, 한 번 실행에 10번까지다. 게시판을 돌아가며 읽어 며칠에 한 바퀴 돈다.
+- 끄기: `.github/workflows/community.yml` 의 `REDDIT_ARCHIVE` 줄에서 `'on'` 을 `'off'` 로 바꾼다.
 
 ### 나중에 키를 받게 되면
 
-저장소에 키가 있을 때만 공식 API 로 읽는다. 없으면 Reddit 에 아무 요청도 하지 않는다.
+키를 넣으면 아카이브 대신 공식 API 로 읽는다.
 
 1. Reddit 의 [Responsible Builder Policy](https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy) 에 따라 이용 승인을 받는다. 승인된 뒤에만 키를 넣는다.
 2. https://www.reddit.com/prefs/apps 에서 `script` 앱을 만든다. 앱 이름 아래 글자가 client ID, `secret` 이 client secret 이다.
