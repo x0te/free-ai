@@ -28,8 +28,8 @@ npm run dev     # 빌드 후 http://localhost:4173/
 
 ## Reddit
 
-Reddit 은 웹 수집을 금지하고 공식 API 키도 발급이 안 될 수 있습니다(2026-12-23 `Max clients have been reached`). 그래서 키가 없으면 공개 아카이브 Arctic Shift 에서 최근 1~2주 글 제목만 하루 20번 이내로 찾고, 나머지는 검색으로 조사합니다.
+Reddit 은 웹 수집을 금지하므로 공개 아카이브 Arctic Shift 에서 최근 1~2주 글 제목만 찾고, 최신 소식은 검색으로 조사합니다.
 
-- Arctic Shift 는 Reddit 이 승인한 서비스가 아닌 제3자 아카이브라 언제든 끊길 수 있습니다.
+- Arctic Shift 는 Reddit 이 승인한 서비스가 아닌 제3자 아카이브라 언제든 끊길 수 있습니다. 끊겨도 다른 수집과 배포는 그대로 됩니다.
 - 끄기: `.github/workflows/community.yml` 의 `REDDIT_ARCHIVE` 줄에서 `'on'` 을 `'off'` 로 바꿉니다.
-- 나중에 키를 받으면 저장소 Secrets 에 `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` 을 넣습니다. 그때부터 공식 API 만 씁니다. 순서는 [data/sources/README.md](data/sources/README.md#reddit) 에 있습니다.
+- 요청 한도와 저장 범위는 [data/sources/README.md](data/sources/README.md#reddit) 에 있습니다.

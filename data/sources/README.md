@@ -85,27 +85,13 @@
 
 ## Reddit
 
-Reddit 은 robots.txt 로 웹 수집을 금지하고, 공식 API 키는 발급이 안 될 수 있다. 2026-12-23 에 저장소 주인이 앱을 만들려다 `Max clients have been reached` 로 막혔다. 새 API 이용 신청이 닫혔다는 제3자 글도 있으나 공식 안내로 확인하지는 못했다. 그래서 이 순서로 본다.
-
-1. 저장소에 키가 있으면 **공식 API** 만 쓴다.
-2. 키가 없으면 **공개 아카이브 Arctic Shift** 에서 제목에 "free"가 들어간 최근 14일 글을 찾는다. `summary.md` 와 `countries/<나라>.md` 의 "Reddit 최근 1~2주 신호"에 나온다.
-3. 어느 쪽이든 **검색**을 함께 쓴다. `countries/<나라>.md` 의 "직접 검색할 곳"에 검색어가 있다 (`reddit free AI video` 등).
-
-### Arctic Shift 주의
+Reddit 은 robots.txt 로 웹 수집을 금지하므로 reddit.com 은 읽지 않는다. 대신 공개 아카이브 **Arctic Shift** 에서 제목에 "free"가 들어간 최근 14일 글을 찾는다. 결과는 `summary.md` 와 `countries/<나라>.md` 의 "Reddit 최근 1~2주 신호"에 나온다.
 
 - **Arctic Shift 는 Reddit 이 승인한 서비스가 아닌 제3자 아카이브라 언제든 끊길 수 있다.** 실패해도 나머지 수집은 그대로 된다.
-- 글이 며칠 늦게 들어온다 (2026-12-23 에 최신 글이 약 6일 전). 오늘 새 소식으로 쓰지 않고, 화제성 집계에도 넣지 않는다.
-- 제목, 원문 링크, 날짜만 저장하고 14일 뒤 지운다. 본문, 댓글, 작성자는 요청하지도 않는다.
-- 요청은 재시도를 합쳐 하루 20번까지, 한 번 실행에 10번까지다. 게시판을 돌아가며 읽어 며칠에 한 바퀴 돈다.
+- 글이 며칠 늦게 들어온다. 오늘 새 소식으로 쓰지 않고 화제성 집계에도 넣지 않는다. 최신 소식은 검색(`reddit free AI video` 등)으로 본다.
+- `summary.md` 의 `Reddit` 줄에 마지막 글 날짜와 실패 수가 남는다. 마지막 글 날짜가 오래 멈춰 있으면 아카이브가 멈춘 것이다.
+- 제목, 원문 링크, 날짜만 저장하고 14일이 지나면 지운다. 본문, 댓글, 작성자는 요청하지도 않는다.
+- 요청은 하루 150번, 한 번 실행에 75번까지다(재시도 1번 포함). 하나씩 2초 간격으로 보내고, 게시판이 많으면 다음 실행이 이어서 읽는다. 429 를 받거나 연속 5번 실패하면 그날은 멈춘다.
 - 끄기: `.github/workflows/community.yml` 의 `REDDIT_ARCHIVE` 줄에서 `'on'` 을 `'off'` 로 바꾼다.
 
-### 나중에 키를 받게 되면
-
-키를 넣으면 아카이브 대신 공식 API 로 읽는다.
-
-1. Reddit 의 [Responsible Builder Policy](https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy) 에 따라 이용 승인을 받는다. 승인된 뒤에만 키를 넣는다.
-2. https://www.reddit.com/prefs/apps 에서 `script` 앱을 만든다. 앱 이름 아래 글자가 client ID, `secret` 이 client secret 이다.
-3. GitHub 저장소 → Settings → Secrets and variables → Actions 에 `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` 을 넣는다. `REDDIT_USERNAME`(앱을 만든 계정 이름)도 넣는 것이 좋다. Reddit 이 요구하는 User-Agent 의 연락처로 쓴다.
-4. Actions → `community` → Run workflow. 요약의 `Reddit` 줄이 "성공"이면 끝이다.
-
-키는 코드나 이슈, 채팅에 적지 않는다. 끄려면 Secrets 를 지운다.
+게시판을 더하려면 `method` 를 `reddit-api`, `sub` 를 게시판 이름으로 적는다. `reddit-api` 라는 이름은 선택 기능인 공식 API 수집(`scripts/lib/reddit.mjs`, Secrets 가 있을 때만 동작)과 함께 쓰기 때문이다.

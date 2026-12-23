@@ -90,12 +90,10 @@ function writeReports(out, { sources, results, reddit, archive, hits, stamp, now
   const signals = archive.state.hits;
   const signalLine = (h) => `- ${kstDay(h.date).slice(5)} ${mdText(h.title, 160)} — ${mdText(h.source, 60)} <${h.link}>`;
   const signalNote = `제3자 아카이브(Arctic Shift)에서 가져온 최근 ${ARCHIVE_DAYS}일 글이다. 며칠 늦게 들어오므로 **오늘 새 소식이 아니다**. 글 날짜를 보고, 아직 유효한지 확인한다.`;
-  const archiveLine = {
-    off: '아카이브 꺼짐',
-    ok: `아카이브 ${archive.ok}/${archive.tried}개 게시판 성공, 요청 ${archive.requests}번`,
-    failed: `아카이브 실패 (${archive.errors.slice(0, 3).join(', ') || '오늘 요청 한도를 다 씀'})`,
-  }[archive.status];
-  const redditLine = { skipped: `공식 API 키 없음 · ${archiveLine} · 최근 ${ARCHIVE_DAYS}일 신호 ${signals.length}개 · 검색도 함께 (\`countries/US.md\` 아래쪽)`, ok: '성공', failed: `실패 — ${reddit.reason || '읽은 글 없음'}` }[reddit.status];
+  const last = archive.state.latest ? kstDay(archive.state.latest) : '아직 받은 글 없음';
+  const archiveLine = archive.status === 'off' ? '수집 꺼짐 → 검색으로 조사'
+    : `Arctic Shift 게시판 ${archive.ok}/${archive.tried}곳 성공 · 요청 ${archive.requests}번 중 실패 ${archive.failures}번 · 마지막 글 날짜 ${last} · 최근 ${ARCHIVE_DAYS}일 신호 ${signals.length}개${archive.state.stopped ? ` · 오늘은 멈춤: ${archive.state.stopped}` : ''}`;
+  const redditLine = { skipped: archiveLine, ok: '공식 API 성공', failed: `공식 API 실패 — ${reddit.reason || '읽은 글 없음'}` }[reddit.status];
 
   // 나라: 최근 글이 많은 순
   const codes = [...new Set(sources.map((s) => s.country))];
@@ -130,7 +128,7 @@ function writeReports(out, { sources, results, reddit, archive, hits, stamp, now
     const perSource = new Map();
     const shown = list.filter((h) => { const n = (perSource.get(h.source) || 0) + 1; perSource.set(h.source, n); return n <= MAX_PER_SOURCE; }).slice(0, MAX_PER_COUNTRY);
     const search = sources.filter((s) => s.country === c && (s.method === 'search-only' || failed.some((f) => f.name === s.name && f.region === s.region)));
-    // 키가 없거나 실패한 Reddit 은 게시판 이름과 검색어만 한 줄로 안내한다
+    // 아카이브는 며칠 늦으므로 검색할 게시판 이름과 검색어를 한 줄로 안내한다
     const subs = reddit.status === 'ok' ? [] : sources.filter((s) => s.country === c && s.method === 'reddit-api');
     const redditSearch = subs.length ? [`- Reddit <https://www.reddit.com/> — 검색어: ${subs[0].query.map((q) => `reddit ${mdText(q, 40)}`).join(' / ')}. 게시판 이름을 붙여도 된다: ${subs.map((s) => mdText(s.name, 30)).join(', ')} (페이지는 직접 열지 않는다)`] : [];
     write(`countries/${c}.md`, [
@@ -168,7 +166,7 @@ async function main() {
   try { prev = JSON.parse(fs.readFileSync(path.join(arg('--prev') || '', 'state.json'), 'utf8')); } catch {}
 
   const subs = sources.filter((s) => s.method === 'reddit-api');
-  // 키가 있으면 공식 API 만, 없으면 아카이브. 어느 쪽이 실패해도 나머지 결과에는 영향이 없다
+  // 기본은 아카이브, Secrets 가 있으면 공식 API. 어느 쪽이 실패해도 나머지 결과에는 영향이 없다
   const redditJob = collectReddit(subs).then(async (reddit) => {
     const useArchive = reddit.status === 'skipped';
     return { reddit, archive: await collectArchive(useArchive ? subs : [], useArchive ? prev.archive : {}) };

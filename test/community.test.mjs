@@ -120,26 +120,39 @@ test('Reddit: 키가 없으면 요청하지 않고, 있으면 공식 API 만 쓴
   assert.deepEqual([bad.status, bad.results[0].errors], ['failed', ['로그인 실패 HTTP 401']]);
 });
 
-test('Reddit 아카이브: 켰을 때만, 하루 20번·실행당 10번 안에서, 제목·링크·날짜만', async () => {
+test('Reddit 아카이브: 하루 150번 한도, 돌아가며 읽기, 14일 지난 글 버림, 제목·링크·날짜만', async () => {
   const now = Date.parse('2026-12-23T12:00:00Z');
-  const subs = Array.from({ length: 30 }, (_, i) => src({ name: `r/s${i}`, method: 'reddit-api', sub: `s${i}`, topic: 'ai', url: undefined }));
+  const sec = now / 1000;
+  const subs = Array.from({ length: 100 }, (_, i) => src({ name: `r/s${i}`, method: 'reddit-api', sub: `s${i}`, topic: 'ai', url: undefined }));
   const on = { env: { REDDIT_ARCHIVE: 'on' }, gap: 0, now };
-  let calls = [];
+  const calls = [];
   const good = async (u) => { calls.push(u); return { status: 200, body: JSON.stringify({ data: [
-    { id: 'a1', title: 'Free credits this week', created_utc: now / 1000 - 6 * 86400, author: 'x', selftext: 'y' },
-    { id: 'a2', title: 'Free old', created_utc: now / 1000 - 20 * 86400 }, { id: 'a3', title: 'Free nsfw', created_utc: now / 1000, over_18: true }] }) }; };
-  assert.equal((await collectArchive(subs, {}, { ...on, env: {}, get: good })).status, 'off');
-  assert.equal(calls.length, 0);
+    { id: 'a1', title: 'Free credits this week', created_utc: sec - 6 * 86400, author: 'x', selftext: 'y' },
+    { id: 'a2', title: 'Free old', created_utc: sec - 20 * 86400 }, { id: 'a3', title: 'Free nsfw', created_utc: sec - 7 * 86400, over_18: true }] }) }; };
+  const off = await collectArchive(subs, {}, { ...on, env: {}, get: good });
+  assert.deepEqual([off.status, calls.length], ['off', 0]);
   const a = await collectArchive(subs, {}, { ...on, get: good });
-  assert.deepEqual([a.status, a.requests, a.state.used, a.state.next, a.state.hits.length], ['ok', 10, 10, 10, 10]);
+  assert.deepEqual([a.status, a.requests, a.state.next, a.state.hits.length, a.state.latest], ['ok', 75, 75, 75, now - 6 * 86400e3]);
   assert.deepEqual(Object.keys(a.state.hits[0]).sort(), ['country', 'date', 'link', 'source', 'title']);
   assert.ok(calls.every((u) => !/selftext|author/.test(u)));
   const b = await collectArchive(subs, a.state, { ...on, get: good });
   const c = await collectArchive(subs, b.state, { ...on, get: good });
-  assert.deepEqual([b.state.used, c.requests, c.state.used, c.state.hits.length], [20, 0, 20, 20]);
-  assert.equal((await collectArchive(subs, c.state, { ...on, get: good, now: now + 86400e3 })).requests, 10);
-  // 계속 실패하면 게시판마다 재시도 1번, 세 곳에서 멈춘다
-  const d = await collectArchive(subs, {}, { ...on, get: async () => ({ status: 500, body: '' }) });
-  assert.deepEqual([d.status, d.requests, d.tried], ['failed', 6, 3]);
-  assert.equal((await collectArchive(subs, {}, { ...on, get: async () => ({ status: 429, body: '' }) })).requests, 1);
+  assert.deepEqual([b.state.used, b.state.next, b.state.hits.length, c.requests], [150, 50, 100, 0]);
+  const later = await collectArchive([], b.state, { ...on, now: now + 9 * 86400e3 });
+  assert.deepEqual([later.state.hits.length, later.state.latest], [0, now - 6 * 86400e3]);
+});
+
+test('Reddit 아카이브: 서버 장애·429 면 그날 멈추고 다음 날 다시 시도한다', async () => {
+  const now = Date.parse('2026-12-23T12:00:00Z');
+  const subs = Array.from({ length: 10 }, (_, i) => src({ name: `r/s${i}`, method: 'reddit-api', sub: `s${i}`, url: undefined }));
+  const on = { env: { REDDIT_ARCHIVE: 'on' }, gap: 0, now };
+  const down = async () => ({ status: 500, body: '{"data": null, "error": "Technical difficulties"}' });
+  const d = await collectArchive(subs, {}, { ...on, get: down });
+  assert.deepEqual([d.status, d.requests, d.failures, d.tried], ['failed', 5, 5, 3]);
+  assert.match(d.state.stopped, /연속 5번/);
+  assert.equal((await collectArchive(subs, d.state, { ...on, get: down })).requests, 0);
+  assert.equal((await collectArchive(subs, d.state, { ...on, get: down, now: now + 86400e3 })).requests, 5);
+  const r = await collectArchive(subs, {}, { ...on, get: async () => ({ status: 429, body: '' }) });
+  assert.deepEqual([r.requests, r.state.stopped], [1, 'HTTP 429 로 중단']);
+  assert.equal((await collectArchive(subs, {}, { ...on, get: async () => ({ status: 200, body: '{"data": null}' }) })).requests, 5);
 });
