@@ -1,0 +1,22 @@
+{
+  "headline@d81bad6a": "PicLumen free: 10 Lumens a day → about 10 images a day with the basic model, then keep generating in Relax mode (slow) (watermark, non-commercial)",
+  "description@3fb2c3df": "An AI image and video generation site where you use its own image models and several outside models in one place. The free Basic plan gets Lumens (credits) daily to make images, and the official FAQ says you can keep generating in low-priority Relax mode after Lumens run out. Free images cannot be used commercially.",
+  "models@cf6351ee": "PicLumen's own models (Realistic, Anime, etc.)",
+  "models@d6a109e1": "Seedance 2.5, Wan 3.0, GPT-Image-2.5, etc. (high credit cost; free use unknown)",
+  "quota@124daa0f": "Basic (free) 10 Lumens a day (official FAQ \"receive 10 Lumens per day\"). Per the price list 750 Lumens ≈ 750 images → about 1 Lumen per basic-model image, about 10 a day. After Lumens run out you can keep generating in Relax mode (low priority) (official FAQ, PicLumen's own models)",
+  "reset@6b1cfdef": "Daily",
+  "watermark@106407b8": "Visible watermark (\"watermark-free generation\" is paid in the price list, and reviews agree)",
+  "commercialUse@2ea49b6c": "Not allowed (official FAQ: \"Basic: No commercial use rights\")",
+  "signup@eca50e9b": "Account sign-up required (email/Google)",
+  "korea@aaa54200": "Appears to work",
+  "notes@f9a5a3b4": "Free uses Normal mode with a separate daily generation limit (figure not published). How far Relax mode applies to free accounts needs checking because the price list and FAQ word it differently. Unused Lumens do not roll over. Inviting a friend gives both of you bonus Lumens.",
+  "howTo@3a8e9af8": "Sign up at piclumen.com.",
+  "howTo@1b4abfb2": "In Text to Image, choose one of PicLumen's own models and generate (about 1 Lumen per image).",
+  "howTo@9b926785": "After using up your Lumens, images are made in Relax mode after a wait.",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@1f20153a": "watermark",
+  "tags@4af0e691": "non-commercial",
+  "source@2d6d0b30": "PicLumen FAQ (Basic (Free) plan: 10 Lumens per day, Relax Mode after Lumens run out)",
+  "source@8df558d6": "PicLumen Alternative (Pixo — free 10 Lumens a day, watermark)"
+}

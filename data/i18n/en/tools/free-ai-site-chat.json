@@ -1,0 +1,19 @@
+{
+  "headline@009103e8": "6,000 tokens a day without login, 30,000 a day with a free account → about 15–60 Qwen4 35B answers",
+  "description@d5d394dd": "The chat feature of a site that gathers many AI tools in one place. Qwen4 35B, which the site runs itself, can be used without signing up, on free tokens that refill daily. External models such as GPT, Claude and Gemini are shown as needing paid tokens.",
+  "quota@f16292d3": "6,000 tokens a day without login, 30,000 tokens a day for accounts with a verified email. About 500–2,000 tokens per answer (official pricing page)",
+  "reset@3424af0e": "Daily (00:00 UTC = 9 a.m. Korea time, no rollover)",
+  "watermark@6d654a85": "None (text)",
+  "commercialUse@a0d036d0": "Allowed (official tool page: \"Commercial use OK\")",
+  "signup@9bdf7554": "No login needed (6,000 tokens a day). 30,000 tokens a day for accounts with a verified email",
+  "korea@2ebb4fd3": "Yes (official: available worldwide)",
+  "notes@e918b508": "The daily tokens are shared by chat, images, music and voice. Video generation is for paid accounts only. The number of answers is calculated; the token guide page lists about 100 tokens for a short message, so you may get more in practice. On 2026-12-23 we confirmed that it answers without login.",
+  "howTo@e5156ec9": "Open free.ai/chat (no sign-up needed)",
+  "howTo@27e5499e": "Leave the model on Qwen4 35B and ask a question",
+  "howTo@8ffcd934": "For more, sign up and verify your email to get 30,000 tokens a day",
+  "tags@840ed9fa": "daily refill",
+  "tags@18d8b9e7": "no login",
+  "tags@c70ebcad": "no card needed",
+  "source@954b228e": "Free.ai token guide",
+  "source@622bd0f3": "Free.ai pricing"
+}

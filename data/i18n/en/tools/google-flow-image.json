@@ -1,0 +1,19 @@
+{
+  "headline@1add21e2": "Nano Banana 2 Lite and Nano Banana 2 → generate free in Google Flow without spending credits",
+  "description@9bcd866d": "Google's AI video and image studio. Whisk and ImageFX were merged into Flow in February 2026, so image generation and editing now happen in Flow too. The official credit table charges only for video models, and image generation is free. You can use the images right away as the first frame or ingredients for Veo and Gemini Omni videos.",
+  "quota@3ba7753c": "Image generation does not use Flow credits (no image models in the official credit table; Google's notice says \"images are free in Flow\"). Separately, free accounts get 50 credits a day, which are for video.",
+  "reset@9aed6663": "Unlimited (images) / 50 video credits a day (refilled from the time of your first generation that day, no rollover)",
+  "watermark@cbbe5653": "Includes SynthID (invisible). Reports on a visible watermark conflict (some say you can choose when exporting)",
+  "commercialUse@8d1cfc5d": "Allowed within Google's terms. There is no explicit ban on commercial use of the free plan (there are limits involving celebrities and minors)",
+  "signup@4937dbf9": "Google account (ages 18 and up)",
+  "korea@29e49bac": "Yes (South Korea is in the official list of supported countries; Korean UI supported)",
+  "notes@805352a1": "Per the official help, the default free model is Nano Banana 2 Lite (\"default model at no charge\"). Nano Banana 2 can also be selected, and Nano Banana Pro is the default for Ultra subscribers. Community members reported in March that Pro also cost 0 credits on free accounts, but this may vary by account and time. Free accounts may be blocked from video generation at peak times (UTC 14–17, 23–02 Korea time), but image generation continues.",
+  "howTo@6c0de1b8": "Log in to flow.google.com with a Google account",
+  "howTo@dccf3857": "Create a new project, click the model name in the prompt box and select \"Image\"",
+  "howTo@d1a28f70": "Choose the model (Nano Banana 2 Lite/2), aspect ratio and number of outputs, enter a prompt and click Generate",
+  "tags@98a1bf67": "unlimited",
+  "tags@f722286b": "login required",
+  "tags@78e87a77": "Korean supported",
+  "tags@de946e62": "works with video",
+  "source@dd9cf5af": "Flow update (Whisk and ImageFX merged, images free)"
+}

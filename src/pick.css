@@ -2,6 +2,7 @@
 .pick-h { font-size: 15px; margin: 18px 0 8px; }
 .pick-presets { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .pick-presets a { display: flex; justify-content: space-between; align-items: center; gap: 8px; height: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--radius); font-size: 14px; line-height: 1.4; word-break: keep-all; }
+.pick-presets a:lang(ja), .pick-presets a:lang(zh) { word-break: normal; }
 .pick-presets a:hover { text-decoration: none; border-color: var(--muted); }
 .pick-presets a[aria-current] { border-color: var(--accent); background: var(--accent-soft); }
 .pick-presets b { flex: none; font-size: 12.5px; font-weight: 600; color: var(--muted); }

@@ -1,0 +1,19 @@
+{
+  "headline@bbfc4407": "100 credits a month (+ up to 260 in login bonuses) → about 3–12 textured models, 10 downloads a month",
+  "description@99bd7887": "A leading 3D generation service that makes 3D models from text or images and also handles texturing, automatic repair, rigging and animation. Free output is licensed CC BY 4.0, so you can use it commercially if you credit Meshy. Note that free users can download only models made with Meshy 6 Lite; the newest models can be previewed, but downloading them is paid.",
+  "quota@ddf0941b": "100 credits a month. Per the official guide, mesh 20 + texture 10 = about 30 credits, so about 3 textured models, or about 5 if you make only meshes. An official tutorial says a bonus for logging in 5 days in a row can add up to 260 credits every 30 days (no expiry)",
+  "reset@4b302fe4": "Monthly (1st at 00:00 UTC, no rollover)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@c180efe2": "Allowed (CC BY 4.0, must credit Meshy; private ownership is paid)",
+  "signup@7b8bc124": "Email or Google account (no card needed)",
+  "korea@8a9f6366": "Yes (Korean help pages available)",
+  "notes@bbba897d": "10 downloads a month, only for models generated with Meshy 6 Lite. Models made with Meshy 6/7 need a paid plan to download. Low queue priority; API is for paid plans only. Animation costs no credits.",
+  "howTo@e43e0142": "Sign up at meshy.ai (no card needed).",
+  "howTo@3865a437": "Choose Meshy 6 Lite as the model, then generate with Text to 3D or Image to 3D.",
+  "howTo@410e0ca7": "Check the result and download it as GLB, FBX or another format within the 10-a-month limit. Credit Meshy if you use it commercially.",
+  "tags@5dbb598f": "monthly refill",
+  "tags@f722286b": "login required",
+  "tags@0cef5a96": "commercial with attribution",
+  "tags@e8b594b1": "download limit",
+  "tags@78e87a77": "Korean supported"
+}

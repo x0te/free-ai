@@ -1,0 +1,23 @@
+{
+  "headline@0e512f1d": "Free account → one-time trial credits at sign-up (about 200, reported to expire within 3 days) for a few 6-second videos. Daily free credits appear to be gone",
+  "description@b7646e43": "MiniMax's video generation service, which since 2026-07-31 has offered the new model MiniMax H3 that makes video and audio together. It used to give free credits daily, but the free column of the current price list shows only \"one-time trial credits\", so you can test just a few right after signing up. Free output has a watermark, and commercial use starts with paid subscriptions.",
+  "quota@2e9f4ba9": "One-time trial credits at sign-up (official price list free column \"One-time trial credits\", amount not published). Reported as about 200 credits, expiring within 3 days of sign-up → about 4–8 test videos (reported)",
+  "reset@b4ea7276": "Once at sign-up (reported: expires within 3 days)",
+  "watermark@363e6088": "Visible watermark",
+  "commercialUse@c51295ff": "Not allowed (only output downloaded during a paid subscription may be used commercially)",
+  "signup@b67a530a": "Email or Google account",
+  "korea@59b4226e": "Yes (app listed in the Korean App Store)",
+  "notes@be54ddc8": "Daily login credits reportedly ended in summer 2025. Some price comparison sites (CostBench) still say \"daily free credits (3–5 a day)\", but 2026-08 to 09 reviews found only one-time trial credits in the price list. Free is 768p, 6 seconds, in the slowest queue. MiniMax H3 is shown as the default model, but whether trial credits work on it and how much it costs are unknown. Credits are sometimes given through events such as surveys. Official home page on 2026-12-23: we saw \"free credits for new sign-ups\" and \"3,000 credits for downloading the MiniMax Design app\" (whether they work on the video site is unconfirmed).",
+  "howTo@f31a2cf4": "Go to hailuoai.video or install the Hailuo AI app and log in (sign-up trial credits expire in a few days, so use them right away)",
+  "howTo@e448ef32": "Choose Video → text/image to video, and set a short length and low resolution",
+  "howTo@0f059b12": "Download the file with the watermark",
+  "tags@1f6871f8": "sign-up bonus",
+  "tags@1f20153a": "watermark",
+  "tags@f722286b": "login required",
+  "tags@c18759b8": "no commercial use",
+  "tags@cb3da7f9": "app available",
+  "source@ec9c6453": "Hailuo AI Review: Pricing, Credits, and H3 Access - Kingy AI (price list free column \"One-time trial credits\", rechecked 2026-09-20)",
+  "source@5b590c4e": "Hailuo AI Free Credits Expired? - Atlas Cloud (200 credits at sign-up, expire within 3 days)",
+  "source@5e51fb18": "Hailuo AI Paid Plans - Age of LLMs (daily login credits ended in summer 2025)",
+  "source@e8577cc3": "Hailuo AI official site (MiniMax H3 LIVE NOW)"
+}

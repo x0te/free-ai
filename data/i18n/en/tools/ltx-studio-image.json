@@ -1,0 +1,21 @@
+{
+  "headline@e091e810": "LTX Studio free: 800 credits once at sign-up → try Z-Image images + LTX-2.5 video (personal license, watermark)",
+  "description@8711346a": "Lightricks' AI video production studio, covering everything from image generation to storyboards and video. The free plan gives 800 credits once at sign-up, and you can use the image model Z-Image and its own video models LTX-2.5 and 2.3. Outside models such as Nano Banana, FLUX.2 Pro, ChatGPT Images, Veo and Kling are paid.",
+  "models@9e8a2405": "Z-Image (free plan image model)",
+  "models@25aca8dc": "LTX-2.5, LTX-2.3 (video)",
+  "quota@8055c47e": "800 credits once at sign-up (official price list \"Free $0 Forever — 800 credits (one time)\"). Free plan models: Z-Image for images, LTX-2.5 and LTX-2.3 for video. Cost per image is not officially published (check the balance at the top of the app); credits are shared with video",
+  "reset@6cb80b53": "Once at sign-up",
+  "watermark@30274e47": "Appears to have a visible watermark (\"No watermarking\" is listed under paid plans)",
+  "commercialUse@8d0cde7d": "Not allowed (free is a personal license — no business, marketing or paid work)",
+  "signup@73b84559": "Account sign-up (no card needed, \"No billing\")",
+  "korea@894d9917": "Yes (KR is in the list of countries offering the free plan on the official pricing page)",
+  "notes@9dea30cb": "Nano Banana 2 and Pro, FLUX.2 Pro, ChatGPT Images 2.0, Veo 3.1, Kling and Seedance are for paid plans only. The free plan is offered only in certain countries (elsewhere only \"Start now\" is shown). Includes production tools such as storyboards, camera controls, Flows (node automation) and audio-to-video.",
+  "howTo@439a19d7": "Sign up with \"Start for free\" at ltx.io/studio (800 credits).",
+  "howTo@ba811f01": "In image generation, enter a prompt with the Z-Image model and generate.",
+  "howTo@48ce6ed5": "The same credits also make LTX-2.5 video, so go easy on video if you mainly want images.",
+  "tags@becc78b7": "once at sign-up",
+  "tags@f722286b": "login required",
+  "tags@1f20153a": "watermark",
+  "tags@4af0e691": "non-commercial",
+  "tags@9dedc36c": "also does video"
+}

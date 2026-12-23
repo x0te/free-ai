@@ -1,0 +1,21 @@
+{
+  "headline@9df16c2f": "ChatGPT inside KakaoTalk: free chat, about 5–6 images a day (reported)",
+  "description@368ea804": "A partnership service by OpenAI and Kakao that lets you use ChatGPT right in KakaoTalk's chat tab (ages 14 and up). It links with KakaoMap, reservations and more, and you can start chatting for free. We removed the offer of 2 free months of Plus for young adults because its page is gone.",
+  "models@d7948a73": "ChatGPT (based on the plan of the linked OpenAI account)",
+  "quota@bcbf16ee": "Limits similar to the ChatGPT free plan; about 5–6 image generations or regenerations a day (IT Donga test with a free account)",
+  "reset@8470f740": "Daily (images)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@ae6651a1": "Follows OpenAI's terms",
+  "signup@0cf982bf": "KakaoTalk + linked ChatGPT account (ages 14 and up)",
+  "korea@9614672b": "Yes",
+  "notes@cc5288a2": "The image limit is reported to reset the next day. Paid upgrades lead to OpenAI's plans. The page for 2 free months of Plus for ages 19–34 returned 404 as of 2026-12-23, and we found no notice that it had ended.",
+  "howTo@ccb01eb1": "Open \"ChatGPT\" in KakaoTalk's chat tab and link your ChatGPT account.",
+  "howTo@2a780469": "Type a question in the chat or ask for an image.",
+  "tags@19c74ed2": "Korean service",
+  "tags@bff20dc3": "promo",
+  "tags@bc983da7": "young adults",
+  "tags@bc7a582e": "no payment method needed",
+  "source@7f07c133": "ChatGPT for Kakao help (official)",
+  "source@1ab80a4d": "[Info] Kakao ChatGPT Plus free event (DC Inside AI usage board, Korean)",
+  "source@17053854": "[AI tried out] ChatGPT inside KakaoTalk: how does image regeneration look? (IT Donga, Korean)"
+}

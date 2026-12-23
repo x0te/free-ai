@@ -1,0 +1,22 @@
+{
+  "headline@23e90cb4": "MiniMax Code desktop: daily check-in gives 400 points (1,000 on days 4 and 7), 4,000 a week → use them for coding, research, documents and images (cost per task not published)",
+  "description@a4100fe7": "MiniMax's desktop AI agent app (macOS and Windows, with a CLI too), combining a coding mode and a work mode. Checking in daily in the app earns points, which you can spend on coding, deep research, presentations, and image and video generation. For steady use, the main option is an M Plan subscription (based on the Token Plan).",
+  "models@4d876a9f": "MiniMax managed models (range available for free unknown)",
+  "models@1eafa4af": "The full lineup, including H3, partly needs paid tiers",
+  "quota@7a221749": "400 points a day for checking in, 1,000 on days 4 and 7 (4,000 points if you check in all week). Points are valid for 30 days from when they are earned. The conversion between points and usage, and the cost per task, are not published",
+  "reset@8f1080c4": "Daily (check-in)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@06407c68": "MiniMax account (log in after installing the app)",
+  "korea@7ef2957a": "Appears to work (international version at agent.minimax.io)",
+  "notes@7f7284cd": "The official docs do not say which models free users can choose (they say prices and limits follow the app screen). An unofficial report says there was a double check-in points event from 9/28 to 10/7. You can also connect your own MiniMax API key or other companies' models (BYOK).",
+  "howTo@40d4509b": "Install the MiniMax Code desktop app from agent.minimax.io and log in",
+  "howTo@f48335a8": "Earn points by checking in daily in the app",
+  "howTo@da0503e1": "In Coding mode, connect a project folder and request a task",
+  "tags@840ed9fa": "daily refill",
+  "tags@660ceb47": "daily check-in",
+  "tags@0250bcd8": "coding agent",
+  "tags@f722286b": "login required",
+  "source@688c71ad": "MiniMax Code pricing and credits",
+  "source@e8df87c9": "MiniMax Code (AI Wiki: free check-in points and plans)"
+}

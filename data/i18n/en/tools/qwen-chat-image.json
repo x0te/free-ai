@@ -1,0 +1,19 @@
+{
+  "headline@ec0e2f18": "Qwen-Image → generate and edit free in Qwen Chat, no subscription",
+  "description@9255367f": "Pick \"Image Generation\" in Alibaba's chatbot Qwen Chat to make and edit images. Qwen-Image is strong at putting long sentences and Chinese or English text into images accurately. Qwen Chat has no paid subscription tier.",
+  "models@56ec9b32": "Qwen-Image family",
+  "quota@5fa49d1f": "Free (no subscription tiers). The official daily limit is not published",
+  "reset@d27e7347": "Unknown",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@ed8dd938": "Unknown (follows the Qwen Chat terms)",
+  "signup@e4809fb3": "Email, Google, etc.",
+  "korea@9614672b": "Yes",
+  "notes@d2c74388": "Which version of Qwen-Image is in Qwen Chat is not stated. The latest open-weight model, Qwen-Image 2.1, was released on September 20, 2026. At busy times there may be waits or speed limits.",
+  "howTo@2e267fda": "Go to chat.qwen.ai and log in",
+  "howTo@1b96031b": "Select \"Image Generation\" in the input box modes",
+  "howTo@41277c37": "Enter a prompt, or upload an image and ask for edits",
+  "tags@9caae35a": "free",
+  "tags@f722286b": "login required",
+  "tags@18670403": "text rendering",
+  "source@dc751bdb": "Qwen-Image: Crafting with Native Text Rendering (select \"Image Generation\" in Qwen Chat)"
+}

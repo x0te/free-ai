@@ -1,0 +1,21 @@
+{
+  "platform@ab861533": "Kavel (video)",
+  "headline@e64d0058": "20 credits at sign-up + 100 credits a week for checking in → about 2 MiniMax H3 Fast 4-second 480p videos + 10 a week",
+  "description@87be1ba2": "A site where you use several video and image models with credits. You get 20 credits at sign-up and up to 100 more a week by checking in daily. The video model available for free is MiniMax H3 Fast; the others are paid.",
+  "quota@aeb9c3ae": "20 credits at sign-up (once) + 100 credits a week for checking in. MiniMax H3 Fast 4-second 480p is 10 credits",
+  "reset@f76dc332": "Weekly check-in refill + once at sign-up",
+  "watermark@3e3cd6db": "Visible watermark (small mark in the corner)",
+  "commercialUse@5e3d4db6": "Not allowed (output from free and check-in credits is for personal use)",
+  "signup@41ac4d9b": "Google account / email code",
+  "korea@a5b9ea3c": "The site opens in Korea (sign-up step not checked)",
+  "notes@40e70e4a": "Free goes through a queue, and credits are shared with images. It is a new service run by an individual, so conditions may change.",
+  "howTo@855052d6": "Log in at kavel.ai with Google or email.",
+  "howTo@e173a973": "In Video, choose MiniMax H3 Fast, 4 seconds, 480p.",
+  "howTo@20f94a6b": "Check the credits shown and click Generate.",
+  "tags@3b183dae": "weekly refill",
+  "tags@660ceb47": "daily check-in",
+  "tags@1f20153a": "watermark",
+  "tags@51e303d8": "shared credits",
+  "source@1099beeb": "Kavel pricing (official)",
+  "source@75690e07": "Kavel terms of service (official)"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@58d5d8be": "Hy Image 3.5 preview → generate free in Tencent Yuanbao (up to 2K, number of uses not published)",
+  "description@318f9092": "Tencent's Hunyuan model family was renamed \"Hy\", and Hy Image 3.5 preview was released on September 21, 2026. Tencent's AI assistant app Yuanbao (元宝) adopted the model first and uses it for posters, knowledge cards, portraits and photo editing. It is considered better at rendering small Chinese and English text.",
+  "quota@c864e9e1": "Free. You generate directly in \"创作 (Create)\" in Yuanbao (app, PC, web) with no charge. The daily count is not officially published, and Chinese communities and media describe free generation in Yuanbao as a \"long-term built-in feature\". Up to 2K resolution",
+  "reset@d27e7347": "Unknown",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@9fd7dad0": "Login only by WeChat QR, a Chinese mobile number (+86) or QQ",
+  "korea@4d78bcd5": "Limited (no email, Google or +82 login. You need a WeChat or QQ account, and whether one from Korea works is unconfirmed)",
+  "notes@3e4c0008": "Hy Image 3.5 preview was officially announced on September 22, 2026, after being rolled out gradually in Yuanbao for about two months. It supports text-to-image, image-to-image and conversational edits. The enterprise API (Tencent Cloud TokenHub) costs 0.15 yuan per 2K image. Tencent's Miora, WorkRally and OnSolo have a 2-week free trial from the announcement date (until around 10/6). Outside China there is also the international Hy AI Studio (aistudio.tencent.ai; free allowance unconfirmed).",
+  "howTo@a7bc59e1": "Click 登录 (Log in) at yuanbao.tencent.com.",
+  "howTo@da9ce2de": "Scan the QR code with the WeChat app or log in with QQ.",
+  "howTo@1c6e6952": "Enter a prompt in AI 创作 (AI Create) to make an image.",
+  "tags@72f26edc": "Chinese service",
+  "tags@f6f0b0ec": "new models",
+  "tags@f722286b": "login required",
+  "source@a6028618": "Yuanbao login screen (official)"
+}

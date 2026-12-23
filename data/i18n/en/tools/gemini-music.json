@@ -1,0 +1,22 @@
+{
+  "platform@1e50b1e8": "Gemini app",
+  "headline@44dce9f6": "Gemini app: vocal songs up to 3 minutes free with Lyria 3.5 (about 5 a day reported, official limit not published)",
+  "description@19258de8": "Describe a mood, genre and lyrics in the Gemini chat, or upload a photo or video, and Google DeepMind's music model Lyria makes a song with vocals. It began in February with Lyria 3 (30-second songs) and was upgraded to Lyria 3.5 on September 4, 2026, allowing full songs of up to 3 minutes. It supports Korean lyrics, and you can download and share the results.",
+  "quota@acebbbca": "Free accounts can use it, but no official figure is published — user reports say about 5 songs a day (3-minute songs), and past the limit you see a notice and must wait or upgrade (some Korean reports say 10 songs a day)",
+  "reset@e5466f25": "Unknown (reported as a daily limit)",
+  "watermark@1839cea7": "SynthID (invisible) only",
+  "commercialUse@2dd352f0": "Official commercial-use conditions not published — check the terms before monetizing",
+  "signup@4937dbf9": "Google account (ages 18 and up)",
+  "korea@7b7f908e": "Yes (Korean lyrics supported, officially announced by Google Korea)",
+  "notes@ba717805": "You can choose standard (about 2–3 minutes) or short (about 1 minute), vocal or instrumental, and compose from images or video. Requests for a specific artist's voice or copyrighted lyrics are blocked. AI Plus/Pro/Ultra subscriptions raise the limit. The Lyria 3.5 API for developers costs $0.08 per song with no free tier.",
+  "howTo@9d734f64": "Log in with a Google account at gemini.google.com or in the Gemini app",
+  "howTo@0044f805": "Select \"음악 만들기\" (Create music) in the tools (+) menu, or type \"make a song with a ~ mood\"",
+  "howTo@0101137b": "Choose the length and whether to have vocals, then play, download or share the song",
+  "tags@840ed9fa": "daily refill",
+  "tags@5c8cae84": "vocal songs",
+  "tags@78e87a77": "Korean supported",
+  "tags@f722286b": "login required",
+  "tags@08b1b5b7": "3-minute songs",
+  "source@56699db6": "Gemini AI music and song generator - Lyria 3.5",
+  "source@1740f860": "A new way to express yourself: now make music with Gemini (Korean)"
+}

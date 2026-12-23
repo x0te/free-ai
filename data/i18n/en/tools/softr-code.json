@@ -1,0 +1,23 @@
+{
+  "headline@5886d6c6": "5 free AI credits a month → draft a business app with AI, then keep editing it with no-code tools",
+  "description@b9eaa844": "A no-code service that makes business web apps with a database from a description. The free plan has only 5 AI credits a month, but after they run out you can keep building in the no-code editor. It suits apps with a set form, such as internal tools or customer portals.",
+  "models@9c90259c": "Model name not disclosed",
+  "quota@00c4ac99": "5 AI credits a month, 5 app users, 5,000 records, 500 workflow runs a month",
+  "reset@8810483b": "Monthly (no rollover)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@f7a19faa": "Softr account",
+  "korea@a5b9ea3c": "The site opens in Korea (sign-up step not checked)",
+  "notes@e9675cd8": "Credits per conversation vary with the size of the request. The whole workspace shares the same credits. Free credits are reported to have been cut from 500 to 5 in early 2026.",
+  "howTo@0589bbbd": "Sign up at softr.io.",
+  "howTo@c75893c4": "Describe the app you want and make a draft with AI.",
+  "howTo@c9e41342": "To save credits, edit the rest yourself in the editor.",
+  "tags@5dbb598f": "monthly refill",
+  "tags@5a93e12a": "no-code",
+  "tags@93c03f6f": "app builder",
+  "tags@58a7531d": "built-in DB",
+  "tags@bca8fb9f": "low limit",
+  "source@57ed7dd7": "Softr pricing (official)",
+  "source@4e828e95": "Softr AI credits guide (official)",
+  "source@cb936036": "PricingSaaS: Softr cuts free credits"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@84c4db1b": "Qwen Chat free: Alibaba's latest Qwen3.8 family for free, with image generation and editing in one place",
+  "description@587f209e": "The official chat service for trying Alibaba's Qwen models for free. You can choose among several generations of models, including the flagship Qwen3.8-Max released August 3, 2026, and image generation, image editing and multimodal input are free too. It supports 201 languages, including Korean.",
+  "models@7a45f208": "Qwen3.7 series",
+  "quota@9eb27a86": "Free (specific limits not published)",
+  "reset@d27e7347": "Unknown",
+  "watermark@acb4a24f": "None (text output)",
+  "commercialUse@867a67cd": "Unknown (check the terms)",
+  "signup@03b1e354": "Log in with an email or Google account",
+  "korea@54c3795d": "Yes (on the web; regional limits are reported for the mobile app)",
+  "notes@1a327bf5": "The Qwen3.8-Max-0902 upgrade is reported to be API only — check the model menu for the exact version offered in chat. This is a Chinese company's service, so be careful with sensitive information.",
+  "howTo@b2efd589": "Go to chat.qwen.ai and log in with an email or Google account",
+  "howTo@bb063a53": "Select the latest Qwen model from the model picker at the top",
+  "howTo@9666915b": "Chat, or choose the image generation/editing option and enter your request",
+  "tags@9caae35a": "free",
+  "tags@4edc5269": "model choice",
+  "tags@7eb2e059": "image generation",
+  "tags@f722286b": "login required",
+  "source@bd170bd4": "Qwen - Namuwiki (Korean)",
+  "source@253fa57b": "Qwen3.8-Max overview: specs, price, 0902 upgrade - Juniappa Blog (Korean)"
+}

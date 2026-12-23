@@ -1,0 +1,22 @@
+{
+  "platform@e82aeafd": "Hugging Face Spaces (TRELLIS.2 · Hunyuan3D-2.1 demos)",
+  "vendor@9220f67f": "Microsoft / Tencent (hosted on Hugging Face)",
+  "headline@b470b0d1": "5 GPU minutes a day when logged in (2 without login) → free image-to-3D with TRELLIS.2",
+  "description@e76bbc4d": "You can use TRELLIS.2, a 4B-parameter image-to-3D model that Microsoft released as open source, for free in the official Hugging Face demo. It makes assets with PBR textures at up to 1536³ resolution that you can download as GLB, and the model's MIT license leaves you fairly free in how you use the output. The same ZeroGPU quota also covers the official Space for Tencent's Hunyuan3D-2.1.",
+  "quota@dc16ca60": "ZeroGPU daily GPU time: 2 minutes without login, 5 minutes with a free account (shared by all ZeroGPU Spaces). Time per generation varies with resolution and settings, so this is estimated at a few to a dozen or so generations a day",
+  "reset@5aec4e95": "Daily (24 hours after you first use the GPU)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@5a684d00": "TRELLIS.2 is MIT licensed, so allowed. Hunyuan3D-2.1 follows Tencent's community license, which excludes Korea from its territory",
+  "signup@b06f697e": "No login needed (logging in with a Hugging Face account raises the quota)",
+  "korea@5480f10e": "Yes (for TRELLIS.2). Hunyuan3D-2.1's license excludes Korea from its territory",
+  "notes@9b6000cc": "As of 2026-09-29 both Spaces were RUNNING on ZeroGPU. A queue forms when it is busy, and the less quota you have left, the further back you are placed. PNGs with a transparent background give good results. PRO accounts get 40 minutes a day.",
+  "howTo@7993290d": "Go to huggingface.co/spaces/microsoft/TRELLIS.2 (log in to Hugging Face for more quota).",
+  "howTo@2f89a158": "Upload an image with a clean (ideally transparent) background and click Generate.",
+  "howTo@fbe91d0e": "Check the 3D preview and export as GLB. If your quota runs out, come back 24 hours later.",
+  "tags@840ed9fa": "daily refill",
+  "tags@18d8b9e7": "no login",
+  "tags@15a0c464": "open source",
+  "tags@dfda6373": "image to 3D",
+  "tags@d7998a8a": "commercial use",
+  "source@eb47462c": "Tencent Hunyuan 3D 2.1 License (Territory clause)"
+}

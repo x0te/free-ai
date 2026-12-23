@@ -1,0 +1,22 @@
+{
+  "platform@a60b1ccb": "Wan (official site)",
+  "headline@5c0bc65a": "Wan official site free: daily check-in credits (reported 50/day) → about 5 short Wan 3.0 videos a day, watermark",
+  "description@19ae6fcd": "A way to use Alibaba's video model Wan 3.0 (officially launched August 24) directly on its official global site. You can make video using text and images, and even documents and web pages, as references, and also fix or extend existing videos. Free accounts get credits by checking in daily; 1080p, long 10–30 second videos and watermark removal are paid.",
+  "quota@3b4992ea": "Earn free credits by checking in daily (Check In). Per Kapwing (9/1), 50 at sign-up + 50 credits/day for checking in, 10 credits per video → about 5 a day. The official price list says Pro 300 credits = up to 60 videos (about 5 credits each), so the cost may differ with settings. 1 video and 1 image task at a time",
+  "reset@8f1080c4": "Daily (check-in)",
+  "watermark@92e4bc8a": "Visible watermark (watermark-free download is paid)",
+  "commercialUse@867a67cd": "Unknown (check the terms)",
+  "signup@32b1534a": "Account sign-up required (international version create.wan.video)",
+  "korea@1ae38298": "Appears to work (international website. The app is not offered in some regions, where it points to mobile web. The Chinese 通义万相 is separate)",
+  "notes@7062da8e": "Free has only 6 image styles; 1080p and long 10–30 second videos are paid (Pro $10 a month, from $5/month billed yearly). Extra credits are reportedly given for publishing and rating results. Tasks with video input are limited to 30 seconds of input + output combined. For open-weight Wan models, see the Hugging Face entry.",
+  "howTo@d1c4f4f9": "Go to create.wan.video and sign up",
+  "howTo@e49f0f4c": "After logging in, get free credits daily with the Check In button",
+  "howTo@15c21969": "In Generate, make a short video from text/image (watermark on free)",
+  "tags@840ed9fa": "daily refill",
+  "tags@660ceb47": "daily check-in",
+  "tags@1f20153a": "watermark",
+  "tags@f722286b": "login required",
+  "tags@f6f0b0ec": "new models",
+  "source@3759747f": "Wan AI Pricing (Free: Daily check-in to earn free credits / watermark removal, 1080p and 10–30 seconds are paid)",
+  "source@678fb3fd": "How to Use Wan 3.0: Alibaba's AI Video Generator (Kapwing) — 50 credits at sign-up, 50 for check-in, 10 per video"
+}

@@ -1,0 +1,21 @@
+{
+  "vendor@4ebbe7cc": "Haidra (non-profit, community-run)",
+  "headline@754689d1": "AI Horde: completely free image generation on volunteers' GPUs — unlimited without login (with a queue)",
+  "description@90f4e9e4": "A non-profit, open-source generation network run by volunteers around the world lending their GPUs. Without signing up, you can make images anonymously with more than 170 open models such as SDXL and Flux Schnell, and creating an account and building up \"Kudos\" moves you up the queue. You use it on the aihorde.net website or front ends such as ArtBot.",
+  "models@142af64d": "SDXL-family community models (AlbedoBase XL, Juggernaut XL, etc.)",
+  "models@1c3e1e3d": "SD 1.5 family",
+  "quota@65568062": "Free and unlimited (no credits). Anonymous users have the lowest priority and wait several minutes or more when busy",
+  "reset@98a1bf67": "Unlimited",
+  "watermark@d58fa73a": "None",
+  "commercialUse@5f66966c": "Depends on the model license",
+  "signup@40a33964": "No login needed (an account raises your priority through Kudos)",
+  "korea@9614672b": "Yes",
+  "notes@c1213828": "When checked on 9/30 there were about 20 image workers and about 400 waiting requests — speed depends heavily on the number of workers. No recent commercial models such as Nano Banana. Text (LLM) generation is supported too. NSFW models are mixed in, so check the filter settings.",
+  "howTo@94945e26": "Go to aihorde.net and click Generate (or use a front end such as ArtBot)",
+  "howTo@de34dac5": "Choose a model and enter a prompt — if anonymous, just submit",
+  "howTo@cf11fec9": "Download the result when your turn comes",
+  "tags@18d8b9e7": "no login",
+  "tags@98a1bf67": "unlimited",
+  "tags@15a0c464": "open source",
+  "tags@c01ff744": "completely free"
+}

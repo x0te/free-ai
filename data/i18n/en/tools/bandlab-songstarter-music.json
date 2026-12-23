@@ -1,0 +1,20 @@
+{
+  "headline@6980c5a9": "BandLab SongStarter: free, unlimited AI backing ideas → open as MIDI tracks and edit in BandLab Studio (royalty-free)",
+  "description@5948d97c": "An AI song idea generator built into BandLab, a free online DAW used by more than 100 million people worldwide. Choose a genre (11 types) and each idea comes with 3 backings (beat, melody, chords), and you can keep regenerating with different moods (Bright, Chill, Moody), pitch and tempo. The idea you choose opens in Studio as editable MIDI tracks, where you can finish the song with more than 385 virtual instruments.",
+  "models@acca1275": "SongStarter (BandLab's own AI)",
+  "quota@67de8739": "Unlimited (official: \"unlimited, royalty-free musical ideas\"). 3 arrangements per idea, unlimited regeneration",
+  "reset@98a1bf67": "Unlimited",
+  "watermark@d1a77ca9": "Appears to be none (opens as MIDI tracks and you mix down yourself in Studio)",
+  "commercialUse@cc91d0f2": "Reported as allowed — the official page says \"royalty-free\", and reviews describe personal and commercial use as allowed",
+  "signup@c80194e3": "BandLab account (Google, etc.) — login needed to edit and save in Studio",
+  "korea@749792c2": "Yes (UI not available in Korean)",
+  "notes@c7ba49f8": "It makes a short backing sketch (no vocals), not a finished song, which you continue in Studio. Genres: Acoustic Pop, Ambient, Drift Phonk, Hip Hop, House, Latin, Lofi, Pop, R&B, Retrowave, Trap. Works on web and mobile apps.",
+  "howTo@9efd70d6": "Go to bandlab.com/songstarter → choose a genre and click Generate",
+  "howTo@b14d7b7d": "Pick one of 3 results, and regenerate with a different mood, pitch or tempo",
+  "howTo@34a4a56a": "Log in to BandLab, open it as MIDI tracks in Studio, then edit and export",
+  "tags@98a1bf67": "unlimited",
+  "tags@f722286b": "login required",
+  "tags@d711948d": "instrumental",
+  "tags@1d6ff4c4": "royalty-free",
+  "tags@c01ff744": "completely free"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@86fd2435": "FLORA free: $2.50 usage cap (about 17 Nano Banana 2 images) + unlimited FAUNA agent",
+  "description@fb4fbfff": "A canvas-style creative tool where you build workflows by connecting text, image and video models as nodes. On the free plan you can try the canvas and the helper agent FAUNA and generate a limited number of times.",
+  "models@c7bafe2c": "Text and image models such as Nano Banana 2",
+  "quota@7af840af": "Up to 17 free generations. Per the official footnote, this is based on an average of $0.151 per Nano Banana 2 image, with total usage capped at $2.50. 3 active projects; FAUNA (helper agent) is unlimited and free",
+  "reset@37657c0c": "Unknown (the footnote says \"total usage capped at $2.50\", which looks like a one-time allowance, but monthly renewal is not stated)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@49c3f33c": "Email/Google account",
+  "korea@9614672b": "Yes",
+  "notes@a298b1f5": "Free covers text and image models only (no video). Downloading and exporting are allowed. All models, API/MCP and real-time collaboration start with Starter ($18/seat/month).",
+  "howTo@7566a046": "Sign up at flora.ai",
+  "howTo@1adbea81": "Add an image node on a new canvas and choose a model",
+  "howTo@701e9bc3": "Generate up to 17 times",
+  "tags@4fa635b5": "limited uses",
+  "tags@f722286b": "login required",
+  "tags@570eabc5": "node canvas"
+}

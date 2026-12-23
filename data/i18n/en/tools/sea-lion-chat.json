@@ -1,0 +1,17 @@
+{
+  "headline@fbd00611": "1 free trial API key with just a Google login → call SEA-LION v5 10 times a minute",
+  "description@67a1978e": "A model specialized in Southeast Asian languages, made by AI Singapore, a national AI institution of Singapore. You can get a free trial API key in the web playground and use it for chat, translation and summaries. It is OpenAI-compatible, so it plugs straight into existing tools.",
+  "quota@b4549f67": "1 trial API key per account, 10 requests a minute (per the official docs as of 2026-06-04). The daily total is not published",
+  "reset@83ed9067": "Unknown (only the per-minute limit is published)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@867a67cd": "Unknown (check the terms)",
+  "signup@116943e5": "Google account",
+  "korea@585f0eb5": "Unknown (the site opens in Korea; not checked past login)",
+  "notes@0844f502": "The model is for Southeast Asian languages such as Indonesian, Thai and Vietnamese, and we could not check its Korean quality. Available models change often; the model list in the API is the reference.",
+  "howTo@b101c9eb": "Log in with a Google account at playground.sea-lion.ai.",
+  "howTo@7738f182": "In the API Key menu, click \"Create New Trial API Key\" to create a key. You cannot view the key again, so save it.",
+  "howTo@6e4cb6ee": "Change the base URL to https://api.sea-lion.ai/v1 and call it from an OpenAI-compatible tool.",
+  "tags@6b913bfe": "Southeast Asian languages",
+  "tags@f722286b": "login required",
+  "source@811bb57c": "SEA-LION API guide (official)"
+}

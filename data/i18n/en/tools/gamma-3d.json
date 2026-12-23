@@ -1,0 +1,21 @@
+{
+  "headline@703e0074": "400 credits at sign-up (once) + 200 per referral → AI slides, up to 10 at a time",
+  "description@3ea8640b": "Give it a topic or a document and the AI makes a presentation, document or web page, design included. Free accounts can also use AI agent editing and the basic image models, and results read naturally even with Korean input. Credits do not refill monthly, so you have to add more through referrals.",
+  "models@c0d15abd": "Basic image models",
+  "quota@ff2f9537": "400 credits once at sign-up (used according to the number of slides and images). 200 credits per referral; a free account can hold up to 2,000 credits",
+  "reset@17c7615f": "Once at sign-up (no automatic refill; earn more by referral)",
+  "watermark@d8ca110e": "Visible watermark (\"Made with Gamma\" badge, removed on paid plans)",
+  "commercialUse@c107cb1e": "Unknown (no stated limit on commercial use of the free plan)",
+  "signup@7b8bc124": "Email or Google account (no card needed)",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@866ee4cd": "Up to 10 slides per prompt (you can add more by hand afterwards), with a first input of up to 50,000 tokens. No credits are taken for AI errors or clarifying questions.",
+  "howTo@a7b308d1": "Sign up at gamma.app (no card needed).",
+  "howTo@7a2219bc": "In \"Create with AI\", enter a topic or paste a document and set the number of slides (up to 10).",
+  "howTo@7fc926c3": "Review and edit the outline, generate, refine with the AI agent, then export to PDF or other formats or share by link.",
+  "tags@becc78b7": "once at sign-up",
+  "tags@1f20153a": "watermark",
+  "tags@f722286b": "login required",
+  "tags@78e87a77": "Korean supported",
+  "tags@6f2fdfea": "presentation",
+  "source@c47a2091": "How can I upgrade my Gamma subscription? (plan comparison)"
+}

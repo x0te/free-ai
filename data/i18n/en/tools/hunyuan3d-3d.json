@@ -1,0 +1,20 @@
+{
+  "headline@12ce605a": "20 free generations a day → up to about 600 3D models a month with Hunyuan 3D 3.x",
+  "description@5d94d526": "A global platform for using Tencent's 3D generation model Hunyuan 3D on an English website. Give it text, an image or sketches (up to 8 multi-view images) and it makes 3D assets with PBR textures that you can export as OBJ or GLB. In 2026 it grew into \"HY 3D Studio\", which goes on to retopology, UV, texturing, rigging and animation. It is regarded as having the most generous free limit among top hosted 3D models.",
+  "quota@c089b0de": "Up to 20 free generations a day for individual users (per Tencent's official announcement; reviews from September 2026 report the same)",
+  "reset@6b1cfdef": "Daily",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@afd78629": "Unknown (check the web service terms. Tencent advertises \"commercial-quality assets\")",
+  "signup@c3931364": "Email sign-up",
+  "korea@b9fb7f61": "Unknown (whether the website works from Korea is not confirmed. For reference, the open-source Hunyuan3D 2.1 license excludes Korea from its territory)",
+  "notes@597eeb97": "Features are being merged into 3D Studio. The lab's 3D Smart Topology and Sketch to 3D are being removed; use the shape generation, retopology and texture menus in 3D Studio instead. The limit of 20 a day is visible only after login, so we could not recheck it this time. Exports OBJ and GLB. The enterprise API is separate.",
+  "howTo@77aace89": "Sign up or log in with your email at hy3d.tencent.ai.",
+  "howTo@0473db4d": "Enter text or an image in 3D Studio to make a model.",
+  "howTo@f85bc6f7": "Refine the topology and textures if needed, then download as GLB or OBJ.",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@32b7aa70": "text to 3D",
+  "tags@dfda6373": "image to 3D",
+  "tags@7f1bc61f": "generous free limit",
+  "source@8af57ac7": "HY 3D Global notice about merging features (official screen)"
+}

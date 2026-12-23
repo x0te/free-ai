@@ -1,0 +1,20 @@
+{
+  "headline@ffece328": "Suno free account: 50 credits a day = about 10 songs a day (v6-mini; only 7 downloads for life, no commercial use)",
+  "description@c8485848": "The leading AI composition service, which makes complete songs with vocals from just lyrics and a style. On September 9, 2026 it launched the v6 family, trained on music licensed from Warner Music, BMG and Believe, and retired all earlier models (v4.5, v5, etc.); free accounts can use only the lightweight v6-mini. Since September 3 there has been a download cap, so free accounts are mostly for listening and sharing on the site.",
+  "quota@5e3077ae": "50 credits a day (about 5 per song → about 10 songs a day). Downloads are capped at 7 songs per account for life (trial downloads, personal and non-commercial use)",
+  "reset@6f0f1759": "Daily (credits do not roll over) / downloads count over the account's lifetime",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@29ccdf06": "Not allowed — songs made for free do not gain commercial rights even if you later go paid",
+  "signup@ea5fc608": "Account required (social login such as Google, Apple or Microsoft)",
+  "korea@8c5920fa": "Yes (app available in the Korean App Store)",
+  "notes@00ca1dc3": "Free can use only v6-mini (v6 and v6-wild need Pro at $8/month or higher). 4 songs at once in a shared queue, audio upload up to 8 minutes, no stem separation, no extra credit purchases. Songs from before September 3 also count toward the download cap, and past the limit you must buy downloads separately. You can still play, share, cover and remix songs.",
+  "howTo@44fe1624": "Go to suno.com and log in with Google or another account",
+  "howTo@19b2fdea": "In Create, enter a song description (or lyrics and style in Custom mode)",
+  "howTo@360f17ed": "Clicking Create makes 2 songs at once; play and share them in your library (file downloads are limited to 7 songs for life)",
+  "tags@840ed9fa": "daily refill",
+  "tags@5c8cae84": "vocal songs",
+  "tags@a03e8570": "Korean lyrics",
+  "tags@f722286b": "login required",
+  "tags@c18759b8": "no commercial use",
+  "tags@e8b594b1": "download limit"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@fe70c506": "Free trial ended: the AI21 Studio sign-up screen is gone (checked December 23, 2026)",
+  "description@b706971c": "AI21 Labs' developer platform for trying Jamba models on the web and through the API. Both the studio and sign-up addresses now redirect to the company's home page, which presents model training for enterprises.",
+  "quota@55375b34": "Ended (previously $10 of credit once at sign-up)",
+  "reset@cafdc61b": "Ended",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@9a8e0a6b": "Not possible (the sign-up address redirects to the company home page)",
+  "korea@d27e7347": "Unknown",
+  "notes@de417fa2": "The pricing page and docs still mention a $10 free trial, but you cannot actually sign up. We found no separate shutdown notice.",
+  "howTo@9beb3851": "New sign-ups are not possible at present.",
+  "tags@becc78b7": "once at sign-up",
+  "tags@c70ebcad": "no card needed",
+  "tags@5969679d": "long context",
+  "tags@f722286b": "login required",
+  "source@62c9e851": "AI21 home page (where the studio address redirects)",
+  "source@d9297dd9": "Pricing - AI21 Docs (Free trial usage: $10 credit good for three months, including the playground)"
+}

@@ -1,0 +1,20 @@
+{
+  "headline@0382ff81": "Udio free: 10 credits a day (100 a month cap) ≈ up to about 3 songs a day, but downloads are completely blocked",
+  "description@110d9be1": "An AI composition service once ranked alongside Suno as one of the top two for sound quality and vocals. After settling with Universal Music (UMG) in October 2025 and Warner Music in November, it blocked all audio, video and stem downloads and is moving to a license-based \"walled garden\" service. For now you can use it only for sketching ideas that you make and hear on the site.",
+  "quota@90699a01": "10 credits a day, up to 100 a month (no rollover), up to 3 songs a day (2 min 10 s), 4 at once",
+  "reset@589ca016": "Daily (cap of 100 credits a month)",
+  "watermark@e0bc7d0b": "Unknown (inaudible watermarks and fingerprinting reported as planned)",
+  "commercialUse@f45ba038": "Not allowed — no plan allows exporting files or uploading elsewhere",
+  "signup@70c4f3ad": "Account required (Google, etc.)",
+  "korea@9614672b": "Yes",
+  "notes@240fc729": "Downloads have been disabled on every plan since 2025-10-29 (allowed for 48 hours in November 2025, then blocked again), with no date for reopening as of September 2026. The new licensed platform (reported as a mobile app, \"Starstruck\") is due during 2026 and also does not allow downloads. A lawsuit with Sony Music is ongoing.",
+  "howTo@482d4c97": "Go to udio.com and log in",
+  "howTo@8a20a08e": "Enter a prompt or lyrics to generate a song",
+  "howTo@e8c7f882": "Play and share only on the site (no downloads)",
+  "tags@840ed9fa": "daily refill",
+  "tags@5c8cae84": "vocal songs",
+  "tags@d17511f4": "no downloads",
+  "tags@c18759b8": "no commercial use",
+  "tags@f722286b": "login required",
+  "source@6d5fa22b": "Udio pricing"
+}

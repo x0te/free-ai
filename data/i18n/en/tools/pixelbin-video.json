@@ -1,0 +1,17 @@
+{
+  "headline@9bff3fa3": "Pixelbin free: 10 credits once at sign-up → about 1–5 Seedance 1.0 Lite/Fast videos (official prices disagree with each other)",
+  "description@35c313bf": "Pixelbin is a creative platform adding Veo, Kling, Hailuo, Seedance, Wan and LTX video models to image editing tools. It gives 10 credits at sign-up, and converting from the price list (250 credits ≈ 35 Seedance Lite videos) a video is about 7 credits, so about 1 Seedance Lite video is the free limit.",
+  "quota@bca71082": "10 credits once at sign-up. Official table per model: Seedance 1.0 Lite and Fast 2 credits, Seedance 1.0 Pro 4, Hailuo 02 20, Kling 2.6 30 → by the table, about 5 Seedance Lite videos. But the plan description on the same page (250 credits = 35 Seedance Lite videos) makes one about 7 credits → about 1",
+  "reset@6cb80b53": "Once at sign-up",
+  "watermark@2fb978a5": "Unknown (the video generator page says \"No watermarks\")",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@49c3f33c": "Email/Google account",
+  "korea@9614672b": "Yes",
+  "notes@6703bf88": "The official prices disagree, so check the actual number in your account. The table lists Veo 3 at 10 credits (Veo 2 at 35), which may be an error. \"OpenAI Sora 2\" in the table probably does not work because its API has ended.",
+  "howTo@f14a830a": "Sign up at pixelbin.io (10 credits)",
+  "howTo@4f35f78a": "Select Studio > Video Generator",
+  "howTo@543cdb2c": "Make a short video with Seedance Lite",
+  "tags@1f6871f8": "sign-up bonus",
+  "tags@ede25838": "one-time",
+  "tags@f722286b": "login required"
+}

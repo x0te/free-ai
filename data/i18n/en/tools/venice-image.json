@@ -1,0 +1,21 @@
+{
+  "headline@24674b7f": "Venice free: sign up for 15 images a day (basic model, watermark) — frontier models such as Nano Banana Pro need Pro credits",
+  "description@e67f3449": "The image generation feature of a privacy-focused AI service that says it does not store your chats or creations on its servers. Free accounts can make images 15 times a day with basic (Base) open models. Frontier models such as Nano Banana Pro, GPT Image 2.5, Grok Imagine and Flux 3, and editing tools such as upscaling and background removal, need paid (Pro) credits.",
+  "models@0b4a24c9": "Venice basic image models (Base models, names not disclosed)",
+  "quota@43bab586": "15 image prompts + 10 text prompts a day (official price list, \"Base AI models\" only). Frontier image models (Nano Banana Pro, GPT Image 2.5, Grok Imagine, Flux 3) need Pro credits",
+  "reset@6b1cfdef": "Daily",
+  "watermark@054ed388": "Visible watermark (official FAQ: watermark removal is paid)",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@96f82049": "Account sign-up required (Sign up for free)",
+  "korea@aaa54200": "Appears to work",
+  "notes@4777edce": "Because it uses uncensored models, there is an adult content filter setting (Mature Filter) — use with care. A 2025 report (Xataka) described 5 images a day without login, but this could not be confirmed as current. Upscaling, background removal and generative editing are listed as Pro. Pro starts at $18/month with unlimited text and 1,000 images a day.",
+  "howTo@8f1d7181": "Sign up with \"Sign Up for Free\" at venice.ai.",
+  "howTo@7a5d0eae": "Choose image mode and enter a prompt (basic model).",
+  "howTo@887440bc": "Generate up to 15 times a day and download (watermark included).",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@1f20153a": "watermark",
+  "tags@15fb0349": "privacy",
+  "source@fea66c58": "Venice Pricing (Free: Base AI models, 15 image prompts per day; watermark removal is Pro)",
+  "source@e5ec8193": "Venice FAQs (on watermark removal)"
+}

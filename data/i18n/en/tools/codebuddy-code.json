@@ -1,0 +1,22 @@
+{
+  "platform@1957b12b": "WorkBuddy Code (formerly CodeBuddy international version)",
+  "headline@ccf49ef4": "100 free credits a month + 25 a day for checking in (up to 975 a month with check-in bonuses) + 250 at sign-up",
+  "description@009ceb25": "The international version of Tencent Cloud's AI coding IDE and CLI, renamed from CodeBuddy to WorkBuddy Code. The product and accounts are unchanged. The free plan gives 100 credits a month, plus more for checking in from the desktop app.",
+  "quota@37faec97": "100 credits a month (no rollover) + 25 a day for checking in + monthly bonuses of 50, 50 and 100 credits for checking in 3, 7 and 14 days + 250 credits once at sign-up (valid 14 days)",
+  "reset@4784eca8": "Monthly + daily check-in",
+  "watermark@5207bb2a": "Not applicable (code generation)",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@bdd3b2fc": "codebuddy.ai account sign-up",
+  "korea@dc7a408f": "Appears to work (international version. The Chinese CodeBuddy and WorkBuddy are separate services)",
+  "notes@54f60f00": "Check-in credits are claimed in the desktop app and can be used only that month. The pricing docs say the GPT, Gemini and Grok families are not available on the free plan, but the free column on the plans screen also lists GPT and Gemini, so the two disagree. Once you start a paid plan, the free 100 monthly credits stop.",
+  "howTo@443ffb5a": "Sign up at codebuddy.ai to get 250 credits, and install the desktop app.",
+  "howTo@61dc72e3": "Check in daily under Check-in Bonus in the profile menu.",
+  "howTo@f4cc5435": "Check your remaining credits in Plan & Credits.",
+  "tags@5dbb598f": "monthly refill",
+  "tags@840ed9fa": "daily refill",
+  "tags@bff20dc3": "promo",
+  "tags@1f6871f8": "sign-up bonus",
+  "tags@f722286b": "login required",
+  "source@fb196919": "CodeBuddy Docs — Pricing (Free plan promotion conditions)",
+  "source@3de95d14": "\"I built a market-watching app with free codebuddy\" (V2EX, review of free use of the Chinese version, Chinese)"
+}

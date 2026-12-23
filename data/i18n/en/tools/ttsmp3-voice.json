@@ -1,0 +1,22 @@
+{
+  "headline@d621cc85": "ttsMP3: 3,000 characters (Amazon Polly) + 1,000 characters of AI voice (OpenAI TTS) a day free without login, MP3 download, commercial use allowed",
+  "description@325b8884": "A free TTS site that needs no sign-up, offering regular voices based on Amazon Polly (28+ languages including the Korean voice \"Seoyeon\") and AI voices based on OpenAI TTS. For regular voices you can control pauses, emphasis, speed, pitch and whispering with SSML, and for AI voices you can add tone instructions (Voice Instructions). The official FAQ states that commercial use is allowed and no credit is needed.",
+  "models@0be286b7": "Amazon Polly (regular voices)",
+  "models@4f5cdc2b": "OpenAI Text-To-Speech (AI voices)",
+  "quota@c6c5b1aa": "Regular voices (Amazon Polly) 3,000 characters a day (about 375 words), AI voices (OpenAI TTS) 1,000 characters a day (about 125 words). Up to 3,000 characters per input",
+  "reset@6b1cfdef": "Daily",
+  "watermark@d58fa73a": "None",
+  "commercialUse@9dc42990": "Allowed — official FAQ: can be used in commercial and non-commercial projects (YouTube, apps, e-learning, etc.), no credit needed",
+  "signup@596d88e9": "No login needed",
+  "korea@97e0b932": "Yes (Korean voice Seoyeon available)",
+  "notes@da5cd93e": "To use more, buy a paid package such as 24-hour premium. AI voices detect the language automatically. The site has ads.",
+  "howTo@72b08bd0": "Go to ttsmp3.com (no sign-up needed)",
+  "howTo@9354724a": "Choose \"Korean / Seoyeon\" as the language (or an OpenAI voice on the AI Voices page)",
+  "howTo@b5112b48": "Enter text → convert and download as MP3",
+  "tags@18d8b9e7": "no login",
+  "tags@840ed9fa": "daily refill",
+  "tags@78e87a77": "Korean supported",
+  "tags@d7998a8a": "commercial use",
+  "tags@f7081dc8": "has ads",
+  "source@8ff4f728": "What is ttsMP3.com? (collected user reviews)"
+}

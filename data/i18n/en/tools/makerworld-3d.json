@@ -1,0 +1,22 @@
+{
+  "headline@5e9500ce": "MakerWorld MakerLab: 2 free Image to 3D trials per account (official guide) → try Tripo, Hunyuan 3D, Meshy and more; after that 24–45 credits each",
+  "description@2cb5aa6f": "The image-to-3D feature in MakerLab, a set of AI tools inside MakerWorld, Bambu Lab's site for sharing 3D printing models. You choose an outside model such as Tripo, Hitem3D, Hunyuan 3D, Meshy or Rodin to make a printable model. A June 2026 change replaced the monthly free credits with a fixed number of trials per account.",
+  "quota@55075c4b": "2 free Image to 3D trials per account (official guide; no monthly reset and no refill once used; more may be given in campaigns). After the trials, credits per generation: Tripo AI 3.1 24, Hitem3D 2.1 24, Hunyuan 3D 3.1 28, Meshy 6 45, Rodin Gen-2 45. MakerWorld points earned through community activity can be exchanged at 80 points → 600 credits",
+  "reset@83ebe772": "Once at sign-up (2 Image to 3D trials)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@f21933cc": "Bambu Lab / MakerWorld account",
+  "korea@4a3569fb": "Yes (MakerWorld has Korean pages)",
+  "notes@acd9f1d6": "2026-06 notice: monthly free credits were replaced by per-account trials, some generation features changed from charging on export to charging on generation, and the old 1:10 point exchange was dropped. Trials are used before credits. Basic Image to Keychain stays free. Purchased credits do not expire.",
+  "howTo@d1d11695": "Log in to makerworld.com with a Bambu Lab account.",
+  "howTo@b7120018": "In MakerLab → Image to 3D, upload an image and choose a model (Tripo, Hunyuan 3D, etc.).",
+  "howTo@d6824d05": "Any remaining free trials are used first; after that you need credits (by exchanging points or buying).",
+  "tags@becc78b7": "once at sign-up",
+  "tags@f722286b": "login required",
+  "tags@adf47889": "multiple models",
+  "tags@6ca6b935": "3D printing",
+  "tags@dfda6373": "image to 3D",
+  "tags@1f07774f": "2 trials",
+  "source@7f227f55": "MakerLab credit guide",
+  "source@fd972876": "MakerLab credit rule change notice (monthly free credits → trials per account, effective late 2026-06)"
+}

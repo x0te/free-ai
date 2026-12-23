@@ -1,0 +1,21 @@
+{
+  "headline@c2df1459": "$200 of credit once at sign-up (no expiry) → about 43,000 minutes of Nova-3 transcription, speech synthesis too (no Korean voices)",
+  "description@9ee15a14": "A developer service offering speech recognition and speech synthesis through an API. Sign up without a card to get $200 of credit once, usable with no time limit. Speech synthesis supports English, Japanese, Spanish and others but has no Korean voices.",
+  "models@80ec11ab": "Nova-3 (speech recognition)",
+  "quota@20392a0f": "$200 of credit once. By the official calculation, about 43,000 minutes of Nova-3 speech recognition",
+  "reset@59842101": "Once at sign-up (no expiry)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@f062775a": "Deepgram account, no card needed",
+  "korea@a5b9ea3c": "The site opens in Korea (sign-up step not checked)",
+  "notes@4a448b16": "Speech synthesis (Aura) supports English, Spanish, German, French, Dutch, Italian and Japanese. We could not confirm the price, so we did not calculate how many minutes of speech synthesis you get.",
+  "howTo@9bc69b58": "Sign up free at deepgram.com.",
+  "howTo@79adab59": "Create an API key in the console.",
+  "howTo@af362934": "Call the speech synthesis or transcription API.",
+  "tags@becc78b7": "once at sign-up",
+  "tags@15cf8267": "API credits",
+  "tags@c70ebcad": "no card needed",
+  "tags@05d7919e": "for developers",
+  "source@1b9eb6fc": "Deepgram pricing (official)",
+  "source@49250fad": "Deepgram voice and language list (official)"
+}

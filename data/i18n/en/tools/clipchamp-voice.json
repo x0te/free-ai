@@ -1,0 +1,19 @@
+{
+  "headline@4000881a": "Unlimited AI voice on the free plan — 80+ languages (including Korean), 400+ voices, up to 10 minutes at a time",
+  "description@3cef201a": "Microsoft's browser video editor, where even the free plan has unlimited text to speech (AI voiceover). You can choose from several Korean voices based on Azure speech technology, and it is handy for adding narration while editing video. Even the free plan exports at 1080p without a watermark.",
+  "models@5e523809": "Microsoft Neural TTS (Azure-based)",
+  "quota@e5c4d0ba": "AI text to speech is free and unlimited (up to 10 minutes per clip, with character limits by language)",
+  "reset@98a1bf67": "Unlimited",
+  "watermark@a60e9d20": "None (1080p export on the free plan has no watermark)",
+  "commercialUse@1d036819": "Unknown (check the Clipchamp terms)",
+  "signup@8fe9672f": "Microsoft account (personal/work)",
+  "korea@5aaec8fb": "Yes (Korean voices available)",
+  "notes@3ab89b6c": "Also comes as a built-in Windows 11 app. To get only the voice, export as audio. Speed and pitch can be adjusted.",
+  "howTo@b942c15f": "Go to app.clipchamp.com (or the Clipchamp app in Windows) and log in with a Microsoft account",
+  "howTo@bcc6696a": "Create a new video → \"녹음 및 만들기\" (Record & create) on the left → \"텍스트 음성 변환\" (Text to speech)",
+  "howTo@7055ce1d": "Set the language to Korean and choose a voice → enter text → add to the timeline and export",
+  "tags@98a1bf67": "unlimited",
+  "tags@78e87a77": "Korean supported",
+  "tags@f722286b": "login required",
+  "tags@8103e666": "no watermark"
+}

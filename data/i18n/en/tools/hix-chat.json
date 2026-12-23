@@ -1,0 +1,18 @@
+{
+  "headline@749bc645": "HIX AI free: standard chat models + 20 credits (advanced models, scheduled tasks, images and video are paid)",
+  "description@c78daba6": "A service that began as a writing tool and grew into multi-model chat and agents. The free plan gives you the \"standard chat models\" and 20 credits with no card. On the pricing page \"unlimited\" appears only in the paid (Max/Pro) columns, and it does not say which models are standard.",
+  "models@1849f4c3": "Standard chat models (names not disclosed)",
+  "quota@773a47e5": "Standard chat models available (no \"unlimited\" in the free column) + 20 credits. Scheduled tasks, advanced chat models and image/video models are not included for free",
+  "reset@9467a863": "Reported as 20 credits a month (the official free column does not state a cycle; based on third-party reviews)",
+  "watermark@1f889a8e": "Not applicable (text)",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@cde44fdf": "Email or Google account (no card needed)",
+  "korea@9614672b": "Yes",
+  "notes@b36ed692": "Scheduled tasks are paid only, 20 on Max and 5 on Pro (earlier information of \"20 free\" was wrong). Slides are charged per slide and video per second, so 20 credits are effectively not enough.",
+  "howTo@bd25702b": "Go to hix.ai and sign up",
+  "howTo@a4d08937": "Select a standard model in HIX Chat",
+  "howTo@ebec5627": "Check your credit balance on the pricing page",
+  "tags@98a1bf67": "unlimited",
+  "tags@3485154d": "monthly refill",
+  "tags@f722286b": "login required"
+}

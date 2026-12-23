@@ -1,0 +1,21 @@
+{
+  "platform@fecd1abd": "MyEdit",
+  "headline@4d6efbbb": "MyEdit free: 5 AI images a day (official Korean FAQ) — supports Nano Banana Pro and Flux; which models are free is unknown",
+  "description@7050226b": "The AI image generator in MyEdit, a set of web editing tools by Taiwan's CyberLink, maker of PowerDirector and PhotoDirector. It has a Korean page, and the official FAQ says you can make 5 images a day for free. It supports models such as Nano Banana Pro and Flux, more than 50 styles and reference image uploads.",
+  "models@8549caa3": "Others (which models are free is unknown)",
+  "quota@99ceeb7a": "5 free images a day (official FAQ, in Korean: \"You can generate 5 images a day for free\"). Which models and resolutions you can choose for free is unconfirmed",
+  "reset@6b1cfdef": "Daily",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@ccbe18ea": "Unknown (whether login is required to generate or download needs checking)",
+  "korea@70acd91c": "Yes (Korean page available)",
+  "notes@3b51eacb": "Output is JPG. Other AI tools such as background removal, upscaling and photo restoration use separate credits. There are also iOS/Android apps (free, with in-app purchases).",
+  "howTo@630c9672": "Open the AI image generator at myedit.online.",
+  "howTo@5d474b34": "Choose a model and style and enter a prompt.",
+  "howTo@e5def4fc": "Generate up to 5 images a day for free.",
+  "tags@840ed9fa": "daily refill",
+  "tags@78e87a77": "Korean supported",
+  "tags@adf47889": "multiple models",
+  "source@ee59c8b6": "MyEdit AI image generator (official FAQ: 5 images a day free, Korean)",
+  "source@bd83afd3": "MyEdit AI image generator 2026 review: features and pricing (FlyPix)"
+}

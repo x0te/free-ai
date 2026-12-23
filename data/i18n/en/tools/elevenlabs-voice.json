@@ -1,0 +1,21 @@
+{
+  "headline@e6cbcaa4": "Free account → 10,000 credits a month (1 character = 1 credit) ≈ about 10 minutes of voice, with Eleven v4 free too (Korean supported)",
+  "description@46e2220b": "The most widely used AI voice platform, where even the free plan can use the emotionally expressive Eleven v3 model. Beyond TTS, one account lets you try speech-to-text, sound effects, voice design (making a voice from a prompt) and Studio projects. Korean is supported by both Eleven v3 (70+ languages) and Multilingual v2.",
+  "quota@939567e0": "10,000 credits a month (TTS 1 character = 1 credit → about 10 minutes). 3 Studio projects, access to the basic voice library. Free accounts can also generate with Eleven v4, launched 2026-09-28 (official blog \"Create a free account to start generating with Eleven v4\")",
+  "reset@10e06f46": "Monthly (by billing cycle, no rollover on the free plan)",
+  "watermark@9aeef228": "No visible or audible watermark (but crediting ElevenLabs is required)",
+  "commercialUse@12881eb7": "Not allowed — the free plan has no commercial license, and crediting ElevenLabs is required",
+  "signup@b67a530a": "Email or Google account",
+  "korea@6986342c": "Yes (both Eleven v4 and v3 support many languages including Korean; v4 supports 90+)",
+  "notes@82260b99": "Instant/professional voice cloning starts with paid plans. Quality 128kbps/44.1kHz. Maximum characters per request: Eleven v4 10,000, Eleven v3 5,000. The API uses the same monthly credit pool. The v4 launch credit bonus (up to 2x of v4 use not charged, 3x credits until 10/12) is only for paid plans from Creator up.",
+  "howTo@605167df": "Sign up free at elevenlabs.io (Google account works)",
+  "howTo@3344c879": "Select Text to Speech in the left menu and set the model to Eleven v4 (or v3)",
+  "howTo@dbd15898": "Enter a Korean script → choose a voice → generate and download as MP3",
+  "tags@5dbb598f": "monthly refill",
+  "tags@78e87a77": "Korean supported",
+  "tags@f722286b": "login required",
+  "tags@4af0e691": "non-commercial",
+  "tags@57174d3d": "attribution",
+  "source@6d3a5ab6": "Looks like ElevenLabs is number one now (DC Inside creator board, Korean)",
+  "source@defa4868": "ElevenLabs Models (Eleven v4 character limit and supported languages)"
+}

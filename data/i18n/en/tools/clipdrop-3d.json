@@ -1,0 +1,20 @@
+{
+  "headline@f915f013": "Free per day: 20 each of background removal, 2x upscale, cleanup and relight, plus 50 text removals",
+  "description@757ada9f": "A web service that gathers AI photo editing tools such as background removal, erasing unwanted objects (Cleanup), changing the lighting (Relight), removing text from images and upscaling. Free uses refill every 24 hours for each tool, so it suits frequent light photo editing.",
+  "quota@463fdcda": "Every 24 hours: 20 background removals, 20 image upscales (2x), 20 cleanups, 20 relights, 50 text removals",
+  "reset@d68acc72": "Daily (every 24 hours)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@bf9ea044": "Some tools work without login. Logging in for free raises the number of uses",
+  "korea@9614672b": "Yes",
+  "notes@615e6010": "Text to image, Uncrop and Replace Background are shown as excluded (struck through) from the free plan on the pricing page → Pro only. Free users can process only one image at a time (no batches) and resolution is limited (Pro has high resolution and up to 16x upscale). The free queue can fill up when many people are using it",
+  "howTo@8ef2e125": "Go to clipdrop.co and choose the tool you want (e.g. Remove background).",
+  "howTo@778cd252": "Upload an image and the result appears within a few seconds.",
+  "howTo@948cd4f6": "Download the result. If you run out of uses, log in for free to raise the limit.",
+  "tags@840ed9fa": "daily refill",
+  "tags@18d8b9e7": "no login",
+  "tags@f8158b8b": "background removal",
+  "tags@b35990b2": "upscale",
+  "tags@2ee38691": "photo editing",
+  "source@3bdbc998": "Clipdrop Pricing (official)"
+}

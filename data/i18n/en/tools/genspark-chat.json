@@ -1,0 +1,20 @@
+{
+  "headline@7276cc54": "Genspark free: 100 credits a day for AI chat, Super Agent and slides (but refills stop once a lifetime free limit is used up)",
+  "description@933323ae": "An \"all-in-one agent\" service that bundles several LLMs and image and video models for chat, research, and making slides and documents. Free accounts get credits daily and can try a little of every feature. It treats Korea as a key market, so it works fairly well in Korean.",
+  "models@84361dec": "Genspark AI Chat and Super Agent default models (use credits; the model lineup changes often)",
+  "quota@922ae2a4": "100 credits a day (per the official help; the 200 credits in some outside posts is old information). Free accounts have a \"lifetime free credit limit\", and daily refills stop once cumulative use passes it (total not published)",
+  "reset@4826713f": "Daily (reported to refill around 9 a.m. in Korea and Japan, no rollover)",
+  "watermark@3fce6055": "Not applicable (text) / unknown for images and video",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@e1b7febd": "Google or email account, no card needed",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@10e0cda9": "Video generation and Super Agent use many credits, so 100 credits run out quickly. Paid plans (Plus/Pro) use the main AI Chat and AI Image models without spending credits (within limits). The official docs do not state exactly which models free users can use.",
+  "howTo@ab3f4e59": "Go to genspark.ai and sign up with a Google account",
+  "howTo@3596bc83": "Choose AI Chat or Super Agent and enter a request",
+  "howTo@73e692f8": "Check what is left in the credit balance at the top right",
+  "tags@840ed9fa": "daily refill",
+  "tags@475d33c7": "agent",
+  "tags@f722286b": "login required",
+  "tags@78e87a77": "Korean supported",
+  "tags@414bcea3": "lifetime limit"
+}

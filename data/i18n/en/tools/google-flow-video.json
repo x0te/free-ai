@@ -1,0 +1,22 @@
+{
+  "headline@3e8fadeb": "Free account → 50 credits a day: 5 Veo 3.1 Lite 720p 8-second videos a day (about 150 a month), or about 2 Omni Flash 1.2 720p 8-second videos",
+  "description@1f0a1ed2": "Google's AI video studio. Veo 3.1 and Gemini Omni Flash make videos with sound from text and images, with scene joining (Scenebuilder), character consistency and the Flow agent. Even without a subscription you get 50 credits a day, making it one of the main places to keep producing top-quality video for free.",
+  "quota@ae5541ba": "50 credits a day. Per generation: Veo 3.1 Lite 10 credits (same for 4, 6 or 8 seconds, 720p); Gemini Omni Flash 1.2 up to 10 seconds — 1 credit per second at 360p / 3 at 720p. → a mix of 5 Lite 8-second videos, about 2 Omni Flash 720p 8-second videos (24 credits) or about 6 at 360p 8 seconds. On 2026-12-05 Veo 3.1 Fast and Quality and Omni Flash 1.1 were discontinued, so free users have only Lite and Omni Flash 1.2",
+  "reset@cf867199": "Daily (50 credits the next day, counted from your first generation that day; unused credits do not roll over)",
+  "watermark@2f25eae5": "Includes SynthID (invisible)",
+  "commercialUse@217dc4d7": "No restriction specific to the free plan is stated — subject to Google's generative AI terms and policies (uncertain)",
+  "signup@e10b3360": "Google account (ages 18 and up, supported countries)",
+  "korea@3248db4b": "Yes (Korean help available, many reviews of free use in Korea)",
+  "notes@ebd00276": "Veo 3.1 Lite does not support extending or editing video (text and frame input only). Non-subscribers may be blocked from video generation at peak times (UTC 14–17 = 23:00–02:00 Korea time) (images and the agent still work). 1080p upscaling is for subscribers only, so free is 720p. Credits are also used for image generation and the agent. English prompts recommended. Google can change credit prices at any time, so check the Flow settings screen.",
+  "howTo@6ed76ad7": "Go to labs.google/fx/tools/flow and log in with a Google account (ages 18 and up)",
+  "howTo@025a1863": "Create a new project and choose Veo 3.1 Lite (for more videos) or Omni Flash 1.2 as the video model",
+  "howTo@40000737": "Set the length to 8 seconds, enter a prompt and generate — check remaining credits at the top of the screen, and avoid 11 p.m.–2 a.m. Korea time",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@2c072bfe": "audio included",
+  "tags@2b55b787": "high quality",
+  "tags@d826bbc4": "peak-time limits",
+  "tags@78e87a77": "Korean supported",
+  "source@cfa761f8": "Manage Google Flow credits - Google Flow Help",
+  "source@c792a71d": "Google Flow free credit policy change (Threads, Korean)"
+}

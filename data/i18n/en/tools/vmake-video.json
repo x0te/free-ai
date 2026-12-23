@@ -1,0 +1,23 @@
+{
+  "platform@998ebdc6": "Vmake (Meitu)",
+  "headline@a8798800": "Vmake (Meitu): 20 credits a day on a free account (expire the same day) → UGC ad video agent and some video models, 1080p with watermark (cost per video not published)",
+  "description@b98efba9": "An AI video tool for e-commerce and social media by China's Meitu. Free accounts get 20 credits a day, usable for UGC-style ad videos with Vmake Labs Agent and for some video models. Results export at 1080p but with a watermark, and commercial use starts with paid plans.",
+  "models@2e2f878c": "Vmake Labs Agent (UGC ad videos)",
+  "models@71f435ee": "Free covers some video models only (Seedance 2.0, Sora 2 and Veo 3.1 from Plus)",
+  "quota@6cee37cf": "20 credits a day (official price list \"Get 20 credits daily · Valid for 1 day\"). Used for UGC videos with Vmake Labs Agent. Video models on free are \"Limited Models\" (Seedance 2.0, Sora 2 and Veo 3.1 from Plus). Cost per video is not officially published",
+  "reset@0c3e0356": "Daily (expires the same day)",
+  "watermark@c7b9188e": "Visible watermark (official: free videos export at 1080p with watermark)",
+  "commercialUse@369c0099": "Not allowed (official price list: commercial use from Plus)",
+  "signup@31db3bd8": "Account sign-up",
+  "korea@d27e7347": "Unknown",
+  "notes@856740b7": "Free limits extra tools, such as 1 AI thumbnail a day and 3 video/audio-to-text conversions. Quality enhancement, watermark removal and video background removal are paid. Paid Plus has 1,000 credits a month. Some third-party summaries describe free export as capped at 720p, so the stated resolution conflicts (official price list rechecked 11/14: 20 credits a day expiring the same day is unchanged).",
+  "howTo@29793f81": "Sign up at vmake.ai (20 credits a day)",
+  "howTo@38a5b9d5": "In Vmake Labs Agent, enter a product image and the ad style you want",
+  "howTo@e4353ae2": "Generate and download within the day's credits (credits expire the next day)",
+  "tags@840ed9fa": "daily refill",
+  "tags@1f20153a": "watermark",
+  "tags@c18759b8": "no commercial use",
+  "tags@475d33c7": "agent",
+  "tags@1efa0404": "limit not published",
+  "tags@f722286b": "login required"
+}

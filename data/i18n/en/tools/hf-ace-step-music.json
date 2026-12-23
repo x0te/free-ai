@@ -1,0 +1,21 @@
+{
+  "headline@7000a90b": "ACE-Step 1.5 (Hugging Face): free even without login, songs up to 10 minutes, MIT license",
+  "description@1702f954": "The official free demo of the open-source music model ACE-Step 1.5. Enter lyrics and style tags to make vocal songs in more than 50 languages, and it generates so fast that you can try several songs within the GPU quota. A larger XL (4B) model was added in April, and the official web UI (acemusic.ai) is also described as free.",
+  "quota@f5e036f7": "Hugging Face ZeroGPU quota: 2 GPU minutes a day without login, 5 with a free account (the model is fast, so several songs are possible; the number depends on length and settings)",
+  "reset@501bd4c9": "Daily (resets 24 hours after first GPU use)",
+  "watermark@caeb2d9b": "None (open-source model, no mention of a watermark feature)",
+  "commercialUse@d89980f0": "Allowed — MIT license (though checking originality and disclosing AI use are recommended)",
+  "signup@6e868ec8": "No login needed (login raises the quota)",
+  "korea@9614672b": "Yes",
+  "notes@8911378e": "Generates 10 seconds to 10 minutes. There is a queue when many people use it. For local installation, VRAM of 4GB (quantized) to 12GB or more is recommended. The README describes the acemusic.ai web UI as \"100% free\".",
+  "howTo@533fd931": "Go to huggingface.co/spaces/ACE-Music/Ace-Step-v1.5 (logging in to Hugging Face raises the quota)",
+  "howTo@6c83d6e6": "Enter style tags (genre, instruments, mood), lyrics and length",
+  "howTo@e970c09a": "Click Generate Music, then play and save the audio",
+  "tags@15a0c464": "open source",
+  "tags@18d8b9e7": "no login",
+  "tags@d7998a8a": "commercial use",
+  "tags@5c8cae84": "vocal songs",
+  "tags@840ed9fa": "daily refill",
+  "source@f5419926": "ACE-Step v1.5 Space (official)",
+  "source@5cb68197": "Spaces ZeroGPU - Hugging Face Docs (user quota)"
+}

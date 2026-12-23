@@ -1,0 +1,21 @@
+{
+  "headline@b90965f2": "6,000 tokens a day without login → about 1 song; 30,000 a day with a free account → about 6 songs (about 5,000 tokens each)",
+  "description@a6a04156": "A tool that makes music from a written description of the mood and instruments. You can add lyrics or make an instrumental only, and set the tempo. It shares the free daily tokens with images and chat.",
+  "quota@d27749be": "6,000 tokens a day without login (about 1 song), 30,000 tokens a day for accounts with a verified email (about 6 songs). From about 5,000 tokens per song",
+  "reset@3424af0e": "Daily (00:00 UTC = 9 a.m. Korea time, no rollover)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@a0d036d0": "Allowed (official tool page: \"Commercial use OK\")",
+  "signup@9bdf7554": "No login needed (6,000 tokens a day). 30,000 tokens a day for accounts with a verified email",
+  "korea@2ebb4fd3": "Yes (official: available worldwide)",
+  "notes@7a624173": "The daily tokens are shared by chat, images, music and voice. Video generation is for paid accounts only. Long songs of 3–10 minutes need sign-up and cost about 9,000–23,000 tokens. The pricing page also lists about 2,000 tokens per song, so check the token cost on screen before generating. We did not generate a song ourselves; we only checked the token cost shown on the official screen.",
+  "howTo@02b5fdb7": "Open free.ai/music (no sign-up needed)",
+  "howTo@cff4ad61": "Describe the genre, instruments and mood and choose a length",
+  "howTo@e7c3ac21": "Check the token cost shown, generate, then download as WAV",
+  "tags@840ed9fa": "daily refill",
+  "tags@18d8b9e7": "no login",
+  "tags@8103e666": "no watermark",
+  "tags@c70ebcad": "no card needed",
+  "source@1d8c9ed3": "Free.ai music generator",
+  "source@954b228e": "Free.ai token guide",
+  "source@622bd0f3": "Free.ai pricing"
+}

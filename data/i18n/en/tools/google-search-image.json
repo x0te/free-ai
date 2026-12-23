@@ -1,0 +1,20 @@
+{
+  "platform@772b6882": "Google Search AI Mode",
+  "headline@81e1d0e8": "Nano Banana → up to 25 images per 24 hours free in Google Search's AI Mode",
+  "description@9095c005": "With the \"Create Images\" feature in Google Search's AI Mode, you make images right from the search box and revise them conversationally. It is one of the few Google image services whose free limit is published as a number, which makes planning easy. It supports Korean prompts.",
+  "models@9a8b4c86": "Nano Banana 2.1 (reported to be applied to AI Mode)",
+  "quota@eded85cd": "Up to 25 images per 24 hours without a Google AI plan (AI Plus 50, Pro 100, Ultra 1,000)",
+  "reset@039612f8": "Daily (rolling 24 hours)",
+  "watermark@9474985a": "Appears to be SynthID (invisible). The help page does not mention a visible watermark",
+  "commercialUse@de90e090": "Allowed within Google's terms (no explicit commercial restriction)",
+  "signup@c6621f8e": "A personal Google account you manage yourself (ages 18 and up)",
+  "korea@ca731dc9": "Yes (supported countries include South Korea, and supported languages include Korean)",
+  "notes@946bf96c": "The help page says free users can use Nano Banana Pro only in the US. Asking for images in the regular search box supports English only, while the \"Create Images\" menu in AI Mode also works in Korean. Limits can change with demand (previously 20 → now 25). There are reports (Search Engine Roundtable and others) that Nano Banana 2.1, released 2026-10-06, has been applied to AI Mode, but Google has not published a free limit for it, so we keep 25 from the official help page.",
+  "howTo@6604e2f8": "Open AI Mode at google.com (logged in with a personal Google account)",
+  "howTo@18097d33": "+ button at the left of the input box → select \"Create Images\"",
+  "howTo@f93504c6": "Enter a prompt, or upload an image and ask for changes",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@78e87a77": "Korean supported",
+  "tags@644d2689": "published limit"
+}

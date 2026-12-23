@@ -1,0 +1,21 @@
+{
+  "platform@11e42d57": "Hi3D (formerly Hitem3D)",
+  "headline@ff94613d": "100 lifetime credits at sign-up → try about 3 3D generations, but free users cannot download model files (only send to a printer, 5 a month)",
+  "description@866907f3": "The image-to-3D service Hi3D, renamed from Hitem3D, uses its own models Hi3D v3.0 and v2.1. It keeps sharp edges and fine shapes well, which suits figures and models for 3D printing. Paid plans can export FBX, GLB, OBJ, STL and USDZ, but the official pricing page blocks downloads for free accounts, so the free plan is for checking quality and trying the send-to-printer feature.",
+  "quota@844631e1": "100 lifetime credits (given once), up to 10 free generated assets, up to 7 saved. Per reviews, one Fast mode generation with texture costs about 30 credits (Pro mode about double). The official pricing page says free users cannot download models (Download limit: Not available); they can only send to a linked slicer with \"Send to printer\", 5 a month",
+  "reset@8c825fea": "Once at sign-up (more can be earned through referrals, in-app tasks and events)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@8b6d2422": "Free models are public (CC BY 4.0), so attribution is required. Private and exclusive commercial rights are paid",
+  "signup@99941d7a": "Account sign-up required (no card needed)",
+  "korea@9614672b": "Yes",
+  "notes@7f17a6fe": "3 free retries per job, 1 concurrent job, standard channel. Some features such as Text to Image and Image to 3D are listed at a \"Trial some features\" level. A new sign-up through your share link earns 10 credits each (up to 50 a day, official X post from 2025-12). Hi3D v3.0 was released in 2026-08 (the 48-hour free launch event is over). Whether v3.0 can be used with free credits is not confirmed. Paid plans give 1,000–8,000 credits a month",
+  "howTo@c57b9d26": "Sign up at hi3d.ai with \"Try for free\".",
+  "howTo@108df000": "Upload an image to Image to 3D and choose the mode and whether to add texture.",
+  "howTo@750e52fa": "View the result on the web, or send it to a linked slicer such as Bambu Studio or OrcaSlicer with \"Send to printer\" (file downloads need a paid plan).",
+  "tags@becc78b7": "once at sign-up",
+  "tags@f722286b": "login required",
+  "tags@dfda6373": "image to 3D",
+  "tags@6ca6b935": "3D printing",
+  "tags@36780f44": "paid download",
+  "source@aadb4490": "Hi3D Pricing (official)"
+}

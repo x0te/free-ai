@@ -1,0 +1,22 @@
+{
+  "platform@1dd2da86": "Krea (3D generation · Enhance upscaling)",
+  "headline@2f466816": "100 compute units a day → about 2 3D models a day (Hunyuan3D, TRELLIS, Tripo), or about 4 Enhance upscales a day",
+  "description@440320f3": "Krea is known for image and video generation, and its 3D tab lets you switch among several 3D models such as Hunyuan3D, TRELLIS and Tripo in one place. On the free plan, 100 units refilled daily are shared by images, video and 3D. Enhance (the upscaler) can be tried a limited number of times without signing up.",
+  "quota@07505655": "100 compute units a day (shared by images, video and 3D). Per the official pricing page, that is about 2 3D models a day if you make only 3D, or about 4 upscales a day if you use only Enhancer. Upscaling goes up to 2K with the basic model",
+  "reset@6b1cfdef": "Daily",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@1e80de87": "Not allowed (a commercial license comes with paid plans, Basic and up)",
+  "signup@19ee6185": "Sign-up required for 3D generation (no card needed). Enhance has limited use without login",
+  "korea@9614672b": "Yes",
+  "notes@535e54e1": "3D model access is listed as \"Limited\" on the free plan, so only some models may be available. Free users get 1 concurrent image job. When units run out, you wait for the next day's refill. Advanced upscaling (up to 8K, etc.) is paid",
+  "howTo@49c52b13": "Sign up at krea.ai and go to krea.ai/3d.",
+  "howTo@f99eb84f": "Choose Hunyuan3D-2.1, TRELLIS or Tripo from the model list and enter an image or text.",
+  "howTo@cc14b18c": "If you only need upscaling, upload an image at krea.ai/enhancer to enhance it without login.",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@4af0e691": "non-commercial",
+  "tags@adf47889": "multiple models",
+  "tags@b35990b2": "upscale",
+  "source@d13c8241": "Krea Pricing (official)",
+  "source@0255ca1c": "Krea 3D Generator (official)"
+}

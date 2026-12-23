@@ -1,0 +1,22 @@
+{
+  "headline@8a1655f6": "Pippit (CapCut marketing video): credits daily on a free account (amount not published, about 80 a day reported) → a Seedance 2.5 720p 5-second video costs about 185 credits, so only a few are free",
+  "description@5bf89d9c": "A marketing video tool from ByteDance, maker of CapCut: enter a product link or photo and Video Agent automatically makes shopping and social ad videos. The free plan gives free credits daily without a card and includes Video Agent, viral video remix and AI talking photos. However, the daily amount is not published and Seedance 2.5 video costs a lot, so few videos can be made for free.",
+  "models@d10ff652": "Video Agent (automatic marketing videos)",
+  "models@9b9a5d11": "AI talking photo",
+  "quota@cdc6a99f": "Free credits daily (the official price list says only \"Get free daily credits\", amount not published). Review figures differ: 80 credits a day (measured 2026-08) and 150 a week. Seedance 2.5 720p is 37 credits per second (Pippit official blog 9/21, at annual pricing) → about 185 credits for 5 seconds",
+  "reset@f48686b6": "Daily (amount not published)",
+  "watermark@0a0dbd6c": "Appears to have a visible watermark (watermark removal from paid Starter)",
+  "commercialUse@9c911269": "Unknown (commercial templates and assets are mentioned)",
+  "signup@f641de45": "Account sign-up (no card needed)",
+  "korea@c798d59e": "Yes (the official pricing page shows Korean won)",
+  "notes@dedc24a8": "A review says a video with an advanced model can cost hundreds of credits at once. Paid Starter from 1,575 credits a month (KRW 142,834 billed yearly). Separate service and credits from CapCut (capcut-video) and Dreamina (dreamina-video).",
+  "howTo@039c7aca": "Go to pippit.capcut.com and sign up (no card needed)",
+  "howTo@7af58cf7": "Enter a product link, photo or idea in Video Agent",
+  "howTo@a9dc180f": "Check your remaining credits and generate a short video (if short, wait for the next day's refill)",
+  "tags@840ed9fa": "daily refill",
+  "tags@1f20153a": "watermark",
+  "tags@475d33c7": "agent",
+  "tags@1efa0404": "limit not published",
+  "tags@f722286b": "login required",
+  "source@10a5a978": "Pippit Pricing summary (CapCut Guide, citing Seedance 2.5 720p at 37 credits per second)"
+}

@@ -1,0 +1,20 @@
+{
+  "headline@9bc03c12": "YouTube Shorts Dream Track: make background music for Shorts free with Lyria (device language must be English, no file download)",
+  "description@789d3cf7": "A feature in the YouTube app that, while you make a Short, generates AI background music with lyrics and accompaniment from a short prompt and attaches it. After Lyria 3 was applied it expanded to countries outside the US, and songs can be used only inside Shorts (and image posts). It is a convenient way for Shorts creators to add music without copyright worries.",
+  "quota@06b211f1": "Free (no separate generation limit published)",
+  "reset@d27e7347": "Unknown",
+  "watermark@73da2a2f": "Shows a \"Made with Dream Track\" text label",
+  "commercialUse@3b131edc": "Only for use within Shorts — follows general channel and Shorts monetization policies; the audio cannot be used on its own",
+  "signup@593c72b9": "YouTube (Google) account",
+  "korea@24b71f3b": "Offered in most countries outside the EEA (European Economic Area) → Korea is included, but you must set your YouTube device language to English",
+  "notes@52b3ca86": "Prompts up to 50 characters (85 in the YouTube Create app) — per the official help you can type in any supported language (not English only). The YouTube Create app route is limited to the US and Android. The audio file cannot be downloaded (only some Shorts containing it can). Other users can remix with this sound. It works for image posts (Post) as well as Shorts.",
+  "howTo@3149c053": "Set the YouTube app on your phone to English",
+  "howTo@6c8fe76e": "Create (+) → Short or Post → Add sound → select Create Music",
+  "howTo@aae36835": "Describe the song you want (within 50 characters, any supported language), generate it and add it to your Short",
+  "tags@9caae35a": "free",
+  "tags@63c34ec1": "Shorts only",
+  "tags@e8d02e2a": "mobile",
+  "tags@f722286b": "login required",
+  "tags@fc6bc90e": "device language English",
+  "source@4c326905": "Dream Track help (Korean)"
+}

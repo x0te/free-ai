@@ -1,0 +1,22 @@
+{
+  "platform@c1b43e07": "Treblo (formerly Sonauto)",
+  "headline@36fdbc47": "Treblo (formerly Sonauto): unlimited free songs with the latest Melodia v3 + MP3, WAV and FLAC downloads, no commercial-use restrictions",
+  "description@4654125d": "An AI music service that makes complete songs with vocals from lyrics or a mood description; it was renamed from Sonauto to Treblo on June 3. On the web and in the app you can make unlimited songs with the latest model, with no credits or daily limit, and downloads are free too. It drew attention in August when \"Rubberz\", a song on the Billboard Hot 100, was reported to have been made with Treblo.",
+  "quota@c7751bc9": "Unlimited (no daily limit or credits, latest Melodia v3). Inpainting, song extension and stem extraction are also reported to be free",
+  "reset@98a1bf67": "Unlimited",
+  "watermark@ea726db6": "No audible watermark (reported) — instead it has released an open-source classifier that identifies songs made with Treblo",
+  "commercialUse@67c93573": "Allowed — the official FAQ states that even the free tier places no restrictions on using your songs and that the rights are yours (lyrics and other input must be your own)",
+  "signup@0c2c35fe": "Google, Discord, Apple or email",
+  "korea@cd5d8f9f": "Appears to work (no notice of regional limits)",
+  "notes@b9c1e6ef": "Download formats are OGG, MP3, WAV, FLAC and M4A. iOS and Android apps available. The only paid product is the Melodia API for developers (from $11/month). Songs start streaming in about 15 seconds. The old sonauto.ai address leads to treblo.com.",
+  "howTo@dd2ad59e": "Go to treblo.com and sign up with Google, email, etc.",
+  "howTo@36069b8d": "Enter lyrics or the mood and genre you want, then click Make my song",
+  "howTo@14a143e4": "Download the finished song as MP3, WAV, FLAC, etc.",
+  "tags@98a1bf67": "unlimited",
+  "tags@c01ff744": "completely free",
+  "tags@5c8cae84": "vocal songs",
+  "tags@d7998a8a": "commercial use",
+  "tags@da94025f": "rebranded",
+  "tags@f722286b": "login required",
+  "source@92c31817": "Treblo — \"Truly free. Unlimited songs with our latest model.\" (official home and FAQ)"
+}

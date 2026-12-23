@@ -1,0 +1,22 @@
+{
+  "headline@f48e6e68": "DeepSeek free: chat with V4.1-Flash and V4-Pro on web and app with no plan (daily limit not published)",
+  "description@c6103a68": "A chatbot by China's DeepSeek. An account is all you need to use it on web and app, with no plan. The official release of DeepSeek-V4-Pro reached the app, web and API on August 13, 2026, and a new version of V4.1-Flash (1214) on December 14. You can switch reasoning (DeepThink) and web search on and off, and it is strong at math and coding questions.",
+  "quota@9d906b85": "Free (no plans on web or app). The daily limit is not officially published — you may see a \"server busy\" wait at busy times",
+  "reset@d088a045": "Unlimited (official limit not published)",
+  "watermark@acb4a24f": "None (text output)",
+  "commercialUse@1507b4d2": "Unknown (check DeepSeek's terms; governed by Chinese law)",
+  "signup@9788d8ae": "Email / phone number / Google account",
+  "korea@144daaac": "Yes (app store downloads in Korea resumed after a 2025 review by the Personal Information Protection Commission)",
+  "notes@85c10445": "The privacy policy states that servers are in China — be careful about entering sensitive work or personal information, and consider turning off \"Improve the model for everyone\" in settings. The API is paid.",
+  "howTo@63c6d93d": "Go to chat.deepseek.com or install the DeepSeek app",
+  "howTo@66a52006": "Sign up with an email or Google account",
+  "howTo@2c64ba88": "Toggle \"DeepThink\" (reasoning) and \"Search\" (web search) as needed, then ask",
+  "howTo@534c56b7": "Turn off the option to use your data for training in settings",
+  "tags@c01ff744": "completely free",
+  "tags@a0dc6c24": "reasoning mode",
+  "tags@f722286b": "login required",
+  "tags@b80fc6fd": "data caution",
+  "tags@78e87a77": "Korean supported",
+  "source@01f85a51": "DeepSeek API Docs - Change Log (V4.1-Flash-1214 applied to web, app and API)",
+  "source@5f005c8e": "DeepSeek overview: free use and data handling - Juniappa Blog (Korean)"
+}

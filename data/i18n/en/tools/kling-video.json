@@ -1,0 +1,21 @@
+{
+  "headline@2fe8d21e": "Kling video: per official pricing the free (Basic) plan has no monthly credits, and daily credits are a subscriber benefit — do not count on free generation",
+  "description@a661d149": "A video generation service by China's Kuaishou, popular for its motion and image-to-video quality. It used to give free accounts 66 credits a day, but the official price list now describes daily credits as a subscriber benefit. If you see credits after signing up, you can test only within them.",
+  "quota@6e1ccc84": "Officially: Basic has no monthly credits, and daily credits are for subscribers. The earlier 66 credits a day (about 2 five-second 3.0 720p videos) could not be found in the official price list",
+  "reset@d27e7347": "Unknown",
+  "watermark@363e6088": "Visible watermark",
+  "commercialUse@6d26ec9e": "Not allowed (commercial use of free output is prohibited)",
+  "signup@b67a530a": "Email or Google account",
+  "korea@9614672b": "Yes",
+  "notes@3a81373c": "Checked 2026-12-23: Basic (free) in the plan table on the official blog has no monthly credits and is non-commercial, and the official pricing page lists daily free credits as a subscriber benefit (Daily Free Credits for Subscribers). Many outside articles still say 66 credits a day, so check the actual amount on the credits screen after logging in.",
+  "howTo@5004e020": "Log in at kling.ai and check the actual amount on the credits screen",
+  "howTo@0c77af05": "If you have credits, check the cost at 720p, 5 seconds, audio off, then generate",
+  "howTo@7fde0f77": "If credits are 0, free generation is not possible",
+  "tags@1f20153a": "watermark",
+  "tags@f722286b": "login required",
+  "tags@c18759b8": "no commercial use",
+  "tags@e1cef8bc": "queue",
+  "source@bd4acb1e": "Kling membership pricing",
+  "source@a21a74df": "Kling credit guide (plan table)",
+  "source@8f363497": "Conflicting reports on the Kling AI free plan (no daily Basic credits vs 66/day)"
+}

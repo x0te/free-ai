@@ -1,0 +1,20 @@
+{
+  "headline@51eb6c1c": "DeeVid AI: 20 credits once at sign-up → about 4 videos with the basic model (official, with watermark)",
+  "description@3c32ef8b": "An AI video site that makes video from images and text and also offers templates, AI avatars and music generation. You can choose from several models such as Veo 3.1, Sora 2, Kling, Hailuo and Wan with one pool of credits. New sign-ups get 20 credits once, which the official FAQ describes as about 4 videos.",
+  "models@fe926715": "DeeVid basic model",
+  "quota@df27cd64": "20 credits once at sign-up (official FAQ: \"approximately 4 videos\"). Paid Lite is listed as 200 credits ≈ 40 videos, so a basic video is about 5 credits. Higher models such as Veo 3.1 and Sora 2 cost more, and there is no public cost table per model",
+  "reset@6cb80b53": "Once at sign-up",
+  "watermark@9b99d96b": "Visible watermark (official FAQ: videos by free users are watermarked)",
+  "commercialUse@2fc78b5b": "Unknown (the FAQ says AI videos can be used commercially, but \"Full Commercial Use\" is listed separately as a paid benefit)",
+  "signup@31db3bd8": "Account sign-up",
+  "korea@d27e7347": "Unknown",
+  "notes@0cfbaedf": "Paid starts at Lite with 200 credits a month ($120 billed yearly), 720p output. The same account works on the web and in iOS and Android apps.",
+  "howTo@9a97ce5f": "Go to deevid.ai and sign up (20 credits given)",
+  "howTo@bdca9f84": "In AI Video Generator, upload an image or enter a prompt, and choose the basic model",
+  "howTo@6fcb965f": "Download the video (watermark included)",
+  "tags@becc78b7": "once at sign-up",
+  "tags@1f20153a": "watermark",
+  "tags@adf47889": "multiple models",
+  "tags@caada8b3": "few credits",
+  "tags@f722286b": "login required"
+}

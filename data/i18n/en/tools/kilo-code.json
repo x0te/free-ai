@@ -1,0 +1,23 @@
+{
+  "headline@aefc913f": "Kilo Code free: Auto Free (kilo-auto/free) routes automatically to free models; use it in VS Code, JetBrains and the CLI without a card (limits come from upstream rate limits)",
+  "description@6f8783b9": "An open-source AI coding agent (VS Code and JetBrains extensions, CLI) that offers free models through its own gateway. The basic free option, Auto Free, automatically distributes requests to whichever free models are available at the time, and searching \"free\" in the model picker lets you choose individual free models. Paid models need credits.",
+  "models@08edec41": "Auto Free (kilo-auto/free, automatic routing to free models)",
+  "models@9bec3ec4": "Models marked (free) in the model picker",
+  "models@60b75e51": "Can go through NVIDIA free endpoints (Nemotron family)",
+  "models@5ff53a1b": "Step 5 Preview (reported free for about 1 week from 10/9)",
+  "quota@ef756fcb": "Auto Free and models marked (free) cost nothing. No official usage figure; upstream rate limits may apply (a third-party tally reports about 200 requests an hour). To use it completely free, you must set free models in all three places: agent chat, autocomplete and background tasks (for autocomplete, by entering your own free Mistral Codestral key)",
+  "reset@56d9c7c8": "Unknown (rate limited)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@4002bd39": "Kilo account (email, Google, GitHub, Apple, etc.), no card needed (for free models)",
+  "korea@9614672b": "Yes",
+  "notes@a0602bbd": "Official notice: Auto Free may send data to providers that keep prompts and output or use them to improve their services, so avoid personal or confidential information. NVIDIA endpoints are for trials and usage records are collected. The free model list changes often. The earlier \"$20 bonus on first top-up\" is gone from the latest docs.",
+  "howTo@5999ab96": "Install the Kilo Code extension in VS Code or JetBrains (or Kilo CLI)",
+  "howTo@71d0bcf5": "Log in with a Kilo account",
+  "howTo@708b99e3": "Select Auto Free as the model, or search \"free\" and choose a free model",
+  "tags@c70ebcad": "no card needed",
+  "tags@15a0c464": "open source",
+  "tags@0250bcd8": "coding agent",
+  "tags@f722286b": "login required",
+  "source@6c112007": "Setting up - Kilo Docs (how to log in)"
+}

@@ -1,0 +1,17 @@
+{
+  "headline@ed72c103": "WaveSpeedAI free: $1 of credit once for new users → 5 MiniMax H3 5-second videos or 4 Wan 3.0 5-second videos (some premium models such as Veo 3.1 Fast may not work with trial credits)",
+  "description@cd89b847": "WaveSpeedAI is an API/playground aggregator offering recent video models such as Seedance, Veo, Kling, Wan and MiniMax, charged per second. New accounts get $1 of free credit without a card, so the published per-second prices tell you exactly how many seconds you can make. The web playground works without coding.",
+  "quota@23fbc107": "$1 of free credit for new sign-ups (eligible accounts only). Lowest official prices: MiniMax H3 $0.04/s (→ 25 s, 5 five-second videos), Wan 3.0 $0.05/s (→ 20 s, 4 five-second videos), Kling 3.0 Std $0.084/s (→ 11.9 s), Veo 3.1 Fast $0.10/s (→ 10 s), Seedance 2.0 $0.12/s (→ 8.3 s), Seedance 2.5 $0.18/s (→ 5.5 s)",
+  "reset@6cb80b53": "Once at sign-up",
+  "watermark@b3583a0a": "Unknown (outputs the raw API file)",
+  "commercialUse@cdb5516b": "Unknown (check each model's terms)",
+  "signup@fbe1a15d": "Email/Google account, no credit card needed",
+  "korea@9614672b": "Yes",
+  "notes@d5cfdf29": "Official FAQ: \"Some premium models may not be available with trial credits\" → Veo 3.1 Fast, Seedance and others may be blocked with trial credits. Prices are list prices at the lowest resolution. It is aimed at developers, so the UI is simple. After that you prepay.",
+  "howTo@0390e409": "Sign up at wavespeed.ai ($1 of credit without a card)",
+  "howTo@87ab7f5b": "In Models, choose veo3.1-fast, minimax-h3, wan-3.0, etc. and open the playground",
+  "howTo@04c88c52": "Set a short length (seconds) and generate — charged per second",
+  "tags@1f6871f8": "sign-up bonus",
+  "tags@ede25838": "one-time",
+  "tags@c70ebcad": "no card needed"
+}

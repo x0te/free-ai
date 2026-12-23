@@ -1,0 +1,20 @@
+{
+  "platform@87ee93fa": "Arena (formerly LMArena) Video Arena",
+  "headline@fbfba98d": "Arena Video Arena free: 2 generations per 24 hours, each comparing 5–8 second videos from 2 anonymous recent models",
+  "description@6ccda367": "Arena's video battle mode. Enter a prompt (or image) and two anonymous video models each make a 5–8 second video; model names are revealed after you vote. You cannot choose the model, but you can get a free taste of the latest commercial video models.",
+  "models@ba18b752": "Anonymous recent video models (battle mode only, no model choice)",
+  "quota@42fe46ca": "2 generations per 24 hours (each gives results from 2 anonymous models → 2 videos), 5–8 seconds each",
+  "reset@730e1dc8": "Rolling 24 hours",
+  "watermark@dd4dc380": "Unknown (follows the model provider's policy)",
+  "commercialUse@7be91196": "Unknown — a platform for research and evaluation",
+  "signup@f33ed1d0": "Login required",
+  "korea@9614672b": "Yes",
+  "notes@f03570ea": "Battle mode only (no Direct or Side by Side) → you cannot pick a model. Generation takes up to 10 minutes. It says limits may change. Results feed the Text-to-Video and Image-to-Video leaderboards.",
+  "howTo@de79fcf6": "Log in at arena.ai",
+  "howTo@ae0222cc": "Click the film reel (video) icon next to the input box",
+  "howTo@2d1a9aea": "Enter a prompt → compare the two videos and vote to reveal the models",
+  "tags@9caae35a": "free",
+  "tags@f722286b": "login required",
+  "tags@435314db": "2 a day",
+  "tags@563cb249": "model comparison"
+}

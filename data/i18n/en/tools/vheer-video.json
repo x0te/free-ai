@@ -1,0 +1,19 @@
+{
+  "headline@6f9d8e02": "Vheer free: log in for image-to-video at 5 or 10 seconds, no watermark (daily limit applies, shown after login)",
+  "description@96c6c4fe": "A site that makes short videos from one photo and a description of the motion. Paid plans are gone and it is now \"100% free\", but you must log in to make video and a daily limit has been added. The text-to-video and outside premium model menus have been removed.",
+  "models@550e2ee9": "Vheer Quality (long side 768px)",
+  "quota@4418b381": "Image to video at 5 or 10 seconds, with a daily limit (the number is shown on screen after login)",
+  "reset@6b1cfdef": "Daily",
+  "watermark@95188106": "None (official: Watermark-free Output)",
+  "commercialUse@fcc0d2f8": "Stated as allowed (official page: \"can be used in any professional scenario\")",
+  "signup@91b3f7a5": "Sign-up and login required",
+  "korea@9614672b": "Yes",
+  "notes@4a9355b0": "Official page checked 2026-12-23. Long side 768 pixels. The pricing page and text-to-video address lead to other screens. The page has ads.",
+  "howTo@07ce7199": "Sign up and log in at vheer.com",
+  "howTo@1a98541b": "Upload a photo in Image to Video and describe the motion",
+  "howTo@c541ef58": "Choose 5 or 10 seconds, generate, and download from History",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@8103e666": "no watermark",
+  "source@58e4c13b": "Vheer image to video"
+}

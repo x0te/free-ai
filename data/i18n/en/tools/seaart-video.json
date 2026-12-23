@@ -1,0 +1,21 @@
+{
+  "headline@deec0fb5": "SeaArt free: 130 stamina a day — not enough for Wan 3.0-class video (300 each), but up to about 4 a day of cheap \"standard video\" (30) (watermark)",
+  "description@4c41c3a3": "SeaArt is a creative community offering images, video and character chat, and its video menu features Seedance 2.5, MiniMax H3, Kling and others along with its own models. Free accounts get stamina (credits) daily, but reviews say one high-resolution video uses as much as dozens of basic images. We could not officially confirm which video models free accounts can use.",
+  "models@91336962": "SeaArt standard video model (cheap, name not disclosed)",
+  "models@97c94b89": "Wan 3.0 (300 stamina each — over the free limit)",
+  "models@6e6f3d8b": "Seedance 2.5, MiniMax H3, Kling 3.0 (effectively not possible within the free limit)",
+  "quota@a2258ab0": "130 stamina a day (official). At 30 credits for \"standard video\" in the official comparison table, up to about 4 a day; by the official plan conversion (one Wan 3.0 video = 300 stamina), 0 for free. If stamina runs short, it comes out of your credits",
+  "reset@4333a2f6": "Daily (stamina is valid that day only)",
+  "watermark@9d0c4a29": "Visible watermark (watermark-free video download is a paid SVIP benefit)",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@50ca1f61": "SeaArt account (email, Google, etc.)",
+  "korea@9614672b": "Yes",
+  "notes@5f0f60f0": "Official FAQ: 130 free stamina ≈ about 21 images. High-quality video and first/last-frame video are paid benefits. Stamina cost per model is shown only on the creation screen (no public list). Third-party reviews report 260–1,300 stamina per video. \"Unlimited Seedance 2.5\" (~10/04) on the mall page is a purchased pass, unrelated to free accounts.",
+  "howTo@e52995b5": "Sign up at seaart.ai",
+  "howTo@927a4a67": "Choose a model in Make Videos (check the stamina cost shown)",
+  "howTo@ea7b1a34": "Generate within your daily stamina",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@68718210": "community",
+  "source@1e162dd2": "SeaArt Mall (plans and stamina)"
+}

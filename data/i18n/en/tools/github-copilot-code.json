@@ -1,0 +1,19 @@
+{
+  "headline@f212bad5": "Free → 2,000 code completions a month + a little chat and agent use (AI credit limit), including agent mode and Copilot CLI",
+  "description@bf71387b": "GitHub's AI coding assistant for major editors such as VS Code, JetBrains and Visual Studio, plus GitHub.com and the terminal (Copilot CLI). The free plan includes agent mode and the CLI, so it is a good way to try AI coding without changing your editor. In June 2026 pricing moved to token-based GitHub AI Credits, while code completion keeps its own limit.",
+  "models@b64a54cf": "Auto model selection (Anthropic, OpenAI, Google, etc.)",
+  "quota@0d8f4d1c": "2,000 code completions a month. Chat and agent use are listed only as \"limited usage\" and measured by a monthly AI credit limit (the old \"50 chats\" is gone from the plans page; no figure published)",
+  "reset@6154acb5": "Monthly",
+  "watermark@5207bb2a": "Not applicable (code generation)",
+  "commercialUse@3832d435": "Unknown (no explicit ban)",
+  "signup@ebe3704a": "GitHub account",
+  "korea@9614672b": "Yes",
+  "notes@527bc884": "Moved to usage-based billing on 2026-06-01 (1 AI Credit = $0.01). Free users get automatic model selection only and cannot buy extra credits (they wait once the limit is reached). Verified students can use a separate Copilot Student plan for free",
+  "howTo@f6f8b3a8": "Log in with a GitHub account and start Free at github.com/features/copilot",
+  "howTo@2b36b092": "Install the GitHub Copilot extension in VS Code or another editor and log in",
+  "howTo@2b7b307a": "Choose Ask/Agent mode in the chat panel; for the terminal, install Copilot CLI",
+  "tags@5dbb598f": "monthly refill",
+  "tags@e10b8589": "code completion",
+  "tags@14b38229": "agent mode",
+  "tags@f722286b": "login required"
+}

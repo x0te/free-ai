@@ -1,0 +1,18 @@
+{
+  "headline@2127e080": "Free account → 20,000 credits a month ≈ about 27 minutes of Sonic TTS + about 1 hour 51 minutes of speech recognition",
+  "description@a5208bc7": "Try the Sonic models from Cartesia, known for ultra-low-latency speech synthesis, in a web playground and through an API. It supports 50+ languages and also has Korean voices. It is especially popular with voice agent developers.",
+  "quota@af9b242a": "20,000 credits a month → about 27 minutes of Sonic-3.6 TTS or about 1 hour 51 minutes of Ink-2 speech recognition. 2 concurrent TTS requests + $1/month of prepaid voice agent usage",
+  "reset@6154acb5": "Monthly",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@4f5d7769": "Not allowed — commercial license from Pro ($5/month)",
+  "signup@49c3f33c": "Email/Google account",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@ae3f7b67": "Voice cloning is not included for free — in the official price list instant voice cloning starts at Pro and professional cloning at Startup. A developer-focused service.",
+  "howTo@41280e65": "Sign up free at play.cartesia.ai",
+  "howTo@85eab45a": "In the playground, set the language to Korean and choose a voice",
+  "howTo@7decefa9": "Enter text → generate and download (or call it with an API key)",
+  "tags@5dbb598f": "monthly refill",
+  "tags@78e87a77": "Korean supported",
+  "tags@f722286b": "login required",
+  "tags@4af0e691": "non-commercial"
+}

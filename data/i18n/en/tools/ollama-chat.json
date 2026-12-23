@@ -1,0 +1,20 @@
+{
+  "headline@b28c58db": "Ollama Cloud free usage ended: it is now pay-as-you-go with purchased credits (changed in late October 2026). Local models on your own PC are still free",
+  "description@c982ef1b": "The cloud inference service of Ollama, known for running LLMs locally. It used to let you run a small amount of starter models free just by signing up, but now you have to buy credits or subscribe. Models you run on your own PC are still free.",
+  "models@d4b4fa4c": "All cloud models are paid (local models are free)",
+  "quota@801237fc": "No free cloud usage (Pay as you go is $0 a month, but every request uses purchased credits). Running local models is free and unlimited",
+  "reset@d58fa73a": "None",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@d552f454": "ollama.com account",
+  "korea@9614672b": "Yes",
+  "notes@26e90e11": "Official pricing checked 2026-12-23: only Pay as you go, Pro and Max exist. The time of the change (10/26–27) is from outside reports.",
+  "howTo@95fcf456": "Instead of the cloud, install the Ollama app and run models on your PC for free",
+  "howTo@977f7cfa": "Cloud models need purchased credits or a subscription at ollama.com",
+  "tags@cafdc61b": "ended",
+  "tags@65bf675a": "open model",
+  "tags@f722286b": "login required",
+  "source@9adb4c3f": "Ollama pricing",
+  "source@f81e3850": "Ollama Cloud (Free usage resets monthly from your sign-up date)",
+  "source@ebac37c8": "Ollama Cloud Free vs Pro limits & pricing 2026 (DevToolHub, reflects the 8/31 change)"
+}

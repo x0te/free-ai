@@ -1,0 +1,21 @@
+{
+  "headline@c24d9ac7": "EaseMate free: 5 images a day with the basic model + 30 credits once at sign-up (premium models such as Nano Banana Pro use credits)",
+  "description@a4a61903": "The image generation feature of a service that brings chat, image and video AI together on one site. The free Basic plan makes 5 images a day with the basic model, and separately gives 30 credits at sign-up plus check-in credits. Models such as Nano Banana Pro, GPT Image 2.5 and Seedream use credits.",
+  "models@d49d4629": "Basic image model (name not disclosed)",
+  "models@a1e92f64": "Nano Banana Pro, GPT Image 2.5, Seedream 5.0, etc. (credits needed)",
+  "quota@c6e4db14": "Basic (free): 5 images + 2 videos a day (official price list, basic model). 30 credits once at sign-up, more from daily check-in. A 500-credit pack = up to 50 images (about 10 credits each) → 30 credits is about 3 premium-model images (estimate)",
+  "reset@5506f5b6": "Daily (sign-up credits once)",
+  "watermark@8ede14ff": "Unknown (the official FAQ says \"no watermark on output\", but whether that covers the free plan is unclear)",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@49c3f33c": "Email/Google account",
+  "korea@9614672b": "Yes",
+  "notes@58fdca56": "The comparison table lists free image models only as \"Limited\", with no model names. Non-members can reportedly generate 1 image free (third-party report). Chat is free up to 200K tokens a day.",
+  "howTo@50fe5eeb": "Sign up at easemate.ai (30 credits given).",
+  "howTo@bfb58df1": "Choose the basic model in AI Image Generator for up to 5 free images a day.",
+  "howTo@9d251aa3": "Premium models use credits, so check the cost before selecting one.",
+  "tags@840ed9fa": "daily refill",
+  "tags@becc78b7": "once at sign-up",
+  "tags@f722286b": "login required",
+  "tags@adf47889": "multiple models",
+  "source@e40d75c8": "EaseMate AI (Creati.ai — 1 free generation for non-members, 30 credits at sign-up, 500 credits = up to 50 images)"
+}

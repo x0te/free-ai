@@ -1,0 +1,22 @@
+{
+  "headline@4bd4ea4b": "Poe free: 300 points a day for dozens of messages with low-cost bots like GPT-5 nano, or 2–3 with Claude Haiku-class bots",
+  "description@b511e809": "A multi-model chatbot site run by Quora, where one account lets you choose among LLM and image bots from many companies. Every bot uses \"compute points\", so the trick for free accounts is to stick mostly to cheap models. In late March 2026 free points were cut to one tenth, so it is not as generous as before.",
+  "models@8e5d5e91": "Gemini Flash family",
+  "models@dbb02af6": "Claude Haiku 4.5 (about 2–3 times a day)",
+  "quota@f87e69e8": "300 compute points a day (cut from 3,000 → 300 on 2026-03-30). Per message, roughly 6pt for GPT-5 nano, 9pt for Gemini Flash and 80–120pt for Claude Haiku 4.5 (reported) → about 30–50 messages with low-cost bots",
+  "reset@808c98be": "Daily (no rollover or accumulation, maximum balance 300pt)",
+  "watermark@07628c0d": "Not applicable (text) / image bots follow each provider's policy",
+  "commercialUse@71c6e5f5": "Unknown (follows each model provider's terms)",
+  "signup@a4a36a78": "Email, Google or Apple account",
+  "korea@9614672b": "Yes",
+  "notes@466cc494": "Expensive reasoning models use most of a day's points at once, and 300pt is not enough for agent bots such as Manus. Paid only (reported): premium models such as GPT-5.5 and Claude Opus 4.7, and some exclusive bots. Point prices per bot change often.",
+  "howTo@fd872fc2": "Go to poe.com and sign up with email or Google",
+  "howTo@196ab091": "In the bot explorer on the left, choose a bot with a low point price (nano, Flash, Haiku, etc.)",
+  "howTo@fe71a8e5": "Check your remaining daily points in Settings > Points balance",
+  "tags@840ed9fa": "daily refill",
+  "tags@adf47889": "multiple models",
+  "tags@f722286b": "login required",
+  "tags@b848fcd6": "point system",
+  "source@76439096": "Poe FAQ (free points reset daily)",
+  "source@da676cf8": "Poe AI Compute Points Explained (updated 2026-04)"
+}

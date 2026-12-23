@@ -1,0 +1,20 @@
+{
+  "headline@f7df42a9": "Gemini free: 3.5 Flash-Lite only (Flash and Pro cannot be selected), limits refill every 5 hours",
+  "description@fc5c75f5": "Google's AI chatbot. According to news reports, since October 9, 2026 free personal accounts can use only Gemini 3.5 Flash-Lite, and Flash and Pro were removed from the model picker (AI Plus lost only Pro; AI Pro gained Deep Think). You can choose the reasoning level (low, medium, high), but higher levels use more of your limit. Check the official help for how much of Canvas, Gems, image generation (Nano Banana), audio overviews and other features is free.",
+  "quota@b419518c": "No fixed message count; a \"standard limit\" based on compute. Since 10/9 free users can use only Flash-Lite (previously some Flash and Pro). Higher reasoning levels use more of the limit",
+  "reset@9fdd538e": "Refills every 5 hours (if you hit the weekly cap, wait for the weekly reset)",
+  "watermark@03f213e1": "None (text output) / generated images carry SynthID",
+  "commercialUse@846a4633": "Under its terms Google does not claim ownership of generated content — commercial use is possible but must follow its policies",
+  "signup@116943e5": "Google account",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@fead7f67": "The 10/9 change is based on reports from several Korean and international outlets, and timing may differ by account. Whether heavy features such as Deep Research are free is not officially confirmed (unknown). The free context window is 32K tokens (about 50 pages, before the change). Video generation, Daily Brief, Gemini Spark and scheduled actions are paid only.",
+  "howTo@f14ae25d": "Go to gemini.google.com or install the Gemini app and log in with a Google account",
+  "howTo@30cdd622": "Enter a question (free users are fixed to Flash-Lite; the reasoning level can be chosen)",
+  "howTo@f00511d6": "When you reach the limit, it refills 5 hours later",
+  "tags@f2d32a79": "5-hour refill",
+  "tags@f722286b": "login required",
+  "tags@78e87a77": "Korean supported",
+  "tags@7eb2e059": "image generation",
+  "tags@2a01f8e1": "model limits",
+  "source@c8e33a5d": "Free Gemini is Flash-Lite only from October 9 - Wikitree (Korean)"
+}

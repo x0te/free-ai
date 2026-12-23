@@ -1,0 +1,21 @@
+{
+  "headline@5b212039": "Free → $5 of credit once at sign-up (reported) + 7 messages a day, deploy straight to Vercel",
+  "description@b97d1dcd": "An AI app and UI builder by Vercel that generates React/Next.js screens and full-stack apps from prompts. It is developer-friendly, with a design mode for adjusting screens directly, GitHub sync and one-click deployment to Vercel. Free users get few messages a day, so it suits short UI drafts.",
+  "models@2a371cd9": "v0 model",
+  "quota@36a46d17": "$5 of credit once for new sign-ups (a price tracking site reports this changed in early October from the earlier \"$5 a month\"; needs official confirmation) + 7 messages a day",
+  "reset@6beac729": "Once at sign-up (credit, reported) / daily (messages)",
+  "watermark@5207bb2a": "Not applicable (code generation)",
+  "commercialUse@3832d435": "Unknown (no explicit ban)",
+  "signup@942f80ea": "Vercel account (email, GitHub, etc.)",
+  "korea@9614672b": "Yes",
+  "notes@33bedb09": "Shared projects are not available for free. Design Mode, GitHub sync and Vercel deployment work on the free plan too",
+  "howTo@3fc523b7": "Go to v0.app and log in with a Vercel account",
+  "howTo@bbee6ee3": "Describe the screen or app you want",
+  "howTo@45d77710": "Edit the result, then deploy to Vercel with Deploy or sync to GitHub",
+  "tags@93c03f6f": "app builder",
+  "tags@5bac21fb": "UI generation",
+  "tags@1f6871f8": "sign-up bonus",
+  "tags@7160f0c6": "Vercel deployment",
+  "tags@f722286b": "login required",
+  "source@e3b31ffc": "UsagePricing — record of v0 Free credit becoming one-time"
+}

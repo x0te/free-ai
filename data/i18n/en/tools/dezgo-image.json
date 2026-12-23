@@ -1,0 +1,21 @@
+{
+  "headline@8449f1db": "Free without login → 512px images with SD 1.5-family models (usage limit not published)",
+  "description@6224fc3d": "A site that makes images from just a prompt, with no sign-up. Free use is limited to older Stable Diffusion models and low resolution, and goes through a queue. The latest image models and video work only in Power Mode, which you prepay.",
+  "models@e33c8780": "Stable Diffusion 1.5 family (AbsoluteReality 1.8.1, etc.)",
+  "quota@626c92cb": "Free mode works without login. It says only that there is a rate limit and does not publish a number",
+  "reset@d27e7347": "Unknown",
+  "watermark@1ceb1498": "None (not visible on an image we made ourselves)",
+  "commercialUse@08d3bafd": "Allowed (subject to the model license)",
+  "signup@596d88e9": "No login needed",
+  "korea@05074037": "Yes (confirmed generating from Korea without login)",
+  "notes@8e61c18e": "When we tried it on 2026-12-23, a 512×512 image came out in about 1 minute after a wait. Making several at once is for Power Mode only.",
+  "howTo@37d49c49": "Open the Text-to-image SD1 screen at dezgo.com.",
+  "howTo@22dfea5f": "Enter a prompt in English and choose a model.",
+  "howTo@aa12cb6b": "Click Run and save the image when the queue finishes.",
+  "tags@18d8b9e7": "no login",
+  "tags@1efa0404": "limit not published",
+  "tags@f69edf4b": "low resolution",
+  "tags@65bf675a": "open model",
+  "source@93680470": "Dezgo guide and FAQ (official)",
+  "source@3f96bbf6": "Dezgo free image generation screen (official)"
+}

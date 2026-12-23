@@ -1,0 +1,19 @@
+{
+  "headline@4783a30b": "NightCafe free: unlimited basic SD + 5–8 Relax credits a day for Z-Image, Flux Schnell and more (Nano Banana, Seedream and GPT Image are PRO only)",
+  "description@0a18f6e0": "A long-running AI art community with lively daily challenges and voting. Basic Stable Diffusion generation is free and unlimited, and daily credits let you use recent models such as Flux 2, Nano Banana, Seedream, GPT Image and Ideogram 3.0 a little too.",
+  "models@38b24e0b": "Stable Diffusion 1.5, DreamShaper v8 (0 credits, unlimited)",
+  "quota@582689d4": "Basic (base) SD 1.5 and DreamShaper v8 generation is unlimited (0 credits). On top of that, 5 Relax credits a day for logging in or using the app, +3 for joining or voting in the daily challenge, and 10 for visiting 5 days in a row. Z-Image Turbo, Flux Schnell and Flux 2 Klein 4B cost about 0.5 credits an image, so 5–8 credits a day make about 10–16 images",
+  "reset@3bb05d86": "Daily (credits accumulate without expiring)",
+  "watermark@24868fab": "Unknown (NightCafe branding reported on free)",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@49c3f33c": "Email/Google account",
+  "korea@9614672b": "Yes",
+  "notes@6315f940": "Free credits are Relax credits with low priority (usually a wait of a few seconds to 1 minute). Per the official model guide, Nano Banana 2 Lite (about 3.5), Seedream 4.0 (about 3.5), GPT Image 2/2.5 Low (about 1), Qwen Image 2512 and Muse Image need a PRO subscription, and Nano Banana Pro (about 11) and GPT Image 2 High (about 22) work only with Fast credits (paid). \"Base generation\" means basic generation without extra options such as a start image or ControlNet.",
+  "howTo@fd1e95e2": "Sign up at creator.nightcafe.studio",
+  "howTo@ad4135e9": "Log in daily to claim free (Relax) credits, and vote in the daily challenge for more",
+  "howTo@3554aa4e": "SD 1.5 and DreamShaper are unlimited; use credits for Z-Image Turbo, Flux Schnell and others",
+  "tags@840ed9fa": "daily refill",
+  "tags@5e1e6df4": "unlimited (basic model)",
+  "tags@f722286b": "login required",
+  "tags@68718210": "community"
+}

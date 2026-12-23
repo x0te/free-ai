@@ -1,0 +1,20 @@
+{
+  "headline@fb1f0e3b": "Web: 8,000 free credits a month (up to about 7 minutes) + voice cloning / developer S3 Pro API free of charge as s3-pro-free (fair-use limit)",
+  "description@58ea3723": "A TTS and voice cloning platform that can clone a voice from a 15-second sample, with a huge number of public voices uploaded by the community. Developers can call the latest recommended model, S3 Pro, under the model name s3-pro-free at no cost within a fair-use limit. It supports Korean.",
+  "quota@5efe8ca6": "Web: 8,000 credits a month (up to about 7 minutes), up to 500 characters at a time, 3 public voice slots, voice cloning included. API: \"s3-pro-free\" at no cost (fair-use limit; for testing, prototypes and development)",
+  "reset@15ca06ab": "Web monthly / no end date announced for the API",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@bad1dd1e": "The web free plan is for personal, non-commercial use (FAQ). For the free API, companies with over $1 million annual revenue must ask first",
+  "signup@e6119254": "Email/Google account (no credit card needed for an API key)",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@85032530": "Official price list and API docs checked 2026-12-23. The earlier free model s2.1-pro-free was announced as available until 11/30, and now only s3-pro-free remains in the price list. Web credits count 1 Korean character as 3 bytes, so they can run down faster than in English (1 byte = 1 credit). Subscription and API charges are separate.",
+  "howTo@a46c3c33": "Sign up at fish.audio (no card needed)",
+  "howTo@c6b160c8": "Web: in Text to Speech choose a voice (or clone from a sample of 15 seconds or more) → enter Korean text → generate",
+  "howTo@53b74def": "Developers: get an API key and call it with the model \"s3-pro-free\"",
+  "tags@5dbb598f": "monthly refill",
+  "tags@78e87a77": "Korean supported",
+  "tags@3a17b2f2": "voice cloning",
+  "tags@f722286b": "login required",
+  "source@7b86f8d7": "Fish Audio pricing",
+  "source@36641c01": "Fish Audio API prices and limits"
+}

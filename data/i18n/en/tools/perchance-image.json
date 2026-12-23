@@ -1,0 +1,19 @@
+{
+  "headline@39626a91": "Perchance: completely unlimited and free with no login or credits (Chroma, a Flux-family model, reported)",
+  "description@ac24b56a": "A \"truly unlimited\" generator that makes several images at once in seconds with no login, daily credits or watermark. Quality is below the latest commercial models, but with no limits it is handy for idea sketches and making characters in bulk, and it keeps appearing in 2026 lists of free recommendations.",
+  "models@b08d8c46": "Chroma (based on FLUX.1 Schnell, community reports)",
+  "quota@3b3f9cf9": "Unlimited — no daily credits or count limits, batch generation",
+  "reset@98a1bf67": "Unlimited",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d142f9a4": "Unknown (not stated)",
+  "signup@596d88e9": "No login needed",
+  "korea@9614672b": "Yes",
+  "notes@d5653f6d": "Community reports say the official text-to-image plugin uses Chroma, an open model based on Flux Schnell (Perchance Lemmy). Quality is lower than recent models such as Nano Banana and Seedream. Resolution is limited (reported at about 512×768). It is funded by ads. Generator pages made by the community may use different backends.",
+  "howTo@4ddff566": "Go to perchance.org/ai-text-to-image-generator",
+  "howTo@aae9190c": "Enter a prompt and choose a style",
+  "howTo@d8e4c5e2": "Click generate repeatedly — keep generating without limits",
+  "tags@98a1bf67": "unlimited",
+  "tags@18d8b9e7": "no login",
+  "tags@8103e666": "no watermark",
+  "tags@65bf675a": "open model"
+}

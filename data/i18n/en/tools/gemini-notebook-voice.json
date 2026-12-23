@@ -1,0 +1,21 @@
+{
+  "platform@9df45036": "Gemini Notebook (formerly NotebookLM)",
+  "headline@fb716175": "Free account → turn your material into a podcast: 3 AI audio overviews a day + 3 video overviews a day (Korean supported)",
+  "description@aa28ca84": "Upload PDFs, web pages, YouTube videos and more, and it makes a podcast-style \"audio overview\" in which two AI hosts talk. It was renamed from NotebookLM to Gemini Notebook on July 16, 2026, and has used Gemini 3.8 Flash TTS since September. You can choose formats such as deep dive, brief, critique and debate, and it can be generated in Korean.",
+  "quota@8b5ff397": "3 audio overviews a day, 3 video overviews a day, 50 chats a day, 100 notebooks, 50 sources per notebook, 10 Deep Research a month. Cinematic video is not available for free",
+  "reset@f32e8ca3": "Daily (reported as 24 hours from first use)",
+  "watermark@b8b9bb6b": "Audio has an invisible watermark such as SynthID. For residents of Korea a visible watermark is applied automatically to generated images and videos",
+  "commercialUse@1ef289c1": "Unknown (a tool for personal study and research)",
+  "signup@116943e5": "Google account",
+  "korea@6516a3f7": "Yes (Korean audio and video overviews supported)",
+  "notes@24c56a3d": "Old notebooklm.google.com links redirect to notebook.google.com. Paid plans raise the limits (Plus 6/day, Pro 20/day). In Korea, India and Vietnam a visible watermark is applied automatically, and only Pro/Ultra can turn it off.",
+  "howTo@21e8843c": "Go to notebook.google.com and log in with a Google account",
+  "howTo@4f2d4502": "Create a new notebook → add sources such as PDFs, links and YouTube videos",
+  "howTo@1bd66fa4": "In the Studio panel select \"AI 오디오 개요\" (Audio Overview) or the video overview, set Korean and the format in customization, then generate",
+  "tags@840ed9fa": "daily refill",
+  "tags@78e87a77": "Korean supported",
+  "tags@f722286b": "login required",
+  "tags@6e8d8b9b": "podcast",
+  "source@54687aee": "Upgrade Gemini Notebook - Gemini Notebook Help (usage limit table)",
+  "source@5741ff6b": "NotebookLM video overview and AI audio overview update (Google Korea Blog, Korean)"
+}

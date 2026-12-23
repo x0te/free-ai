@@ -1,0 +1,19 @@
+{
+  "headline@998a41ce": "Free open-source TTS: 5,000 characters a day without signing up / 10,000 a month + 15,000 once with sign-up (500 characters per run)",
+  "description@6f71e134": "A site for using open-source speech synthesis models such as Kokoro, Piper, VITS and MeloTTS right in the browser. You can generate up to a set number of characters a day without signing up, and signing up adds free monthly characters and bonus characters that never expire. Standard and premium models and voice cloning need paid character packs.",
+  "quota@9bfefa39": "Without sign-up: 5,000 characters a day (resets at midnight UTC; another page says 10 times a day). With sign-up: 10,000 characters a month + 15,000 non-expiring bonus characters (once at sign-up). Free models are charged 1:1 per character, 500 characters per run",
+  "reset@3c3d661b": "Daily (without sign-up) / monthly (with sign-up) + one-time bonus at sign-up",
+  "watermark@67ca934e": "None (no mention of an audio watermark)",
+  "commercialUse@ca2df083": "Unknown — the pricing page says free-tier output is for personal, non-commercial use, while the free tool page says commercial use is allowed because the models are MIT/Apache, so they conflict. Check the terms before commercial use",
+  "signup@a459fd29": "No login needed (limit without sign-up) / email sign-up (monthly limit)",
+  "korea@84d705e8": "Yes (Korean UI available; Korean voice support unconfirmed)",
+  "notes@90e4f182": "Standard models cost 2x per character and premium 4x. Voice cloning (Chatterbox, etc.) appears to be mainly paid. Character packs are $5 per 100,000 characters.",
+  "howTo@b91c274d": "Go to tts.ai/tools/free-tts.",
+  "howTo@a6357080": "Enter text and choose a free model such as Kokoro and a voice.",
+  "howTo@a35b6176": "Generate and download the audio. To use more, sign up by email.",
+  "tags@18d8b9e7": "no login",
+  "tags@840ed9fa": "daily refill",
+  "tags@a11690c2": "open-source models",
+  "source@ee83b157": "TTS.ai pricing (official)",
+  "source@aa69663b": "TTS.ai free TTS tool (official)"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@7073b0ab": "Free → 50 credits a month (Claude Sonnet 4.5, plus open-weight models such as Qwen3 Coder Next), no card needed",
+  "description@5dab331f": "A spec-driven AI IDE made by AWS: it first writes requirements, design and task list documents, then the agent implements them step by step. It comes as both an IDE and Kiro CLI, and Claude Sonnet 4.5 is available even on the free plan. It suits people who want structure rather than improvised vibe coding.",
+  "quota@790e7d66": "50 credits a month (charged in units of 0.01). Multipliers by model: Claude Sonnet 4.5 1.3x, Auto 1x, GLM-5 0.5x, DeepSeek 3.2 and MiniMax M2.5 0.25x, MiniMax M2.1 0.15x, Qwen3 Coder Next 0.05x, so open-weight models last much longer. Rate limits and a weekly quota also apply",
+  "reset@b0185b49": "Monthly (at the start of the billing month, no rollover)",
+  "watermark@5207bb2a": "Not applicable (code generation)",
+  "commercialUse@3832d435": "Unknown (no explicit ban)",
+  "signup@3b439cac": "Google, GitHub or AWS Builder ID (no card needed)",
+  "korea@2a428b3f": "Yes (reported)",
+  "notes@19d10512": "The sign-up bonus of 500 credits (14 days) was dropped on 2026-05-08 and replaced with \"$20 of credit on your first paid upgrade (card needed)\" (only those who joined earlier keep unused credits). Free users cannot use premium models (Claude Opus and Sonnet 5, GPT-5.6, etc.) or Kiro Web. Free users' requests are processed in US regions. Per the official billing docs, a free trial that gives 500 trial credits on the first upgrade from free to paid is reported to be available from 2026-11-01 (requires a paid upgrade and a card).",
+  "howTo@72edb5e7": "Download the IDE from kiro.dev (or install Kiro CLI)",
+  "howTo@e32d85cb": "Log in with Google, GitHub or AWS Builder ID",
+  "howTo@9bf10ef1": "Describe the feature in Spec mode and approve the generated requirements and task list as you go",
+  "tags@bcd8aeb4": "spec-driven",
+  "tags@5dbb598f": "monthly refill",
+  "tags@c70ebcad": "no card needed",
+  "tags@f722286b": "login required",
+  "source@a8d604d3": "Models - Kiro Docs (models and multipliers by plan)"
+}

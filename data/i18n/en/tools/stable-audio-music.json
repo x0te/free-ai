@@ -1,0 +1,22 @@
+{
+  "platform@bbc8bf14": "Stable Audio (web studio)",
+  "headline@0fad6b48": "Stable Audio web: 50 free credits a month → about 12 full mixes (4 credits) or about 8 multitracks (6 credits), non-commercial only",
+  "description@f7a1363b": "Stability AI's official web studio for music generation. You can make a finished mix from a prompt in one go (FULL MIX), or have an agent record separate instrument tracks in multitrack mode and then refine it by adding tracks, regenerating and replacing sections. Mixing, effects, bouncing and exporting cost no credits. It is stronger at background and instrumental music than vocal songs.",
+  "models@3f6ba9fc": "Stable Audio web studio model (version not disclosed)",
+  "quota@7b067fe6": "50 credits a month. Per the official docs, starting a FULL MIX session is 4 credits (→ about 12 songs), MULTI-TRACK 6 credits (→ about 8 songs), and adding, regenerating, replacing a section or extending a track 4 credits each. Price list wording: \"about 12 full-mix or 8 multi-track generations a month\"",
+  "reset@6da67078": "Monthly (renews on the 1st, unused credits do not roll over)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@e20d85fd": "Not allowed — free is for personal, non-commercial use (commercial license from Solo $12/month)",
+  "signup@27855c4c": "Email/social account",
+  "korea@6373b6a9": "Yes (English service, no notice of country limits)",
+  "notes@362f6a32": "Length can be auto, 0:30, 1:00, 1:30 or 3:00 (paid up to 6 minutes; the maximum for free is not separately stated). Failed generations are not charged. The Stable Audio DAW plugin shares the same credits. A support document says \"50 credits at sign-up\", which conflicts, but the pricing FAQ states the free plan renews on the 1st of each month.",
+  "howTo@3c3eb3a3": "Sign up free at stableaudio.com",
+  "howTo@c5081aa6": "Enter a prompt → choose FULL MIX (4 credits) or MULTI-TRACK (6 credits) and a length, then click START",
+  "howTo@6286a1f8": "Regenerate or replace only the tracks you need, then export the mix (free)",
+  "tags@5dbb598f": "monthly refill",
+  "tags@f722286b": "login required",
+  "tags@4af0e691": "non-commercial",
+  "tags@d711948d": "instrumental",
+  "tags@69cbc043": "multitrack",
+  "source@24b6fc5e": "Stable Audio user guide — What costs credits (FULL MIX 4, MULTI-TRACK 6)"
+}

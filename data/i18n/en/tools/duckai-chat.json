@@ -1,0 +1,19 @@
+{
+  "headline@49cf8e0c": "Duck.ai free: anonymous chat with 6 models such as Claude 4.5 Haiku and GPT-5.4 mini without signing up, plus simple image generation",
+  "description@f0f41aba": "A privacy-focused AI chat made by DuckDuckGo. Without an account you can choose among models from several companies, and your chat history is stored on your device rather than a server. It recently drew attention again in a Korean community (Clien) as a \"free multi-model site\".",
+  "quota@c8804b5b": "Free — there is a daily usage limit whose number is not published (paid Plus/Pro raise limits and add higher models)",
+  "reset@003932fa": "Daily (estimated)",
+  "watermark@87fc1f1d": "Not applicable (text) / unknown for images",
+  "commercialUse@71c6e5f5": "Unknown (follows each model provider's terms)",
+  "signup@596d88e9": "No login needed",
+  "korea@bdd0d839": "Yes (you can chat in Korean)",
+  "notes@36433469": "Chat history is stored locally on your device, not on a server. Simple image generation is supported. Paid only: GPT-5.6 Terra and Claude Sonnet 4.6 (Plus), Claude Opus 4.8 and GPT-5.6 Sol (Pro, 2x the Plus limit).",
+  "howTo@aa9e164b": "Go to duck.ai (or use the DuckDuckGo app)",
+  "howTo@5b8ba189": "Select a model at the top",
+  "howTo@ce5bff18": "Start chatting — history is stored locally in your browser",
+  "tags@18d8b9e7": "no login",
+  "tags@f130c4ef": "anonymous",
+  "tags@adf47889": "multiple models",
+  "tags@9caae35a": "free",
+  "source@29b6b29b": "DuckDuckGo free AI website (Clien useful sites board, Korean)"
+}

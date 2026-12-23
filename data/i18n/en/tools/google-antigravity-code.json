@@ -1,0 +1,19 @@
+{
+  "headline@571d5d18": "Free → unlimited Tab completion and Command + a basic weekly limit for Gemini agents, CLI included (Claude not included for free)",
+  "description@125b3005": "Google's agent-centered development platform, made up of an IDE, the terminal tool Antigravity CLI (agy) and an agent manager. It absorbed Gemini CLI in June 2026. Claude Sonnet and Opus 4.6 and gpt-oss-120b, once available on the free individual plan, were removed on November 2, and their successor Claude 5.5 is for paid plans (Pro, Ultra) only, so free users use Gemini models. The agent makes a plan, edits multiple files and checks the result in a browser, which suits vibe coding.",
+  "quota@a126719e": "Unlimited Tab completion and Command requests; Gemini agent models have a \"basic weekly limit\" (figure not published). Community posts report about 20 agent requests a day",
+  "reset@e00dde07": "Weekly (paid plans renew every 5 hours)",
+  "watermark@5207bb2a": "Not applicable (code generation)",
+  "commercialUse@3832d435": "Unknown (no explicit ban)",
+  "signup@116943e5": "Google account",
+  "korea@526f5ec7": "Yes (a Korean UI needs the Korean Language Pack)",
+  "notes@4203ec2f": "The limit is based on work done, not the number of prompts, and Gemini models draw from a shared pool (Flash drains more slowly than Pro). Free users cannot buy AI credits or exceed the limit. Google states that \"limits are not guaranteed\" and has cut the free limit several times since launch in November 2025",
+  "howTo@8ac65529": "Download the Windows/macOS/Linux app from antigravity.google",
+  "howTo@37aadd2d": "Log in with a personal Google account and choose the Individual (free) plan",
+  "howTo@bfac123a": "Choose a model (Gemini 3.1 Pro, etc.) in the agent manager and assign a task",
+  "howTo@654380fc": "To use it in the terminal, install Antigravity CLI (agy) and log in with the same account",
+  "tags@0250bcd8": "coding agent",
+  "tags@4ddfa9d5": "weekly refill",
+  "tags@f722286b": "login required",
+  "source@4536243c": "Google Antigravity overview: free conditions and comparison with Claude Code (Korean)"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@ead16a4c": "HuggingChat free credits ended: free accounts get no monthly credit and must buy credits or have PRO (confirmed in official docs)",
+  "description@3c0a43cd": "A chat app run by Hugging Face for open-source models only. Inference is paid with Inference Providers credits; the monthly credit once given to free accounts is gone, so you have to buy credits or subscribe to PRO.",
+  "models@236c9ad7": "Omni (automatic router)",
+  "models@8a6b733d": "About 136 open models",
+  "quota@431025bd": "None (official Inference Providers table: Free Users \"None\", credits must be purchased). PRO includes $2 a month",
+  "reset@d58fa73a": "None",
+  "watermark@1f889a8e": "Not applicable (text)",
+  "commercialUse@94e32530": "Depends on each model's license",
+  "signup@595c08d1": "Hugging Face account login required",
+  "korea@9614672b": "Yes",
+  "notes@bc7f450b": "Official docs checked 2026-12-23. An outside tracking site reports the credit was removed on 2026-10-15. Chat did not start without login, and we could not check the screen when logged in with a free account.",
+  "howTo@9cd404a2": "To use open models for free, see the OpenRouter, Groq and Qwen Chat entries",
+  "tags@cafdc61b": "ended",
+  "tags@15a0c464": "open source",
+  "tags@f722286b": "login required",
+  "source@b7fbe03d": "Inference Providers pricing and credits"
+}

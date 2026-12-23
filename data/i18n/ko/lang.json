@@ -1,0 +1,10 @@
+{
+  "name": "한국어",
+  "publish": true,
+  "html": "ko",
+  "hreflang": "ko",
+  "og": "ko_KR",
+  "giscus": "ko",
+  "locale": "ko-KR",
+  "titleMax": 46
+}

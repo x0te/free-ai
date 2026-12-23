@@ -1,0 +1,18 @@
+{
+  "headline@ea6e80eb": "MAI-Image family → free generation in Copilot chat (limit not published; \"try again later\" style)",
+  "description@113a2019": "Make images conversationally in Microsoft's Copilot app and website. In June 2026 Microsoft released its own MAI-Image-2.5, which it said scored higher on Arena than Nano Banana Pro, and has been rolling it out to Copilot and Bing. The image generation features of the old Designer are also being folded into Copilot.",
+  "quota@97f1e890": "Official figure not published. The old \"15 boosts a day\" system is gone from Copilot; when you hit the limit you are told to upgrade or come back later",
+  "reset@8235cca3": "Unknown (capacity-based)",
+  "watermark@abccc364": "Unknown (may include content credentials metadata)",
+  "commercialUse@889ceab0": "Unknown (follows Microsoft's terms)",
+  "signup@059dbfb4": "Microsoft account login required",
+  "korea@4c16e314": "Yes (Korean supported)",
+  "notes@0bb4b124": "The screen may not clearly show which image model Copilot is using. If you want a clear number of fast generations, Bing Image Creator's limit is more transparent.",
+  "howTo@31e89f69": "Open copilot.microsoft.com or the Copilot app and log in",
+  "howTo@8be23d9d": "Type \"draw an image of ~\" in the chat",
+  "howTo@a5f1f56a": "Download the result or revise it with more instructions",
+  "tags@1efa0404": "limit not published",
+  "tags@78e87a77": "Korean supported",
+  "tags@2acd491f": "login recommended",
+  "source@cdbfcd3c": "Copilot plans for individuals"
+}

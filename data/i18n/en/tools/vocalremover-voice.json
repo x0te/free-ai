@@ -1,0 +1,18 @@
+{
+  "headline@338f2505": "Free without login — split a song into vocals (a cappella) and accompaniment (karaoke) in about 10 seconds",
+  "description@ef8890f6": "Upload an audio file and AI separates the vocals from the accompaniment, giving you two tracks: a karaoke backing track and an a cappella. It works right in the browser without sign-up or payment, and also offers free audio tools such as pitch change, BPM/key finder, cutter and joiner. It is useful for AI covers, remixes and removing background sound before dubbing.",
+  "models@1a7bdbc5": "AI source separation",
+  "quota@460e360c": "Free (no official limit published, run on donations)",
+  "reset@98a1bf67": "Unlimited",
+  "watermark@7b5e0ecf": "None (unknown)",
+  "commercialUse@18c3645c": "Unknown whether the tool itself has restrictions — you must separately respect the copyright of the original song",
+  "signup@596d88e9": "No login needed",
+  "korea@9614672b": "Yes",
+  "notes@86710618": "Processing usually takes about 10 seconds. Separating finer stems such as drums and bass is in the Splitter menu. There are no public documents on details such as file size limits.",
+  "howTo@b47fa08a": "Go to vocalremover.org (no sign-up needed)",
+  "howTo@9256bb77": "Upload audio with Browse my files",
+  "howTo@aa414919": "Preview the separated vocal/accompaniment tracks and download",
+  "tags@18d8b9e7": "no login",
+  "tags@98a1bf67": "unlimited",
+  "tags@cf53fdf7": "source separation"
+}

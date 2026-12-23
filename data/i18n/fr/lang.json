@@ -1,0 +1,10 @@
+{
+  "name": "Français",
+  "publish": false,
+  "html": "fr",
+  "hreflang": "fr",
+  "og": "fr_FR",
+  "giscus": "fr",
+  "locale": "fr-FR",
+  "titleMax": 62
+}

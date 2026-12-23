@@ -1,0 +1,23 @@
+{
+  "headline@c1ebc1a9": "Free Google account → build full-stack web apps by describing them, and deploy up to 2 apps free on Cloud Run with no payment method",
+  "description@04282fb7": "The Build (vibe coding) mode in Google AI Studio is a browser-based app builder: describe the app you want in a sentence and Gemini writes the code and shows a preview. A full-stack update in March 2026 added Firebase login, Firestore database, multiplayer and Next.js support, and it now serves as the successor to Firebase Studio. With nothing to install and no billing details needed, it is the free app builder with the lowest barrier to entry.",
+  "models@8e5d5e91": "Gemini Flash family",
+  "quota@6bfbc15c": "Creating and editing apps feels unlimited within the free tier limit (exact figure not published). With the Starter Tier you can deploy up to 2 services to Cloud Run without a billing account",
+  "reset@345c43fc": "Unknown (when the free tier quota runs out you switch to your own API key, and it switches back automatically after the limit renews)",
+  "watermark@5207bb2a": "Not applicable (code generation)",
+  "commercialUse@ba205e75": "Unknown (no explicit ban). Free tier input may be used to improve Google services",
+  "signup@09b69168": "Google account (Workspace accounts and accounts with past paid GCP billing are excluded from free deployment)",
+  "korea@9614672b": "Yes",
+  "notes@14d3a873": "Since spring 2026 Pro models are reported to have moved behind paid billing, leaving mainly the Flash family for free users. Free deployment uses a single Cloud Run region. When you share an app, users' calls count against your limit. Some report that limits get tighter under heavy load",
+  "howTo@6e8ee8eb": "Go to aistudio.google.com and log in with a Google account",
+  "howTo@c9c5f127": "Describe the app you want in the Build (apps) tab in the left menu (Korean works)",
+  "howTo@5f1dee80": "Check the preview and edit by chatting; add Firebase login or a DB if needed",
+  "howTo@080ef7e6": "Deploy to Cloud Run with the Deploy button, or export to GitHub",
+  "tags@cc0bedc6": "vibe coding",
+  "tags@f387c0d8": "full-stack",
+  "tags@77637ab7": "free deployment",
+  "tags@f722286b": "login required",
+  "tags@78e87a77": "Korean supported",
+  "tags@03b5b700": "no install needed",
+  "source@67d380bb": "Google updates AI Studio to help amateur vibe coders (AI Times, Korean)"
+}

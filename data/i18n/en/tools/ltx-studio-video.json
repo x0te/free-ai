@@ -1,0 +1,20 @@
+{
+  "headline@60e8a60d": "LTX Studio: 800 credits once at sign-up → make video with its own LTX-2.5 and LTX-2.3 models (cost per video varies with length and resolution and is not officially published)",
+  "description@f9822a1a": "An AI video production studio that Lightricks built around its own video model LTX-2. Storyboards, camera controls, audio-to-video and SDR-to-HDR conversion are all on one screen. The free plan gives 800 credits once without a payment method, and only its own LTX models and the Z-Image image model are open (Veo 3.1, Kling 3.0, Seedance 2.0 and others are paid).",
+  "models@7bf090ba": "Z-Image (images)",
+  "quota@5093b08b": "800 credits once at sign-up (official price list \"800 credits (one time)\"). Credits are the former \"computing seconds\", charged by the processing used, so the cost depends on model, length and resolution. The cost per video is not on the official page. Free plan models: LTX-2.5 and LTX-2.3 video, Z-Image images",
+  "reset@b8746574": "Once at sign-up (no refill)",
+  "watermark@e51dab2a": "Appears to have a visible watermark (\"No watermarking\" is listed as a paid Lite plan benefit)",
+  "commercialUse@5d3fa495": "Not allowed (personal license — cannot be used for business, marketing or paid work)",
+  "signup@09934705": "Account sign-up (no payment method needed, official \"No billing\")",
+  "korea@b50fd40c": "Yes (KR is in the list of countries shown the free plan on the official site)",
+  "notes@3db283d6": "Shots are 3–20 seconds (LTX-2 up to 20), and you can join several clips on the timeline. A review says the expected cost is not shown before generating, so it is safer to test with short, low-resolution shots first. Paid starts at 8,000 credits a month for $15 ($12 billed yearly). In some countries the free plan is not shown at all.",
+  "howTo@e7e0b001": "Go to ltx.studio and sign up (800 credits given)",
+  "howTo@04b51738": "In a new project, choose a free model (LTX-2.3, LTX-2.5) and enter a prompt or start image",
+  "howTo@c0b0239c": "Watch the credit balance at the top, start with short shots and download them",
+  "tags@becc78b7": "once at sign-up",
+  "tags@1f20153a": "watermark",
+  "tags@c18759b8": "no commercial use",
+  "tags@0b2cd718": "in-house model",
+  "tags@f722286b": "login required"
+}

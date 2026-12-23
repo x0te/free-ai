@@ -1,0 +1,20 @@
+{
+  "headline@07c0d197": "Adobe Firefly free: daily free generations (number not published) for short Luma Ray3.14 videos — Veo 3.1, Kling 3.0 and Runway need paid credits",
+  "description@7924b123": "Firefly is a service where you use Adobe's own models and partner models such as Google Veo, Kling, Runway and Luma in one workspace. Since August 20, 2026 you can get \"free daily generations\" of images, video and audio even without a plan, and the official pricing page names Nano Banana (images) and Luma Ray3.14 (video) as free models. How many per day is not published.",
+  "quota@59656c53": "Free daily generation limit (figure not published) — Luma Ray3.14 stated as available for video",
+  "reset@6b1cfdef": "Daily",
+  "watermark@ea99a43d": "Unknown (Firefly output carries Content Credentials metadata)",
+  "commercialUse@98308d20": "Unknown (Adobe says only output from Firefly's own models is commercially safe)",
+  "signup@f1c9c618": "Adobe ID (free account)",
+  "korea@70acd91c": "Yes (Korean page available)",
+  "notes@0d50be84": "Paid only (uses credits): Veo 3.1 / Veo 3.1 Fast, Kling 3.0, Runway Gen-4.5, Firefly Video, etc. Standard ($9.99/month) with 2,000 credits = about 40 five-second videos. The \"unlimited generation\" deals on paid plans do not apply to free accounts.",
+  "howTo@bf4746f6": "Go to firefly.adobe.com → log in with a free Adobe account",
+  "howTo@246d83cb": "In Video > Generate Video, select Luma Ray3.14 as the model",
+  "howTo@10902c5b": "Generate from a prompt or image (when the daily free limit runs out, it refills the next day)",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@78e87a77": "Korean supported",
+  "tags@2eaa6691": "new free tier",
+  "source@f3c9c297": "Adobe Firefly pricing (Not ready to buy a plan? … free daily generations … Nano Banana and Luma Ray3.14)",
+  "source@e35415fc": "Adobe Firefly AI Video Generator (partner models Veo 3.1 Fast, Ray3.14, Runway Gen-4.5, Kling 3.0)"
+}

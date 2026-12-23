@@ -1,0 +1,21 @@
+{
+  "headline@742b8fc9": "Completely free → 400 design credits + 15 redesigns a day (about 3 credits for one simple screen)",
+  "description@32c2a323": "Stitch is an AI design tool from Google Labs that generates app and web UI screens from text, sketches or screenshots. You can make several screens on one canvas, build clickable prototypes, export HTML/Tailwind and React code, and paste into Figma. There is no paid plan at all, so every feature is free, and you can pass designs to AI Studio or Antigravity to turn them into real apps.",
+  "quota@668dbc50": "400 design credits + 15 redesign credits a day (about 12,450 a month). Cost depends on complexity: a single-page portfolio (Gemini 3 Flash) is about 3 credits, a multi-screen app takes double digits",
+  "reset@6bdf095a": "Daily (midnight UTC, 9 a.m. Korea time)",
+  "watermark@cbb81651": "Not applicable (UI design and code)",
+  "commercialUse@c1aa32ea": "Unknown (experimental Google Labs service)",
+  "signup@116943e5": "Google account",
+  "korea@2a428b3f": "Yes (reported)",
+  "notes@3677119b": "No paid plans or credit purchases (as of September 2026). It began with 350 standard + 200 experimental generations a month and moved to daily credits with Stitch 2.0 in 2026. Export to Antigravity and Netlify was added in May 2026",
+  "howTo@ec9bc42d": "Go to stitch.withgoogle.com and log in with a Google account",
+  "howTo@24d1bc2a": "Choose mobile or web, then describe the screen you want in a sentence or upload an image",
+  "howTo@3db4feca": "Edit the generated screens by chatting and link them into a prototype",
+  "howTo@9872c74b": "Paste into Figma or export as HTML or React code",
+  "tags@7a8c463f": "UI design",
+  "tags@840ed9fa": "daily refill",
+  "tags@c01ff744": "completely free",
+  "tags@c75f30ea": "Figma export",
+  "tags@8d3e7506": "code export",
+  "tags@f722286b": "login required"
+}

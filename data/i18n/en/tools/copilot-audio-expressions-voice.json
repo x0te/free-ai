@@ -1,0 +1,17 @@
+{
+  "headline@aa080c0d": "Copilot Audio Expressions: free experiment with expressive narration by Microsoft MAI-Voice (login now required; check availability after login)",
+  "description@c422d2d7": "An experimental Copilot Labs feature that uses Microsoft's own voice model MAI-Voice to make emotional narration and story audio. It offers Emotive mode, which performs freely, Story mode, which tells a story in several voices, and Scripted mode, which reads the text as written. It is a free experimental tool with no credits or paid plans.",
+  "quota@111d1517": "Free, no credits (MP3 of about 1 minute per run; Emotive mode reported to be limited to about 59 seconds)",
+  "reset@d27e7347": "Unknown",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@a0eb9741": "Unknown (experimental feature)",
+  "signup@9e162fc7": "Microsoft, Apple or Google account login required (on 2026-12-23, without login only a login screen was shown)",
+  "korea@72ef1b56": "Possibly — Microsoft's official model page points to Audio Expressions as the place to try MAI-Voice-2 (15+ languages including Korean). Actual Korean quality and UI support are unconfirmed",
+  "notes@c8d18fc2": "3 modes: Emotive, Story, Scripted. MAI-Voice-2 is also available in MAI Playground (playground.microsoft.ai, reported US only) and Microsoft Foundry (Azure Speech).",
+  "howTo@f5156815": "Log in at copilot.microsoft.com/labs/audio-expression",
+  "howTo@7bdc2351": "Choose Emotive, Story or Scripted mode",
+  "howTo@48c039df": "Enter a script → choose a voice and style → generate and download as MP3",
+  "tags@f722286b": "login required",
+  "tags@eec8e4a6": "experimental",
+  "tags@ebda85de": "mainly English"
+}

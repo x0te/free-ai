@@ -1,0 +1,19 @@
+{
+  "headline@850621a9": "MusicGPT free: 500 credits a month → about 10 songs with the v7 model (each download costs another 50 credits)",
+  "description@d7f37f47": "An AI composition service built on its own music model, making vocal songs from prompts and lyrics and offering extra tools such as sound effects. It stresses that even the free plan is \"real generation, not a demo\", but length, sound quality and commercial use are limited.",
+  "models@ff317fe3": "MusicGPT v7 (free model)",
+  "quota@9cabb95c": "500 credits a month. Paid Plus is listed as 5,000 credits = 100 songs a month, so a song is about 50 credits → about 10 songs for free. On the free plan each song download costs another 50 credits, so generating and downloading together comes to about 5 songs",
+  "reset@6714a8d7": "Monthly (unused credits do not roll over)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@75f3a818": "Not allowed (the free plan has no download license or commercial use; Plus and above)",
+  "signup@1b6bd7f2": "Email, Google or other social account (non-members get little more than previews)",
+  "korea@9614672b": "Yes",
+  "notes@5aab2181": "Generation speed Medium, 2 at once, downloads in MP3 quality. Paid (from Plus $9.99/month) has the v7 Pro model, unlimited free downloads and commercial use. The \"up to 2 minutes per free song\" limit in earlier reviews is not found in the current official price list.",
+  "howTo@9753b703": "Go to musicgpt.com and sign up with \"Get MusicGPT Free\"",
+  "howTo@e6972a6f": "Enter a prompt or lyrics and generate",
+  "howTo@519e4b7c": "Save only the songs you like as MP3 (50 credits per download, personal use)",
+  "tags@3485154d": "monthly refill",
+  "tags@5c8cae84": "vocal songs",
+  "tags@f722286b": "login required",
+  "tags@c18759b8": "no commercial use"
+}

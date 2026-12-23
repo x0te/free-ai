@@ -1,0 +1,23 @@
+{
+  "vendor@382a5b7f": "Hugging Face (community/model maker demos)",
+  "headline@3f2a6890": "Hugging Face Spaces free: 5 ZeroGPU minutes a day on a free account → about 4 Wan 2.2 14B Fast 480p 5-second videos (1–2 with MiniMax H3)",
+  "description@09937364": "A way to run open-source video models as demos on Hugging Face's free GPUs (ZeroGPU). In the browser you can use, for free, the most popular Wan 2.2 14B Fast image-to-video Space, the official Space for the open-weight MiniMax H3 (generates sound too), which was released in July 2026 and rose to the top of video rankings, and the Lightricks LTX-2.3 Space. The limit is set by daily GPU time for each account tier.",
+  "models@ed104daa": "MiniMax H3 (open weights)",
+  "models@c0cdab64": "Wan 2.2 image to video (FP8 and AoTI accelerated Space)",
+  "models@78f3477d": "Wan 2.2 I2V community Space",
+  "quota@a23c8d01": "ZeroGPU daily GPU time: 2 minutes without login, 5 with a free account (PRO 40). Wan 2.2 14B Fast: about 70 GPU seconds per video at 5 seconds (81 frames), 480p, 6 steps → about 4 a day on a free account (about 6 at the default 3.5 seconds). MiniMax H3: reserves at least 60 seconds per run → about 1–2 a day",
+  "reset@6b1cfdef": "Daily",
+  "watermark@477c44f3": "None (raw output of open models)",
+  "commercialUse@5f0597c5": "Depends on the model license (Wan 2.2 is Apache 2.0, MiniMax H3 its own community license, LTX-2 the Lightricks license)",
+  "signup@ddf97c7c": "No login needed (2 minutes) / free Hugging Face account (5 minutes). Some Spaces require HF login (OAuth)",
+  "korea@9614672b": "Yes",
+  "notes@4aedcf4c": "There is a queue when busy, and Spaces are often stopped or changed. The counts above are estimates based on the GPU time formula in the Space code. Resolution is mostly 480p–720p.",
+  "howTo@643a0e1c": "Sign up free at huggingface.co and log in (GPU limit 2→5 minutes)",
+  "howTo@7c59a098": "In Spaces, search for \"wan2-2-fp8da-aoti-faster\" (Wan 2.2) or \"MiniMaxAI/MiniMax-H3-Turbo-Lora\"",
+  "howTo@9a4facf2": "Enter an image and prompt and click Generate — if you pass the limit, it resets the next day",
+  "tags@15a0c464": "open source",
+  "tags@840ed9fa": "daily refill",
+  "tags@8103e666": "no watermark",
+  "tags@791d258c": "optional login",
+  "source@81fac83e": "Space: MiniMax H3 Turbo LoRA (MiniMaxAI official)"
+}

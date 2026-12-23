@@ -1,0 +1,21 @@
+{
+  "headline@d913a5d4": "Loudly: 1 download a day on a free account (free tracks are 0.5 minutes long in basic quality), non-commercial",
+  "description@299e6336": "A generator from Loudly, an AI music company in Berlin, that makes royalty-free music when you pick a genre, mood and length or describe it in text. It also offers a remixer, sample generation, source separation and mastering tools. The free plan needs no card, but length and downloads are tightly limited.",
+  "models@fc5d0bf1": "Loudly's own model",
+  "quota@c696b3f5": "Track generation \"limited\" (number not published; an outside comparison site reports 25 a month), 0.5-minute song previews, 1 download a day",
+  "reset@df7e2d80": "Daily (1 download)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@4ecbd0fa": "Not allowed — free is non-commercial (monetizing and distribution from Personal $8/month)",
+  "signup@7975e9db": "Email (email verification needed to download)",
+  "korea@0ba4e528": "Yes (international website, no notice of country limits)",
+  "notes@d6992528": "Basic sound quality, with a limited amount of source separation. The official price list says \"0.5 minutes song previews\", so free output appears to be limited to 30 seconds. The official FAQ says the free plan allows \"up to 15 songs a day\" (a third party reports 25 a month, so they conflict).",
+  "howTo@e40478c9": "Sign up with \"Start Free Now\" at loudly.com and verify your email",
+  "howTo@3ea2605d": "In AI Music Generator or Text to Music, set a genre and mood and generate",
+  "howTo@8f8dd2aa": "Download as MP3 within the limit of 1 a day",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@4af0e691": "non-commercial",
+  "tags@c70ebcad": "no card needed",
+  "tags@d711948d": "instrumental",
+  "tags@e8b594b1": "download limit"
+}

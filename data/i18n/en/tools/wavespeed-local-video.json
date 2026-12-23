@@ -1,0 +1,22 @@
+{
+  "platform@833ff280": "WaveSpeed local video generator",
+  "headline@fede2a8c": "Unlimited without login → 2–5 second videos on your own PC's graphics card (up to 832×480, no sound)",
+  "description@7ab8bd37": "A tool that makes video inside your browser using your computer's graphics card. It uses no server, so there is no usage limit, and it says your prompts and videos never leave your device. In return you need about 8GB of graphics memory and a recent Chrome or Edge.",
+  "models@0babe0c6": "Model name not disclosed (local model of about 5.7GB)",
+  "quota@1c354e2a": "Unlimited (runs on your computer)",
+  "reset@98a1bf67": "Unlimited",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@596d88e9": "No login needed",
+  "korea@49d32877": "Yes (the site opens in Korea and runs on your device)",
+  "notes@55d32557": "You download about 5.7GB once at first. Speed depends on your graphics card. The limit is per the official information; we did not make a video ourselves. This is separate from WaveSpeedAI, which runs on servers with credits.",
+  "howTo@1e25a63b": "Open it in Chrome or Edge on a PC with 8GB or more of graphics memory.",
+  "howTo@135aea0a": "Describe a scene and test first at the Quick size.",
+  "howTo@cfd3405b": "Download the result you like as MP4.",
+  "tags@18d8b9e7": "no login",
+  "tags@98a1bf67": "unlimited",
+  "tags@8103e666": "no watermark",
+  "tags@15fb0349": "privacy",
+  "tags@6240b02a": "desktop only",
+  "source@221f3757": "WaveSpeed Unlimited AI Video Generator (official)"
+}

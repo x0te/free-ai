@@ -1,0 +1,22 @@
+{
+  "platform@191c6446": "Atoms (formerly MGX)",
+  "vendor@67c9ecae": "DeepWisdom (MetaGPT team)",
+  "headline@e4f0bff0": "Atoms free: 15 credits refilled daily, up to 25 a month — a team of AI agents builds web apps",
+  "description@82d262c0": "A hosted service by DeepWisdom, the team behind the open-source MetaGPT, renamed from MGX to Atoms. Several AI agents with planning, development and review roles work together to build web apps. The free plan refills credits daily, but the monthly cap is low, so it is for light trials.",
+  "models@124ccb5c": "Unknown (chosen automatically by the multi-agent team)",
+  "quota@293f71b2": "Officially listed as \"15 per day / 25 per month\" — appears to mean 15 credits a day, up to 25 a month. Reviews say about 2GB of storage and 2 cloud projects are included",
+  "reset@2a268779": "Daily (monthly cap of 25 credits)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@665b2cbc": "atoms.dev account sign-up, no card needed (per reviews)",
+  "korea@d27e7347": "Unknown",
+  "notes@dcb80e40": "Some reviews report losing credits to build errors. Pro from $20/month (100 credits), Max from $100/month. The open-source MetaGPT framework (MIT) is separate and free.",
+  "howTo@3db38139": "Sign up at atoms.dev",
+  "howTo@e9f857f0": "Describe the app you want and the agent team designs and builds it",
+  "howTo@4316a439": "Ask for edits within 15 credits a day",
+  "tags@840ed9fa": "daily refill",
+  "tags@93c03f6f": "app builder",
+  "tags@a8a86837": "multi-agent",
+  "tags@f722286b": "login required",
+  "tags@bca8fb9f": "low limit"
+}

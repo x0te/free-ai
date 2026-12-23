@@ -1,0 +1,21 @@
+{
+  "headline@c9c08bfa": "TTSMaker: 20,000 characters a week of free TTS without login (some voices unlimited), Korean supported, commercial use free",
+  "description@4b8c801a": "A free text-to-speech (TTS) site you use right in the browser without signing up. You can choose from many languages, including Korean, and voices, and the official FAQ states that you can download the audio and use it commercially. There is also a multi-speaker mode for dialogue.",
+  "models@d55e82f4": "TTSMaker voice engine (engine not disclosed)",
+  "quota@2873f952": "20,000 characters a week (voices marked \"Unlimited\" have no character limit). Characters per conversion range from 200 to 20,000 depending on the voice",
+  "reset@a07c1033": "Weekly",
+  "watermark@d58fa73a": "None",
+  "commercialUse@7ba58816": "Allowed — official FAQ: free for commercial purposes, no separate permission needed (follow local law)",
+  "signup@596d88e9": "No login needed",
+  "korea@929777ac": "Yes (Korean voices available)",
+  "notes@5d1e2303": "Unlimited voices are mainly English. More characters need a Pro upgrade. Emotional expression is flatter than recent models (ElevenLabs, etc.).",
+  "howTo@3735e169": "Go to ttsmaker.com (no sign-up needed)",
+  "howTo@a4b5b066": "Change the language to \"한국어\" (Korean) and choose a voice",
+  "howTo@7f8130d0": "Enter text → convert and download the audio file",
+  "tags@18d8b9e7": "no login",
+  "tags@3b183dae": "weekly refill",
+  "tags@78e87a77": "Korean supported",
+  "tags@d7998a8a": "commercial use",
+  "source@45bf0eab": "TTSMaker free online text-to-speech tool (free for commercial use too)",
+  "source@d0ecdc58": "DC Inside video editing board — comparing free TTS (TTSmaker up to 500 characters, Korean)"
+}

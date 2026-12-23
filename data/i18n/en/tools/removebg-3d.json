@@ -1,0 +1,20 @@
+{
+  "headline@761e407a": "No longer free: moved to Canva on December 1, 2026; background removal is a paid plan feature",
+  "description@7c9e9d56": "A service that removed backgrounds without login. On December 1, 2026 it moved to Canva and the standalone site closed; the old address now goes to Canva's background remover page. Canva's help pages describe background removal as a paid plan feature.",
+  "models@f0f63aa7": "remove.bg background removal",
+  "quota@72095d0b": "Ended (previously low-resolution results were free and unlimited)",
+  "reset@cafdc61b": "Ended",
+  "watermark@5ee2399d": "None (previews were limited only in resolution)",
+  "commercialUse@76d50931": "Not allowed (free or logged-out results were for personal use only; commercial use was allowed only for full-resolution images obtained with a subscription or credits)",
+  "signup@d3e5681c": "Not possible (moved to Canva)",
+  "korea@9614672b": "Yes",
+  "notes@7e065d6e": "Remaining remove.bg credits expired on December 1, 2026, and the self-service API ended the same day. Canva's page says \"try it for free\", but we could not confirm how many uses a free account gets.",
+  "howTo@e5d73a2a": "remove.bg can no longer be used.",
+  "tags@98a1bf67": "unlimited",
+  "tags@18d8b9e7": "no login",
+  "tags@f8158b8b": "background removal",
+  "tags@f69edf4b": "low resolution",
+  "tags@4af0e691": "non-commercial",
+  "source@f450982e": "remove.bg's notice about moving to Canva (official)",
+  "source@bd373e6a": "Canva background remover (official)"
+}

@@ -1,0 +1,21 @@
+{
+  "platform@e2e73688": "Liner (라이너)",
+  "headline@b9e0d34a": "100 free credits a month + unlimited advanced search, 1 file a day (with ads)",
+  "description@8c3c2d77": "An AI search service by a Korean company that answers with sources. Free accounts also get unlimited advanced search, while image generation, deep research and similar tasks use the 100 monthly credits. The official information itself says free credits can be used up in a few tasks.",
+  "models@915b3938": "Model name not disclosed (free basic search)",
+  "quota@d8f6fc0c": "100 credits a month, unlimited advanced search, 1 file upload a day (up to 25MB)",
+  "reset@6154acb5": "Monthly",
+  "watermark@f1a3a907": "Not applicable",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@532ec85a": "Liner account",
+  "korea@d02e4961": "Yes (Korean service)",
+  "notes@78e4807e": "Answers come with ads. We could not find in the public pricing how many credits image generation or deep research costs.",
+  "howTo@d13a09d9": "Sign up at liner.com.",
+  "howTo@b571a6bc": "Enter a question in the search box and check the sources.",
+  "howTo@4135081a": "Check your remaining credits before using deep research or image generation.",
+  "tags@5dbb598f": "monthly refill",
+  "tags@fd30093c": "AI search",
+  "tags@19c74ed2": "Korean service",
+  "tags@f7081dc8": "has ads",
+  "source@aa7d5ca8": "Liner plans (official)"
+}

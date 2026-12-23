@@ -1,0 +1,20 @@
+{
+  "headline@8fb5129a": "Leonardo free: 150 tokens a day, some video models only (default Motion 2.0 Fast) — free videos have a watermark, and uploading your own images is paid",
+  "description@bf7be50d": "Leonardo.Ai is known for image generation but also offers its own video models such as Motion 2.0 and outside models such as Veo 3/3.1, Kling 2.5/2.1, LTX-2, Hailuo and Wan. Free accounts get 150 tokens a day, but the official help says some video models are not offered to free users because of cost. Video uses many tokens, so free use is very limited.",
+  "models@e47bebb4": "Some video models only (free list not published, default Motion 2.0 Fast)",
+  "quota@2a2da259": "150 Fast tokens a day (token cost per video model is shown only on the generate button; no public price list)",
+  "reset@86578d1b": "Daily (every 24 hours)",
+  "watermark@2b3d56ca": "Visible watermark (official help: watermark-free video needs a paid plan)",
+  "commercialUse@849f0169": "Allowed (free users also get a non-exclusive commercial license, but Leonardo holds rights to use the output and it is public)",
+  "signup@bfa644f1": "Email/Google/Apple account",
+  "korea@9614672b": "Yes",
+  "notes@ef0410eb": "Official help: \"because of high cost only some video models are offered to free users\", and \"making video from your own uploaded images is for paid users only\" → free image-to-video works only with images made in Leonardo. Outside models (Veo 3/3.1/3.1 Fast, Kling 2.5 Turbo/2.1 Pro, Sora 2, LTX-2, etc.) use tokens each time. Output is public by default.",
+  "howTo@bede7adc": "Sign up at app.leonardo.ai",
+  "howTo@2b8df076": "Choose a model in the Video menu — look for models without a lock and check the token cost",
+  "howTo@6e0f80a9": "Generate within 150 tokens",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@aaba9de0": "limited",
+  "tags@d7998a8a": "commercial use",
+  "source@d5c4e13e": "Leonardo.Ai Pricing (FREE: 150 Fast Tokens daily, token rules for outside models)"
+}

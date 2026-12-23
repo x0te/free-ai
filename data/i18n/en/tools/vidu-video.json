@@ -1,0 +1,21 @@
+{
+  "headline@a09494b3": "Free account → sign-up trial credits + daily login credits (amount not published) for Vidu Q4 540p video (2 credits per second, about 10 for 5 seconds, watermark)",
+  "description@d1a8d5fa": "A video generation service by China's Shengshu and Tsinghua University. Its strength is references (character consistency), and its main model now is Vidu Q4. The free plan in the official price list has no monthly credits; only sign-up trial credits, daily login credits and event credits are mentioned. Off-Peak generation, which uses quiet hours, is a paid benefit from Premium up.",
+  "quota@283cadcc": "Trial credits at sign-up + daily login credits (official FAQ, amount not published). The free column of the price list says only \"Log in to Get Bonus Credits\". Vidu Q4 540p costs 2 credits per second → about 10 for 5 seconds",
+  "reset@a79db9d1": "Daily (login bonus, official) + once at sign-up",
+  "watermark@92e4bc8a": "Visible watermark (watermark-free download is paid)",
+  "commercialUse@e2579ab5": "Not allowed (commercial use needs a paid plan)",
+  "signup@a4a36a78": "Email, Google or Apple account",
+  "korea@58af76af": "Yes (global web service)",
+  "notes@f0fae55a": "Official price list checked 2026-12-23. 10 free references a month. Watermark-free downloads and commercial use are paid. Off-Peak is 20 a day on Premium and 200 on Ultimate, not on free. Standard is $10 a month for 800 credits.",
+  "howTo@4c717f42": "Go to vidu.com and log in (log in daily for credits)",
+  "howTo@36a59582": "Choose text, image or reference to video and set Q4, 540p, short length",
+  "howTo@afec6c4d": "Generate within your remaining credits",
+  "tags@840ed9fa": "daily refill",
+  "tags@1f20153a": "watermark",
+  "tags@f722286b": "login required",
+  "tags@c18759b8": "no commercial use",
+  "source@cc4a7fe9": "Vidu pricing and FAQ",
+  "source@6b8ec9ab": "Vidu Free Tier Details - yangmao.ai (reports 80 credits a month + unlimited Off-Peak)",
+  "source@7348c21c": "Vidu AI official site"
+}

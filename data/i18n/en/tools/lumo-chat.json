@@ -1,0 +1,21 @@
+{
+  "headline@5e11af50": "Proton Lumo: ask right away without login (limited); a free account adds more questions, 7-day chat history, a few image generations and 1 project",
+  "description@a8884ef5": "A privacy-protecting AI assistant made by Switzerland's Proton. You can ask right away at lumo.proton.me without an account, and logging in with a free Proton account gives more questions and chat history. Chats made while logged in are stored with zero-access encryption.",
+  "models@86916d00": "A mix of open-source models (names not disclosed)",
+  "models@f37c5142": "Max model (limited for free users)",
+  "quota@4c84b4a8": "Guest (no login): limited number of questions, history not saved. Free account: limits on messages, the Max model and image generation (figures not published), 7-day chat history, 1 project, web search and small file uploads available",
+  "reset@f0e8745b": "Unknown (a third party reports a weekly limit)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@29f5e752": "No login needed (a free Proton account raises limits and saves history)",
+  "korea@1807af22": "Yes (Korean is not named in the official list of supported languages)",
+  "notes@193d90ff": "No message figures on the official page. Lumo Plus at $9.99/month ($119.88 a year) gives unlimited chats and projects.",
+  "howTo@8ac26d19": "Go to lumo.proton.me and ask right away (no login needed)",
+  "howTo@c1d8d42f": "To use it more, log in with a free Proton account",
+  "howTo@9c250391": "Turn on web search if needed and ask",
+  "tags@18d8b9e7": "no login",
+  "tags@c70ebcad": "no card needed",
+  "tags@60ca1b27": "privacy protection",
+  "source@623595a1": "Getting started with Lumo (limited use without an account, 7-day history with a free account)",
+  "source@f7918bff": "Lumo AI by Proton review (weekly question limit for guests)"
+}

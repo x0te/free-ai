@@ -1,0 +1,20 @@
+{
+  "vendor@d0f52682": "Z.ai (formerly Zhipu AI)",
+  "headline@54f7bbcf": "Z.ai free: GLM-5.3-Flash chat without login, a Chinese open model strong at coding and agent tasks",
+  "description@240f93ad": "A chatbot and agent service using the GLM models by China's Z.ai (formerly Zhipu AI). At chat.z.ai you can chat with the multimodal GLM-5.3-Flash without login, and it offers recent models such as GLM-5.3, released August 14, 2026. It is strong at coding, making web pages and long-running agent tasks, and GLM-4.7-Flash is free in the API.",
+  "quota@f7d7e731": "Web chat is free (GLM-5.3-Flash available without login, specific limits not published)",
+  "reset@d27e7347": "Unknown",
+  "watermark@acb4a24f": "None (text output)",
+  "commercialUse@cc1e47c8": "Unknown (check the service terms; most of the models themselves are MIT licensed)",
+  "signup@d1aee1b5": "No login needed (sign up to save your history)",
+  "korea@9614672b": "Yes",
+  "notes@976cfc8e": "Z.ai was added to the US Commerce Department's export control list (Entity List) in January 2025. This is a Chinese company's service, so be careful with sensitive information. Developers can use GLM-4.7-Flash free in the API.",
+  "howTo@dcf29874": "Go to chat.z.ai (you can chat right away without login)",
+  "howTo@0b583da1": "Select GLM-5.3 / GLM-5.3-Flash from the model menu",
+  "howTo@4bcec4c6": "Enter a request for chat, code or a web page",
+  "tags@18d8b9e7": "no login",
+  "tags@65bf675a": "open model",
+  "tags@7c8c0aa5": "coding",
+  "tags@ab3558e4": "free API",
+  "source@d9893f8e": "GLM models: differences between Z.ai versions and 4 ways to use them - Juniappa Blog (Korean)"
+}

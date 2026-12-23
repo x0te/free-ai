@@ -1,0 +1,21 @@
+{
+  "headline@26d9eecb": "Media.io free: image generation listed as \"unlimited\" with its own ToMoviee Lite model (marked limited time)",
+  "description@0eadaf1c": "Wondershare's collection of online AI media tools. Outside models such as Nano Banana Pro and Seedream cost credits, but it says its own ToMoviee Lite model is free with no usage limit for a limited time.",
+  "models@3062dca2": "ToMoviee Lite (listed as unlimited)",
+  "quota@66c7c410": "ToMoviee Lite: unlimited use (marked limited time) / other models use credits",
+  "reset@3a2cd483": "Unlimited (during the event)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@328360e0": "Login required (reported)",
+  "korea@9614672b": "Yes",
+  "notes@1cbea788": "Free output is kept for only 7 days (permanently with membership). The page also shows a counter of free edits, so what \"unlimited\" covers is unclear. Paid only (assumed): unlimited Nano Banana Pro and Seedream. Watermark: the Media.io home page says free output includes a watermark, but the image generation page says there are no restrictions, so they conflict (needs checking). The unlimited event is based on the \"limited time\" label on a page posted in late 2026-08.",
+  "howTo@896d7235": "Go to the media.io unlimited image generator page and log in",
+  "howTo@e162c21d": "Select ToMoviee Lite in the model list",
+  "howTo@9710c919": "Enter a prompt, generate, and download within 7 days",
+  "tags@98a1bf67": "unlimited",
+  "tags@dc516070": "limited time",
+  "tags@bff20dc3": "promo",
+  "tags@f722286b": "login required",
+  "promo@4d6d210f": "Unlimited ToMoviee Lite image generation",
+  "promoUntil@d27e7347": "Unknown"
+}

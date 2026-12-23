@@ -1,0 +1,23 @@
+{
+  "headline@4f9ed3ff": "Kimi free: only regular chat is free (K2.6 reported); the latest K3, agents and Deep Research use paid membership credits (from ¥49 a month)",
+  "description@606b089a": "A chatbot by China's Moonshot AI. Kimi K3 (1-million-token context, image and video understanding), released in July 2026, is the latest model, but the official help says K3, K3 Agent Swarm, Deep Research, PPT, website deployment and Kimi Code all use paid membership credits. Free accounts can mainly use regular chat; community reports say the K2.6 model answers and requests for full K3 are blocked.",
+  "models@2c1752dd": "Kimi K2.6 (free chat, community reports)",
+  "models@77df69e3": "Kimi K3 (paid membership)",
+  "quota@c2714dd2": "Regular chat is free (figures not published; K2.6 per community reports). K3, agents, Deep Research, PPT and Kimi Code need membership credits",
+  "reset@d27e7347": "Unknown",
+  "watermark@acb4a24f": "None (text output)",
+  "commercialUse@867a67cd": "Unknown (check the terms)",
+  "signup@7c1304d0": "kimi.ai: phone number (+82 accepted) or Google account",
+  "korea@6dea3055": "Yes (kimi.ai supports a Korean interface and +82 login. kimi.com is for mainland China, with +86 or WeChat login)",
+  "notes@a74211a7": "Memberships: Andante ¥49 / Moderato ¥99 / Allegretto ¥199 / Allegro ¥699 (monthly), with all features sharing one credit pool. K3 chat with 1 million tokens is Allegro only. Premium requests from free accounts are reportedly blocked rather than downgraded (zentor, updated 9/24). In September 2026 Anthropic alleged that Moonshot extracted Claude responses without permission. This is a Chinese company's service, so be careful with sensitive information.",
+  "howTo@470593ea": "From Korea, go to kimi.ai, not kimi.com.",
+  "howTo@0649e53b": "Log in with a Google account or a +82 phone number.",
+  "howTo@f9c2e1ec": "Ask with the default chat model, or upload a document.",
+  "tags@531d1e95": "long documents",
+  "tags@65bf675a": "open model",
+  "tags@f722286b": "login required",
+  "tags@1efa0404": "limit not published",
+  "source@860f2acc": "Kimi international version (official)",
+  "source@07d55f2c": "Kimi plans",
+  "source@49d16987": "Kimi Membership Plans - Kimi Help Center (K3, K3 Swarm, etc. use membership credits)"
+}

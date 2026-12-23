@@ -1,0 +1,20 @@
+{
+  "platform@00adebfa": "Mistral Vibe (formerly Le Chat)",
+  "headline@69cab3b2": "Mistral Vibe (formerly Le Chat) free: chat, web search and image generation + $10 a month in API credits",
+  "description@0b9c5ef9": "Le Chat, the chatbot by France's Mistral AI, was renamed \"Vibe\" in late May 2026 and reworked into a unified agent with Work, Code and Chat modes. Even the free plan includes web and mobile chat, web search, image generation, more than 100 connectors and limited coding sessions, plus API credits worth $10 every month. Some people prefer it for privacy because it is a European company.",
+  "quota@b76f73c0": "Limited messages and web searches (figures not published), image generation available, limited coding sessions, $10 of API credits a month",
+  "reset@ab040ed6": "Unknown (API credits monthly)",
+  "watermark@acb4a24f": "None (text output)",
+  "commercialUse@01bc0525": "Allowed — the official help says Vibe input and output belong to the user, and Mistral claims no copyright on output",
+  "signup@bfa644f1": "Email/Google/Apple account",
+  "korea@9614672b": "Yes",
+  "notes@06ba6f80": "Pro ($14.99/month, $5.99 for students) gives more messages, searches and images plus all-day coding. Existing chats, settings and subscriptions were moved to Vibe automatically.",
+  "howTo@b4c60f2e": "Go to chat.mistral.ai or install the Vibe (formerly Le Chat) app",
+  "howTo@0205a5e6": "Sign up and chat in Chat mode",
+  "howTo@256b5c2b": "Choose web search or image generation from the tools in the input box",
+  "tags@da94025f": "rebranded",
+  "tags@7eb2e059": "image generation",
+  "tags@15cf8267": "API credits",
+  "tags@f722286b": "login required",
+  "tags@dbd7d66c": "Europe"
+}

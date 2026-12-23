@@ -1,0 +1,21 @@
+{
+  "headline@8be5781d": "Runway free: 125 credits once at sign-up → about 6 Nano Banana Pro 2K images (20 credits each, reported) — free accounts reportedly get images only, with video blocked",
+  "description@781f34fb": "Image generation on the free plan of Runway, famous for its AI video tools. You get 125 credits once at sign-up, and they do not expire. In August 2026 the free model list in the official price list was replaced with general wording, and later test posts report that free accounts can make Nano Banana Pro images but were asked to upgrade for video.",
+  "models@c3bb2c2b": "Nano Banana Pro (reported)",
+  "models@4433a698": "Gen-4 Image, Gen-4 Image Turbo (free availability unknown)",
+  "quota@1a2d78ef": "125 credits once at sign-up (official, no expiry or refill). Test report (2026-08): one Nano Banana Pro 2K image is 20 credits → about 6. At official list prices, Gen-4 Image 1080p is 8 credits (→ about 15) and Gen-4 Image Turbo 2 credits (→ about 62), but whether free accounts can use them is unconfirmed",
+  "reset@db2aad42": "Once at sign-up (no expiry, no refill)",
+  "watermark@44e522ee": "Unknown (a test report saw no watermark on the 2K preview. \"No watermark\" in the official price list is a paid Standard item)",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@b67a530a": "Email or Google account",
+  "korea@9614672b": "Yes",
+  "notes@426be1cc": "On 2026-08-05 the free plan's model list in the official price list (Gen-4 Turbo, Gen-4 Text-to-Image, Gemini 3 Pro, etc.) changed to the wording \"A selection of generative creative models\" (tracked by pricingsaas). A test post that month reported that Seedance 2 video generation was blocked with \"Standard plan required\". Some accounts reportedly showed 500 credits, so rely on the balance on your account screen. 5GB of storage.",
+  "howTo@a47d7e36": "Sign up at runway.com (125 credits given).",
+  "howTo@667a7db1": "In the image generation tool, choose an available model and check the credit cost.",
+  "howTo@b52b1447": "When credits run out you need a paid plan.",
+  "tags@becc78b7": "once at sign-up",
+  "tags@f722286b": "login required",
+  "tags@adf47889": "multiple models",
+  "source@32a324c3": "Runway pricing",
+  "source@993c8d68": "Runway Free Plan 2026: It Makes Images, Not Video (Marc Andrews, Nano Banana Pro 2K 20-credit test)"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@37263395": "25 credits once at sign-up → 3 Stable Audio 3.0 songs of up to 6 minutes",
+  "description@bbd671d4": "Stability AI's official developer API. New accounts get 25 credits, and Stable Audio 3.0 costs 8 credits per generation. You make music and sound effects from a text description or from audio.",
+  "quota@3b81bb43": "25 credits once. Stable Audio 3.0 and 2.5 both cost 8 credits per generation → 3 times",
+  "reset@6cb80b53": "Once at sign-up",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@867a67cd": "Unknown (check the terms)",
+  "signup@1c18491f": "Stability AI account",
+  "korea@a5b9ea3c": "The site opens in Korea (sign-up step not checked)",
+  "notes@14ae974d": "You must call it by API. 3.0 makes songs up to 6 minutes, 2.5 up to 3 minutes. Using a Signature Model costs 2 more credits each.",
+  "howTo@6031930b": "Sign up at platform.stability.ai.",
+  "howTo@f0f3e96a": "Check your 25 credits and API key on the account screen.",
+  "howTo@76292164": "Send a prompt to the Stable Audio 3.0 API and receive the song.",
+  "tags@becc78b7": "once at sign-up",
+  "tags@05d7919e": "for developers",
+  "tags@526f8b3a": "free credits",
+  "source@25d32f63": "Stability AI API pricing (official)"
+}

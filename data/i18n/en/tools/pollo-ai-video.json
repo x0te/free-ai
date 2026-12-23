@@ -1,0 +1,18 @@
+{
+  "headline@ef45c50f": "Pollo AI free: 20 credits for about 4 Pollo 2.5 720p 5-second videos (Seedance 2.5, Veo and Kling are effectively paid)",
+  "description@5683fd69": "Pollo AI is an aggregator with dozens of video models such as Kling, Veo, Hailuo, Vidu and Seedance plus its own Pollo model. The free plan has only 20 credits, so per the official price list about 4 videos with its own model Pollo 2.5 (5 credits for 5 seconds) is the realistic limit. Users report that free credits for daily login disappeared in 2026.",
+  "quota@49e11320": "20 free credits (official comparison table: Pollo 2.5 720p 5 s = 5 credits → 4 videos, Pollo 2.0 720p 5 s = 10 credits → 2, Seedance 2.5 480p 5 s = 30 credits → not possible)",
+  "reset@c699a8f3": "Appears to be once at sign-up — per the official FAQ, free credits are \"bonus credits\" (no expiry) from the sign-up bonus, daily check-in, referrals, etc. \"20 credits a month\" is only reported in some reviews",
+  "watermark@eeffeee4": "Visible watermark (official FAQ: watermark-free download needs a subscription)",
+  "commercialUse@70cd3092": "Unknown (free is effectively for trials)",
+  "signup@58492f52": "Sign up with email/Google account",
+  "korea@70acd91c": "Yes (Korean page available)",
+  "notes@5762e0da": "1 task at a time. Paid only: Seedance 2.5 and costly models such as Veo and Kling (effectively not possible with 20 credits). The app says \"20 credits for joining Discord\" (validity unconfirmed). Earlier daily login and check-in credits were reportedly cut or ended in 2026 (Reddit r/generativeAI).",
+  "howTo@58b24a85": "Sign up at pollo.ai",
+  "howTo@dff2b266": "In AI Video Generator, select Pollo 2.5 as the model",
+  "howTo@e28e9dc1": "Generate at 5 seconds, 720p (5 credits each)",
+  "tags@1f20153a": "watermark",
+  "tags@f722286b": "login required",
+  "tags@0b2cd718": "in-house model",
+  "tags@caada8b3": "few credits"
+}

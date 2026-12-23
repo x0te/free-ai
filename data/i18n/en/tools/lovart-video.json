@@ -1,0 +1,18 @@
+{
+  "headline@3accc655": "Lovart free: 30 credits a day for 3 Seedance 1.5 Pro 480p 5-second videos or 2 Hailuo 2.3 768p 6-second videos",
+  "description@3321dc74": "The AI design agent Lovart is an aggregator where you use image and video models on one canvas. The free plan refills 30 credits a day with only \"limited models\" open, and the official price list counts Seedance 1.5 Pro, Hailuo 2.3/02, Wan 2.6 and Vidu Q2/Q1 video in its free account calculations. The daily refill makes it good for making short clips steadily.",
+  "quota@a5cf273f": "30 credits a day. Video prices (official): Seedance 1.5 Pro 480p 5 s 10 credits (→ 3 a day), 720p 25 (→ 1); Hailuo 2.3 768p 6 s 12 (→ 2), 1080p 24 (→ 1); Hailuo 02 768p 12 (→ 2); Wan 2.6 480p 15 (→ 2), 720p 25 (→ 1); Vidu Q2 720p 20, 1080p 30; Vidu Q1 1080p 28 (→ 1 each)",
+  "reset@6b1cfdef": "Daily",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@43dbf46d": "Unknown (commercial license is listed as a paid plan item)",
+  "signup@58492f52": "Sign up with email/Google account",
+  "korea@091f9f1d": "Yes (no notice of regional limits)",
+  "notes@c4d4c451": "1 task at a time. Paid only: Seedance 2.0, Kling 3.0/2.6/2.5, Veo 3.1, Veo 3 (Veo 3.1 Fast is 40 credits for 4 seconds, so 30 free credits are not enough). Making videos through the agent may cost slightly more. · 11/1 check: some outside articles report that free credits are no longer shown in the official price list — check your balance after signing up",
+  "howTo@64fa2443": "Go to lovart.ai and sign up",
+  "howTo@4867b1a0": "In the canvas/Generator, choose a video model such as Seedance 1.5 Pro or Hailuo 2.3",
+  "howTo@aecd8915": "Enter a prompt (or image) and generate — stay within 30 credits a day",
+  "tags@840ed9fa": "daily refill",
+  "tags@f722286b": "login required",
+  "tags@adf47889": "multiple models",
+  "source@b06eb0aa": "Lovart Pricing (free 30/d, credit table per model)"
+}
