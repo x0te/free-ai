@@ -30,10 +30,27 @@ jobs:
       - name: 누락된 로고 가져오기
         run: node scripts/fetch-logos.mjs
         continue-on-error: true
+      # 화제성은 예약 실행 때만 새로 모으므로, 그 결과를 캐시에 두고 push 배포에서도 쓴다.
+      # (없으면 저장소에 커밋된 data/hot.json 으로 되돌아간다)
+      - name: 최근 화제성 불러오기
+        uses: actions/cache/restore@v6
+        continue-on-error: true
+        with:
+          path: data/hot.json
+          key: hot-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: hot-v2-
       - name: 화제성 갱신 (커뮤니티 언급량, 실패 시 저장된 값 사용)
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: node scripts/hot.mjs
+        timeout-minutes: 15
         continue-on-error: true
+      - name: 화제성 저장
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        uses: actions/cache/save@v6
+        continue-on-error: true
+        with:
+          path: data/hot.json
+          key: hot-v2-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: 빌드 — x0te.github.io/free-ai
         run: node scripts/build.mjs

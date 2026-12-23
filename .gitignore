@@ -3,3 +3,4 @@ node_modules/
 .vscode/
 *.log
 .guide-debug/
+.source-check/

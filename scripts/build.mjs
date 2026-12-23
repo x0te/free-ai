@@ -100,7 +100,7 @@ const hotData = fs.existsSync(path.join(ROOT, 'data/hot.json')) ? readJSON('data
 const hotTerms = readJSON('data/hot-terms.json');
 for (const t of tools) {
   t.hotKey = hotTerms[t.id] ? t.id : t.logo;
-  t.hot = hotData.items[t.hotKey] || { score: 0, dc: 0, clien: 0, hn: 0 };
+  t.hot = { score: 0, dc: 0, hn: 0, intl: 0, ...hotData.items[t.hotKey] };
   // 정렬용 점수: 무료가 제한적인 항목은 조금 뒤로
   t.rank = t.hot.score * (t.status === 'limited' ? 0.5 : 1);
 }
@@ -218,7 +218,7 @@ const toolbar = () => `<div class="toolbar" role="search">
       <button type="button" data-sort="hot" aria-pressed="true">🔥 인기순</button>
       <button type="button" data-sort="new" aria-pressed="false" title="마지막 변경일 순">최신순</button>
     </div>
-    <span class="hot-note">🔥 최근 30일 디시인사이드·클리앙·Hacker News 언급량 상위${hotData.updated ? ` · ${hotData.updated} 기준` : ''}</span>
+    <span class="hot-note">🔥 최근 30일 ${esc((hotData.sources || []).join('·'))} 언급량 상위${hotData.updated ? ` · ${hotData.updated} 기준` : ''}</span>
   </div>
 </div>
 <p class="empty" id="empty" hidden>조건에 맞는 글이 없습니다.</p>`;
@@ -468,7 +468,7 @@ for (const t of tools) {
   ${t.sources.length ? `<h2>출처</h2><ul class="sources">${t.sources
       .map((s) => `<li><span class="stype">${s.type === 'official' ? '공식' : s.type === 'community' ? '커뮤니티' : '뉴스'}</span><a href="${safeHref(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.title || s.url)}</a>${s.date ? `<span class="muted"> · ${esc(s.date)}</span>` : ''}</li>`)
       .join('')}</ul>` : ''}
-  <p class="verify">${t.status !== 'ended' ? `${t.isHot ? '🔥 ' : ''}화제성: 최근 30일 커뮤니티 언급 약 ${(t.hot.dc + t.hot.clien + t.hot.hn).toLocaleString('ko-KR')}건 (디시 ${t.hot.dc.toLocaleString('ko-KR')} · 클리앙 ${t.hot.clien.toLocaleString('ko-KR')} · HN ${t.hot.hn.toLocaleString('ko-KR')})<br>` : ''}마지막 확인 ${esc(checkedDate(t))} · 마지막 변경 ${esc(t.updated)} · 신뢰도 <span class="conf conf-${esc(t.confidence)}">${CONF_LABEL[t.confidence] || esc(t.confidence)}</span> · 등록 ${esc(t.added)}<br>무료 조건은 예고 없이 바뀝니다. 틀리거나 바뀐 정보는 아래 댓글로 알려주세요.</p>
+  <p class="verify">${t.status !== 'ended' ? `${t.isHot ? '🔥 ' : ''}화제성: 최근 30일 커뮤니티 언급 약 ${(t.hot.dc + t.hot.hn + t.hot.intl).toLocaleString('ko-KR')}건 (디시 ${t.hot.dc.toLocaleString('ko-KR')} · HN ${t.hot.hn.toLocaleString('ko-KR')} · 해외 등 커뮤니티 ${t.hot.intl.toLocaleString('ko-KR')})<br>` : ''}마지막 확인 ${esc(checkedDate(t))} · 마지막 변경 ${esc(t.updated)} · 신뢰도 <span class="conf conf-${esc(t.confidence)}">${CONF_LABEL[t.confidence] || esc(t.confidence)}</span> · 등록 ${esc(t.added)}<br>무료 조건은 예고 없이 바뀝니다. 틀리거나 바뀐 정보는 아래 댓글로 알려주세요.</p>
   <section class="comments"><h2>댓글 · 사용 후기</h2>${comments('tool:' + t.id)}</section>
 </article>`,
   });
