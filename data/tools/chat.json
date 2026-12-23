@@ -92,15 +92,15 @@
     "access": "official",
     "platform": "ChatGPT for Kakao",
     "vendor": "OpenAI · Kakao",
-    "url": "https://b.kakao.com/views/komi/promotions/young_adults",
+    "url": "https://help.openai.com/ko-kr/articles/12677933-chatgpt-for-kakao-overview-and-kakao-tools",
     "logo": "chatgpt-for-kakao",
     "logoDomain": "kakao.com",
     "models": [
       "ChatGPT (연동한 OpenAI 계정 플랜 기준)",
       "ChatGPT Image 2.0"
     ],
-    "headline": "카카오톡 속 ChatGPT: 무료로 대화·이미지 하루 5~6장, 지금 만 19~34세는 ChatGPT Plus 2개월 무료",
-    "description": "카카오톡 채팅 탭에서 바로 ChatGPT를 쓰는 OpenAI·카카오 제휴 서비스(만 14세 이상). 카카오맵·예약 등과 연동되고, 무료 계정으로도 이미지 생성·재생성이 된다. 현재 청년 대상 Plus 2개월 무료 프로모션이 진행 중.",
+    "headline": "카카오톡 속 ChatGPT: 무료로 대화, 이미지 하루 약 5~6장(보고)",
+    "description": "카카오톡 채팅 탭에서 바로 ChatGPT를 쓰는 OpenAI·카카오 제휴 서비스입니다(만 14세 이상). 카카오맵·예약 등과 연동되고 무료로 채팅을 시작할 수 있습니다. 청년 대상 Plus 2개월 무료 행사는 안내 페이지가 없어져 뺐습니다.",
     "freeTier": {
       "quota": "ChatGPT 무료 플랜과 비슷한 한도, 이미지 생성·재생성 하루 약 5~6장(IT동아 무료 계정 테스트)",
       "reset": "매일 (이미지)",
@@ -108,12 +108,11 @@
       "commercialUse": "OpenAI 약관 따름",
       "signup": "카카오톡 + ChatGPT 계정 연결 (만 14세 이상)",
       "korea": "가능",
-      "notes": "이미지 한도 소진 시 '이미지 생성 한도를 모두 사용했어요' 안내 후 다음 날 초기화. 유료 전환은 OpenAI 요금제(Go/Plus/Pro)로 연결. Plus 2개월 무료 이벤트 조건: ChatGPT 유료 플랜 첫 이용 또는 유료 종료 후 90일 경과, 자동결제 없음, 1인 1회, 모바일로 참여."
+      "notes": "이미지 한도를 다 쓰면 다음 날 초기화된다는 보고. 유료 전환은 OpenAI 요금제로 연결된다. 만 19~34세 Plus 2개월 무료 행사 페이지는 2026-12-23 기준 404이며 종료 공지는 찾지 못했다."
     },
     "howTo": [
-      "카카오톡 채팅 탭에서 'ChatGPT' 진입 후 ChatGPT 계정 연결",
-      "프로모션은 모바일에서 카카오 프로모션 페이지 접속 → 채널 추가·동의 후 참여",
-      "적용 즉시 Plus 2개월 사용 (종료 후 자동결제 없음)"
+      "카카오톡 채팅 탭에서 'ChatGPT'에 들어가 ChatGPT 계정을 연결합니다.",
+      "채팅창에 질문을 넣거나 이미지 생성을 요청합니다."
     ],
     "tags": [
       "한국서비스",
@@ -123,17 +122,13 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-12-22",
-    "promo": {
-      "text": "만 19~34세 ChatGPT Plus 2개월 무료 (결제수단 등록 불필요)",
-      "until": "혜택 소진 시까지 (조기 종료 가능)"
-    },
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "카카오 청년 프로모션 - ChatGPT Plus 2개월 무료 (공식 페이지)",
-        "url": "https://b.kakao.com/views/komi/promotions/young_adults",
+        "title": "카카오용 ChatGPT 도움말(공식)",
+        "url": "https://help.openai.com/ko-kr/articles/12677933-chatgpt-for-kakao-overview-and-kakao-tools",
         "type": "official",
-        "date": "2026-09"
+        "date": "2026-12"
       },
       {
         "title": "[정보] 카카오 ChatGPT Plus 무료 이벤트 (디시 AI 활용 갤러리)",
@@ -149,7 +144,7 @@
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "daily",
       "watermark": "na",
@@ -673,7 +668,7 @@
     "category": "chat",
     "platform": "Kimi",
     "vendor": "Moonshot AI",
-    "url": "https://www.kimi.com",
+    "url": "https://www.kimi.ai/",
     "logo": "kimi",
     "logoDomain": "kimi.com",
     "models": [
@@ -687,14 +682,14 @@
       "reset": "불명",
       "watermark": "없음 (텍스트 출력)",
       "commercialUse": "불명 (약관 확인 필요)",
-      "signup": "이메일/Google 계정",
-      "korea": "가능 (국제판 웹 기준)",
+      "signup": "kimi.ai: 휴대폰 번호(+82 가능) 또는 Google 계정",
+      "korea": "가능 (kimi.ai가 한국어 화면과 +82 로그인을 지원. kimi.com은 중국 본토용으로 +86·WeChat 로그인)",
       "notes": "멤버십: Andante ¥49 / Moderato ¥99 / Allegretto ¥199 / Allegro ¥699(월), 모든 기능이 하나의 크레딧 풀 공유. K3 100만 토큰 대화는 Allegro 전용. 무료 계정의 프리미엄 요청은 강등 없이 차단된다는 보고(zentor, 9/24 갱신). 2026년 9월 Anthropic이 Moonshot의 Claude 응답 무단 추출 의혹 제기. 중국 기업 서비스이므로 민감 정보 입력 주의."
     },
     "howTo": [
-      "kimi.com 접속 후 계정 로그인",
-      "무료로는 기본 채팅 모델로 질문·문서 업로드",
-      "K3·에이전트·Deep Research는 유료 멤버십 가입 후 사용"
+      "한국에서는 kimi.com이 아니라 kimi.ai에 접속합니다.",
+      "Google 계정이나 +82 휴대폰 번호로 로그인합니다.",
+      "기본 채팅 모델로 질문하거나 문서를 올립니다."
     ],
     "tags": [
       "긴문서",
@@ -706,6 +701,12 @@
     "status": "active",
     "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Kimi 국제판(공식)",
+        "url": "https://www.kimi.ai/",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Kimi 요금제",
         "url": "https://www.kimi.com/membership/pricing",
@@ -749,7 +750,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "unknown",
       "watermark": "na",
@@ -2132,16 +2133,16 @@
       "Jamba Large (1.7)",
       "Jamba Mini (Jamba2 Mini)"
     ],
-    "headline": "AI21 Studio 가입 시 $10 크레딧(카드 불필요) → 플레이그라운드에서 Jamba Large 짧은 대화 약 1,600회 (유효기간은 7일·3개월로 공식 안내 상충)",
-    "description": "이스라엘 AI21 Labs의 개발자 플랫폼으로, 256K 컨텍스트의 Jamba 모델을 웹 플레이그라운드와 API로 씁니다. 새 계정에 $10 크레딧을 주며 카드 없이 시작할 수 있고, 크레딧을 다 쓰거나 기간이 끝나면 결제 정보를 등록해야 합니다.",
+    "headline": "무료 체험 종료: AI21 Studio 가입 화면이 사라짐 (2026년 12월 23일 확인)",
+    "description": "Jamba 모델을 웹과 API로 써 보던 AI21 Labs의 개발자 플랫폼입니다. 지금은 스튜디오와 가입 주소가 모두 기업용 모델 훈련을 소개하는 회사 첫 화면으로 넘어갑니다.",
     "freeTier": {
-      "quota": "신규 계정 $10 크레딧 1회 (요금 페이지: 7일 유효·카드 불필요 / 문서: 3개월 유효). 100만 토큰당 Jamba Large 입력 $2·출력 $8, Jamba Mini 입력 $0.2·출력 $0.4 → 입력 1천·출력 500토큰 대화 기준 Jamba Large 약 1,600회, Jamba Mini 약 2만 5천 회",
-      "reset": "가입 시 1회",
+      "quota": "종료 (이전에는 가입 시 1회 $10 크레딧)",
+      "reset": "종료",
       "watermark": "없음",
       "commercialUse": "불명",
-      "signup": "AI21 계정 가입, 카드 불필요",
+      "signup": "불가 (가입 주소가 회사 첫 화면으로 이동)",
       "korea": "불명",
-      "notes": "웹 플레이그라운드·API·SDK 사용 모두 크레딧에서 차감. 유효기간 표기가 페이지마다 달라 짧은 쪽(7일)으로 보는 게 안전. 한국어 성능은 불명."
+      "notes": "요금 페이지와 문서에는 $10 무료 체험 안내가 아직 남아 있지만 실제로 가입할 수 없다. 별도 종료 공지는 찾지 못했다."
     },
     "flags": {
       "reset": "once",
@@ -2150,9 +2151,7 @@
       "commercial": null
     },
     "howTo": [
-      "studio.ai21.com에서 가입 ($10 크레딧 자동 지급)",
-      "Playground에서 Jamba Large 또는 Jamba Mini 선택 후 대화",
-      "Account > Model usage에서 남은 크레딧 확인"
+      "현재 새로 가입할 수 없습니다."
     ],
     "tags": [
       "가입시1회",
@@ -2162,11 +2161,17 @@
       "로그인필요"
     ],
     "confidence": "medium",
-    "status": "active",
+    "status": "ended",
     "added": "2026-10-15",
-    "updated": "2026-10-15",
-    "lastVerified": "2026-12-04",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "AI21 첫 화면(스튜디오 주소가 이동하는 곳)",
+        "url": "https://www.ai21.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "AI21 Pricing ($10 credits for 7 days, no credit card required)",
         "url": "https://www.ai21.com/pricing",
@@ -2522,6 +2527,197 @@
         "url": "https://brunch.co.kr/@ainote/236",
         "type": "community",
         "date": "2026-11"
+      }
+    ]
+  },
+  {
+    "id": "cloudflare-workers-ai-chat",
+    "category": "chat",
+    "platform": "Cloudflare Workers AI",
+    "vendor": "Cloudflare",
+    "access": "wrapper",
+    "url": "https://developers.cloudflare.com/workers-ai/",
+    "logo": "cloudflare",
+    "logoDomain": "cloudflare.com",
+    "models": [
+      "gpt-oss-20b",
+      "GLM-4.7-Flash",
+      "Gemma 4 26B",
+      "NVIDIA Nemotron 3 Super 120B"
+    ],
+    "headline": "무료 API 하루 10,000뉴런 → gpt-oss-20b 출력 약 36만 토큰",
+    "description": "Cloudflare의 서버에서 오픈웨이트 모델을 API로 부르는 개발자용 서비스입니다. 무료 플랜에도 매일 10,000뉴런(사용량 단위)이 주어지고, 넘으면 과금되지 않고 요청이 실패합니다. Kimi K2.6, GLM-5.2 이상, DeepSeek V4 계열 등 무거운 모델은 유료 결제 수단이 있어야 합니다.",
+    "freeTier": {
+      "quota": "하루 10,000뉴런(모든 모델 합산). gpt-oss-20b는 출력 100만 토큰당 27,273뉴런이라 출력만 계산하면 하루 약 36만 토큰",
+      "reset": "매일 (UTC 0시 = 한국 시간 오전 9시)",
+      "watermark": "해당 없음",
+      "commercialUse": "불명 (모델별 라이선스 확인 필요)",
+      "signup": "Cloudflare 계정",
+      "korea": "사이트는 한국에서 열림 (가입 단계는 미확인)",
+      "notes": "채팅 앱이 아니라 API. 이미지·음성 모델과 뉴런 한도를 같이 쓴다. 일부 모델은 무료 플랜에서 403 오류로 막힌다."
+    },
+    "flags": {
+      "reset": "daily",
+      "watermark": "na",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "Cloudflare에 가입하고 대시보드에서 Workers AI를 엽니다.",
+      "API 토큰을 만들고 무료 플랜에서 되는 모델을 고릅니다.",
+      "REST API로 호출하고 대시보드에서 뉴런 사용량을 확인합니다."
+    ],
+    "tags": [
+      "매일충전",
+      "API",
+      "개발자용",
+      "오픈웨이트"
+    ],
+    "confidence": "high",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Workers AI 요금(공식)",
+        "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Workers AI 일부 모델 유료 전환 공지(공식)",
+        "url": "https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/",
+        "type": "official",
+        "date": "2026-07"
+      },
+      {
+        "title": "free-llm-api-resources 정리(Cloudflare Workers AI)",
+        "url": "https://www.mintlify.com/cheahjs/free-llm-api-resources/providers/free/cloudflare-workers-ai",
+        "type": "community",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-build-chat",
+    "category": "chat",
+    "platform": "NVIDIA Build (NIM API)",
+    "vendor": "NVIDIA",
+    "access": "official",
+    "url": "https://build.nvidia.com/",
+    "logo": "nvidia",
+    "logoDomain": "nvidia.com",
+    "models": [
+      "NVIDIA Nemotron 3 Ultra 550B",
+      "Nemotron 3.5 Super VL 120B",
+      "Kimi K3.1 Pro"
+    ],
+    "headline": "무료 엔드포인트로 Nemotron 3 Ultra·Kimi K3.1 Pro 호출 (분당 약 40요청으로 보고됨)",
+    "description": "NVIDIA가 자사 서버에서 돌리는 모델을 API로 시험해 보는 곳입니다. \"Free Endpoint\" 표시가 있는 모델은 개발자 프로그램 가입만으로 쓸 수 있습니다. 개발·시험·연구용이며 실제 서비스 운영에는 쓸 수 없습니다.",
+    "freeTier": {
+      "quota": "Free Endpoint 표시 모델 무료 호출. 공식 페이지에 한도 수치는 없고, 개발자 포럼 이용자들은 분당 40요청으로 보고",
+      "reset": "불명 (분당 요청 제한 방식으로 보고됨)",
+      "watermark": "해당 없음",
+      "commercialUse": "불가 (프로덕션은 유료 라이선스 필요, 개발·시험·연구용)",
+      "signup": "NVIDIA 개발자 계정",
+      "korea": "사이트는 한국에서 열림 (가입 단계는 미확인)",
+      "notes": "모델마다 무료 엔드포인트 여부가 다르고 수시로 바뀐다. 한도를 넘으면 429 오류가 난다는 보고가 많다."
+    },
+    "flags": {
+      "reset": "unknown",
+      "watermark": "na",
+      "login": true,
+      "commercial": false
+    },
+    "howTo": [
+      "build.nvidia.com에 가입합니다.",
+      "\"Free Endpoint\" 표시가 있는 모델을 고릅니다.",
+      "Generate API Key로 키를 만들어 OpenAI 호환 주소로 호출합니다."
+    ],
+    "tags": [
+      "API",
+      "개발자용",
+      "오픈웨이트",
+      "비상업"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "NVIDIA Build 모델 목록(공식)",
+        "url": "https://build.nvidia.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "NIM 개발자 프로그램 안내(공식)",
+        "url": "https://docs.api.nvidia.com/nim/docs/product",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "NVIDIA 개발자 포럼: Is NIM free?",
+        "url": "https://forums.developer.nvidia.com/t/is-nim-free/369368",
+        "type": "community",
+        "date": "2026-05"
+      }
+    ]
+  },
+  {
+    "id": "liner-chat",
+    "category": "chat",
+    "platform": "라이너 (Liner)",
+    "vendor": "Liner",
+    "access": "wrapper",
+    "url": "https://liner.com/",
+    "logo": "liner",
+    "logoDomain": "liner.com",
+    "models": [
+      "모델명 비공개 (무료 기본 검색)"
+    ],
+    "headline": "무료 월 100크레딧 + 고급 검색 무제한, 파일 하루 1개 (광고 있음)",
+    "description": "출처를 달아 답하는 한국 회사의 AI 검색 서비스입니다. 무료 계정도 고급 검색은 무제한이고, 이미지 생성과 딥리서치 같은 작업은 월 100크레딧 안에서 씁니다. 공식 안내에도 무료 크레딧은 작업 몇 번이면 다 쓸 수 있다고 적혀 있습니다.",
+    "freeTier": {
+      "quota": "월 100크레딧, 고급 검색 무제한, 파일 업로드 하루 1개(25MB까지)",
+      "reset": "매월",
+      "watermark": "해당 없음",
+      "commercialUse": "불명",
+      "signup": "라이너 계정",
+      "korea": "가능 (한국 서비스)",
+      "notes": "답변에 광고가 붙는다. 이미지 생성·딥리서치가 몇 크레딧인지는 공개 요금표에서 확인하지 못했다."
+    },
+    "flags": {
+      "reset": "monthly",
+      "watermark": "na",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "liner.com에 가입합니다.",
+      "검색창에 질문을 넣고 출처를 확인합니다.",
+      "딥리서치나 이미지 생성은 남은 크레딧을 보고 씁니다."
+    ],
+    "tags": [
+      "매월충전",
+      "AI검색",
+      "한국서비스",
+      "광고있음"
+    ],
+    "confidence": "high",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "라이너 요금제(공식)",
+        "url": "https://liner.com/pricing",
+        "type": "official",
+        "date": "2026-12"
       }
     ]
   }

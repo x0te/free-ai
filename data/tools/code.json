@@ -177,30 +177,29 @@
   {
     "id": "cursor-code",
     "category": "code",
-    "platform": "Cursor",
-    "vendor": "Anysphere",
+    "platform": "Grok Build (구 Cursor)",
+    "vendor": "xAI (구 Anysphere)",
     "url": "https://cursor.com",
     "logo": "cursor",
     "logoDomain": "cursor.com",
     "models": [
-      "Composer",
-      "Auto"
+      "무료 제공 모델 비공개"
     ],
-    "headline": "Hobby 무료 → 에이전트 요청·Tab 자동완성 제한 제공 + Composer 모델 사용, 카드 불필요",
-    "description": "VS Code 기반의 AI 코드 에디터로, 에이전트가 여러 파일을 읽고 고치며 터미널 명령까지 실행합니다. 무료 Hobby 플랜은 기간 제한 없이 유지되며 자체 코딩 모델 Composer를 쓸 수 있습니다. 다만 무료 한도는 가볍게 체험하는 수준이라 본격 작업 중에는 금방 소진된다는 평이 많습니다.",
+    "headline": "Cursor가 Grok Build로 변경 → 무료 플랜은 에이전트 요청 제한 제공(횟수 비공개)",
+    "description": "AI 코드 에디터 Cursor가 Grok Build라는 이름으로 바뀌었습니다. 에이전트가 여러 파일을 읽고 고치며 터미널 명령까지 실행합니다. 새 요금제에서는 Grok 채팅과 한 구독으로 묶였고, 무료 플랜에도 Grok Build 에이전트 요청이 제한적으로 들어 있습니다.",
     "freeTier": {
-      "quota": "에이전트 요청·Tab 자동완성 '제한적' 제공(공식 수치 비공개). 과거 기준 월 Tab 약 2,000회·요청 약 50회로 커뮤니티에서 보고됨",
-      "reset": "매월 (계정 대시보드에서 확인)",
+      "quota": "무료 플랜: Grok Build 에이전트 요청 제한 제공, 채팅 요청 제한 제공 (공식 수치 비공개)",
+      "reset": "불명",
       "watermark": "해당 없음(코드 생성)",
       "commercialUse": "불명 (명시적 금지 없음)",
-      "signup": "이메일, Google 또는 GitHub 계정 (카드 불필요)",
+      "signup": "계정 가입 필요 (무료 플랜 $0)",
       "korea": "가능",
-      "notes": "신규 가입 시 Pro 7일 체험이 제공된다는 보고 있음. 2026-08-24 Auto 정액 요율 폐지로 유료 사용자의 비용 구조가 바뀜. 정확한 한도는 로그인 후 대시보드에서 확인"
+      "notes": "기존 Cursor Hobby 계정은 그대로 유지된다는 보도가 있으나 공식 문서로 확인하지 못했다. 옛 요금제에서 새 구독으로 옮기면 되돌릴 수 없다는 보도도 있다. 예전의 Tab 자동완성 무료 한도가 남아 있는지는 미확인."
     },
     "howTo": [
-      "cursor.com에서 에디터 다운로드 및 설치",
-      "이메일·Google·GitHub로 가입(Hobby 자동 적용)",
-      "VS Code 설정 가져오기 후 Agent 창에서 작업 지시"
+      "cursor.com에서 Grok Build 데스크톱 앱을 내려받아 설치합니다.",
+      "계정을 만들고 무료 플랜으로 시작합니다.",
+      "에이전트 창에 할 일을 적어 맡깁니다."
     ],
     "tags": [
       "AI에디터",
@@ -211,31 +210,32 @@
     ],
     "confidence": "medium",
     "status": "limited",
-    "lastVerified": "2026-12-18",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "Cursor Pricing",
-        "url": "https://cursor.com/pricing",
-        "type": "official"
+        "title": "Cursor is now Grok Build(공식 발표)",
+        "url": "https://grok.com/news/cursor-is-now-grok-build",
+        "type": "official",
+        "date": "2026-11"
       },
       {
-        "title": "Cursor Pricing 2026: Free, Individual, Teams & Enterprise (No Code MBA)",
-        "url": "https://www.nocode.mba/articles/cursor-pricing",
-        "type": "community",
-        "date": "2026-09"
+        "title": "Grok 요금제(공식)",
+        "url": "https://grok.com/pricing",
+        "type": "official",
+        "date": "2026-12"
       },
       {
-        "title": "Cursor Free Tier 2026: Limits, Pricing & What Changed (AgentDeals)",
-        "url": "https://agentdeals.dev/vendor/cursor",
-        "type": "community",
-        "date": "2026"
+        "title": "TechRepublic: 기존 Cursor 이용자 변경점",
+        "url": "https://www.techrepublic.com/article/news-cursor-grok-build-changes-existing-users/",
+        "type": "news",
+        "date": "2026-12"
       }
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-23",
     "flags": {
-      "reset": "monthly",
+      "reset": "unknown",
       "watermark": "na",
       "login": true,
       "commercial": false
@@ -548,22 +548,19 @@
     "models": [
       "Gemini 2.5 Pro"
     ],
-    "headline": "무료 → 하루 15개 작업·동시 3개, GitHub 저장소를 클라우드 VM에서 고치고 PR까지 자동 생성",
-    "description": "Jules는 GitHub 저장소를 클라우드 가상머신에 복제해 계획 수립, 코드 수정, 테스트 실행, 풀 리퀘스트 생성까지 비동기로 처리하는 Google의 코딩 에이전트입니다. 작업을 맡겨 두고 다른 일을 하다가 결과만 검토하면 되는 방식이라 버그 수정·테스트 작성·의존성 업데이트 같은 반복 작업에 유용합니다. 무료 한도가 경쟁 비동기 에이전트 대비 넉넉한 편입니다.",
+    "headline": "새 작업 불가(읽기 전용), 2026년 12월 31일 서비스 종료",
+    "description": "Google의 비동기 코딩 에이전트입니다. 지금은 지난 작업을 보기만 하는 읽기 전용 상태이고, 2026년 12월 31일에 서비스가 끝난다고 공지했습니다. 필요한 기록은 그 전에 확인해 두세요.",
     "freeTier": {
-      "quota": "하루 15개 작업(24시간 롤링), 동시 실행 3개",
-      "reset": "매일 (24시간 롤링)",
+      "quota": "종료 (새 작업을 맡길 수 없음. 이전에는 하루 15개 작업 무료)",
+      "reset": "종료",
       "watermark": "해당 없음(코드 생성)",
       "commercialUse": "불명 (명시적 금지 없음)",
       "signup": "Google 계정 + GitHub 계정 연동",
       "korea": "가능",
-      "notes": "무료는 Gemini 2.5 Pro, 유료(Google AI Pro/Ultra)는 Gemini 3.1 Pro와 하루 100/300개 작업. 한도는 제품 발전에 따라 조정될 수 있다고 공지"
+      "notes": "2026년 12월 31일까지 지난 세션을 읽기 전용으로 볼 수 있다. 공식 한도 문서에는 예전 무료 한도가 아직 남아 있다."
     },
     "howTo": [
-      "jules.google 접속 후 Google 계정으로 로그인",
-      "GitHub 계정을 연결하고 작업할 저장소 선택",
-      "할 일을 입력하면 Jules가 계획을 제시, 승인 후 실행",
-      "완료된 변경 사항(diff)을 검토하고 PR 생성"
+      "2026년 12월 31일 전에 jules.google.com에서 지난 작업을 확인합니다."
     ],
     "tags": [
       "매일충전",
@@ -573,9 +570,15 @@
       "로그인필요"
     ],
     "confidence": "high",
-    "status": "active",
-    "lastVerified": "2026-12-21",
+    "status": "ended",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Jules 종료 안내(공식 화면)",
+        "url": "https://jules.google.com/session/readonly",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Limits and Plans | Jules",
         "url": "https://jules.google/docs/usage-limits/",
@@ -596,7 +599,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "daily",
       "watermark": "na",
@@ -1102,26 +1105,26 @@
   {
     "id": "codebuddy-code",
     "category": "code",
-    "platform": "CodeBuddy (국제판)",
+    "platform": "WorkBuddy Code (구 CodeBuddy 국제판)",
     "vendor": "Tencent",
     "access": "official",
     "url": "https://www.codebuddy.ai",
     "logo": "codebuddy",
     "logoDomain": "codebuddy.ai",
     "models": [
-      "Auto 모델 라우팅 (Hunyuan·DeepSeek 등)",
-      "프로모션 기간 무료 플랜도 전체 모델 선택 가능"
+      "DeepSeek-V4.1-Flash",
+      "MiniMax-M4"
     ],
-    "headline": "CodeBuddy 무료: 월 100크레딧 + 대화한 날마다 30크레딧 추가(기간 한정) + 가입 250크레딧, 프로모션 중 전 모델·코드 완성 무제한",
-    "description": "텐센트 클라우드의 AI 코딩 IDE·CLI 국제판입니다. 무료 플랜에 월 100크레딧이 기본으로 나오고, 기간 한정 프로모션으로 하루 한 번이라도 대화하면 다음 날 30크레딧이 추가됩니다. 프로모션 동안에는 무료 플랜도 모든 모델을 고를 수 있고 코드 자동완성이 무제한입니다.",
+    "headline": "무료 월 100크레딧 + 출석 하루 25크레딧(출석 보너스 포함 월 최대 975) + 가입 250크레딧",
+    "description": "텐센트 클라우드의 AI 코딩 IDE·CLI 국제판으로, CodeBuddy에서 WorkBuddy Code로 이름이 바뀌었습니다. 제품과 계정은 그대로입니다. 무료 플랜은 매월 100크레딧을 받고 데스크톱 앱에서 출석하면 더 받습니다.",
     "freeTier": {
-      "quota": "월 100크레딧(이월 없음) + 활동 보상 30크레딧/일 (그날 채팅 1회 이상이면 다음 날 지급, 기간 한정) + 신규 가입 250크레딧 1회(지급일부터 14일 유효). 코드 자동완성 월 5,000회(프로모션 중 무제한), 자동화 작업 3개(프로모션 중 99개). 크레딧 차감량은 모델 등급·작업 복잡도·대화 길이에 따라 다름",
-      "reset": "매월 + 매일 (활동 보상, 기간 한정)",
+      "quota": "월 100크레딧(이월 없음) + 출석 하루 25크레딧 + 월 3일·7일·14일 출석 보너스 50·50·100크레딧 + 가입 250크레딧 1회(14일 유효)",
+      "reset": "매월 + 매일 출석",
       "watermark": "해당 없음(코드 생성)",
       "commercialUse": "불명",
       "signup": "codebuddy.ai 계정 가입",
       "korea": "가능한 것으로 보임 (해외용 국제판. 중국판 CodeBuddy·WorkBuddy는 별도 서비스)",
-      "notes": "7일 Pro 체험이나 Pro 구독을 시작하면 무료 월 100크레딧은 따로 지급되지 않음. 'promo' 표시 혜택(활동 보상·전 모델·완성 무제한·자동화 99개)은 종료일이 정해지지 않은 기간 한정. 중국판에서는 Tencent HY3 모델이 오랫동안 무료였다는 사용자 보고가 있음. Pro 첫 달 $7(이후 $10/월)."
+      "notes": "출석 크레딧은 데스크톱 앱에서 받고 그달에만 쓸 수 있다. 가격 문서에는 무료 플랜에서 GPT·Gemini·Grok 계열을 쓸 수 없다고 되어 있는데, 요금제 화면의 무료 칸에는 GPT·Gemini도 적혀 있어 서로 다르다. 유료 플랜을 시작하면 무료 월 100크레딧은 나오지 않는다."
     },
     "flags": {
       "reset": "daily",
@@ -1129,14 +1132,10 @@
       "login": true,
       "commercial": null
     },
-    "promo": {
-      "text": "대화한 날마다 30크레딧 추가, 전 모델 사용·코드 자동완성 무제한",
-      "until": "불명"
-    },
     "howTo": [
-      "codebuddy.ai에서 가입 (250크레딧 지급) 후 IDE 또는 CLI 설치",
-      "매일 한 번 이상 채팅해 다음 날 30크레딧 활동 보상 받기",
-      "codebuddy.ai 프로필 → Usage에서 남은 크레딧 확인"
+      "codebuddy.ai에서 가입해 250크레딧을 받고 데스크톱 앱을 설치합니다.",
+      "프로필 메뉴의 Check-in Bonus에서 매일 출석합니다.",
+      "Plan & Credits에서 남은 크레딧을 확인합니다."
     ],
     "tags": [
       "매월충전",
@@ -1149,8 +1148,8 @@
     "confidence": "high",
     "status": "active",
     "added": "2026-09-30",
-    "updated": "2026-11-07",
-    "lastVerified": "2026-12-22",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
         "title": "Subscription & Limited-Time Daily Active Bonus - CodeBuddy Docs",
@@ -1703,8 +1702,8 @@
     "models": [
       "불명 (Atlassian이 모델 자동 선택)"
     ],
-    "headline": "Rovo Dev Free: Jira 사이트당 월 350크레딧 → Rovo Dev CLI 작업 약 1~10개 또는 코드 리뷰 약 2~8회",
-    "description": "Atlassian의 AI 코딩 에이전트로 터미널(Rovo Dev CLI)·VS Code 확장·코드 리뷰에서 씁니다. 무료 Rovo Dev Free는 Rovo Dev가 켜진 Jira 사이트마다 사용자당 월 350크레딧을 주며, 공식 추산으로 CLI 작업 1~10개 또는 코드 리뷰 2~8회 분량입니다. 다 쓰면 다음 결제 주기까지 멈춥니다.",
+    "headline": "단독 제품 종료 예정(날짜 미정): 지금은 Jira 사이트당 월 350크레딧 무료 유지",
+    "description": "Atlassian의 AI 코딩 에이전트로 터미널·VS Code 확장·코드 리뷰에서 씁니다. Atlassian이 단독 제품을 끝내고 기능을 Jira 구독으로 옮긴다고 공지했습니다. 종료일은 최소 60일 전에 알린다고 했고, 그때까지는 지금처럼 쓸 수 있습니다.",
     "freeTier": {
       "quota": "Rovo Dev Free가 활성화된 Jira 사이트당 사용자 1인 월 350크레딧 (공식 추산: 코드 리뷰 약 2~8회 또는 CLI 작업 약 1~10개). 소진 시 다음 결제 주기까지 중지",
       "reset": "매월 (결제 주기 기준)",
@@ -1712,7 +1711,7 @@
       "commercialUse": "불명",
       "signup": "Atlassian 계정 + Rovo Dev Free가 켜진 Jira 사이트 멤버",
       "korea": "가능한 것으로 보임",
-      "notes": "베타 때의 하루 500만(일반)/2,000만(Jira 유료 플랜) 토큰 제도는 크레딧제로 바뀌는 중(기존 베타 사용자는 사전 공지 후 순차 전환). Standard는 조직 단위 월 2,000크레딧이며 무료 크레딧과 합산되지 않음. 카드 필요 여부는 공식 문서에 없음."
+      "notes": "종료일은 아직 발표되지 않았다. Jira로 옮긴 뒤에도 무료분이 남는지는 확인하지 못했다. 무료 350크레딧은 이번에 다시 확인하지 못한 기존 안내 기준이다."
     },
     "flags": {
       "reset": "monthly",
@@ -1733,11 +1732,17 @@
       "로그인필요"
     ],
     "confidence": "medium",
-    "status": "active",
+    "status": "limited",
     "added": "2026-10-15",
-    "updated": "2026-10-15",
+    "updated": "2026-12-23",
     "lastVerified": "2026-12-08",
     "sources": [
+      {
+        "title": "Rovo Dev 종료 FAQ(공식)",
+        "url": "https://www.atlassian.com/licensing/rovo-dev",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "View your Rovo Dev credit usage (Atlassian Support)",
         "url": "https://support.atlassian.com/rovo/docs/view-your-rovo-dev-credit-usage/",
@@ -1829,6 +1834,73 @@
         "url": "https://aiwiki.ai/wiki/minimax_code",
         "type": "community",
         "date": "2026"
+      }
+    ]
+  },
+  {
+    "id": "softr-code",
+    "category": "code",
+    "platform": "Softr",
+    "vendor": "Softr",
+    "access": "wrapper",
+    "url": "https://www.softr.io/",
+    "logo": "softr",
+    "logoDomain": "softr.io",
+    "models": [
+      "모델명 비공개"
+    ],
+    "headline": "무료 월 5 AI 크레딧 → 업무용 앱 초안을 AI로 만들고, 이후 노코드로 계속 편집",
+    "description": "말로 설명하면 데이터베이스가 붙은 업무용 웹앱을 만들어 주는 노코드 서비스입니다. 무료 플랜은 AI 크레딧이 매월 5개로 적지만, 다 써도 노코드 편집기로는 계속 만들 수 있습니다. 사내 도구나 고객 포털처럼 정해진 형태의 앱에 맞습니다.",
+    "freeTier": {
+      "quota": "월 5 AI 크레딧, 앱 사용자 5명, 레코드 5,000개, 워크플로 월 500회",
+      "reset": "매월 (이월 안 됨)",
+      "watermark": "불명",
+      "commercialUse": "불명",
+      "signup": "Softr 계정",
+      "korea": "사이트는 한국에서 열림 (가입 단계는 미확인)",
+      "notes": "대화 한 번에 드는 크레딧은 요청 크기에 따라 다르다. 작업 공간 전체가 같은 크레딧을 쓴다. 2026년 초에 무료 크레딧이 500에서 5로 줄었다는 보고가 있다."
+    },
+    "flags": {
+      "reset": "monthly",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "softr.io에 가입합니다.",
+      "만들 앱을 설명해 AI로 초안을 만듭니다.",
+      "크레딧을 아끼려면 나머지는 편집기에서 직접 고칩니다."
+    ],
+    "tags": [
+      "매월충전",
+      "노코드",
+      "앱빌더",
+      "DB내장",
+      "한도적음"
+    ],
+    "confidence": "high",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Softr 요금제(공식)",
+        "url": "https://www.softr.io/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Softr AI 크레딧 안내(공식)",
+        "url": "https://docs.softr.io/admin/ai-credits",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "PricingSaaS: Softr 무료 크레딧 축소",
+        "url": "https://pricingsaas.com/companies/softr/diffs/2026Q1",
+        "type": "news",
+        "date": "2026-03"
       }
     ]
   }
