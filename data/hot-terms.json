@@ -1722,5 +1722,31 @@
     "en": [
       "Stable Audio"
     ]
+  },
+  "publicai": {
+    "ko": [],
+    "en": [
+      "Public AI Apertus",
+      "Apertus 1.5"
+    ]
+  },
+  "clod": {
+    "ko": [],
+    "en": [
+      "CLōD",
+      "clod.io"
+    ]
+  },
+  "gonka-broker": {
+    "ko": [],
+    "en": [
+      "Gonka Broker"
+    ]
+  },
+  "dahl": {
+    "ko": [],
+    "en": [
+      "Dahl Inference"
+    ]
   }
 }

@@ -2720,5 +2720,271 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "id": "publicai-chat",
+    "category": "chat",
+    "platform": "Public AI (Apertus)",
+    "vendor": "Metagov (비영리) · Swiss AI Initiative",
+    "access": "opensource",
+    "url": "https://publicai.co/chat",
+    "logo": "publicai",
+    "logoDomain": "publicai.co",
+    "models": [
+      "Apertus 1.5 8B",
+      "Apertus 1.5 70B"
+    ],
+    "headline": "로그인 없이 스위스 공개 모델 Apertus 1.5 8B 채팅, 무료 가입하면 70B 추론 모델 (횟수 한도 비공개)",
+    "description": "스위스 EPFL·ETH Zurich·CSCS가 만든 공개 언어 모델 Apertus를 써 볼 수 있는 비영리 채팅입니다. 로그인 없이 8B 모델을, 무료 계정으로 70B 추론 모델을 쓸 수 있습니다. 가중치와 학습 데이터까지 공개된 모델이라 직접 내려받아 돌릴 수도 있습니다.",
+    "freeTier": {
+      "quota": "무료. 8B는 로그인 없이, 70B는 무료 계정으로 사용. 횟수 한도는 공개된 수치 없음",
+      "reset": "불명 (한도 비공개)",
+      "watermark": "해당 없음",
+      "commercialUse": "불명 (약관상 결과물은 이용자 소유지만, 서비스는 연구·교육용으로 설계됐다고 안내)",
+      "signup": "8B는 로그인 불필요, 70B는 무료 계정",
+      "korea": "불명",
+      "notes": "만 18세 이상. 이미지 입력과 262,144토큰 문맥을 지원하고, 음성 입력은 실험 단계."
+    },
+    "flags": {
+      "reset": "unknown",
+      "watermark": "na",
+      "login": false,
+      "commercial": null
+    },
+    "howTo": [
+      "publicai.co/chat을 엽니다.",
+      "질문을 입력하면 Apertus 1.5 8B가 답합니다.",
+      "70B 모델은 chat.publicai.co에서 무료 계정을 만들고 Thinking Mode를 켭니다."
+    ],
+    "tags": [
+      "로그인불필요",
+      "오픈웨이트",
+      "스위스",
+      "비영리"
+    ],
+    "confidence": "high",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Public AI: Apertus 1.5 공개(공식)",
+        "url": "https://publicai.co/stories/apertus-1-5",
+        "type": "official",
+        "date": "2026-07"
+      },
+      {
+        "title": "Public AI 이용약관(공식)",
+        "url": "https://publicai.co/tc",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Liip: Apertus 1.5를 써 보는 6가지 방법",
+        "url": "https://www.liip.ch/en/blog/apertus-1-5-6-ways-to-try-out-switzerland-s-updated-ai-model",
+        "type": "news",
+        "date": "2026"
+      }
+    ]
+  },
+  {
+    "id": "clod-chat",
+    "category": "chat",
+    "platform": "CLōD",
+    "vendor": "LOD Technologies",
+    "access": "wrapper",
+    "url": "https://clod.io/free-cheap-ai",
+    "logo": "clod",
+    "logoDomain": "clod.io",
+    "models": [
+      "Gemma 4 31B",
+      "Qwen3.5 9B",
+      "Trinity Mini"
+    ],
+    "headline": "무료 API 하루 50요청·20만 토큰 → Gemma 4 31B 등 (카드 불필요)",
+    "description": "캐나다 회사가 운영하는 API로, 키 하나로 텍스트·이미지·영상 모델을 부릅니다. 무료 표시가 있는 텍스트 모델은 카드 없이 매일 쓸 수 있고, 한도를 넘으면 요금 대신 오류가 납니다.",
+    "freeTier": {
+      "quota": "무료 텍스트 모델 합산 하루 50요청·200,000토큰 (팀 단위)",
+      "reset": "매일 (00:00 UTC = 한국 시간 오전 9시)",
+      "watermark": "해당 없음",
+      "commercialUse": "불명",
+      "signup": "CLōD 계정 (카드 불필요)",
+      "korea": "불명",
+      "notes": "무료 요청 하나에 입력 8,000토큰·출력 2,000토큰까지. 이보다 크면 유료로 계산된다. 무료 모델은 바뀔 수 있다. 첫 사용 전에 사람 확인을 요구할 수 있다."
+    },
+    "flags": {
+      "reset": "daily",
+      "watermark": "na",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "clod.io에서 무료 계정을 만듭니다.",
+      "대시보드에서 API 키를 만듭니다.",
+      "app.clod.io/models에서 Free 표시가 있는 모델 이름을 골라 api.clod.io/v1로 호출합니다."
+    ],
+    "tags": [
+      "API",
+      "개발자용",
+      "매일충전",
+      "카드불필요"
+    ],
+    "confidence": "high",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "CLōD Free usage 문서(공식)",
+        "url": "https://app.clod.io/docs/free-usage.md",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "CLōD 무료 API 안내(공식)",
+        "url": "https://clod.io/free-cheap-ai",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "GitHub: awesome-free-llm-apis (무료 LLM API 목록)",
+        "url": "https://github.com/mnfst/awesome-free-llm-apis",
+        "type": "community",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "gonka-broker-chat",
+    "category": "chat",
+    "platform": "Gonka Broker",
+    "vendor": "Gonka Broker",
+    "access": "wrapper",
+    "url": "https://gonkabroker.com/free-llm-api/",
+    "logo": "gonka-broker",
+    "logoDomain": "gonkabroker.com",
+    "models": [
+      "MiniMax M2.7",
+      "DeepSeek V4 Flash",
+      "GLM-5.3-Flash"
+    ],
+    "headline": "무료 API 매월 100만 토큰 이상 → DeepSeek V4 Flash·GLM-5.3-Flash 약 120만 토큰 (카드 불필요)",
+    "description": "분산 GPU망 Gonka에서 도는 공개 모델을 OpenAI 호환 API로 파는 곳입니다. 모든 계정에 매월 1일 무료 토큰을 다시 줍니다. 모델마다 단가가 달라 받는 토큰 수도 다릅니다.",
+    "freeTier": {
+      "quota": "매월 최소 100만 토큰: MiniMax M2 약 100만, DeepSeek V4 Flash·GLM-5.3-Flash 약 120만 (공식 안내의 근삿값)",
+      "reset": "매월 1일 (남은 토큰은 소멸)",
+      "watermark": "해당 없음",
+      "commercialUse": "불명",
+      "signup": "이메일 또는 Google 계정 (카드 불필요, 전화번호 인증이 필요하다는 보고 있음)",
+      "korea": "불명",
+      "notes": "충전해도 무료 토큰이 먼저 쓰인다. 모델 목록은 네트워크 결정에 따라 바뀐다."
+    },
+    "flags": {
+      "reset": "monthly",
+      "watermark": "na",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "gonkabroker.com에서 이메일이나 Google 계정으로 가입합니다.",
+      "API 키를 만듭니다.",
+      "proxy.gonkabroker.com/v1 주소로 호출합니다."
+    ],
+    "tags": [
+      "API",
+      "개발자용",
+      "매월충전",
+      "카드불필요",
+      "오픈웨이트"
+    ],
+    "confidence": "high",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Gonka Broker 무료 API 안내(공식)",
+        "url": "https://gonkabroker.com/free-llm-api/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "GitHub: awesome-free-llm-apis (무료 LLM API 목록)",
+        "url": "https://github.com/mnfst/awesome-free-llm-apis",
+        "type": "community",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "dahl-chat",
+    "category": "chat",
+    "platform": "Dahl Inference",
+    "vendor": "Dahl",
+    "access": "wrapper",
+    "url": "https://inference.dahl.global/",
+    "logo": "dahl",
+    "logoDomain": "inference.dahl.global",
+    "models": [
+      "MiniMax M2.7",
+      "DeepSeek V4 Flash",
+      "GLM-5.3-Flash"
+    ],
+    "headline": "가입 시 1회 1억 토큰 → MiniMax M2.7·DeepSeek V4 Flash API (7일 동안 안 쓰면 소멸)",
+    "description": "에스토니아 회사가 운영하는 공개 모델 API입니다. 가입하면 1억 토큰을 한 번 주고, 브라우저 채팅에서도 같은 토큰을 씁니다. 다시 채워지지 않으며, 마지막 요청 뒤 7일이 지나면 남은 무료 토큰이 사라집니다.",
+    "freeTier": {
+      "quota": "가입 시 1회 1억 토큰 (계정당 한 번뿐)",
+      "reset": "가입 시 1회 (7일 연속 요청이 없으면 소멸)",
+      "watermark": "해당 없음",
+      "commercialUse": "불명 (약관상 결과물에 대한 권리는 이용자에게 넘김)",
+      "signup": "Dahl 계정 (카드 불필요로 보고됨)",
+      "korea": "불명",
+      "notes": "무료 제공량과 조건은 언제든 바뀌거나 끝날 수 있다고 약관에 적혀 있다. 새 키는 토큰이 0이라 계정에서 나눠 줘야 한다."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "na",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "inference.dahl.global에서 계정을 만듭니다.",
+      "API 키를 만들고 무료 토큰을 키에 배정합니다.",
+      "inference.dahl.global/v1로 호출하거나 사이트의 Try Chat에서 바로 씁니다."
+    ],
+    "tags": [
+      "API",
+      "개발자용",
+      "가입크레딧",
+      "오픈웨이트"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Dahl Inference 첫 화면(공식)",
+        "url": "https://inference.dahl.global/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Dahl 이용약관: 무료 토큰 소멸 조건(공식)",
+        "url": "https://inference.dahl.global/terms",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "free-llm.com: Dahl Inference",
+        "url": "https://free-llm.com/provider/dahl-inference",
+        "type": "community",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
