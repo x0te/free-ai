@@ -93,5 +93,9 @@
   "item@75948bb7": "Voiceslab — 3 000 caractères gratuits par mois + 1 clone de votre voix → téléchargement en MP3 (sans carte bancaire)",
   "item@bd93a4f9": "Adun — 4 messages, une seule fois à l’inscription → courte séance avec un tuteur IA (sans carte bancaire)",
   "item@3e12650f": "T-Shirt Design AI — 2 crédits, une seule fois à l’inscription → 1 motif de T-shirt + 1 PNG prêt à imprimer (sans carte bancaire)",
-  "item@e444901c": "Portrait to Skin — Gratuit sans connexion → créer un skin PNG pour Minecraft Java à partir d’un portrait"
+  "item@e444901c": "Portrait to Skin — Gratuit sans connexion → créer un skin PNG pour Minecraft Java à partir d’un portrait",
+  "item@fa64b4c3": "Claude gratuit — Sonnet 5.6, publié le 21 décembre, devient le modèle par défaut du forfait gratuit (Opus 5.6 est payant ; la promotion de fin d'année à usage doublé est réservée aux abonnés payants)",
+  "item@30467d58": "Claude forfait gratuit, code — le modèle par défaut passe à Sonnet 5.6",
+  "item@7193f24e": "DeepSeek — projet signalé d'option de paiement à l'usage pour le web et l'application (pas encore d'annonce officielle) ; l'usage gratuit reste inchangé",
+  "item@98cc7ab7": "11 éléments revérifiés en plus (Krea, Kiro, Hume, ImagineArt, Flow Music, OpenCode, Media.io, 4 Hugging Face Spaces). Gemini, Hunyuan3D, images de Google Search, Dream Track et HappyShrimp : pages officielles inaccessibles et recherches sans chiffres confirmés, laissés inchangés"
 }

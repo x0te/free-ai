@@ -93,5 +93,9 @@
   "item@75948bb7": "Voiceslab — Free 3,000 characters a month + 1 clone of your own voice → download as MP3 (no card needed)",
   "item@bd93a4f9": "Adun — 4 messages, once at sign-up → a short study session with an AI tutor (no card needed)",
   "item@3e12650f": "T-Shirt Design AI — 2 credits, once at sign-up → 1 T-shirt design + 1 print-ready PNG (no card needed)",
-  "item@e444901c": "Portrait to Skin — Free without login → make a Minecraft Java skin PNG from a portrait photo"
+  "item@e444901c": "Portrait to Skin — Free without login → make a Minecraft Java skin PNG from a portrait photo",
+  "item@fa64b4c3": "Claude free — Sonnet 5.6, released December 21, is now the default model on the free plan (Opus 5.6 is paid; the year-end 2x usage promotion is for paid subscribers only)",
+  "item@30467d58": "Claude free plan coding — default model changed to Sonnet 5.6",
+  "item@7193f24e": "DeepSeek — reported plan for an optional pay-as-you-go option on web and app (no official announcement yet); free use stays as is",
+  "item@98cc7ab7": "11 more items rechecked (Krea, Kiro, Hume, ImagineArt, Flow Music, OpenCode, Media.io, 4 Hugging Face Spaces). Gemini, Hunyuan3D, Google Search images, Dream Track and HappyShrimp: official pages not accessible and searches could not confirm figures, so left unchanged"
 }

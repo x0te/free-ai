@@ -123,9 +123,9 @@
     "logo": "claude",
     "logoDomain": "claude.ai",
     "models": [
-      "Claude Sonnet 5.5"
+      "Claude Sonnet 5.6"
     ],
-    "headline": "무료 → Sonnet 5.5로 5시간 단위 한도 내 코딩 대화, Artifacts로 미니 웹앱 제작·공유 (Claude Code는 유료)",
+    "headline": "무료 → Sonnet 5.6로 5시간 단위 한도 내 코딩 대화, Artifacts로 미니 웹앱 제작·공유 (Claude Code는 유료)",
     "description": "Claude 무료 플랜에서는 대화로 코드를 작성·디버깅하고, Artifacts 기능으로 만든 웹앱·게임·차트를 채팅 옆에서 바로 실행해 볼 수 있습니다. 만든 Artifact는 링크로 게시하거나 다른 사람 것을 리믹스할 수 있고, 코드 실행으로 파일 생성·편집도 가능합니다. 다만 터미널 코딩 에이전트인 Claude Code는 Pro 이상 유료 플랜 전용입니다.",
     "freeTier": {
       "quota": "5시간 단위 사용량 한도 (메시지 수는 길이·첨부에 따라 변동, 공식 수치 비공개)",
@@ -150,8 +150,14 @@
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "type": "official",
+        "date": "2026-12-21"
+      },
       {
         "title": "Claude Pricing",
         "url": "https://claude.com/pricing",
@@ -166,7 +172,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "unknown",
       "watermark": "na",
@@ -650,7 +656,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
         "title": "More room to explore: $20 paid tier sign-up bonus (Kiro Blog)",

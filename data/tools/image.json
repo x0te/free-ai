@@ -668,7 +668,7 @@
         "type": "official"
       }
     ],
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-12-23",
     "category": "image",
     "added": "2026-09-29",
     "updated": "2026-09-29",
@@ -1914,7 +1914,7 @@
         "type": "official"
       }
     ],
-    "lastVerified": "2026-11-24",
+    "lastVerified": "2026-12-23",
     "category": "image",
     "added": "2026-09-29",
     "updated": "2026-09-30",
@@ -1970,7 +1970,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
         "title": "Krea Pricing (Free 100 units/day)",
@@ -2275,7 +2275,7 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-12-22",
+    "lastVerified": "2026-12-23",
     "promo": {
       "text": "ToMoviee Lite 이미지 생성 무제한",
       "until": "불명"

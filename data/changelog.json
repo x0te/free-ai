@@ -471,6 +471,25 @@
         "type": "new",
         "id": "portrait-to-skin-image",
         "text": "Portrait to Skin — 로그인 없이 무료 → 얼굴 사진으로 마인크래프트 자바 스킨 PNG 만들기"
+      },
+      {
+        "type": "update",
+        "id": "claude-chat",
+        "text": "Claude 무료 — 12월 21일 공개된 Sonnet 5.6이 무료 플랜 기본 모델로 (Opus 5.6은 유료, 연말 사용량 2배 행사는 유료 구독자만)"
+      },
+      {
+        "type": "update",
+        "id": "claude-ai-code",
+        "text": "Claude 무료 플랜 코딩 — 기본 모델이 Sonnet 5.6으로 변경"
+      },
+      {
+        "type": "update",
+        "id": "deepseek-chat",
+        "text": "DeepSeek — 웹·앱에 선택형 종량제 도입 계획 보도(공식 발표 전), 무료 이용은 그대로"
+      },
+      {
+        "type": "check",
+        "text": "추가 재확인 11개 (Krea·Kiro·Hume·ImagineArt·Flow Music·OpenCode·Media.io·Hugging Face Spaces 4종). Gemini·Hunyuan3D·구글 검색 이미지·Dream Track·HappyShrimp는 공식 페이지 확인 불가, 검색으로도 수치를 확정하지 못해 그대로 둠"
       }
     ]
   },

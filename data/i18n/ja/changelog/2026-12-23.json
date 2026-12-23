@@ -93,5 +93,9 @@
   "item@75948bb7": "Voiceslab — 無料で月3,000文字 + 自分の声の複製1つ → MP3で保存（カード不要）",
   "item@bd93a4f9": "Adun — 登録時1回、メッセージ4件 → AI家庭教師と短い学習（カード不要）",
   "item@3e12650f": "T-Shirt Design AI — 登録時1回、2クレジット → Tシャツの図案1点 + 印刷用PNG 1点（カード不要）",
-  "item@e444901c": "Portrait to Skin — ログインなしで無料 → 顔写真からMinecraft Java版のスキンPNGを作成"
+  "item@e444901c": "Portrait to Skin — ログインなしで無料 → 顔写真からMinecraft Java版のスキンPNGを作成",
+  "item@fa64b4c3": "Claude 無料 — 12月21日公開の Sonnet 5.6 が無料プランの標準モデルに（Opus 5.6 は有料、年末の使用量2倍キャンペーンは有料購読者のみ）",
+  "item@30467d58": "Claude 無料プランのコーディング — 標準モデルが Sonnet 5.6 に変更",
+  "item@7193f24e": "DeepSeek — ウェブ・アプリに任意の従量課金を導入する計画との報道（公式発表前）、無料利用はそのまま",
+  "item@98cc7ab7": "11件を追加で再確認（Krea・Kiro・Hume・ImagineArt・Flow Music・OpenCode・Media.io・Hugging Face Spaces 4件）。Gemini・Hunyuan3D・Google 検索画像・Dream Track・HappyShrimp は公式ページを開けず、検索でも数値を確認できなかったためそのままにしました"
 }

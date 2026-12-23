@@ -93,5 +93,9 @@
   "item@75948bb7": "Voiceslab — 每月免费 3,000 字符 + 克隆自己的声音 1 个 → 下载 MP3（无需绑卡）",
   "item@bd93a4f9": "Adun — 注册时一次性 4 条消息 → 与 AI 导师进行简短学习（无需绑卡）",
   "item@3e12650f": "T-Shirt Design AI — 注册时一次性 2 积分 → T 恤图案 1 个 + 印刷用 PNG 1 个（无需绑卡）",
-  "item@e444901c": "Portrait to Skin — 无需登录免费使用 → 用人像照片制作 Minecraft Java 版皮肤 PNG"
+  "item@e444901c": "Portrait to Skin — 无需登录免费使用 → 用人像照片制作 Minecraft Java 版皮肤 PNG",
+  "item@fa64b4c3": "Claude 免费版——12 月 21 日发布的 Sonnet 5.6 成为免费计划默认模型（Opus 5.6 为付费，年末用量翻倍活动仅限付费订阅用户）",
+  "item@30467d58": "Claude 免费计划编程——默认模型改为 Sonnet 5.6",
+  "item@7193f24e": "DeepSeek——有报道称将在网页和 App 推出可选的按量付费（官方尚未公布），免费使用保持不变",
+  "item@98cc7ab7": "另外重新确认 11 个项目（Krea、Kiro、Hume、ImagineArt、Flow Music、OpenCode、Media.io、Hugging Face Spaces 4 个）。Gemini、Hunyuan3D、Google 搜索图片、Dream Track、HappyShrimp：无法打开官方页面，搜索也无法确认数值，故保持不变"
 }

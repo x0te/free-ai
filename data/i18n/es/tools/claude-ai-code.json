@@ -1,6 +1,6 @@
 {
   "platform@7fde4167": "Claude (plan gratuito)",
-  "headline@dd9f3fbb": "Gratis → programa conversando con Sonnet 5.5 dentro de un límite de 5 horas y crea y comparte mini apps web con Artifacts (Claude Code es de pago)",
+  "headline@4abb5615": "Gratis → Sonnet 5.6 para conversaciones de código dentro de los límites de 5 horas, crea y comparte mini apps web con Artifacts (Claude Code es de pago)",
   "description@4bea0ef4": "En el plan gratuito de Claude puedes escribir y depurar código conversando, y ejecutar junto al chat las apps web, juegos y gráficos creados con Artifacts. Los artefactos se publican con un enlace y puedes hacer remix de los de otras personas; con la ejecución de código también se crean y editan archivos. Eso sí, Claude Code, el agente de programación para terminal, es exclusivo de los planes de pago desde Pro.",
   "quota@5f8d5ef3": "Límite de uso por periodos de 5 horas (el número de mensajes varía según la longitud y los adjuntos; cifra oficial no publicada)",
   "reset@d5cf53a7": "Cada 5 horas (ventana móvil)",
