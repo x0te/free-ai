@@ -1,0 +1,18 @@
+{
+  "headline@338f2505": "Gratis sin iniciar sesión — separa una canción en voz (a capela) y base instrumental en unos 10 segundos",
+  "description@ef8890f6": "Subes un archivo de audio y la IA separa la voz y el acompañamiento en dos pistas: base de karaoke y a capela. Funciona en el navegador sin registro ni pago, y ofrece también gratis otras herramientas de audio: cambiar el tono, detectar BPM y tonalidad, cortar y unir. Es útil para quitar la música de fondo antes de hacer covers con IA, remixes o doblajes.",
+  "models@1a7bdbc5": "Separación de audio con IA",
+  "quota@460e360c": "Gratis (límite oficial no publicado; se financia con donaciones)",
+  "reset@98a1bf67": "Ilimitado",
+  "watermark@7b5e0ecf": "No (sin confirmar)",
+  "commercialUse@18c3645c": "Sin confirmar si la herramienta tiene restricciones propias; hay que respetar aparte los derechos de autor de la canción original",
+  "signup@596d88e9": "Sin iniciar sesión",
+  "korea@9614672b": "Sí",
+  "notes@86710618": "Suele tardar unos 10 segundos. Para separar batería, bajo y otras pistas, usa el menú Splitter. No hay documentación pública sobre detalles como el tamaño máximo de archivo.",
+  "howTo@b47fa08a": "Entra en vocalremover.org (sin registro)",
+  "howTo@9256bb77": "Sube el audio con Browse my files",
+  "howTo@aa414919": "Escucha las pistas separadas de voz y acompañamiento, y descárgalas",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@98a1bf67": "Ilimitado",
+  "tags@cf53fdf7": "Separación de pistas"
+}

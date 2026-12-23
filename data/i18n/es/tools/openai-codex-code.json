@@ -1,0 +1,18 @@
+{
+  "headline@84742308": "Cuenta gratuita de ChatGPT → tareas ligeras de programación con Codex en la app de escritorio (GPT-6 Luna a velocidad Standard, límite no publicado)",
+  "description@21ffe8e8": "Codex, el agente de programación de OpenAI, lee y modifica código y ejecuta comandos desde la app de escritorio, la CLI, extensiones de IDE y la web (nube). Según la información oficial de precios, el plan ChatGPT Free también incluye Codex, pero solo para «tareas rápidas de programación» con GPT-6 Luna en la app de escritorio de ChatGPT. El límite gratuito no se publica y muchos comentan que se alcanza enseguida en la primera tarea real, así que conviene verlo como una prueba.",
+  "quota@2a6b4066": "Cifra no publicada. La tabla de precios oficial solo dice que es para probar «tareas rápidas de programación»; según informes, gratis no se puede comprar uso adicional",
+  "reset@ac3b81d9": "Sin confirmar (los planes de pago usan una ventana de 5 horas + límite semanal; no hay cifra oficial para el gratuito)",
+  "watermark@5207bb2a": "No aplica (generación de código)",
+  "commercialUse@3832d435": "Sin confirmar (no hay prohibición expresa)",
+  "signup@3dd01935": "Cuenta de ChatGPT",
+  "korea@9614672b": "Sí",
+  "notes@6b3082ba": "Tabla de precios oficial: Free y Go solo tienen GPT-6 Luna (velocidad Standard) en la app de escritorio de ChatGPT, con despliegue gradual. Codex CLI, la extensión de IDE, las tareas en la web (nube), la revisión automática de código y la integración con Slack se anuncian desde Plus; según la prensa, la CLI no está disponible gratis. Tampoco la generación de imágenes dentro de Codex",
+  "howTo@09d777bf": "Inicia sesión en chatgpt.com con una cuenta gratuita",
+  "howTo@25383593": "Instala la app de escritorio de ChatGPT y abre Codex (despliegue gradual en el plan gratuito)",
+  "howTo@24ed4e5e": "Abre la carpeta de trabajo y empieza encargando cambios sencillos",
+  "tags@0250bcd8": "Agente de programación",
+  "tags@1efa0404": "Límite no publicado",
+  "tags@f703083e": "Para probar",
+  "tags@f722286b": "Requiere iniciar sesión"
+}

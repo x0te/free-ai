@@ -1,0 +1,20 @@
+{
+  "headline@e42448df": "Cuenta de Google → 4 videos con IA al mes con Omni 2.1 Flash; hasta el 31 de enero de 2027, un máximo de 25",
+  "description@6a5c50de": "Editor de video de Google para el navegador. Con una cuenta personal de Google puedes crear gratis hasta 4 videos con IA al mes y, por una promoción, hasta 25 hasta el 31 de enero de 2027. Su ventaja es que se conecta directamente con herramientas de edición, como elegir la duración del clip o ampliar escenas.",
+  "quota@1a8b8666": "4 al mes. Hasta 25 por la promoción que dura hasta el 31 de enero de 2027 (según el blog oficial de Google del 16/12; la ayuda habla de 60 segundos al mes, así que los datos no coinciden)",
+  "reset@633522a8": "Mensual (día 1 a las 0:00 PT; lo no usado no se acumula)",
+  "watermark@2f25eae5": "Incluye SynthID (invisible)",
+  "commercialUse@d79d0664": "No se indica (se aplican los términos de Google)",
+  "signup@22f05e16": "Cuenta de Google (vale una personal)",
+  "korea@60aaad1c": "Sí (en todos los países con Workspace; los avatares de IA admiten coreano)",
+  "notes@4c283727": "Solo se puede generar en la web de escritorio (en el móvil, solo ver). La duración máxima por video era de 15 segundos según noticias de noviembre; no se ha confirmado si cambia con Omni 2.1 Flash.",
+  "howTo@781a02e3": "Entra en vids.new desde el navegador del PC e inicia sesión con tu cuenta personal de Google",
+  "howTo@7015f0de": "Elige «Create AI videos» (crear videos con IA)",
+  "howTo@e1304968": "Escribe un prompt, elige la duración del clip y genera.",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@88400991": "Nuevo",
+  "tags@6240b02a": "Solo escritorio",
+  "source@ac4ad290": "Pepper.pl: 25 videos gratis en Google Vids",
+  "promo@53fe7c79": "Hasta 25 videos con IA gratis también para cuentas personales de Google (normalmente, 4 al mes)"
+}

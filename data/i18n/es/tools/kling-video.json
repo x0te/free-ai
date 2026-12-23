@@ -1,0 +1,21 @@
+{
+  "headline@2fe8d21e": "Video en Kling: según la tabla de precios oficial, el plan gratuito (Basic) no tiene créditos mensuales y los diarios son para suscriptores; difícil generar gratis",
+  "description@a661d149": "Servicio de generación de video de la china Kuaishou, muy popular por cómo representa el movimiento y por su calidad de imagen a video. Antes daba 66 créditos diarios a las cuentas gratuitas, pero la tabla oficial actual los presenta como ventaja de suscriptores. Si al registrarte ves créditos, solo podrás probar con esos.",
+  "quota@6e1ccc84": "Información oficial: Basic no tiene créditos mensuales y los diarios son para suscriptores. Los 66 créditos diarios que se anunciaban antes (unos 2 videos de 5 segundos en 720p con 3.0) no aparecen en la tabla de precios oficial",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@363e6088": "Marca de agua visible",
+  "commercialUse@6d26ec9e": "No (prohibido el uso comercial de los resultados gratuitos)",
+  "signup@b67a530a": "Correo o cuenta de Google",
+  "korea@9614672b": "Sí",
+  "notes@3a81373c": "Comprobado el 2026-12-23: en la tabla de planes del blog oficial, Basic (gratis) no tiene créditos mensuales y es no comercial, y la tabla de precios oficial presenta los créditos diarios como ventaja de suscriptores (Daily Free Credits for Subscribers). Muchos textos externos siguen hablando de 66 créditos diarios, así que comprueba lo que recibes en la pantalla de créditos tras iniciar sesión.",
+  "howTo@5004e020": "Inicia sesión en kling.ai y comprueba en la pantalla de créditos cuántos recibes",
+  "howTo@0c77af05": "Si tienes créditos, elige 720p, 5 segundos y audio desactivado, comprueba el gasto y genera",
+  "howTo@7fde0f77": "Si tienes 0 créditos, no se puede generar gratis",
+  "tags@1f20153a": "Marca de agua",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@c18759b8": "Uso comercial no permitido",
+  "tags@e1cef8bc": "Con cola de espera",
+  "source@bd4acb1e": "Precios de la membresía de Kling",
+  "source@a21a74df": "Información sobre créditos de Kling (tabla de planes)",
+  "source@8f363497": "Plan gratuito de Kling AI: noticias contradictorias (Basic sin créditos diarios frente a 66 al día)"
+}

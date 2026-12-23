@@ -1,0 +1,20 @@
+{
+  "headline@8f107b6d": "Mureka gratis: 50 Gold al día → hasta 4 canciones diarias con el modelo V7.5-all (sin descarga ni uso comercial)",
+  "description@73b73e6d": "Servicio de composición con IA del grupo chino Kunlun Tech que crea canciones con voz de hasta 5 minutos y admite letras en 10 idiomas, incluido el coreano. De pago usa modelos recientes como V9.5, V9, V8 y O2; gratis solo se puede probar con el modelo V7.5.",
+  "models@db62e81b": "Mureka V9.5 (indica 1 prueba gratis)",
+  "quota@6c73485b": "50 Gold gratis al día → hasta 4 canciones con el modelo básico V7.5-all (FAQ oficial). En la ventana de creación, el nuevo V9.5 muestra «1 Free» (parece 1 prueba gratuita). Cola compartida, 2 canciones simultáneas",
+  "reset@00107487": "Diaria (los Gold no usados caducan ese mismo día)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@623b78bf": "No — en el plan gratuito están bloqueados la descarga (solo con suscripción), los derechos comerciales, la extensión, el remix y los stems",
+  "signup@70c4f3ad": "Hace falta una cuenta (Google, etc.)",
+  "korea@8ab7e9b2": "Sí (letras e interfaz en coreano)",
+  "notes@5e2bc21b": "Gratis solo sirve para escuchar en el sitio; FAQ oficial: «la descarga es una función exclusiva de la suscripción». 20 Gold extra por invitar a un amigo. Los modelos superiores, como V9, V8, O2 y V7.6, son solo Pro. V9.5 salió el 31/8. La política de la versión china (mureka.cn) puede ser distinta.",
+  "howTo@448238db": "Entra en mureka.ai e inicia sesión",
+  "howTo@15031ecc": "Escribe la letra (también en coreano) y el estilo, o indica una referencia",
+  "howTo@6e8bdde5": "Escucha la canción en el sitio (descargar es de pago)",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@5c8cae84": "Canciones con voz",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@d17511f4": "Sin descarga",
+  "tags@c18759b8": "Uso comercial no permitido"
+}

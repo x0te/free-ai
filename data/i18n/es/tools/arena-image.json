@@ -1,0 +1,18 @@
+{
+  "platform@e7378c33": "Arena (antes LMArena)",
+  "headline@dbee3223": "Arena (antes LMArena) gratis: compara modelos recientes como Nano Banana, Seedream 5.0, GPT Image o Qwen en modo batalla o directo",
+  "description@ed2417c7": "Plataforma de evaluación que clasifica modelos de IA. En la arena de imágenes puedes comparar y votar los resultados de dos modelos (batalla) o elegir uno (Direct) y generar gratis. En las batallas a veces aparecen de forma anónima modelos aún sin lanzar, por lo que es popular para probar gratis lo más nuevo. La dirección lmarena.ai se trasladó a arena.ai.",
+  "quota@e6ceae4f": "Gratis — límite diario oficial no publicado (puede restringirse según el tráfico). El modo batalla compara los resultados de 2 modelos anónimos; en Direct eliges el modelo",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@68dc6934": "Sin confirmar (puede conservarse la marca del proveedor del modelo, p. ej., SynthID de Google)",
+  "commercialUse@7be91196": "Sin confirmar — plataforma para investigación y evaluación",
+  "signup@0ae1bc7f": "Sin confirmar (puede pedir iniciar sesión al generar imágenes)",
+  "korea@9614672b": "Sí",
+  "notes@2b7952d8": "Primeros puestos de la clasificación a 2026-09-24: gpt-image-2.5, mai-image-2.6, reve-2.1, grok-imagine-image-2.0, gemini-3.1-flash-image, seedream-5.0-pro, qwen-image-3.0-pro, etc. En las batallas pueden salir al azar estos modelos recientes o sin publicar. La lista de Direct procede de los datos del sitio (2026-09-29). Lo que introduces lo procesan IA de terceros y puede compartirse para investigación, así que ten cuidado al subir fotos personales.",
+  "howTo@5e8284e2": "Entra en arena.ai/image",
+  "howTo@14ee3e95": "Elige el modo Battle (comparación anónima) o Direct (eliges modelo)",
+  "howTo@6e8f2b2f": "Escribe un prompt → guarda el resultado; en batalla, el nombre del modelo se revela tras votar",
+  "tags@9caae35a": "Gratis",
+  "tags@ae42dd3d": "Modelo reciente",
+  "tags@1efa0404": "Límite no publicado"
+}

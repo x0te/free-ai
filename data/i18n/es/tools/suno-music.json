@@ -1,0 +1,20 @@
+{
+  "headline@ffece328": "Cuenta gratuita de Suno: 50 créditos al día = unas 10 canciones diarias (v6-mini; solo 7 descargas de por vida, sin uso comercial)",
+  "description@c8485848": "El servicio de composición con IA más conocido: con una letra y un estilo crea canciones completas con voz. El 9 de septiembre de 2026 lanzó la familia v6, entrenada con música con licencia de Warner Music, BMG y Believe, y retiró todos los modelos anteriores (v4.5, v5, etc.); la cuenta gratuita solo tiene el modelo ligero v6-mini. Desde el 3 de septiembre hay un tope de descargas, así que la cuenta gratuita sirve sobre todo para escuchar y compartir en el propio sitio.",
+  "quota@5e3077ae": "50 créditos al día (unos 5 por canción → unas 10 al día). Máximo 7 descargas de por vida por cuenta (de prueba, uso personal y no comercial)",
+  "reset@6f0f1759": "Diaria (los créditos no se acumulan) / las descargas cuentan de por vida",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@29ccdf06": "No — las canciones creadas gratis no adquieren derechos comerciales aunque después pases a un plan de pago",
+  "signup@ea5fc608": "Hace falta una cuenta (inicio de sesión con Google, Apple, Microsoft, etc.)",
+  "korea@8c5920fa": "Sí (app disponible en la App Store coreana)",
+  "notes@00ca1dc3": "Gratis solo v6-mini (v6 y v6-wild, desde Pro, $8 al mes). 4 canciones simultáneas en cola compartida, subida de audio de hasta 8 minutos, sin separación de stems ni compra de créditos extra. Las canciones anteriores al 3 de septiembre también cuentan para el tope de descargas; si lo superas, hay que comprar las descargas aparte. Se puede seguir escuchando, compartiendo y haciendo covers o remixes.",
+  "howTo@44fe1624": "Entra en suno.com e inicia sesión con Google u otra cuenta",
+  "howTo@19b2fdea": "En Create, describe la canción (o usa el modo Custom para la letra y el estilo)",
+  "howTo@360f17ed": "Pulsa Create para generar 2 canciones a la vez y escúchalas o compártelas desde la biblioteca (límite de 7 descargas de por vida)",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@5c8cae84": "Canciones con voz",
+  "tags@a03e8570": "Letras en coreano",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@c18759b8": "Uso comercial no permitido",
+  "tags@e8b594b1": "Descargas limitadas"
+}

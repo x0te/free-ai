@@ -1,0 +1,19 @@
+{
+  "headline@b9b77d43": "TopMediai gratis: unos pocos créditos para probar el modelo v6-mini (límite gratuito poco claro; en la práctica, una demo)",
+  "description@f1e28abf": "Plataforma con créditos que reúne herramientas de música, voz y video. Tiene modos sencillo, personalizado, banda sonora, referencia y cantante, además de covers con IA, pero la cuenta gratuita se limita al modelo más básico y a baja calidad de audio.",
+  "models@188940ca": "TopMediai v6-mini (modelo indicado como gratuito)",
+  "quota@acceb3ec": "Unos pocos créditos gratis; cifra oficial no publicada (5 al día según reseñas antiguas). En la pantalla actual, v6-mini cuesta 20 créditos por 2 canciones, así que no está claro cuántas se pueden crear gratis",
+  "reset@f277628d": "Diaria (según informes)",
+  "watermark@a7f43d34": "Sí (marca de agua en los resultados gratuitos, según informes)",
+  "commercialUse@157db4ee": "No (las canciones gratuitas son para uso personal y no comercial)",
+  "signup@345e4634": "Cuenta de correo o Google",
+  "korea@2b9eeaf3": "Sí (sitio en coreano, kr.topmediai.com)",
+  "notes@36db7b5b": "El antiguo modelo gratuito V3.5 ha desaparecido de la lista; solo aparecen v6 Pro (70 créditos por 2 canciones), v6-wild Pro (50) y v6-mini (20). Descripción de v6-mini: «A free, more efficient version of premium». Duración de 30 segundos a 6 minutos. Los créditos se comparten con las herramientas de video y voz.",
+  "howTo@37248a57": "Entra en AI Music, en topmediai.com, y regístrate",
+  "howTo@8f7d140b": "Escribe un prompt o una letra en el modo Easy o Custom",
+  "howTo@e3273904": "Genera y escucha o guarda en MP3",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@1f20153a": "Marca de agua",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@b1beab1e": "Nivel demo"
+}

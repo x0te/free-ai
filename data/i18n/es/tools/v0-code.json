@@ -1,0 +1,21 @@
+{
+  "headline@5b212039": "Gratis → 5 dólares en créditos una vez al registrarte (según informes) + 7 mensajes al día, con despliegue directo en Vercel",
+  "description@b97d1dcd": "Creador de apps e interfaces con IA de Vercel que genera pantallas React/Next.js y apps full-stack a partir de prompts. Permite retocar la pantalla en modo diseño, sincronizar con GitHub y desplegar en Vercel con un clic, muy cómodo para desarrolladores. El plan gratuito tiene pocos mensajes diarios, así que sirve para bocetos rápidos de interfaz.",
+  "models@2a371cd9": "Modelo v0",
+  "quota@36a46d17": "Créditos por valor de 5 dólares una vez al registrarse (un sitio de seguimiento de precios informa de que a principios de octubre dejó de ser «5 dólares al mes»; falta confirmación oficial) + límite de 7 mensajes al día",
+  "reset@6beac729": "Una vez al registrarse (créditos, según informes) / diaria (mensajes)",
+  "watermark@5207bb2a": "No aplica (generación de código)",
+  "commercialUse@3832d435": "Sin confirmar (no hay prohibición expresa)",
+  "signup@942f80ea": "Cuenta de Vercel (correo, GitHub, etc.)",
+  "korea@9614672b": "Sí",
+  "notes@33bedb09": "Gratis no hay proyectos compartidos. Design Mode, la sincronización con GitHub y el despliegue en Vercel sí están disponibles gratis",
+  "howTo@3fc523b7": "Entra en v0.app e inicia sesión con tu cuenta de Vercel",
+  "howTo@bbee6ee3": "Describe la pantalla o la app que quieres",
+  "howTo@45d77710": "Modifica el resultado y despliégalo en Vercel con Deploy o sincronízalo con GitHub",
+  "tags@93c03f6f": "Creador de apps",
+  "tags@5bac21fb": "Genera interfaces",
+  "tags@1f6871f8": "Bono de registro",
+  "tags@7160f0c6": "Despliegue en Vercel",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@e3b31ffc": "UsagePricing — registro del cambio de los créditos v0 Free a entrega única"
+}

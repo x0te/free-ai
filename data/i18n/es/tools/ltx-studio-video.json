@@ -1,0 +1,20 @@
+{
+  "headline@60e8a60d": "LTX Studio: 800 créditos una vez al registrarte → video con sus modelos LTX-2.5 y LTX-2.3 (el gasto por video varía según duración y resolución y no se publica)",
+  "description@f9822a1a": "Estudio de creación de video con IA de Lightricks, centrado en su propio modelo de video LTX-2. Reúne en una pantalla storyboard, control de cámara, audio a video y conversión de SDR a HDR. El plan gratuito da 800 créditos una sola vez sin método de pago, y solo abre los modelos LTX propios y el modelo de imagen Z-Image (Veo 3.1, Kling 3.0, Seedance 2.0 y otros son de pago).",
+  "models@7bf090ba": "Z-Image (imagen)",
+  "quota@5093b08b": "800 créditos una vez al registrarse (tabla oficial: «800 credits (one time)»). Los créditos son los antiguos «segundos de cómputo» y se descuentan según el procesamiento usado, por lo que varían con el modelo, la duración y la resolución. La página oficial no indica el gasto por video. Modelos del plan gratuito: video con LTX-2.5 y LTX-2.3, imágenes con Z-Image",
+  "reset@b8746574": "Una vez al registrarse (sin recarga)",
+  "watermark@e51dab2a": "Parece llevar marca de agua visible (el plan Lite, de pago, incluye «No watermarking» entre sus ventajas)",
+  "commercialUse@5d3fa495": "No (licencia personal: no se puede usar en negocios, marketing ni trabajos remunerados)",
+  "signup@09934705": "Registro de cuenta (sin método de pago; oficial: «No billing»)",
+  "korea@b50fd40c": "Sí (la lista de países donde el sitio oficial muestra el plan gratuito incluye KR)",
+  "notes@3db283d6": "Tomas de 3-20 segundos (hasta 20 con LTX-2) y varios clips unidos en la línea de tiempo. Según reseñas, no se muestra el gasto previsto antes de generar, así que es más seguro probar primero con duración corta y baja resolución. De pago, desde 8000 créditos al mes por $15 ($12 con pago anual). En algunos países ni siquiera aparece el plan gratuito.",
+  "howTo@e7e0b001": "Entra en ltx.studio y regístrate (recibes 800 créditos)",
+  "howTo@04b51738": "En un proyecto nuevo, elige un modelo gratuito (LTX-2.3 o LTX-2.5) y añade un prompt o una imagen inicial",
+  "howTo@c0b0239c": "Empieza por tomas cortas, vigilando el saldo de créditos de arriba, y descárgalas",
+  "tags@becc78b7": "Una vez al registrarse",
+  "tags@1f20153a": "Marca de agua",
+  "tags@c18759b8": "Uso comercial no permitido",
+  "tags@0b2cd718": "Modelo propio",
+  "tags@f722286b": "Requiere iniciar sesión"
+}

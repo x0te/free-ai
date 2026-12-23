@@ -1,0 +1,17 @@
+{
+  "headline@fbd00611": "1 clave de API de prueba gratis solo con iniciar sesión con Google → 10 llamadas por minuto a SEA-LION v5",
+  "description@67a1978e": "Modelo especializado en lenguas del Sudeste Asiático creado por AI Singapore, el organismo nacional de IA de Singapur. En el playground web obtienes una clave de API de prueba gratuita para conversar, traducir y resumir; es compatible con OpenAI, así que se conecta directamente a tus herramientas.",
+  "quota@b4549f67": "1 clave de API de prueba por cuenta, 10 llamadas por minuto (según la documentación oficial del 2026-06-04). No se publica el total diario",
+  "reset@83ed9067": "Sin confirmar (solo se publica el límite por minuto)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@867a67cd": "Sin confirmar (hay que consultar los términos)",
+  "signup@116943e5": "Cuenta de Google",
+  "korea@585f0eb5": "Sin confirmar (el sitio se abre desde Corea; no comprobamos qué hay tras iniciar sesión)",
+  "notes@0844f502": "Es un modelo para lenguas del Sudeste Asiático, como el indonesio, el tailandés y el vietnamita; no hemos podido comprobar su calidad en coreano. Los modelos disponibles cambian a menudo: la referencia es la lista de modelos de la API.",
+  "howTo@b101c9eb": "Inicia sesión en playground.sea-lion.ai con una cuenta de Google.",
+  "howTo@7738f182": "En el menú API Key, pulsa «Create New Trial API Key» para crear la clave. No se puede volver a ver, así que guárdala.",
+  "howTo@6e4cb6ee": "Cambia la dirección a https://api.sea-lion.ai/v1 y llámala desde herramientas compatibles con OpenAI.",
+  "tags@6b913bfe": "Lenguas del Sudeste Asiático",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@811bb57c": "Guía de la API de SEA-LION (oficial)"
+}

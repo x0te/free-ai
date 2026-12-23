@@ -1,0 +1,17 @@
+{
+  "headline@ed72c103": "WaveSpeedAI gratis: $1 de crédito una vez para cuentas nuevas → 5 videos de 5 segundos con MiniMax H3 o 4 de 5 segundos con Wan 3.0 (algunos modelos premium, como Veo 3.1 Fast, pueden no admitir el crédito de prueba)",
+  "description@cd89b847": "WaveSpeedAI es un agregador de API con playground que ofrece los modelos de video más recientes, como Seedance, Veo, Kling, Wan y MiniMax, con cobro por segundo. Da $1 de crédito gratis a las cuentas nuevas sin tarjeta, así que con los precios públicos por segundo se puede calcular exactamente cuánto puedes crear. En el playground web se usa sin programar.",
+  "quota@23fbc107": "$1 de crédito gratis al registrarse (solo cuentas que cumplan los requisitos). Precios oficiales mínimos: MiniMax H3, $0.04 por segundo (→ 25 segundos, 5 de 5 segundos); Wan 3.0, $0.05 (→ 20 segundos, 4 de 5 segundos); Kling 3.0 Std, $0.084 (→ 11,9 segundos); Veo 3.1 Fast, $0.10 (→ 10 segundos); Seedance 2.0, $0.12 (→ 8,3 segundos); Seedance 2.5, $0.18 (→ 5,5 segundos)",
+  "reset@6cb80b53": "Una vez al registrarse",
+  "watermark@b3583a0a": "Sin confirmar (salida del archivo original de la API)",
+  "commercialUse@cdb5516b": "Sin confirmar (consulta los términos de cada modelo)",
+  "signup@fbe1a15d": "Correo/cuenta de Google, sin tarjeta de crédito",
+  "korea@9614672b": "Sí",
+  "notes@d5cfdf29": "FAQ oficial: «Some premium models may not be available with trial credits» → Veo 3.1 Fast, Seedance y otros pueden estar bloqueados con el crédito de prueba. Los precios son los indicados para la resolución mínima. Está pensado para desarrolladores y la interfaz es sencilla. Después, recarga de prepago.",
+  "howTo@0390e409": "Regístrate en wavespeed.ai ($1 de crédito sin tarjeta)",
+  "howTo@87ab7f5b": "En Models, elige veo3.1-fast, minimax-h3, wan-3.0, etc. y abre el playground",
+  "howTo@04c88c52": "Pon una duración corta (en segundos) y genera: se descuenta por segundo",
+  "tags@1f6871f8": "Bono de registro",
+  "tags@ede25838": "Una sola vez",
+  "tags@c70ebcad": "Sin tarjeta"
+}

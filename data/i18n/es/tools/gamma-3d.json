@@ -1,0 +1,21 @@
+{
+  "headline@703e0074": "400 créditos al registrarte (una sola vez) + 200 por cada persona invitada → presentaciones con IA de hasta 10 diapositivas por generación",
+  "description@3ea8640b": "Indica un tema o sube un documento y la IA crea presentaciones, documentos y páginas web con el diseño incluido. La cuenta gratuita también puede editar con el agente de IA y usar el modelo de imagen básico, y el resultado es natural aunque escribas en coreano. Los créditos no se renuevan cada mes, así que para tener más hay que invitar a amigos.",
+  "models@c0d15abd": "Modelo de imagen básico (Basic)",
+  "quota@ff2f9537": "400 créditos una sola vez al registrarte (se descuentan según el número de diapositivas e imágenes). 200 créditos por cada persona invitada; la cuenta gratuita puede acumular hasta 2000 créditos",
+  "reset@17c7615f": "Una vez al registrarse (sin recarga automática; se suman créditos invitando)",
+  "watermark@d8ca110e": "Marca de agua visible (distintivo «Made with Gamma»; se quita con un plan de pago)",
+  "commercialUse@c107cb1e": "Sin confirmar (no se especifican restricciones de uso comercial en el plan gratuito)",
+  "signup@7b8bc124": "Correo o cuenta de Google (sin tarjeta)",
+  "korea@4c16e314": "Sí (disponible en coreano)",
+  "notes@866ee4cd": "Hasta 10 diapositivas por prompt (después puedes añadir más a mano) y hasta 50.000 tokens en la entrada de la primera generación. No se descuentan créditos por errores de la IA ni cuando responde con una pregunta.",
+  "howTo@a7b308d1": "Regístrate en gamma.app (sin tarjeta).",
+  "howTo@7a2219bc": "En «Create with AI», escribe un tema o pega un documento y fija el número de diapositivas (hasta 10).",
+  "howTo@7fc926c3": "Revisa y ajusta el esquema, genera la presentación, retócala con el agente de IA y expórtala a PDF u otro formato, o compártela con un enlace.",
+  "tags@becc78b7": "Una vez al registrarse",
+  "tags@1f20153a": "Marca de agua",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@6f2fdfea": "Presentaciones",
+  "source@c47a2091": "How can I upgrade my Gamma subscription? (comparación de planes)"
+}

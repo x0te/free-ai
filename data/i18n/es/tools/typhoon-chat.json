@@ -1,0 +1,18 @@
+{
+  "headline@94825fd6": "IA especializada en tailandés gratis en la web y por API → Typhoon 2.5, 200 veces por minuto; lectura de documentos (OCR), 20 por minuto",
+  "description@ad192134": "Modelo en tailandés e inglés publicado por el grupo tailandés SCB. En el playground web puedes conversar, leer el texto de imágenes y PDF, y transcribir voz. La documentación oficial describe la API como «publicada para investigación y gratuita».",
+  "quota@e7ac343b": "API gratis. Typhoon 2.5 y 2.1, 5 veces por segundo y 200 por minuto; OCR, 2 por segundo y 20 por minuto; reconocimiento de voz, 100 por minuto",
+  "reset@6e64e33e": "Sin confirmar (solo se publican los límites por segundo y minuto)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@867a67cd": "Sin confirmar (hay que consultar los términos)",
+  "signup@116943e5": "Cuenta de Google",
+  "korea@585f0eb5": "Sin confirmar (el sitio se abre desde Corea; no comprobamos qué hay tras iniciar sesión)",
+  "notes@5ef9f5d1": "Indican que usan los datos de uso para mejorar el modelo, así que es mejor no introducir contenido sensible. No hemos podido comprobar su calidad en coreano.",
+  "howTo@c064ea29": "Inicia sesión en playground.opentyphoon.ai con una cuenta de Google.",
+  "howTo@f3f99090": "Elige Text, OCR o ASR y añade el texto, el documento o la voz.",
+  "howTo@f85f5c7d": "Para usar la API, obtén una clave y llámala de forma compatible con OpenAI.",
+  "tags@7386f4b7": "Tailandés",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@309b4915": "Límites de uso de la API de Typhoon (oficial)",
+  "source@086f96cd": "FAQ de Typhoon: información sobre la gratuidad (oficial)"
+}

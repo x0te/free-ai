@@ -1,0 +1,20 @@
+{
+  "headline@a6f41eb9": "Noiz AI: 2000 créditos al día (según informes) ≈ unos 2 minutos diarios de TTS + clonación de voz en 3 segundos, uso no comercial",
+  "description@5cd38267": "Servicio de voz con IA que ofrece TTS muy expresivo, clonación con una muestra de 3 segundos, diseño de voces y doblaje de videos. También incluye creación de canciones basada en YuE2 y funciones de imagen y video con IA. Se sabe que la cuenta gratuita funciona con créditos que se recargan a diario.",
+  "quota@2ea19ac2": "2000 créditos al día (según directorios externos de software; la tabla oficial no indica la cifra gratuita). Según el plan oficial Lite, 100.000 créditos ≈ unos 100 minutos de audio → 2000 créditos ≈ unos 2 minutos al día. 1000 caracteres por generación y 3 clonaciones de voz al mes (según informes)",
+  "reset@f277628d": "Diaria (según informes)",
+  "watermark@fe2137e2": "Sin confirmar (exportar videos e imágenes sin marca de agua es desde Pro)",
+  "commercialUse@fe2d1960": "No: según la tabla oficial, uso comercial solo en Pro ($14.25/mes) y Ultra",
+  "signup@27855c4c": "Correo o cuenta de red social",
+  "korea@4a496a58": "Sin confirmar (TTS multilingüe; interfaz en inglés, chino, japonés y español)",
+  "notes@7859c0f6": "La demo gratuita tiene un límite en la propia página y se continúa en el editor de TTS. La FAQ oficial distingue entre créditos «daily» y «monthly», pero la página no confirma la cantidad gratuita.",
+  "howTo@2b7f855a": "Regístrate en noiz.ai",
+  "howTo@8cc64a1d": "En Text-to-Speech, elige una voz (o clónala con una muestra de 3 segundos) y escribe el texto",
+  "howTo@682e7307": "Descarga el resultado (los créditos se recargan cada día)",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@4af0e691": "No comercial",
+  "tags@3a17b2f2": "Clonación de voz",
+  "tags@89aec3a8": "Datos contradictorios",
+  "source@5265ac7f": "Noiz AI Pricing (Lite 100,000 Credits ≈ 100 min audio; Commercial use, solo Pro y Ultra)"
+}

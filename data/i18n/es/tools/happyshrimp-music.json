@@ -1,0 +1,21 @@
+{
+  "headline@4902c5ed": "HappyShrimp (Alibaba): 120 créditos por entrar cada día ≈ unas 6 canciones diarias + 320 créditos al registrarte, con descarga en MP3",
+  "description@414c2726": "Servicio de composición con IA que Alibaba lanzó en beta en agosto de 2026, a la vez en China y en la web internacional. Describe en lenguaje natural el ambiente, la historia y el estilo vocal y crea una canción completa con letra, melodía, arreglo y voz. Después añadió el modelo V1.1 («Clearer words»), que según la empresa hace que la letra se entienda mejor.",
+  "models@172892cb": "HappyShrimp V1.1 (prueba gratuita)",
+  "quota@8d38781e": "320 créditos al registrarse + 120 por iniciar sesión cada día. Según la tabla de pago (3000 créditos = hasta 150 canciones), cada canción cuesta unos 20 créditos → unas 6 al día, y unas 16 con el bono de registro (2 canciones por generación)",
+  "reset@dd1185d4": "Diaria (al iniciar sesión)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@b2217861": "Parece que no — en la tabla de precios, «derechos de uso comercial de las canciones nuevas» es una ventaja de pago (Standard, desde $5 al mes). Al ser una beta, aún no se ha publicado la política de licencias detallada",
+  "signup@e31d92fe": "Hace falta una cuenta (iniciar sesión)",
+  "korea@becd0b5b": "Sí (web internacional; hay canciones con título en coreano, pero no se ha comprobado la pronunciación)",
+  "notes@f4e1d39d": "Gratis: 2 tareas simultáneas, descarga en MP3 y prueba del nuevo V1.1 (según la tabla de precios). La descarga en WAV y MP4 y la cola prioritaria parecen de pago. Es una beta y las condiciones pueden cambiar. Según un tercero (sin confirmar), los términos dicen que los créditos de registro caducan a las 24 horas, así que es más seguro usarlos enseguida. También se ha criticado que los términos conceden una licencia muy amplia sobre el contenido.",
+  "howTo@a9444e22": "Entra en happyshrimp.ai y regístrate (bono de 320 créditos)",
+  "howTo@d392105b": "Inicia sesión cada día para recibir 120 créditos",
+  "howTo@6f9879ef": "Escribe un prompt o una letra (opciones Smart Lyrics e Instrumental) → elige entre las 2 canciones generadas y descárgala en MP3",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@5c8cae84": "Canciones con voz",
+  "tags@a1fb7b11": "Se puede descargar",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@88400991": "Nuevo",
+  "tags@9478ba7d": "Beta"
+}

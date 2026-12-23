@@ -1,0 +1,22 @@
+{
+  "headline@3122094a": "Musicful gratis: unos pocos créditos al día para crear canciones con el modelo V1.0 + 1 prueba del nuevo V3.0 (sin descarga, solo para escuchar)",
+  "description@63c77a01": "Sitio de música con IA que crea canciones a partir de texto, letras o tarareos, con unos 100 estilos y generación de videoclips. En la comunidad coreana hay quien opina que V3.0, de pago, está a la altura de Suno y Mureka con letras en coreano, pero gratis solo se puede usar el antiguo V1.0.",
+  "models@d22facd7": "Musicful V1.0 (gratis)",
+  "models@540adba5": "Musicful V3.0 (indica 1 prueba gratis)",
+  "quota@55261eea": "Unos pocos créditos gratis al día (cifra exacta no publicada). En la pantalla de creación, el nuevo V3.0 muestra «1 Free» (parece 1 prueba gratuita)",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@b3324846": "Sí (según informes)",
+  "commercialUse@c656c669": "No (prohibido el uso comercial de canciones gratuitas; el «uso comercial permitido» de las FAQ oficiales parece referirse a las de pago, que se pueden descargar)",
+  "signup@c78c0b78": "Cuenta de correo o Google, sin tarjeta",
+  "korea@311357c4": "Sí (admite letras en coreano)",
+  "notes@4d8a5afe": "Gratis no se puede descargar (según informes). Modelos: V3.0, V2.0, V1.5X, V1.5 y V1.0; aparte de la prueba, los superiores son de pago. Se ganan créditos extra en «Earn Free Credits», dentro de Growth Center. Según la comunidad, la suscripción económica Basic tampoco permite uso comercial y borra las canciones a los 7 días. No se indica si los modelos son propios o de terceros.",
+  "howTo@f58eab50": "Entra en musicful.ai y regístrate",
+  "howTo@dd124d97": "En AI Music Generator, escribe un texto o una letra, o sube un tarareo",
+  "howTo@50a45a22": "Escucha las canciones gratuitas dentro del sitio",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@1f20153a": "Marca de agua",
+  "tags@d17511f4": "Sin descarga",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@b6874b93": "Comparación de la música generada con Suno y Musicful (DC Inside, galería de Suno AI)",
+  "source@3e598526": "Sitio oficial de Musicful"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@8449f1db": "Gratis sin iniciar sesión → imágenes de 512 px con la familia SD 1.5 (límite de usos no publicado)",
+  "description@6224fc3d": "Sitio que crea imágenes a partir de un prompt sin registrarse. La versión gratuita se limita a modelos antiguos de Stable Diffusion y baja resolución, con cola de espera. Los modelos de imagen recientes y el video solo están en Power Mode, de prepago.",
+  "models@e33c8780": "Familia Stable Diffusion 1.5 (AbsoluteReality 1.8.1, etc.)",
+  "quota@626c92cb": "El modo gratuito se usa sin iniciar sesión. Solo indican que hay un límite de velocidad; no publican el número de usos",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@1ceb1498": "No (no se ve en la imagen que generamos)",
+  "commercialUse@08d3bafd": "Sí (respetando la licencia del modelo)",
+  "signup@596d88e9": "Sin iniciar sesión",
+  "korea@05074037": "Sí (comprobado: genera desde Corea sin iniciar sesión)",
+  "notes@8e61c18e": "En nuestra prueba del 2026-12-23, tras la cola, la imagen de 512×512 tardó cerca de 1 minuto. Generar varias a la vez es exclusivo de Power Mode.",
+  "howTo@37d49c49": "Abre la pantalla Text-to-image SD1 en dezgo.com.",
+  "howTo@22dfea5f": "Escribe el prompt en inglés y elige un modelo.",
+  "howTo@aa12cb6b": "Pulsa Run y, cuando termine la cola, guarda la imagen.",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@1efa0404": "Límite no publicado",
+  "tags@f69edf4b": "Baja resolución",
+  "tags@65bf675a": "Modelo abierto",
+  "source@93680470": "Información y FAQ de Dezgo (oficial)",
+  "source@3f96bbf6": "Pantalla de generación gratuita de imágenes de Dezgo (oficial)"
+}

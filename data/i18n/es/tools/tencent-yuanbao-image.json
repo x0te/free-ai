@@ -1,0 +1,18 @@
+{
+  "headline@58d5d8be": "Hy Image 3.5 preview → gratis en Yuanbao, de Tencent (hasta 2K, número de usos no publicado)",
+  "description@318f9092": "La familia de modelos Hunyuan de Tencent pasó a llamarse «Hy», y el 21 de septiembre de 2026 se presentó Hy Image 3.5 preview. Yuanbao (元宝), la app de asistente de IA de Tencent, lo incorporó primero para pósteres, tarjetas informativas, retratos y edición de fotos. Se valora su mejora al representar texto pequeño en chino e inglés.",
+  "quota@c864e9e1": "Gratis. Se genera directamente en «创作» (crear) de Yuanbao (app, PC y web), sin cobro. No se publica un número diario; comunidades y medios chinos describen la generación gratuita de Yuanbao como una «función integrada a largo plazo». Resolución de hasta 2K",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@9fd7dad0": "Solo se puede iniciar sesión con QR de WeChat, teléfono chino (+86) o QQ",
+  "korea@4d78bcd5": "Limitado (no admite correo, Google ni +82. Hace falta una cuenta de WeChat o QQ; no se ha comprobado si vale una cuenta coreana)",
+  "notes@3e4c0008": "Hy Image 3.5 preview se anunció oficialmente el 22 de septiembre de 2026, tras unos 2 meses de despliegue gradual en Yuanbao. Admite texto a imagen, imagen a imagen y retoques conversando. La API para empresas (Tencent Cloud TokenHub) cuesta 0,15 yuanes por imagen 2K. Miora, WorkRally y OnSolo, de Tencent, tuvieron 2 semanas de prueba gratis desde el anuncio (hasta alrededor del 6/10). Fuera de China existe también la versión internacional Hy AI Studio (aistudio.tencent.ai); no se ha comprobado qué ofrece gratis.",
+  "howTo@a7bc59e1": "En yuanbao.tencent.com, pulsa 登录 (iniciar sesión).",
+  "howTo@da9ce2de": "Escanea el QR con la app WeChat o inicia sesión con QQ.",
+  "howTo@1c6e6952": "En AI 创作 (crear con IA), escribe un prompt y crea la imagen.",
+  "tags@72f26edc": "Servicio chino",
+  "tags@f6f0b0ec": "Modelo nuevo",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@a6028618": "Pantalla de inicio de sesión de Yuanbao (oficial)"
+}

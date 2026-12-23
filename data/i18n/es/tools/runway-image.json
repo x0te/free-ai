@@ -1,0 +1,21 @@
+{
+  "headline@8be5781d": "Runway gratis: 125 créditos una vez al registrarte → unas 6 imágenes 2K con Nano Banana Pro (20 créditos cada una, según informes); según informes, la cuenta gratuita tiene bloqueado el video y solo crea imágenes",
+  "description@781f34fb": "Generación de imágenes con el plan gratuito de Runway, famoso por sus herramientas de video con IA. Al registrarte recibes una sola vez 125 créditos que no caducan. En agosto de 2026 la tabla de precios oficial sustituyó la lista de modelos gratuitos por una frase genérica, y pruebas posteriores indican que la cuenta gratuita puede crear imágenes con Nano Banana Pro, pero para video pide mejorar el plan.",
+  "models@c3bb2c2b": "Nano Banana Pro (según informes)",
+  "models@4433a698": "Gen-4 Image · Gen-4 Image Turbo (uso gratuito sin confirmar)",
+  "quota@1a2d78ef": "125 créditos una vez al registrarse (oficial; sin caducidad ni recarga). Según una prueba (2026-08), 1 imagen 2K con Nano Banana Pro cuesta 20 créditos → unas 6. Con los precios oficiales, Gen-4 Image 1080p cuesta 8 créditos (→ unas 15) y Gen-4 Image Turbo 2 (→ unas 62), pero no se ha comprobado si están disponibles en cuentas gratuitas",
+  "reset@db2aad42": "Una vez al registrarse (sin caducidad ni recarga)",
+  "watermark@44e522ee": "Sin confirmar (en la prueba, la vista previa 2K no tenía marca de agua; en la tabla oficial, «sin marca de agua» figura en el plan de pago Standard)",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@b67a530a": "Correo o cuenta de Google",
+  "korea@9614672b": "Sí",
+  "notes@426be1cc": "El 2026-08-05, la lista de modelos del plan gratuito en la tabla oficial (Gen-4 Turbo, Gen-4 Text-to-Image, Gemini 3 Pro, etc.) cambió a «A selection of generative creative models» (seguimiento de pricingsaas). Una prueba de ese mes indica que el video con Seedance 2 quedó bloqueado por requerir el plan Standard. También hay informes de cuentas con 500 créditos, así que fíate del saldo de tu cuenta. 5 GB de almacenamiento.",
+  "howTo@a47d7e36": "Regístrate en runway.com (recibes 125 créditos).",
+  "howTo@667a7db1": "En la herramienta de imágenes, elige un modelo disponible y comprueba los créditos que gasta.",
+  "howTo@b52b1447": "Cuando se acaben los créditos necesitarás un plan de pago.",
+  "tags@becc78b7": "Una vez al registrarse",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@adf47889": "Varios modelos",
+  "source@32a324c3": "Precios de Runway",
+  "source@993c8d68": "Runway Free Plan 2026: It Makes Images, Not Video (Marc Andrews, prueba de Nano Banana Pro 2K a 20 créditos)"
+}

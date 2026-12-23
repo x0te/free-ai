@@ -1,0 +1,21 @@
+{
+  "headline@bfc48b08": "Gratis → 5000 autocompletados al mes + uso limitado de agentes (solo modelo Auto, cola normal)",
+  "description@cea7afe9": "IDE con IA de ByteDance basado en VS Code, con chat, agentes y SOLO, un modo de desarrollo autónomo. El plan gratuito incluye 5000 autocompletados al mes, uso limitado de agentes y 2 tareas en la nube simultáneas. Desde que en febrero de 2026 pasó a 4 planes basados en tokens, gratis solo está el modo Auto, sin elegir modelo.",
+  "models@a457a40b": "Modo Auto",
+  "quota@c1963b61": "5000 autocompletados al mes + uso mensual «limitado» (el coste en tokens se convierte a dólares y se descuenta; cifra no publicada), 2 tareas en la nube simultáneas",
+  "reset@6154acb5": "Mensual",
+  "watermark@5207bb2a": "No aplica (generación de código)",
+  "commercialUse@3832d435": "Sin confirmar (no hay prohibición expresa)",
+  "signup@5ca6a33a": "Correo, cuenta de Google o de GitHub",
+  "korea@9614672b": "Sí",
+  "notes@4f6d127f": "Las solicitudes gratuitas van a la cola normal (Standard), con esperas en horas punta. No se puede elegir modelo (solo modo Auto). Según la documentación oficial, el modo SOLO de TraeCode es exclusivo de los planes de pago. La versión china (trae.cn) funciona aparte, con modelos sobre todo chinos, y según informes se usa con puntos por check-in diario (200→150) (V2EX, 2026-09). En la comunidad hay inquietud por la recopilación de datos y la política de privacidad",
+  "howTo@9bedc010": "Descarga el IDE en trae.ai",
+  "howTo@fcbc03b9": "Crea una cuenta e importa tu configuración de VS Code",
+  "howTo@32fd15bf": "Encarga tareas en el modo chat/Builder (el modo SOLO es solo para planes de pago)",
+  "tags@56772507": "Editor con IA",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@e10b8589": "Autocompletado",
+  "tags@e1cef8bc": "Con cola de espera",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@169bf8e1": "有没有可能，AI 始于 token，也止于 token（信任） (V2EX, opinión sobre los puntos de check-in de Trae)"
+}

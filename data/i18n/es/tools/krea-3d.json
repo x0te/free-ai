@@ -1,0 +1,22 @@
+{
+  "platform@1dd2da86": "Krea (generación 3D · ampliación con Enhance)",
+  "headline@2f466816": "100 unidades de cómputo al día → unos 2 modelos 3D diarios (Hunyuan3D, TRELLIS, Tripo) o unas 4 ampliaciones con Enhance",
+  "description@440320f3": "En la pestaña 3D de Krea, conocido por sus imágenes y videos, puedes alternar entre varios modelos 3D como Hunyuan3D, TRELLIS y Tripo en un mismo lugar. El plan gratuito da 100 unidades diarias que se reparten entre imagen, video y 3D. Enhance (el ampliador) se puede probar un número limitado de veces sin registrarse.",
+  "quota@07505655": "100 unidades de cómputo al día (compartidas entre imagen, video y 3D). Según la tabla de precios oficial, dan gratis para unos 2 modelos 3D al día si solo haces 3D, o unas 4 ampliaciones si solo usas Enhancer. La ampliación usa el modelo básico y llega hasta 2K",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@1e80de87": "No (la licencia comercial viene con los planes de pago desde Basic)",
+  "signup@19ee6185": "Para generar 3D hay que registrarse (sin tarjeta). Enhance se puede usar de forma limitada sin iniciar sesión",
+  "korea@9614672b": "Sí",
+  "notes@535e54e1": "El acceso gratuito a los modelos 3D figura como limitado («Limited»), así que quizá solo haya algunos disponibles. Gratis: 1 tarea de imagen simultánea. Si agotas las unidades, hay que esperar a la recarga del día siguiente. La ampliación avanzada (hasta 8K, etc.) es de pago",
+  "howTo@49c52b13": "Regístrate en krea.ai y ve a krea.ai/3d.",
+  "howTo@f99eb84f": "Elige Hunyuan3D-2.1, TRELLIS o Tripo en la lista de modelos e introduce una imagen o un texto.",
+  "howTo@cc14b18c": "Si solo necesitas ampliar, sube la imagen a krea.ai/enhancer sin iniciar sesión.",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@4af0e691": "No comercial",
+  "tags@adf47889": "Varios modelos",
+  "tags@b35990b2": "Ampliar resolución",
+  "source@d13c8241": "Krea Pricing (oficial)",
+  "source@0255ca1c": "Krea 3D Generator (oficial)"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@4783a30b": "NightCafe gratis: SD básico ilimitado + 5-8 créditos Relax al día para Z-Image, Flux Schnell y otros (Nano Banana, Seedream y GPT Image, solo PRO)",
+  "description@0a18f6e0": "Veterana comunidad de arte con IA, muy activa en retos diarios y votaciones. La generación básica con Stable Diffusion es gratis e ilimitada, y con los créditos diarios también puedes usar un poco modelos recientes como Flux 2, Nano Banana, Seedream, GPT Image o Ideogram 3.0.",
+  "models@38b24e0b": "Stable Diffusion 1.5, DreamShaper v8 (0 créditos, ilimitado)",
+  "quota@582689d4": "La generación básica (base) con SD 1.5 y DreamShaper v8 es ilimitada (0 créditos). Además, 5 créditos Relax al día por iniciar sesión o usar la app, +3 por participar y votar en el reto diario y 10 al entrar 5 días seguidos. Z-Image Turbo, Flux Schnell y Flux 2 Klein 4B cuestan unos 0,5 créditos por imagen, así que con 5-8 créditos al día salen unas 10-16",
+  "reset@3bb05d86": "Diaria (los créditos no caducan y se acumulan)",
+  "watermark@24868fab": "Sin confirmar (según informes, gratis lleva la marca de NightCafe)",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@49c3f33c": "Cuenta de correo/Google",
+  "korea@9614672b": "Sí",
+  "notes@6315f940": "Los créditos gratuitos son Relax, con prioridad baja (normalmente, de unos segundos a 1 minuto de espera). Según la guía oficial de modelos, Nano Banana 2 Lite (unos 3,5), Seedream 4.0 (unos 3,5), GPT Image 2/2.5 Low (cerca de 1), Qwen Image 2512 y Muse Image requieren suscripción PRO; Nano Banana Pro (unos 11) y GPT Image 2 High (unos 22) solo funcionan con créditos Fast (de pago). «Generación base» se refiere solo a la generación básica, sin opciones extra como imagen inicial o ControlNet.",
+  "howTo@fd1e95e2": "Regístrate en creator.nightcafe.studio",
+  "howTo@ad4135e9": "Entra cada día para recibir los créditos gratuitos (Relax) y gana más votando en el reto diario",
+  "howTo@3554aa4e": "SD 1.5 y DreamShaper, sin límite; Z-Image Turbo, Flux Schnell y otros, con créditos",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@5e1e6df4": "Ilimitado (modelo básico)",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@68718210": "Comunidad"
+}

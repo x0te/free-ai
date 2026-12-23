@@ -1,0 +1,22 @@
+{
+  "headline@d81bad6a": "PicLumen gratis: 10 Lumen al día → unas 10 imágenes diarias con el modelo básico; al agotarlos, sigue en modo Relax, más lento (con marca de agua, no comercial)",
+  "description@3fb2c3df": "Sitio de generación de imágenes y video con IA que reúne modelos propios y varios externos. El plan gratuito Basic recibe Lumen (créditos) cada día y, según las FAQ oficiales, al agotarlos puede seguir generando en el modo Relax, de baja prioridad. Las imágenes gratuitas no se pueden usar comercialmente.",
+  "models@cf6351ee": "Modelos propios de PicLumen (Realistic, Anime, etc.)",
+  "models@d6a109e1": "Seedance 2.5 · Wan 3.0 · GPT-Image-2.5, etc. (gastan muchos créditos de pago; uso gratuito sin confirmar)",
+  "quota@124daa0f": "Basic (gratis): 10 Lumen al día (FAQ oficial, «receive 10 Lumens per day»). Según la tabla de precios, 750 Lumen ≈ 750 imágenes → cerca de 1 Lumen por imagen con el modelo básico, unas 10 al día. Al agotar los Lumen se puede seguir en modo Relax, con baja prioridad (FAQ oficial, modelos propios de PicLumen)",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@106407b8": "Marca de agua visible (según la tabla de precios, generar sin marca es de pago; las reseñas coinciden)",
+  "commercialUse@2ea49b6c": "No (FAQ oficial: «Basic: No commercial use rights»)",
+  "signup@eca50e9b": "Hace falta crear una cuenta (correo/Google)",
+  "korea@aaa54200": "Parece que sí",
+  "notes@f9a5a3b4": "Gratis solo modo Normal, con un límite diario de generación aparte (cifra no publicada). La tabla de precios y las FAQ no coinciden en hasta dónde llega el modo Relax en cuentas gratuitas; conviene comprobarlo. Los Lumen no usados no se acumulan. Al invitar a un amigo, ambos reciben Lumen extra.",
+  "howTo@3a8e9af8": "Regístrate en piclumen.com.",
+  "howTo@1b4abfb2": "En Text to Image, elige un modelo propio de PicLumen y genera (cerca de 1 Lumen por imagen).",
+  "howTo@9b926785": "Al agotar los Lumen, la generación sigue en modo Relax, con espera.",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@1f20153a": "Marca de agua",
+  "tags@4af0e691": "No comercial",
+  "source@2d6d0b30": "PicLumen FAQ (Basic(Free) plan: 10 Lumens per day; al agotar los Lumen, Relax Mode)",
+  "source@8df558d6": "PicLumen Alternative (Pixo — gratis, 10 Lumen al día, marca de agua)"
+}

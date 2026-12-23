@@ -1,0 +1,21 @@
+{
+  "headline@23e03d1c": "Creatify: 10 créditos al mes con cuenta gratuita → 2 videos publicitarios mensuales de 15 segundos con avatar de IA (o 20 anuncios de imagen), con marca de agua",
+  "description@f186b2a1": "Servicio especializado en videos publicitarios: añades el enlace o la imagen de un producto y prepara automáticamente el guion, el avatar de IA y la edición. El plan gratuito también da 10 créditos al mes y permite usar 300 actores de IA y 40 plantillas de anuncios. Los videos llevan marca de agua.",
+  "models@51beb8af": "Avatares con IA de Creatify (300 actores de IA)",
+  "models@ae335a97": "10 modelos de IA premium (no se indica cuáles)",
+  "quota@53555f93": "10 créditos al mes. Oficial: hasta 2 anuncios de video o 20 de imagen. Los videos con avatar y los anuncios de video cuestan 5 créditos por cada 15 segundos (redondeo hacia arriba) → 2 videos de 15 segundos. 300 actores de IA, 10 modelos de IA premium, 40 plantillas de anuncios",
+  "reset@70f97ae6": "Mensual (los créditos no usados valen 2 meses)",
+  "watermark@a7775146": "Marca de agua visible (oficial: en los videos renderizados con el plan gratuito)",
+  "commercialUse@6f4e47cc": "Sin confirmar (la FAQ dice que «lo generado pertenece al usuario», pero no menciona el plan gratuito)",
+  "signup@31db3bd8": "Registro de cuenta",
+  "korea@d27e7347": "Sin confirmar",
+  "notes@318c72ca": "Los cambios manuales en videos ya exportados, como subtítulos o cortes, son gratis e ilimitados; solo la regeneración con IA gasta créditos. Los créditos gratuitos no se traspasan a los planes de pago. De pago, desde 55 créditos al mes.",
+  "howTo@a81447b4": "Regístrate en creatify.ai (10 créditos al mes)",
+  "howTo@f69dc98f": "Añade la URL o la imagen del producto y elige actor de IA y plantilla",
+  "howTo@46e396b2": "Ajusta a 15 segundos como máximo, renderiza y descarga (con marca de agua)",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@1f20153a": "Marca de agua",
+  "tags@27eeb981": "Avatares",
+  "tags@caada8b3": "Pocos créditos",
+  "tags@f722286b": "Requiere iniciar sesión"
+}

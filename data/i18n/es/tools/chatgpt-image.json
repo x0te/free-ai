@@ -1,0 +1,18 @@
+{
+  "headline@5f1fa806": "ChatGPT Images 2.5 → también con cuenta gratuita (unas 2-3 imágenes al día, según informes)",
+  "description@9dd6c79c": "Crea imágenes en el chat de ChatGPT y retócalas en varios pasos. Images 2.5, lanzado el 8 de septiembre de 2026, genera hasta un 50 % más rápido que 2.0, conserva mejor a las personas de las fotos de referencia y añade la opción de dibujar a partir de un boceto. Destaca en pósteres e infografías con texto.",
+  "quota@bbeb2eef": "OpenAI no publica la cifra gratuita. La comunidad habla de unas 2-3 imágenes cada 24 horas móviles. El chat de texto es ilimitado desde agosto de 2026, pero las imágenes tienen un límite aparte",
+  "reset@908c8742": "Ventana móvil (se recarga a la hora que indica el aviso de la app, no a medianoche)",
+  "watermark@b9044a44": "Sin marca de agua visible. Incluye metadatos C2PA y marca de agua invisible",
+  "commercialUse@5a9954fc": "Según los términos de OpenAI, los derechos de lo generado son del usuario (uso comercial permitido si se cumplen las políticas)",
+  "signup@3a92a065": "Cuenta de OpenAI (correo, Google, Apple, etc.)",
+  "korea@4c16e314": "Sí (disponible en coreano)",
+  "notes@b605682d": "Los usuarios gratuitos pueden notar lentitud incluso dentro del límite y esperas en horas punta. La generación con razonamiento avanzado (Thinking) y las opciones de alta resolución son más amplias en los planes de pago. Algunas noticias describen el límite gratuito de imágenes como semanal. En una prueba de 2026-10, una cuenta gratuita generó más de 20 imágenes en un día sin aviso de límite, según informes (mucha variación; no hay cifra oficial).",
+  "howTo@095fd80d": "Inicia sesión en chatgpt.com y ve al menú «Images» de la izquierda, o pide en el chat que cree una imagen",
+  "howTo@e020daff": "Describe con detalle la escena, el estilo y el texto, y adjunta una foto o un boceto si hace falta",
+  "howTo@c92d583f": "Elige un resultado, escribe más indicaciones para pulirlo y descárgalo",
+  "tags@132511ed": "Límite reducido",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@d7998a8a": "Uso comercial permitido"
+}

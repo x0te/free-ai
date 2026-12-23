@@ -12,6 +12,7 @@
 .mt { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 13px; line-height: 1.5; }
 .mt th, .mt td { padding: 9px 8px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); font-weight: 400; }
 .mt thead th { background: var(--soft); color: var(--muted); font-size: 12px; font-weight: 600; padding-block: 6px; white-space: nowrap; }
+.mt thead th:lang(es) { white-space: normal; line-height: 1.3; vertical-align: bottom; } /* Marca de agua, Uso comercial 은 두 줄 */
 .mt thead th:nth-child(1) { width: 158px; }
 .mt thead th:nth-child(3) { width: 62px; }
 .mt thead th:nth-child(4) { width: 74px; }

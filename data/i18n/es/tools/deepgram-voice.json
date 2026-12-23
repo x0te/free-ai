@@ -1,0 +1,21 @@
+{
+  "headline@c2df1459": "$200 de crédito una vez al registrarte (sin caducidad) → unos 43.000 minutos de transcripción con Nova-3 y también síntesis de voz (sin voces en coreano)",
+  "description@9ee15a14": "Servicio para desarrolladores que ofrece reconocimiento y síntesis de voz por API. Al registrarte sin tarjeta recibes una sola vez $200 de crédito, sin fecha límite. La síntesis de voz admite inglés, japonés, español y otros, pero no tiene voces en coreano.",
+  "models@80ec11ab": "Nova-3 (reconocimiento de voz)",
+  "quota@20392a0f": "$200 de crédito, 1 vez. Según el cálculo oficial, unos 43.000 minutos de reconocimiento de voz con Nova-3",
+  "reset@59842101": "Una vez al registrarse (sin caducidad)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@f062775a": "Cuenta de Deepgram, sin tarjeta",
+  "korea@a5b9ea3c": "El sitio se abre desde Corea (el registro no se ha comprobado)",
+  "notes@4a448b16": "Idiomas de la síntesis de voz (Aura): inglés, español, alemán, francés, neerlandés, italiano y japonés. No hemos calculado cuántos minutos de síntesis salen porque no pudimos comprobar el precio.",
+  "howTo@9bc69b58": "Regístrate gratis en deepgram.com.",
+  "howTo@79adab59": "Crea una clave de API en la consola.",
+  "howTo@af362934": "Llama a la API de síntesis de voz o de transcripción.",
+  "tags@becc78b7": "Una vez al registrarse",
+  "tags@15cf8267": "Créditos de API",
+  "tags@c70ebcad": "Sin tarjeta",
+  "tags@05d7919e": "Para desarrolladores",
+  "source@1b9eb6fc": "Precios de Deepgram (oficial)",
+  "source@49250fad": "Lista de voces e idiomas de Deepgram (oficial)"
+}

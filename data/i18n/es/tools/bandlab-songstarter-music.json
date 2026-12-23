@@ -1,0 +1,20 @@
+{
+  "headline@6980c5a9": "BandLab SongStarter: ideas de acompañamiento con IA gratis e ilimitadas → ábrelas como pistas MIDI y edítalas en BandLab Studio (libre de regalías)",
+  "description@5948d97c": "Generador de ideas musicales con IA integrado en BandLab, un DAW en línea gratuito con más de 100 millones de usuarios. Eliges uno de los 11 géneros y cada idea trae 3 acompañamientos (ritmo, melodía y acordes); puedes regenerar sin límite cambiando el ambiente (Bright, Chill, Moody), el tono y el tempo. La idea elegida se abre en Studio como pistas MIDI editables, con más de 385 instrumentos virtuales para terminar la canción.",
+  "models@acca1275": "SongStarter (IA propia de BandLab)",
+  "quota@67de8739": "Ilimitado (oficial: «unlimited, royalty-free musical ideas»). 3 versiones por idea y regeneración ilimitada",
+  "reset@98a1bf67": "Ilimitado",
+  "watermark@d1a77ca9": "Parece que no (se abre como pistas MIDI y la mezcla la haces tú en Studio)",
+  "commercialUse@cc91d0f2": "Sí, según informes — la página oficial dice «libre de regalías» y las reseñas indican que admite uso personal y comercial",
+  "signup@c80194e3": "Cuenta de BandLab (Google, etc.); hay que iniciar sesión para editar y guardar en Studio",
+  "korea@749792c2": "Sí (sin interfaz en coreano)",
+  "notes@c7ba49f8": "No crea una canción terminada, sino un boceto corto de acompañamiento (sin voz) para continuarlo en Studio. Géneros: Acoustic Pop, Ambient, Drift Phonk, Hip Hop, House, Latin, Lofi, Pop, R&B, Retrowave, Trap. Disponible en web y app móvil.",
+  "howTo@9efd70d6": "Entra en bandlab.com/songstarter → elige un género y pulsa Generate",
+  "howTo@b14d7b7d": "Elige uno de los 3 resultados y regenera cambiando el ambiente, el tono y el tempo",
+  "howTo@34a4a56a": "Inicia sesión en BandLab, ábrelo en Studio como pistas MIDI, edítalo y expórtalo",
+  "tags@98a1bf67": "Ilimitado",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@d711948d": "Instrumental",
+  "tags@1d6ff4c4": "Libre de regalías",
+  "tags@c01ff744": "Totalmente gratis"
+}

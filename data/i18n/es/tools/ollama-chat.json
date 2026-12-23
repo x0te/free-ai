@@ -1,0 +1,20 @@
+{
+  "headline@b28c58db": "Fin del uso gratuito de Ollama Cloud: ahora se paga por uso comprando créditos (cambio de finales de octubre de 2026). Los modelos locales en tu PC siguen siendo gratis",
+  "description@c982ef1b": "Servicio de inferencia en la nube de Ollama, conocido por ejecutar LLM en local. Antes bastaba con registrarse para usar gratis los modelos iniciales en pequeña cantidad; ahora hay que comprar créditos o suscribirse. Los modelos que ejecutas en tu propio PC siguen siendo gratis.",
+  "models@d4b4fa4c": "Todos los modelos en la nube son de pago (los locales son gratis)",
+  "quota@801237fc": "Sin uso gratuito en la nube (Pay as you go cuesta $0 al mes, pero cada solicitud gasta créditos comprados). Ejecutar modelos locales es gratis e ilimitado",
+  "reset@d58fa73a": "No",
+  "watermark@d58fa73a": "No",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@d552f454": "Cuenta de ollama.com",
+  "korea@9614672b": "Sí",
+  "notes@26e90e11": "Tabla de precios oficial consultada el 2026-12-23: solo hay Pay as you go, Pro y Max. La fecha del cambio (26-27/10) procede de medios externos.",
+  "howTo@95fcf456": "En vez de la nube, instala la app de Ollama y ejecuta los modelos gratis en tu PC",
+  "howTo@977f7cfa": "Para los modelos en la nube hay que comprar créditos o suscribirse en ollama.com",
+  "tags@cafdc61b": "Fin",
+  "tags@65bf675a": "Modelo abierto",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@9adb4c3f": "Precios de Ollama",
+  "source@f81e3850": "Ollama Cloud (el uso Free se reiniciaba cada mes según la fecha de registro)",
+  "source@ebac37c8": "Ollama Cloud Free vs Pro limits & pricing 2026 (DevToolHub, con los cambios del 31/8)"
+}

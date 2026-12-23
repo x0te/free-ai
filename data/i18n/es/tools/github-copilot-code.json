@@ -1,0 +1,19 @@
+{
+  "headline@f212bad5": "Gratis → 2000 autocompletados de código al mes + algo de chat y agente (límite en créditos de IA), con modo agente y Copilot CLI",
+  "description@bf71387b": "Asistente de programación con IA de GitHub para los principales editores (VS Code, JetBrains, Visual Studio), GitHub.com y la terminal (Copilot CLI). El plan gratuito incluye el modo agente y la CLI, por lo que permite probar la programación con IA sin cambiar de editor. En junio de 2026 los precios pasaron a GitHub AI Credits, basados en tokens; el autocompletado mantiene su límite aparte.",
+  "models@b64a54cf": "Selección automática de modelo (Anthropic, OpenAI, Google, etc.)",
+  "quota@0d8f4d1c": "2000 autocompletados de código al mes. El chat y los agentes solo figuran como «limited usage» y se miden con un límite mensual de créditos de IA (la mención anterior de «50 chats» ha desaparecido de la página de planes; cifra no publicada)",
+  "reset@6154acb5": "Mensual",
+  "watermark@5207bb2a": "No aplica (generación de código)",
+  "commercialUse@3832d435": "Sin confirmar (no hay prohibición expresa)",
+  "signup@ebe3704a": "Cuenta de GitHub",
+  "korea@9614672b": "Sí",
+  "notes@527bc884": "El 2026-06-01 pasó a facturación por uso (1 AI Credit = 0,01 dólares). Gratis solo hay selección automática de modelo y no se pueden comprar créditos extra (al llegar al límite hay que esperar). Los estudiantes verificados pueden usar gratis el plan Copilot Student",
+  "howTo@f6f8b3a8": "Inicia sesión en GitHub y empieza con Free en github.com/features/copilot",
+  "howTo@2b36b092": "Instala la extensión GitHub Copilot en VS Code u otro editor e inicia sesión",
+  "howTo@2b7b307a": "Elige el modo Ask/Agent en el panel de chat; para la terminal, instala Copilot CLI",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@e10b8589": "Autocompletado",
+  "tags@14b38229": "Modo agente",
+  "tags@f722286b": "Requiere iniciar sesión"
+}

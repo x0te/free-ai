@@ -1,0 +1,22 @@
+{
+  "headline@63dc2d71": "API K-EXAONE de LG AI Research gratis: basta con obtener una clave (hay límite diario, cifra no publicada)",
+  "description@c0279be1": "El 9 de noviembre, en NVIDIA AI Day Seoul 2026, LG AI Research abrió por completo y gratis la API de K-EXAONE 2.5 en su propia plataforma. Es una apertura para validar el uso real y no se ha anunciado cuándo termina. Es una API para desarrolladores, sin interfaz de chat; se conecta a agentes de programación o apps.",
+  "models@3de72ddb": "K-EXAONE (antes K-EXAONE 2.5)",
+  "quota@52eddfa8": "Gratis (registro de cambios oficial: «currently available free of charge»). Hay límites de solicitudes por minuto y por día, visibles en las cabeceras de respuesta; si aceptas el uso de tus datos, aumenta el límite diario. Una reseña personal habla de unas 100 al día",
+  "reset@6392bad1": "Sin confirmar (duración del periodo gratuito no anunciada; fase de validación)",
+  "watermark@f1a3a907": "No aplica",
+  "commercialUse@0be4ba49": "No, según informes (se interpreta que los términos solo permiten uso no comercial; la nota de prensa habla de «uso en desarrollo e investigación»)",
+  "signup@63d03e41": "Regístrate en docs.exaone.ai y crea una clave de API (sin tarjeta, según la prensa)",
+  "korea@9614672b": "Sí",
+  "notes@92b9ebfc": "Documentación oficial consultada el 2026-12-23. No se ha anunciado el fin del periodo gratuito. La caducidad de la clave a los 30 días y la condición no comercial proceden de una reseña personal.",
+  "howTo@7b000449": "Crea una cuenta en docs.exaone.ai y obtén una clave de API",
+  "howTo@607223ed": "Llama a la API con un cliente compatible con OpenAI o con el endpoint de la documentación oficial (según informes, hay que renovar la clave cada 30 días)",
+  "tags@6e081b59": "Coreano",
+  "tags@c70ebcad": "Sin tarjeta",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@4af0e691": "No comercial",
+  "source@bf3f7e09": "Registro de cambios de la API EXAONE",
+  "source@2ce2dc2a": "Límites de solicitudes de la API EXAONE",
+  "source@7003a1a7": "LG AI Research abre gratis la API de «K-EXAONE 2.5», su modelo fundacional independiente (NewsTomato)",
+  "source@29ba46ca": "Probamos la API gratuita de LG EXAONE"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@bbfc4407": "100 créditos al mes (+ hasta 260 por conectarte a diario) → entre 3 y 12 modelos con textura; 10 descargas al mes",
+  "description@99bd7887": "Uno de los servicios de generación 3D más conocidos: crea modelos a partir de texto o imágenes y se ocupa también de texturas, reparación automática, rigging y animación. Los resultados gratuitos tienen licencia CC BY 4.0, así que puedes usarlos comercialmente si citas a Meshy como fuente. Eso sí, gratis solo se descargan los modelos creados con Meshy 6 Lite; los más recientes se pueden previsualizar, pero descargarlos es de pago.",
+  "quota@ddf0941b": "100 créditos al mes. Según la guía oficial, malla 20 + textura 10 = unos 30 créditos, es decir, unos 3 modelos con textura o unos 5 solo de malla. Según el tutorial oficial, el bono por conectarse 5 días seguidos da hasta 260 créditos extra cada 30 días (sin caducidad)",
+  "reset@4b302fe4": "Mensual (día 1 a las 00:00 UTC, no se acumula)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@c180efe2": "Sí (CC BY 4.0, con atribución obligatoria a Meshy; la propiedad privada es de pago)",
+  "signup@7b8bc124": "Correo o cuenta de Google (sin tarjeta)",
+  "korea@8a9f6366": "Sí (con ayuda en coreano)",
+  "notes@bbba897d": "10 descargas al mes y solo de modelos generados con Meshy 6 Lite. Los creados con Meshy 6/7 requieren un plan de pago para descargarlos. Prioridad baja en la cola; la API es exclusiva de los planes de pago. Las animaciones no gastan créditos.",
+  "howTo@e43e0142": "Regístrate en meshy.ai (sin tarjeta).",
+  "howTo@3865a437": "Elige Meshy 6 Lite como modelo y genera con Text to 3D o Image to 3D.",
+  "howTo@410e0ca7": "Revisa el resultado y descárgalo en GLB, FBX u otro formato dentro del límite de 10 descargas al mes. Si lo usas comercialmente, cita a Meshy como fuente.",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@0cef5a96": "Comercial con atribución",
+  "tags@e8b594b1": "Descargas limitadas",
+  "tags@78e87a77": "Disponible en coreano"
+}

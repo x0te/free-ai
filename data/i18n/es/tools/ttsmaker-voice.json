@@ -1,0 +1,21 @@
+{
+  "headline@c9c08bfa": "TTSMaker: TTS gratis sin iniciar sesión, 20.000 caracteres por semana (algunas voces, sin límite), con coreano y uso comercial gratuito",
+  "description@4b8c801a": "Sitio gratuito de texto a voz (TTS) que se usa en el navegador sin registrarse. Puedes elegir entre varios idiomas, incluido el coreano, y voces; según la FAQ oficial, los audios se pueden descargar y usar también con fines comerciales. Tiene además un modo de varios hablantes para diálogos.",
+  "models@d55e82f4": "Motor de voz de TTSMaker (motor no publicado)",
+  "quota@2873f952": "20.000 caracteres por semana (las voces marcadas «Unlimited» no tienen límite). Los caracteres por conversión varían según la voz: 200-20.000",
+  "reset@a07c1033": "Semanal",
+  "watermark@d58fa73a": "No",
+  "commercialUse@7ba58816": "Sí: FAQ oficial, uso comercial gratuito sin pedir permiso (respetando la ley local)",
+  "signup@596d88e9": "Sin iniciar sesión",
+  "korea@929777ac": "Sí (tiene voces en coreano)",
+  "notes@5d1e2303": "Las voces ilimitadas son sobre todo en inglés. Para más caracteres, plan Pro. La expresión de emociones es más monótona que la de los modelos recientes (ElevenLabs, etc.).",
+  "howTo@3735e169": "Entra en ttsmaker.com (sin registro)",
+  "howTo@a4b5b066": "Cambia el idioma a «한국어» (Coreano) y elige una voz",
+  "howTo@7f8130d0": "Escribe el texto → convierte y descarga el audio",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@3b183dae": "Recarga semanal",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@d7998a8a": "Uso comercial permitido",
+  "source@45bf0eab": "TTSMaker, herramienta gratuita de texto a voz en línea (gratis también para uso comercial)",
+  "source@d0ecdc58": "DC Inside, galería menor de edición de video — comparación de TTS gratuitos (TTSmaker, máximo 500 caracteres)"
+}
