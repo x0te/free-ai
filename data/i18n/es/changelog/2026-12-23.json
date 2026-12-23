@@ -77,5 +77,10 @@
   "item@3624c1ae": "CLōD — API gratis, 50 solicitudes y 200.000 tokens al día",
   "item@ce591534": "Public AI (Apertus) — chat con Apertus 8B, modelo abierto suizo, sin iniciar sesión",
   "item@4d21ad9c": "Google Vids — hasta 25 videos con IA gratis hasta el 31 de enero de 2027 (normalmente, 4 al mes)",
-  "item@e3c34612": "DeepSeek — el registro oficial de cambios confirma que la web y la app usan la nueva versión de V4.1-Flash (14 de diciembre)"
+  "item@e3c34612": "DeepSeek — el registro oficial de cambios confirma que la web y la app usan la nueva versión de V4.1-Flash (14 de diciembre)",
+  "item@09ee6500": "Free.ai, imagen — los 1000 tokens por imagen son solo con Stable Diffusion XL; se añaden los tokens por modelo, como FLUX.2 Klein, unos 5000",
+  "item@db4ac6f1": "Free.ai, chat — corregido con unos 100 tokens por mensaje: unas 60 respuestas sin iniciar sesión y unas 300 con cuenta gratuita",
+  "item@2062236b": "Free.ai, música — sin iniciar sesión, canciones de hasta 1 minuto con ACE-Step; se añade MiniMax-Music3",
+  "item@094bd119": "Free.ai, voz — comprobadas 4 voces en coreano",
+  "item@62bb4433": "CLōD — se añade que las páginas oficiales no coinciden sobre el cobro de las solicitudes que superan el límite, y la información sobre imágenes y videos gratis"
 }

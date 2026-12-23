@@ -7,7 +7,7 @@
   "commercialUse@d27e7347": "Sin confirmar",
   "signup@11152770": "Cuenta de CLōD (sin tarjeta)",
   "korea@d27e7347": "Sin confirmar",
-  "notes@ef1dc16e": "Cada solicitud gratuita admite hasta 8000 tokens de entrada y 2000 de salida; si se supera, se cobra. En la lista del 2026-12-23 solo 3 modelos de texto estaban marcados como gratuitos. Los modelos gratuitos pueden cambiar.",
+  "notes@c3222c73": "Cada solicitud gratuita admite hasta 8000 tokens de entrada y 2000 de salida. Si se supera, la documentación dice que se cobra y la página de precios, que da error sin cobrar. La página de precios también menciona gratis 5 imágenes y 3 videos al día, pero no hemos podido comprobar con qué modelos. En la lista del 2026-12-23 solo 3 modelos de texto estaban marcados como gratuitos. Los modelos gratuitos pueden cambiar.",
   "howTo@d3eaea97": "Crea una cuenta gratuita en clod.io.",
   "howTo@baaea581": "Crea una clave de API en el panel.",
   "howTo@cae926d5": "En app.clod.io/models, elige el nombre de un modelo marcado como Free y llámalo en api.clod.io/v1.",
