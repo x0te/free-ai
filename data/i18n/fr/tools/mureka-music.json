@@ -1,0 +1,20 @@
+{
+  "headline@8f107b6d": "Mureka gratuit : 50 Gold par jour → jusqu’à 4 morceaux par jour avec le modèle V7.5-all (sans téléchargement ni usage commercial)",
+  "description@73b73e6d": "Service de composition IA lié à l’entreprise chinoise Kunlun Tech, pour des chansons de 5 minutes au maximum, avec des paroles en 10 langues dont le coréen. Le payant donne accès aux derniers modèles (V9.5, V9, V8, O2, etc.) ; le gratuit se limite à un aperçu avec V7.5.",
+  "models@db62e81b": "Mureka V9.5 (1 essai gratuit indiqué)",
+  "quota@6c73485b": "50 Gold gratuits par jour → jusqu’à 4 morceaux avec le modèle de base V7.5-all (FAQ officielle). L’écran de création affiche « 1 Free » pour le dernier V9.5 (1 essai gratuit, semble-t-il). File partagée, 2 morceaux simultanés",
+  "reset@00107487": "Chaque jour (les Gold non utilisés sont perdus en fin de journée)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@623b78bf": "Interdit — en gratuit, téléchargement (réservé aux abonnés), droits commerciaux, prolongation, remix et pistes séparées sont tous verrouillés",
+  "signup@70c4f3ad": "Compte requis (Google, etc.)",
+  "korea@8ab7e9b2": "Oui (paroles et interface en coréen)",
+  "notes@5e2bc21b": "En gratuit, écoute sur le site uniquement — FAQ officielle : « le téléchargement est réservé aux abonnés ». 20 Gold de plus par ami invité. Les modèles supérieurs V9, V8, O2, V7.6, etc. sont réservés à Pro. V9.5 sorti le 31/8. Les règles de la version chinoise (mureka.cn) peuvent différer.",
+  "howTo@448238db": "Allez sur mureka.ai et connectez-vous",
+  "howTo@15031ecc": "Saisissez paroles (coréen possible) et style, ou indiquez une référence",
+  "howTo@6e8bdde5": "Écoutez le morceau sur le site (téléchargement payant)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@5c8cae84": "chansons avec voix",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@d17511f4": "téléchargement impossible",
+  "tags@c18759b8": "usage commercial interdit"
+}

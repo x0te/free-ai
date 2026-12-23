@@ -1,0 +1,22 @@
+{
+  "vendor@2de8f9bc": "World Labs (acquisition par AMD prévue)",
+  "headline@36f019ea": "Fin prévue le 8 janvier 2027 : plus d’inscription possible, les comptes gratuits existants restent utilisables jusque-là",
+  "description@e2c4993a": "Service de modèle de monde de World Labs, qui crée un espace 3D explorable à partir d’un texte ou d’une seule photo. L’entreprise a annoncé l’arrêt du service et de l’API le 8 janvier 2027, et il n’est déjà plus possible de créer un compte. Son successeur, Atlas, a ouvert sur atlas.worldlabs.ai.",
+  "models@fcc1dd80": "Marble (modèle de monde)",
+  "quota@35901a55": "Jusqu’à 4 mondes générés (documentation officielle). Une génération à partir d’une image de base coûte environ 1 580 crédits, et les crédits gratuits seraient de 7 000 (signalé, non confirmé)",
+  "reset@28ce9da2": "Chaque mois (signalé, non confirmé)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@79f08fcc": "Interdit (les droits commerciaux sur les mondes créés ne sont mentionnés que pour les offres payantes Pro et Max)",
+  "signup@4c2239f0": "Nouvelles inscriptions fermées (comptes existants uniquement)",
+  "korea@2a428b3f": "Oui (signalé, non confirmé)",
+  "notes@0e232558": "Les fichiers des mondes (splats, maillages, panoramas) ne resteront accessibles que par lien direct jusqu’au 28 février 2027 ; le contenu des comptes sera ensuite supprimé. L’offre gratuite ne permet ni édition ni export. Nous n’avons pas pu vérifier les conditions gratuites d’Atlas.",
+  "howTo@0c1f016d": "Connectez-vous à marble.worldlabs.ai avec un compte existant.",
+  "howTo@0ce71064": "Si vous voulez garder des mondes, téléchargez-les avant le 8 janvier 2027.",
+  "tags@f722286b": "connexion requise",
+  "tags@592a67fd": "génération de mondes",
+  "tags@4af0e691": "non commercial",
+  "tags@f703083e": "pour essayer",
+  "tags@846e59f2": "rachat en cours",
+  "source@06e8c547": "Annonce de la fin de Marble (écran officiel)",
+  "endNotice@7e04a2ac": "Fin de Marble et de l’API Marble. Il ne sera ensuite plus possible de créer, d’ouvrir ni de télécharger des mondes"
+}

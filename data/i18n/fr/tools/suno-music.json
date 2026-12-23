@@ -1,0 +1,20 @@
+{
+  "headline@ffece328": "Compte Suno gratuit : 50 crédits par jour = environ 10 morceaux par jour (v6-mini, 7 téléchargements à vie, sans usage commercial)",
+  "description@c8485848": "Le service de composition IA de référence : paroles et style suffisent pour obtenir une chanson complète avec voix. Le 9 septembre 2026, il a lancé la famille v6, entraînée sur des morceaux sous licence de Warner Music, BMG et Believe, et retiré tous les anciens modèles (v4.5, v5, etc.) ; un compte gratuit n’a accès qu’au modèle léger v6-mini. Avec le plafond de téléchargement instauré le 3 septembre, le gratuit sert surtout à écouter et partager sur le site.",
+  "quota@5e3077ae": "50 crédits par jour (environ 5 par morceau → environ 10 morceaux par jour). Téléchargements : 7 morceaux au maximum à vie par compte (téléchargements d’essai, usage personnel et non commercial)",
+  "reset@6f0f1759": "Chaque jour (crédits non reportés) / téléchargements cumulés à vie",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@29ccdf06": "Interdit — un morceau créé en gratuit n’obtient pas de droits commerciaux, même si vous passez ensuite au payant",
+  "signup@ea5fc608": "Compte requis (connexion Google, Apple, Microsoft, etc.)",
+  "korea@8c5920fa": "Oui (application disponible sur l’App Store coréen)",
+  "notes@00ca1dc3": "En gratuit, v6-mini uniquement (v6 et v6-wild à partir de Pro, 8 $/mois). File partagée, 4 morceaux simultanés, import audio de 8 minutes au maximum, pas de séparation des pistes ni d’achat de crédits. Les morceaux antérieurs au 3 septembre comptent aussi dans le plafond de téléchargement ; au-delà, chaque téléchargement s’achète. Écoute, partage, reprises et remix restent possibles.",
+  "howTo@44fe1624": "Allez sur suno.com et connectez-vous avec Google ou un autre compte",
+  "howTo@19b2fdea": "Dans Create, décrivez le morceau (ou saisissez paroles et style en mode Custom)",
+  "howTo@360f17ed": "Create génère 2 morceaux à la fois ; écoutez-les et partagez-les depuis la bibliothèque (7 téléchargements de fichiers à vie)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@5c8cae84": "chansons avec voix",
+  "tags@a03e8570": "paroles en coréen",
+  "tags@f722286b": "connexion requise",
+  "tags@c18759b8": "usage commercial interdit",
+  "tags@e8b594b1": "téléchargements limités"
+}

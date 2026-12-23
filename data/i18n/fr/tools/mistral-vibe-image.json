@@ -1,0 +1,20 @@
+{
+  "platform@00adebfa": "Mistral Vibe (ex-Le Chat)",
+  "headline@d2d3f9fe": "Mistral Vibe (ex-Le Chat) → images dans le chat même avec un compte gratuit (limite non communiquée, Pro : jusqu’à 40 fois plus que le gratuit)",
+  "description@6aa4763e": "Vibe, l’assistant IA de l’entreprise française Mistral AI (renommé de Le Chat en mai 2026), crée des images directement dans le chat. La génération d’images fait partie de l’offre gratuite ; la grille officielle précise seulement que l’offre payante Pro permet jusqu’à 40 fois plus d’images. Lors de la refonte de Le Chat en février 2025, Mistral avait annoncé utiliser Flux Ultra de Black Forest Labs.",
+  "models@310cead6": "FLUX Ultra (Black Forest Labs, selon l’annonce de 2025)",
+  "quota@a020dbd2": "Génération d’images incluse dans l’offre gratuite. Nombre d’images non publié (la grille officielle indique seulement « Pro : jusqu’à 40 fois plus d’images que le gratuit »)",
+  "reset@d27e7347": "Inconnu",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@c7a3548e": "Autorisé (selon l’aide officielle, les entrées et sorties de Vibe appartiennent à l’utilisateur et Mistral ne revendique aucun droit sur les résultats)",
+  "signup@bfa644f1": "E-mail/compte Google/compte Apple",
+  "korea@9614672b": "Oui",
+  "notes@ce9ee943": "Selon des retours, les images épuisent la limite gratuite plus vite qu’une conversation ordinaire. La documentation officielle ne reprécise pas le modèle d’image actuel (Flux Ultra lors de l’annonce de février 2025). Pro à 14,99 dollars par mois (étudiants 5,99 dollars).",
+  "howTo@5e090faa": "Allez sur chat.mistral.ai ou installez l’application Vibe (ex-Le Chat), puis inscrivez-vous",
+  "howTo@ab232e6c": "Écrivez « dessine une image de … » dans le chat ou choisissez la génération d’images dans les outils du champ de saisie",
+  "howTo@80a1c360": "Téléchargez l’image créée",
+  "tags@f722286b": "connexion requise",
+  "tags@d7998a8a": "usage commercial autorisé",
+  "tags@0ba676ae": "chatbot",
+  "tags@dbd7d66c": "Europe"
+}

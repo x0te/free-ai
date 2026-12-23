@@ -1,0 +1,21 @@
+{
+  "headline@f261d859": "Gratuit → 1 million de tokens par mois (300 000 par jour au maximum) + hébergement web et base de données illimités",
+  "description@4669dbf1": "Créateur d’applications qui lance un véritable environnement de développement (WebContainer) dans le navigateur, génère une application full-stack à partir d’un prompt et l’héberge aussitôt. L’offre gratuite inclut projets publics et privés, bases de données et hébergement web. Le système étant fondé sur les tokens, plus le projet grandit, plus chaque demande en consomme.",
+  "models@803d8ccd": "Agent Bolt",
+  "quota@d0688530": "1 million de tokens par mois, 300 000 par jour au maximum. Suffisant pour une application simple, mais même un petit MVP peut coûter plusieurs millions de tokens",
+  "reset@dacedc13": "Chaque jour (limite quotidienne) + chaque mois (limite mensuelle), sans report",
+  "watermark@27b01cc6": "Marque Bolt affichée sur les sites publiés",
+  "commercialUse@3832d435": "Inconnu (pas d’interdiction explicite)",
+  "signup@5ca6a33a": "E-mail, compte Google ou GitHub",
+  "korea@9614672b": "Oui",
+  "notes@14049431": "En gratuit : pas de domaine personnalisé, fichiers de 10 Mo au maximum, environ 333 000 requêtes web par mois",
+  "howTo@b868a771": "Allez sur bolt.new et inscrivez-vous",
+  "howTo@bbeab6ce": "Décrivez l’application voulue : le code et l’aperçu sont générés",
+  "howTo@817c53b6": "Publiez avec Deploy sur une adresse d’hébergement gratuite",
+  "tags@93c03f6f": "création d’applications",
+  "tags@cc0bedc6": "vibe coding",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@fa6966b9": "hébergement gratuit",
+  "tags@4dbb5243": "marque affichée",
+  "tags@f722286b": "connexion requise"
+}

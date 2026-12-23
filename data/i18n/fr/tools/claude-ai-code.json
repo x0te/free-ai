@@ -1,0 +1,19 @@
+{
+  "platform@7fde4167": "Claude (offre gratuite)",
+  "headline@dd9f3fbb": "Gratuit → aide au code avec Sonnet 5.5 dans une limite par tranche de 5 heures, mini-applications web à créer et partager avec Artifacts (Claude Code payant)",
+  "description@4bea0ef4": "L’offre gratuite de Claude permet d’écrire et de déboguer du code en discutant, et d’exécuter à côté du chat les applications web, jeux et graphiques créés avec Artifacts. Un artefact peut être publié par lien, ou créé en remixant celui d’un autre, et l’exécution de code permet de créer et modifier des fichiers. En revanche, Claude Code, l’agent de code pour terminal, est réservé aux offres payantes à partir de Pro.",
+  "quota@5f8d5ef3": "Limite d’utilisation par tranche de 5 heures (nombre de messages variable selon la longueur et les pièces jointes, chiffres officiels non communiqués)",
+  "reset@d5cf53a7": "Toutes les 5 heures (glissant)",
+  "watermark@5207bb2a": "Sans objet (génération de code)",
+  "commercialUse@3832d435": "Inconnu (pas d’interdiction explicite)",
+  "signup@b67a530a": "E-mail ou compte Google",
+  "korea@9614672b": "Oui",
+  "notes@d7868a50": "En gratuit, Sonnet et Haiku uniquement (Opus payant). Claude Code et Claude Cowork non disponibles. Les conversations servent par défaut à l’entraînement ; désactivable dans les paramètres",
+  "howTo@1bcef54b": "Allez sur claude.ai et inscrivez-vous par e-mail ou avec un compte Google",
+  "howTo@f6671e79": "Décrivez l’application ou l’outil voulu : un Artifact est créé avec le code et l’écran d’exécution",
+  "howTo@f0a6b6a7": "Modifiez-le par la conversation, puis partagez-le par lien avec Publish",
+  "tags@f2d32a79": "recharge toutes les 5 h",
+  "tags@9b3edba9": "mini-applications",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@f722286b": "connexion requise"
+}

@@ -1,0 +1,20 @@
+{
+  "headline@7276cc54": "Genspark gratuit : 100 crédits par jour pour le chat IA, Super Agent et les diapositives (mais la recharge s’arrête une fois la limite gratuite à vie épuisée)",
+  "description@933323ae": "Service d’« agent tout-en-un » qui réunit plusieurs LLM et modèles d’image et de vidéo pour le chat, la recherche et la création de diapositives et de documents. Le compte gratuit reçoit des crédits chaque jour et permet d’essayer un peu toutes les fonctions. La Corée étant l’un de ses marchés clés, il s’utilise plutôt bien en coréen.",
+  "models@84361dec": "Modèles par défaut de Genspark AI Chat et Super Agent (en crédits, composition souvent modifiée)",
+  "quota@922ae2a4": "100 crédits par jour (aide officielle ; les 200 crédits cités ailleurs sont une ancienne information). Un compte gratuit a une « limite de crédits gratuits à vie » : une fois ce cumul dépassé, la recharge quotidienne s’arrête (total non communiqué)",
+  "reset@4826713f": "Chaque jour (recharge signalée vers 9 h, heure de Corée et du Japon, sans report)",
+  "watermark@3fce6055": "Sans objet (texte) / inconnu pour les images et vidéos",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@e1b7febd": "Compte Google ou e-mail, sans carte bancaire",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@10e0cda9": "La génération de vidéos et Super Agent consomment beaucoup : 100 crédits partent vite. Les offres payantes (Plus/Pro) utilisent les principaux modèles AI Chat et AI Image sans décompte de crédits (dans certaines limites). La documentation officielle ne précise pas les modèles exacts accessibles gratuitement.",
+  "howTo@ab3f4e59": "Allez sur genspark.ai et inscrivez-vous avec un compte Google",
+  "howTo@3596bc83": "Choisissez AI Chat ou Super Agent, puis saisissez votre demande",
+  "howTo@73e692f8": "Consultez le solde de crédits en haut à droite",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@475d33c7": "agent",
+  "tags@f722286b": "connexion requise",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@414bcea3": "limite à vie"
+}

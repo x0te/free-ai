@@ -1,0 +1,18 @@
+{
+  "headline@e34adc7c": "Compte gratuit → 10 000 crédits par mois ≈ environ 12 minutes de voix HD + 3 emplacements de voix (clonage, création) (grille officielle)",
+  "description@148a10f7": "Plateforme vocale de l’entreprise chinoise MiniMax. Speech 2.8, sorti en janvier 2026, gère les balises sonores comme (rire) ou (soupir), le clonage de voix à partir de 10 secondes et la réduction du bruit. Avec environ 40 langues dont le coréen, il sert aux narrations multilingues.",
+  "quota@a67f5dcf": "Grille officielle, Free 0 $ : 10 000 crédits par mois (« Monthly Gift ») ≈ environ 12 minutes avec le modèle HD ou 33 morceaux (partagés avec la musique), 3 emplacements de voix (clonage, création)",
+  "reset@987c3ba0": "Chaque mois (versé à la connexion — les conditions parlent de « crédits gratuits quotidiens à durée limitée à la connexion », modifiable)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@019ce607": "Inconnu pour la voix — la grille n’indique comme commercialisables que les « chansons créées pendant la période gratuite »",
+  "signup@49c3f33c": "Compte e-mail/Google",
+  "korea@60ca8359": "Oui (plus de 40 langues et accents, coréen compris)",
+  "notes@4694ca77": "Modèles : Speech 2.8/2.6/2.5/02 (Turbo, HD). En gratuit, vitesse standard ; modificateur de voix et textes longs limités. La FAQ tarifaire évoquant une « période gratuite de 14 jours », certains droits pourraient se limiter aux 14 jours suivant l’inscription. Clonage de voix par API payant, 1.5 $ par voix.",
+  "howTo@c74bd395": "Allez sur minimax.io/audio et inscrivez-vous",
+  "howTo@740b5093": "Dans Text to Speech, choisissez le modèle (Speech 2.8), une voix et la langue Korean",
+  "howTo@11a4031a": "Saisissez un texte → générez et téléchargez (clonage par import d’un échantillon dans Voice Clone)",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@3a17b2f2": "clonage de voix",
+  "tags@f722286b": "connexion requise"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@c901b0a1": "6 000 tokens par jour sans connexion → environ 6 images Stable Diffusion XL ; 30 000 avec un compte gratuit → environ 30",
+  "description@219ee423": "Site réunissant plusieurs IA, qui héberge des modèles ouverts et relie des modèles externes. Des tokens rechargés chaque jour servent aux images, au chat, à la musique et à la voix. Les modèles hébergés par le site fonctionnent avec les tokens gratuits du jour ; les modèles avancés peuvent coûter davantage ou être payants.",
+  "quota@00599365": "6 000 tokens par jour sans connexion, 30 000 par jour avec un compte à l’e-mail vérifié. Par image : environ 1 000 tokens avec Stable Diffusion XL, 3 000 avec HiDream-O1-Image, 3 500 avec Qwen-Image 2512 et FLUX.3 klein, 5 000 avec FLUX.2 Klein",
+  "reset@3424af0e": "Chaque jour (0 h UTC = 9 h, heure de Corée, sans report)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@a0d036d0": "Autorisé (page officielle de l’outil : « Commercial use OK »)",
+  "signup@9bdf7554": "Sans connexion (6 000 tokens par jour). 30 000 par jour avec un compte à l’e-mail vérifié",
+  "korea@2ebb4fd3": "Oui (officiel : disponible dans le monde entier)",
+  "notes@ab837c28": "Tokens quotidiens partagés entre chat, images, musique et voix. Génération vidéo réservée aux comptes payants. Coût en tokens de chaque modèle affiché avant la création. Nombre d’images calculé en consacrant tout le quota du jour à Stable Diffusion XL ; avec FLUX.2 Klein, 1 image par jour sans connexion et environ 6 avec un compte gratuit. Génération sans connexion vérifiée le 2026-12-23.",
+  "howTo@4899b297": "Ouvrez free.ai/image (possible sans inscription)",
+  "howTo@1d59efbd": "Choisissez un modèle et un format, puis décrivez l’image voulue",
+  "howTo@3309d0a3": "Vérifiez les tokens affichés, puis cliquez sur « 이미지 생성 » (Générer l’image)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@8103e666": "sans filigrane",
+  "tags@c70ebcad": "sans carte bancaire",
+  "source@4f7d2e22": "Générateur d’images Free.ai",
+  "source@954b228e": "Présentation des tokens Free.ai",
+  "source@622bd0f3": "Tarifs Free.ai"
+}

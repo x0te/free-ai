@@ -1,0 +1,20 @@
+{
+  "headline@a5b9fa7c": "Pollinations : crédits gratuits obtenus par des quêtes, pour FLUX, Z-Image, MAI Image 2.7, etc. (Nano Banana, Seedream, etc. réservés au payant)",
+  "description@c0292013": "API de génération multimodale et playground web gérés en open source. Les appels étaient autrefois illimités sans clé ; le système repose maintenant sur des crédits Pollen (1 $ ≈ 1 Pollen). Les Pollen gratuits obtenus par quêtes et paliers servent aux modèles non réservés au payant, ce qui plaît aux développeurs et créateurs de bots.",
+  "quota@60e81008": "Accomplir des quêtes rapporte des crédits gratuits (Quest). Aucun versement gratuit régulier confirmé. Utilisables seulement avec les modèles non réservés au payant ; prix par image en Pollen : MOSS Image et FLUX.1 Schnell 0.002, Z-Image Turbo 0.004, FLUX.2 Klein 4B 0.005, FLUX 1.1 Pro et Kontext Pro 0.03",
+  "reset@1dfc308b": "Inconnu (récompenses de quêtes, pas de versement régulier)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@bd0e2940": "Inscription sur enter.pollinations.ai (clé API)",
+  "korea@9614672b": "Oui",
+  "notes@a45babee": "Modèles et prix selon l’API officielle des modèles au 2026-12-23. Les quêtes en cours et leurs récompenses ne sont visibles qu’après connexion et n’ont pas été vérifiées.",
+  "howTo@61fb429d": "Inscrivez-vous sur enter.pollinations.ai",
+  "howTo@af412d5c": "Accomplissez des quêtes dans le tableau de bord Quests, puis récupérez les Quest Pollen",
+  "howTo@6f9202d3": "Avec l’API (gen.pollinations.ai) ou une application web reliée à votre compte Pollinations (BYOP), choisissez un modèle non réservé au payant et générez",
+  "tags@15a0c464": "open source",
+  "tags@f722286b": "connexion requise",
+  "tags@a09f5c60": "à crédits",
+  "source@c91a904e": "Aide de Pollinations",
+  "source@540498e3": "API des modèles d’image Pollinations",
+  "source@4e1360be": "Pollinations News & FAQ (annonces de changements de modèles)"
+}

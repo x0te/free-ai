@@ -1,0 +1,22 @@
+{
+  "headline@5e9500ce": "MakerWorld MakerLab : 2 essais gratuits d’Image to 3D par compte (guide officiel) → pour tester Tripo, Hunyuan 3D, Meshy, etc. ; ensuite 24 à 45 crédits par génération",
+  "description@2cb5aa6f": "Fonction image→3D de MakerLab, la boîte à outils IA de MakerWorld, le site de partage de modèles 3D de Bambu Lab. On choisit un modèle externe (Tripo, Hitem3D, Hunyuan 3D, Meshy, Rodin, etc.) pour créer un objet à imprimer. Depuis la refonte de juin 2026, un nombre fixe d’essais par compte remplace les crédits gratuits mensuels.",
+  "quota@55075c4b": "2 essais gratuits d’Image to 3D par compte (guide officiel ; ni remise à zéro mensuelle ni recharge après épuisement ; des campagnes peuvent en ajouter). Ensuite, en crédits par génération : Tripo AI 3.1 24, Hitem3D 2.1 24, Hunyuan 3D 3.1 28, Meshy 6 45, Rodin Gen-2 45. Les points MakerWorld gagnés par l’activité communautaire s’échangent : 80 points → 600 crédits",
+  "reset@83ebe772": "Une fois à l’inscription (2 essais d’Image to 3D)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@f21933cc": "Compte Bambu Lab / MakerWorld",
+  "korea@4a3569fb": "Oui (MakerWorld propose des pages en coréen)",
+  "notes@acd9f1d6": "Annonce de 2026-06 : les crédits gratuits mensuels sont remplacés par des essais par compte ; certaines fonctions sont décomptées à la génération et non plus à l’export ; l’ancien échange de points à 1:10 est supprimé. Les essais restants sont utilisés avant les crédits. Basic Image to Keychain (image→porte-clés) reste gratuit. Les crédits achetés n’expirent pas.",
+  "howTo@d1d11695": "Connectez-vous à makerworld.com avec un compte Bambu Lab.",
+  "howTo@b7120018": "Dans MakerLab → Image to 3D, importez une image et choisissez un modèle (Tripo, Hunyuan 3D, etc.).",
+  "howTo@d6824d05": "Les essais gratuits restants sont utilisés en premier ; il faut ensuite des crédits (échangés contre des points ou achetés).",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@f722286b": "connexion requise",
+  "tags@adf47889": "multimodèle",
+  "tags@6ca6b935": "impression 3D",
+  "tags@dfda6373": "image→3D",
+  "tags@1f07774f": "2 essais",
+  "source@7f227f55": "Présentation des crédits MakerLab",
+  "source@fd972876": "Annonce de la refonte des crédits MakerLab (crédits gratuits mensuels → essais par compte, à partir de fin 2026-06)"
+}

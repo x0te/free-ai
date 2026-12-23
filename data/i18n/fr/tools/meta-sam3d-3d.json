@@ -1,0 +1,19 @@
+{
+  "headline@b00baeae": "1 photo → reconstruction 3D texturée d’un objet ou d’une personne, démo web gratuite (limite non communiquée)",
+  "description@c79290c2": "Présenté par Meta en novembre 2025, SAM 3D reconstruit en 3D les objets et les scènes d’une photo ordinaire (SAM 3D Objects) ainsi que la posture et la morphologie d’une personne (SAM 3D Body). On peut l’essayer gratuitement avec ses propres images dans Segment Anything Playground ; le code et les poids sont publiés sur GitHub. Utile pour extraire en 3D un objet précis d’une photo réelle qui en contient plusieurs.",
+  "quota@81ab1c5f": "Limite officielle non communiquée (démo web proposée gratuitement)",
+  "reset@d27e7347": "Inconnu",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@47a280e6": "Interdit (Segment Anything Playground est une démo de recherche réservée à un usage personnel et non commercial. Le code open source du modèle et le modèle corporel paramétrique MHR ont une licence distincte)",
+  "signup@2df6285d": "Inconnu (il faut accepter les conditions du Playground avant utilisation ; un bouton de connexion est présent)",
+  "korea@d27e7347": "Inconnu",
+  "notes@5831b4be": "Accessible par les menus « Create 3D scenes » (SAM 3D Objects) et « Create 3D bodies » (SAM 3D Body) du Playground (vérifié en 2026-09). C’est une démo de recherche : elle peut changer sans préavis ou être limitée à certaines régions. Pour un usage local, utilisez les dépôts GitHub sam-3d-objects et sam-3d-body",
+  "howTo@e2006c3f": "Allez sur aidemos.meta.com/segment-anything/gallery et acceptez les conditions.",
+  "howTo@016811a5": "Choisissez « Create 3D scenes » (objets et scènes) ou « Create 3D bodies » (personnes).",
+  "howTo@5b4ff02c": "Importez une image, cliquez sur l’élément à convertir en 3D, puis consultez le résultat.",
+  "tags@1dec2499": "démo gratuite",
+  "tags@dfda6373": "image→3D",
+  "tags@15a0c464": "open source",
+  "tags@ffa68ac0": "recherche",
+  "tags@4af0e691": "non commercial"
+}

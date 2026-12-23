@@ -1,0 +1,18 @@
+{
+  "headline@de778682": "Un simple compte Google → Gemini 3.8 Flash TTS gratuit — plus de 130 langues (coréen compris), dialogues à 2 voix, sans frais (seule limite : le nombre de requêtes)",
+  "description@fb729920": "Le playground de génération vocale (Generate speech) de Google AI Studio donne accès gratuitement aux derniers modèles TTS Gemini. Gemini 3.8 Flash TTS, sorti le 23 septembre 2026, accepte des indications de jeu réplique par réplique et des sons comme rires ou soupirs, et génère en une fois un dialogue à 2 voix au maximum. Une clé API du niveau gratuit permet aussi de l’appeler dans du code.",
+  "quota@d43e68c3": "Niveau gratuit : entrée et sortie « gratuites » pour Gemini 3.8 Flash TTS / 3.8 Flash-Lite TTS / 3.1 Flash TTS Preview. Limites de requêtes par minute et par jour affichées seulement dans la console AI Studio, par projet (pas de tableau public) — la communauté signale une limite TTS gratuite très basse (ex. : erreur « limit: 3 » avec 3.1 Flash TTS)",
+  "reset@ffbd2e17": "Chaque jour (limite de requêtes quotidiennes) + limite par minute",
+  "watermark@87bc6203": "SynthID (filigrane inaudible) uniquement",
+  "commercialUse@92685018": "Incertain — au niveau gratuit, entrées et sorties servent à améliorer les produits Google. Niveau payant conseillé pour un service commercial",
+  "signup@116943e5": "Compte Google",
+  "korea@fbcf9a2c": "Oui (le coréen figure parmi les langues prises en charge)",
+  "notes@2e1fb43f": "Gemini 2.5 Pro Preview TTS absent du niveau gratuit. Entrée de 3.8 Flash TTS limitée à 8 192 tokens. 30 voix de base + bibliothèque étendue (plus de 2 000), création et clonage de voix (échantillon de 30 secondes + consentement vocal) — clonage indisponible dans certaines régions (EEE, Royaume-Uni, Inde, etc.), disponibilité au niveau gratuit inconnue.",
+  "howTo@b2015b0e": "Allez sur aistudio.google.com et connectez-vous avec un compte Google",
+  "howTo@e5951a00": "Dans le menu de gauche, ouvrez Generate speech, puis choisissez le modèle Gemini 3.8 Flash TTS",
+  "howTo@f60b71b0": "Saisissez les indications de style et un script en coréen (Speaker 1/2 pour un dialogue) → Run → téléchargez l’audio",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@f722286b": "connexion requise",
+  "tags@705ddf10": "plusieurs voix"
+}

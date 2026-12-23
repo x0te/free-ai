@@ -1,0 +1,21 @@
+{
+  "headline@26a05fdb": "Qwen Chat, vidéo → gratuit sans abonnement, quelques-unes par jour (limite officielle non communiquée, environ 4 selon des utilisateurs)",
+  "description@b12dfd57": "Le menu « Video Generation » de Qwen Chat, le chatbot d’Alibaba, crée de courtes vidéos à partir de texte ou d’images. Le moteur appartient à la famille de modèles vidéo Wan de la même entreprise. Qwen Chat n’ayant pas d’abonnement payant, une simple connexion suffit.",
+  "models@c1611637": "Famille Wan (version non communiquée)",
+  "quota@163166cf": "Gratuit (limite quotidienne officielle non communiquée). Selon des utilisateurs, limite atteinte vers 4 vidéos par jour, ou ralentissement après 6 à 7 d’affilée",
+  "reset@78f3229a": "Inconnu (limite souple quotidienne selon des retours)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@ed8dd938": "Inconnu (selon les conditions de Qwen Chat)",
+  "signup@e4809fb3": "E-mail, Google, etc.",
+  "korea@73dc2116": "Oui (sur le web)",
+  "notes@ee852a4f": "Durée des vidéos d’environ 5 secondes selon des retours. La version de Wan utilisée n’est pas indiquée. Pour toutes les fonctions du dernier Wan 3.0 (30 secondes, documents en entrée), voyez le site officiel Wan (create.wan.video). La limite rapportée vient de messages d’utilisateurs de 2025-2026 et peut avoir changé.",
+  "howTo@9c1680ae": "Allez sur chat.qwen.ai et connectez-vous par e-mail ou Google",
+  "howTo@26787646": "Choisissez « Video Generation » sous le champ de saisie",
+  "howTo@e2d1e956": "Décrivez la scène ou importez une image pour générer la vidéo",
+  "tags@9caae35a": "gratuit",
+  "tags@1efa0404": "limite non communiquée",
+  "tags@f722286b": "connexion requise",
+  "source@27afc519": "Qwen Chat (menus Image Generation / Video Generation)",
+  "source@146ceedc": "Just got FREE access to QWEN AI Video generation! (DEV Community, limite de 4 par jour rapportée)",
+  "source@64962b09": "Qwen AI Video Review 2026 (Filmora) — clips d’environ 5 secondes"
+}

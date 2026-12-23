@@ -1,0 +1,18 @@
+{
+  "headline@2127e080": "Compte gratuit → 20 000 crédits par mois ≈ environ 27 minutes de Sonic TTS ou 1 heure 51 de reconnaissance vocale",
+  "description@a5208bc7": "Essayez sur le web ou par API les modèles Sonic de Cartesia, connue pour sa synthèse vocale à très faible latence. Plus de 50 langues prises en charge, avec des voix dédiées au coréen. Particulièrement apprécié des développeurs d’agents vocaux.",
+  "quota@af9b242a": "20 000 crédits par mois → environ 27 minutes de TTS Sonic-3.6 ou environ 1 heure 51 de reconnaissance vocale Ink-2. 2 requêtes TTS simultanées + 1 $/mois prépayé pour les agents vocaux",
+  "reset@6154acb5": "Chaque mois",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@4f5d7769": "Interdit — licence commerciale à partir de Pro (5 $/mois)",
+  "signup@49c3f33c": "Compte e-mail/Google",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@ae3f7b67": "Clonage de voix non inclus en gratuit — selon la grille officielle, clonage instantané à partir de Pro, clonage professionnel à partir de Startup. Service destiné surtout aux développeurs.",
+  "howTo@41280e65": "Inscrivez-vous gratuitement sur play.cartesia.ai",
+  "howTo@85eab45a": "Dans le playground, choisissez le coréen comme langue et une voix",
+  "howTo@7decefa9": "Saisissez un texte → générez et téléchargez (ou appelez l’API avec une clé)",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@f722286b": "connexion requise",
+  "tags@4af0e691": "non commercial"
+}

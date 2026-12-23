@@ -1,0 +1,21 @@
+{
+  "headline@1a5b26bb": "Tensor.Art gratuit : crédits rechargés chaque jour (50/jour selon des retours) pour créer des images avec les modèles et LoRA communautaires SD et FLUX (filigrane signalé)",
+  "description@f3e08715": "Site de génération d’images qui, comme Civitai et SeaArt, exécute en ligne les modèles et LoRA des familles Stable Diffusion et FLUX publiés par les utilisateurs. Même en gratuit, des crédits se rechargent chaque jour. Le coût dépend du modèle, de la résolution et du nombre d’étapes.",
+  "models@ed3789b1": "Modèles et LoRA communautaires SD 1.5 · SDXL · FLUX (plus de 10 000)",
+  "quota@8582a1ed": "Crédits gratuits quotidiens (50 par jour selon la plupart des tests, 100 selon certains — chiffre officiel non vérifié). Coût par image variable selon le modèle, la résolution et le nombre d’étapes",
+  "reset@49979ba7": "Chaque jour (toutes les 24 heures selon des retours)",
+  "watermark@cf0a7c3d": "Filigrane visible (selon des retours)",
+  "commercialUse@f9d64b14": "Selon la licence de chaque modèle (selon des retours — c’est la licence du modèle, et non la plateforme, qui compte)",
+  "signup@99941d7a": "Inscription requise (sans carte bancaire)",
+  "korea@729f3f51": "Inconnu (aucune mention de restriction régionale)",
+  "notes@d3b3513a": "Selon des retours, en gratuit : résolution maximale 1536×1024, 1 à 2 tâches simultanées, images conservées 14 jours. Plaintes fréquentes de saturation aux heures de pointe. Pro à partir d’environ 9,90 $ par mois, 300 crédits par jour (selon des retours). Le site officiel bloque les robots (Cloudflare) et n’a pas pu être vérifié directement.",
+  "howTo@3296fbfc": "Inscrivez-vous sur tensor.art.",
+  "howTo@96d3e4b4": "Dans la liste des modèles, choisissez un checkpoint ou LoRA et cliquez sur « Run ».",
+  "howTo@7b60b4de": "Une résolution et un nombre d’étapes plus bas permettent davantage d’images avec les crédits du jour.",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@d04728b6": "modèles de la communauté",
+  "tags@1f20153a": "filigrane",
+  "source@191abbba": "Tensor.Art Review 2026 (aisotools — crédits gratuits renouvelés chaque jour, usage commercial selon la licence du modèle)",
+  "source@24999eed": "Tensor Art (Tools for Humans — 50 crédits gratuits par jour, remise à zéro toutes les 24 heures, filigrane en gratuit, 1536×1024 au maximum)"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@bbfc4407": "100 crédits par mois (+ jusqu’à 260 en bonus de connexion) → environ 3 à 12 modèles texturés, 10 téléchargements par mois",
+  "description@99bd7887": "L’un des principaux services de génération 3D : il crée des modèles à partir de texte ou d’images et gère textures, réparation automatique, rigging et animation. Les résultats gratuits sont sous licence CC BY 4.0 : l’usage commercial est possible en citant Meshy comme source. Attention, seuls les modèles créés avec Meshy 6 Lite sont téléchargeables gratuitement ; pour les modèles plus récents, l’aperçu est gratuit mais le téléchargement est payant.",
+  "quota@ddf0941b": "100 crédits par mois. D’après le guide officiel, maillage 20 + texture 10 = environ 30 crédits, soit environ 3 modèles texturés, ou environ 5 maillages seuls. D’après le tutoriel officiel, un bonus pour 5 jours de connexion d’affilée rapporte jusqu’à 260 crédits de plus tous les 30 jours (sans expiration)",
+  "reset@4b302fe4": "Chaque mois (le 1er à 00:00 UTC, sans report)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@c180efe2": "Autorisé (CC BY 4.0, mention de Meshy obligatoire ; la propriété privée est payante)",
+  "signup@7b8bc124": "E-mail ou compte Google (sans carte bancaire)",
+  "korea@8a9f6366": "Oui (aide disponible en coréen)",
+  "notes@bbba897d": "10 téléchargements par mois, uniquement pour les modèles générés avec Meshy 6 Lite. Ceux créés avec Meshy 6/7 nécessitent une offre payante. Priorité basse dans la file d’attente, API réservée aux offres payantes. Les animations ne consomment pas de crédits.",
+  "howTo@e43e0142": "Inscrivez-vous sur meshy.ai (sans carte bancaire).",
+  "howTo@3865a437": "Choisissez le modèle Meshy 6 Lite, puis générez avec Text to 3D ou Image to 3D.",
+  "howTo@410e0ca7": "Vérifiez le résultat et téléchargez-le en GLB, FBX, etc., dans la limite de 10 téléchargements par mois. Pour un usage commercial, citez Meshy comme source.",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@f722286b": "connexion requise",
+  "tags@0cef5a96": "commercial avec mention de la source",
+  "tags@e8b594b1": "téléchargements limités",
+  "tags@78e87a77": "disponible en coréen"
+}

@@ -1,0 +1,22 @@
+{
+  "platform@a3a4259f": "Magnific (ex-Freepik)",
+  "headline@7770f8b2": "Magnific (ex-Freepik) gratuit : jusqu’à environ 20 images par jour avec le modèle maison (Nano Banana, Seedream, etc. payants)",
+  "description@1afbab47": "En avril 2026, Freepik est devenu Magnific et a réuni banque de ressources et outils IA d’image, de vidéo et d’audio. Les offres payantes donnent accès à plus de 30 modèles (Nano Banana, Seedream, Flux, GPT Image, etc.), mais un compte gratuit n’utilise que le modèle maison (in-house) « Auto », en petite quantité chaque jour. Convient aux projets personnels mêlant ressources de stock et IA.",
+  "models@6a8f03a7": "Modèle d’image maison de Magnific (Auto)",
+  "models@a0013edb": "Mystic, etc.",
+  "quota@97b8082e": "Jusqu’à environ 20 images IA par jour avec le modèle maison + 10 téléchargements gratuits de ressources par jour",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@12ba1fbe": "Inconnu (mention de la source requise pour les ressources de stock)",
+  "commercialUse@8ecce5e0": "Interdit — usage personnel et non commercial uniquement, mention de la source requise",
+  "signup@7184cedc": "Compte gratuit (e-mail/Google, etc.), sans carte bancaire",
+  "korea@9614672b": "Oui",
+  "notes@8505e77e": "Réservés au payant : tous les modèles premium, dont Nano Banana Pro/2, Seedream, Flux, GPT Image et Kling. L’offre gratuite n’a pas de solde de crédits IA à utiliser librement ni d’achat possible. Au 2026-09-30, la page tarifaire officielle (magnific.com/pricing) n’affiche pas d’offre gratuite (Premium à partir de 20 $). L’aide officielle « How can I use the AI tools as a free user? » et plusieurs tests indiquent toutefois 20 images par jour avec le modèle maison en gratuit. freepik.com redirige vers magnific.com.",
+  "howTo@742fa570": "Allez sur magnific.com et créez un compte gratuit",
+  "howTo@a72adb50": "Dans AI Image Generator, laissez le modèle sur Auto (gratuit) et saisissez un prompt",
+  "howTo@f3f810a4": "Générez et téléchargez dans la limite quotidienne (environ 20 images)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@8b07f234": "non commercial uniquement",
+  "tags@0b70bbed": "modèle maison uniquement",
+  "source@0af20847": "Free AI Image Generator | Magnific (FAQ : quota quotidien de l’offre gratuite)"
+}

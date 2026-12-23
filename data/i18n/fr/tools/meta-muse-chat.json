@@ -1,0 +1,22 @@
+{
+  "headline@af158858": "Meta Muse gratuit : agent IA personnel, gratuit jusqu’à 100 millions (100M) de tokens par semaine (États-Unis et Canada uniquement, pas encore lancé en Corée)",
+  "description@3232e2e4": "Agent IA personnel lancé par Meta aux États-Unis le 2026-09-08 (étendu au Canada le 18/9). Chaque utilisateur reçoit un ordinateur virtuel dans le cloud (Muse Secure VM), et l’agent se charge de trier e-mails et agenda, réserver, acheter, comparer les prix ou remplir des formulaires. En trois semaines, il a atteint 3,4 millions de téléchargements et la première place de l’App Store américain. Toutes les fonctions sont ouvertes au niveau gratuit ; seule la quantité d’utilisation change.",
+  "models@88723466": "Muse (agent Meta AI)",
+  "quota@2149aa50": "100 millions (100M) de tokens gratuits par semaine (annonce de lancement de Zuckerberg : « free to use for up to 100M tokens per week »). Offres payantes selon la presse : Power 20 $/mois avec 500 millions de tokens par semaine, Maximum 100 $/mois avec 3 milliards. Certains médias ont parlé de « 1 million de tokens d’entrée par semaine », ce qui ne concorde pas avec la déclaration officielle",
+  "reset@a07c1033": "Chaque semaine",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@bdda7d2e": "Compte Meta (numéro de téléphone ou e-mail), 18 ans et plus",
+  "korea@2ad0eb66": "Non (États-Unis et Canada uniquement, aucune date de lancement ailleurs — les contournements signalés par VPN ou compte de boutique américaine risquent d’enfreindre les conditions)",
+  "notes@1d68baa6": "Accès : web sur muse.ai, applications iOS, Android et Mac, WhatsApp. L’envoi d’e-mails, les paiements, etc. demandent l’accord de l’utilisateur avant exécution. Un code d’invitation saisi après l’inscription donnerait des tokens en bonus (Gear Live). Les tarifs payants viennent de la presse, pas d’une grille officielle de Meta.",
+  "howTo@f848f7fc": "(États-Unis et Canada) Allez sur muse.ai ou installez l’application Muse",
+  "howTo@43a26e27": "Connectez-vous à un compte Meta par numéro de téléphone ou e-mail",
+  "howTo@a0213191": "Donnez un objectif ou une tâche dans le chat — paiements et envois d’e-mails ne sont exécutés qu’après votre accord",
+  "tags@475d33c7": "agent",
+  "tags@4ddfa9d5": "recharge hebdomadaire",
+  "tags@b0b434c9": "États-Unis uniquement",
+  "tags@e79610a4": "VPN nécessaire",
+  "tags@bff20dc3": "promo",
+  "source@e8e55cbb": "Meta Muse pricing 2026: free tier, token limits, paid plans (eesel, citant Zuckerberg)",
+  "source@4f938020": "Meta Muse AI gratuit (DC Inside, forum Bitcoin)"
+}

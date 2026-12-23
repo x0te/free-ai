@@ -1,0 +1,18 @@
+{
+  "headline@13404ea3": "MAI-Image-2.6-Flash → 5 images par jour sans connexion ; avec connexion, 15 générations rapides par jour, puis vitesse standard",
+  "description@5df54469": "Le générateur d’images gratuit de Microsoft. Il utilise automatiquement son propre modèle MAI-Image-2.6-Flash et fonctionne sans connexion. Avec connexion, 15 générations rapides par jour, puis on continue à la vitesse standard, plus lente.",
+  "quota@15b6a493": "5 images par jour au maximum sans connexion. Avec connexion, 15 générations rapides par jour, puis passage automatique à la vitesse standard (limitation possible à la discrétion de Microsoft)",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@74888dd2": "Sans connexion, filigrane visible « Made with AI ». Avec connexion, désactivable dans les paramètres",
+  "commercialUse@a2c4310a": "Selon des retours, les conditions d’Image Creator prévoient en principe un usage personnel et non commercial (à vérifier)",
+  "signup@148f1a8d": "Sans connexion (importer ou retoucher une image exige un compte Microsoft personnel ; comptes professionnels et scolaires exclus)",
+  "korea@8a9f6366": "Oui (aide disponible en coréen)",
+  "notes@22c09787": "Le 2026-12-23, nous avons vérifié nous-mêmes que 4 images étaient générées sans connexion. Pas de choix du modèle. Images conservées 90 jours au maximum. Les points Rewards permettent d’augmenter les générations rapides.",
+  "howTo@8357420b": "Sur bing.com/images/create, saisissez un prompt et cliquez sur Generate (sans connexion)",
+  "howTo@354bd8e1": "Pour en créer davantage ou retoucher une image importée, connectez-vous avec un compte Microsoft personnel",
+  "howTo@815eb6a7": "Téléchargez le résultat voulu",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@78e87a77": "disponible en coréen",
+  "source@9e677599": "Aide de Bing Image Creator"
+}

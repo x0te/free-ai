@@ -1,0 +1,20 @@
+{
+  "platform@772b6882": "Google Search, mode IA",
+  "headline@81e1d0e8": "Nano Banana → jusqu’à 25 images gratuites par 24 heures dans le mode IA de Google Search",
+  "description@9095c005": "Avec la fonction « Create Images » du mode IA de Google Search, on crée des images depuis la barre de recherche et on les retouche en discutant. C’est l’un des rares services d’images de Google dont la limite gratuite est chiffrée, ce qui permet de s’organiser. Prompts en coréen acceptés.",
+  "models@9a8b4c86": "Nano Banana 2.1 (intégré au mode IA selon la presse)",
+  "quota@eded85cd": "Jusqu’à 25 images par 24 heures sans abonnement Google AI (AI Plus 50, Pro 100, Ultra 1 000)",
+  "reset@039612f8": "Chaque jour (24 heures glissantes)",
+  "watermark@9474985a": "SynthID (invisible), semble-t-il. L’aide ne mentionne pas de filigrane visible",
+  "commercialUse@de90e090": "Utilisable dans le cadre des conditions de Google (pas de restriction commerciale explicite)",
+  "signup@c6621f8e": "Compte Google personnel géré par vous-même (18 ans et plus)",
+  "korea@ca731dc9": "Oui (la Corée du Sud figure parmi les pays et le coréen parmi les langues pris en charge)",
+  "notes@946bf96c": "Selon l’aide, Nano Banana Pro n’est accessible aux utilisateurs gratuits qu’aux États-Unis. La demande d’image dans la barre de recherche ordinaire ne fonctionne qu’en anglais, tandis que le menu « Create Images » du mode IA accepte aussi le coréen. La limite peut changer selon la demande (20 images auparavant → 25 aujourd’hui). Selon la presse (Search Engine Roundtable, etc.), Nano Banana 2.1, sorti le 2026-10-06, a été intégré au mode IA ; Google n’ayant pas publié de nouvelle limite gratuite, nous gardons les 25 images de l’aide officielle.",
+  "howTo@6604e2f8": "Ouvrez le mode IA sur google.com (connecté à un compte Google personnel)",
+  "howTo@18097d33": "Bouton + à gauche du champ de saisie → choisissez « Create Images »",
+  "howTo@f93504c6": "Saisissez un prompt ou importez une image à modifier",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@644d2689": "limite publiée"
+}

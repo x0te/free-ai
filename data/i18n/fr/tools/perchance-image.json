@@ -1,0 +1,19 @@
+{
+  "headline@39626a91": "Perchance : gratuit et totalement illimité, sans connexion ni crédits (modèle Chroma de la famille Flux, selon des retours)",
+  "description@ac24b56a": "Un générateur « vraiment illimité » : sans connexion, sans crédits quotidiens et sans filigrane, il produit plusieurs images d’un coup en quelques secondes. La qualité n’égale pas celle des derniers modèles commerciaux, mais il est parfait pour esquisser des idées ou créer des personnages en série, et figure toujours dans les listes de recommandations gratuites de 2026.",
+  "models@b08d8c46": "Chroma (fondé sur FLUX.1 Schnell, selon la communauté)",
+  "quota@3b3f9cf9": "Illimité — ni crédits quotidiens ni limite de nombre, génération par lots",
+  "reset@98a1bf67": "illimité",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d142f9a4": "Inconnu (non précisé)",
+  "signup@596d88e9": "Sans connexion",
+  "korea@9614672b": "Oui",
+  "notes@d5653f6d": "Selon la communauté (Lemmy de Perchance), le plugin officiel text-to-image utilise Chroma, un modèle ouvert fondé sur Flux Schnell. Qualité inférieure aux modèles récents comme Nano Banana ou Seedream. Résolution limitée (environ 512×768 selon des retours). Financé par la publicité. Le moteur peut différer selon les pages de générateurs créées par la communauté.",
+  "howTo@4ddff566": "Allez sur perchance.org/ai-text-to-image-generator",
+  "howTo@aae9190c": "Saisissez un prompt et choisissez un style",
+  "howTo@d8e4c5e2": "Cliquez sur le bouton de génération autant de fois que vous voulez — sans limite",
+  "tags@98a1bf67": "illimité",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@8103e666": "sans filigrane",
+  "tags@65bf675a": "modèle ouvert"
+}

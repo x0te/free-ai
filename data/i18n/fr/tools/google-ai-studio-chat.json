@@ -1,0 +1,21 @@
+{
+  "headline@048e1e79": "Google AI Studio : gratuit jusqu’à Gemini 3.8 Flash, contexte de 1 million de tokens",
+  "description@19b87dce": "Outil web de Google pour les développeurs, qui permet de tester directement les modèles Gemini dans un chat et même de créer des applications. Selon la grille officielle, « l’utilisation d’AI Studio est gratuite dans toutes les régions disponibles ». Gemini 3.8 Flash (le Flash le plus intelligent, contexte de 1 million de tokens), sorti en version finale le 2 septembre 2026, 3.7 Flash, sorti le 13 août, 3.6 Flash et 3.5 Flash-Lite ont tous un niveau gratuit dans l’API. Ses atouts : un contexte bien plus long que l’application Gemini (32K en gratuit) et des réglages fins comme la température ou le prompt système.",
+  "quota@973620c9": "Utilisation d’AI Studio gratuite. Niveau gratuit dans l’API pour Gemini 3.8 Flash, 3.7 Flash, 3.6 Flash et 3.5 Flash-Lite (limites de requêtes par minute et par jour visibles dans AI Studio, selon le compte). Pas de niveau gratuit pour Gemini 3.1 Pro Preview",
+  "reset@0eab1ce4": "Chaque jour (pour la limite de requêtes quotidienne)",
+  "watermark@acb4a24f": "Aucun (sortie texte)",
+  "commercialUse@fc32ca03": "Autorisé (dans le respect des conditions de l’API Gemini) — mais au niveau gratuit, entrées et sorties peuvent servir à améliorer les produits Google",
+  "signup@116943e5": "Compte Google",
+  "korea@9614672b": "Oui",
+  "notes@ed845d3e": "Entrée limitée à 1 048 576 tokens pour Gemini 3.8 Flash. Depuis le 2026-09-18, la famille Gemini 2.5 est réservée aux utilisateurs existants (3.5 Flash-Lite ou 3.8 Flash conseillés pour les nouveaux projets). Les modèles Pro et de génération d’images n’ont pas de niveau gratuit et peuvent exiger un compte de facturation. L’ancrage Google Search offre 5 000 utilisations gratuites par mois au niveau payant. Des frais sont possibles si une application partagée appelle l’API ou lors d’un déploiement sur Cloud Run.",
+  "howTo@b2015b0e": "Allez sur aistudio.google.com et connectez-vous avec un compte Google",
+  "howTo@0503acda": "Dans Chat (Playground), choisissez le modèle Gemini 3.8 Flash",
+  "howTo@fc6acf25": "Discutez en réglant les instructions système, la température, etc.",
+  "howTo@d58c22c5": "Au besoin, obtenez une clé API gratuite avec « Get API key »",
+  "tags@05d7919e": "pour développeurs",
+  "tags@5969679d": "contexte long",
+  "tags@ab3558e4": "API gratuite",
+  "tags@f722286b": "connexion requise",
+  "source@2d1d4f66": "Gemini API release notes (2026-09-02 Gemini 3.8 Flash GA, 2026-08-13 3.7 Flash GA, 2026-09-18 accès à 2.5 limité)",
+  "source@ecf69044": "Utiliser Google AI Studio : créer des applications et sites avec Gemini - blog Junyiappa (en coréen)"
+}

@@ -1,0 +1,17 @@
+{
+  "headline@7822e320": "100 crédits une fois à l’inscription → environ 12 conversions image→3D avec TRELLIS (environ 3 à 4 avec Hunyuan 3D 3.1)",
+  "description@d682051c": "Outil d’assets de jeu qui crée des modèles 3D en GLB dans le navigateur, à partir d’images ou de texte. Chaque nouveau compte reçoit une seule fois 100 crédits de départ, sans carte bancaire selon le site. Le coût dépend du modèle ; le moins cher, TRELLIS, consomme 8 crédits.",
+  "quota@87ef8206": "100 crédits de départ pour un nouveau compte (une fois). TRELLIS, le moins cher, à 8 crédits → environ 12 générations ; Hunyuan 3D 3.1, environ 3 à 4 (les chiffres varient selon les articles du blog). Pas de recharge mensuelle ; sans expiration selon le site",
+  "reset@6cb80b53": "Une fois à l’inscription",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@d54e9764": "Inscription avec Google ou e-mail (lien magique), sans carte bancaire",
+  "korea@775af4dc": "Inconnu (aucune restriction d’accès mentionnée)",
+  "notes@17f6ab56": "Les informations viennent presque uniquement du blog du site : vérifiez vous-même le nombre de crédits et de modèles après l’inscription.",
+  "howTo@087fde8f": "Ouvrez l’outil de génération 3D sur sorceress.games et inscrivez-vous.",
+  "howTo@74f8e2d8": "Importez une image ou écrivez un prompt, puis choisissez un modèle (TRELLIS, etc.).",
+  "howTo@8496e7f4": "Téléchargez le fichier GLB obtenu.",
+  "tags@ab3364e8": "une seule fois",
+  "tags@f722286b": "connexion requise",
+  "source@b68685d5": "Sorceress — Free AI 3D Model Generator (blog officiel)"
+}

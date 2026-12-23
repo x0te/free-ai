@@ -1,0 +1,22 @@
+{
+  "headline@f48e6e68": "DeepSeek gratuit : V4.1-Flash et V4-Pro sans abonnement sur le web et l’application (limite quotidienne non communiquée)",
+  "description@c6103a68": "Chatbot de l’entreprise chinoise DeepSeek, utilisable sur le web et l’application avec un simple compte, sans abonnement. La version finale de DeepSeek-V4-Pro a été déployée le 13 août 2026, puis une nouvelle version de V4.1-Flash (1214) le 14 décembre, dans l’application, sur le web et dans l’API. Le raisonnement (DeepThink) et la recherche web s’activent à la demande ; il excelle en mathématiques et en code.",
+  "quota@9d906b85": "Gratuit (aucun abonnement web ou application). Limite quotidienne non communiquée — en cas d’affluence, attente possible avec le message « serveur occupé »",
+  "reset@d088a045": "Illimité (limite officielle non communiquée)",
+  "watermark@acb4a24f": "Aucun (sortie texte)",
+  "commercialUse@1507b4d2": "Inconnu (conditions de DeepSeek à vérifier, droit chinois)",
+  "signup@9788d8ae": "E-mail/numéro de téléphone/compte Google",
+  "korea@144daaac": "Oui (téléchargement rétabli dans les boutiques d’applications coréennes après l’examen de l’autorité coréenne de protection des données en 2025)",
+  "notes@85c10445": "La politique de confidentialité indique que les serveurs sont en Chine — évitez les données professionnelles ou personnelles sensibles et désactivez de préférence « améliorer le modèle pour tous » dans les paramètres. L’API est payante.",
+  "howTo@63c6d93d": "Allez sur chat.deepseek.com ou installez l’application DeepSeek",
+  "howTo@66a52006": "Inscrivez-vous par e-mail ou avec un compte Google",
+  "howTo@2c64ba88": "Activez au besoin « DeepThink » (raisonnement) ou « Search » (recherche web), puis posez votre question",
+  "howTo@534c56b7": "Désactivez dans les paramètres l’utilisation de vos données pour l’entraînement",
+  "tags@c01ff744": "entièrement gratuit",
+  "tags@a0dc6c24": "mode raisonnement",
+  "tags@f722286b": "connexion requise",
+  "tags@b80fc6fd": "prudence avec les données",
+  "tags@78e87a77": "disponible en coréen",
+  "source@01f85a51": "DeepSeek API Docs - Change Log (V4.1-Flash-1214 sur le web, l’application et l’API)",
+  "source@5f005c8e": "DeepSeek : étendue de l’accès gratuit et traitement des données - blog Junyiappa (en coréen)"
+}

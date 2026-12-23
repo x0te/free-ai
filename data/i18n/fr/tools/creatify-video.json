@@ -1,0 +1,21 @@
+{
+  "headline@23e03d1c": "Creatify : 10 crédits par mois avec un compte gratuit → 2 publicités de 15 secondes avec avatar IA par mois (ou 20 publicités en image), filigrane",
+  "description@f186b2a1": "Service spécialisé dans la vidéo publicitaire : donnez un lien produit ou une image, et le script, l’avatar IA et le montage sont créés automatiquement. L’offre gratuite donne aussi 10 crédits par mois, avec 300 acteurs IA et 40 modèles publicitaires. Les vidéos obtenues portent un filigrane.",
+  "models@51beb8af": "Avatars IA Creatify (300 acteurs IA)",
+  "models@ae335a97": "10 modèles IA premium (liste non communiquée)",
+  "quota@53555f93": "10 crédits par mois. Officiel : 2 publicités vidéo au maximum ou 20 en image. Vidéos avec avatar et publicités vidéo : 5 crédits par tranche de 15 secondes (arrondi supérieur) → 2 vidéos de 15 secondes. 300 acteurs IA, 10 modèles IA premium, 40 modèles publicitaires",
+  "reset@70f97ae6": "Chaque mois (crédits non utilisés valables 2 mois)",
+  "watermark@a7775146": "Filigrane visible (officiel : filigrane sur les vidéos rendues avec l’offre gratuite)",
+  "commercialUse@6f4e47cc": "Inconnu (la FAQ dit que « les créations appartiennent à l’utilisateur », sans mention propre à l’offre gratuite)",
+  "signup@31db3bd8": "Création de compte",
+  "korea@d27e7347": "Inconnu",
+  "notes@318c72ca": "Les retouches manuelles d’une vidéo déjà exportée (sous-titres, coupes) sont gratuites et illimitées ; seule la régénération par IA coûte des crédits. Les crédits gratuits ne sont pas transférés vers une offre payante. Payant à partir de 55 crédits par mois.",
+  "howTo@a81447b4": "Inscrivez-vous sur creatify.ai (10 crédits par mois)",
+  "howTo@f69dc98f": "Indiquez l’URL d’un produit ou une image, puis choisissez un acteur IA et un modèle",
+  "howTo@46e396b2": "Restez sous 15 secondes, lancez le rendu, puis téléchargez (avec filigrane)",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@1f20153a": "filigrane",
+  "tags@27eeb981": "avatar",
+  "tags@caada8b3": "peu de crédits",
+  "tags@f722286b": "connexion requise"
+}

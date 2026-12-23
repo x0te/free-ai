@@ -1,0 +1,19 @@
+{
+  "headline@d012b4c0": "MiniMax Music 3 (Hugging Face) : démo gratuite d’un modèle ouvert, chansons jusqu’à 5 minutes",
+  "description@802eb31b": "Démo officielle de MiniMax-Music3, modèle de composition à poids ouverts publié le 13 août 2026 par l’entreprise chinoise MiniMax. À partir de paroles et d’une description, il produit un morceau complet jusqu’à 5 minutes (stéréo 32kHz), composé, arrangé et mixé. Dès sa sortie, des dizaines de Spaces dérivés sont apparus dans la communauté.",
+  "quota@700eb390": "Quota Hugging Face ZeroGPU : 2 minutes de GPU par jour sans connexion, 5 minutes avec un compte gratuit (quelques morceaux par jour selon la durée)",
+  "reset@501bd4c9": "Chaque jour (remise à zéro 24 heures après la première utilisation du GPU)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@59c1d92f": "Autorisé sous conditions — MiniMax-Music3 Community License : mention « MiniMax-Music3 » dans les produits commerciaux, autorisation distincte au-delà de 20 millions de dollars de chiffre d’affaires annuel, obligation de signaler le contenu créé par IA",
+  "signup@6e868ec8": "Sans connexion (quota plus élevé avec connexion)",
+  "korea@682514db": "Oui (qualité des paroles en coréen non vérifiée)",
+  "notes@1ab2d926": "Exemples surtout en anglais et en chinois. Le site MiniMax Audio (minimax.io/audio/music) propose aussi Music-3.0 avec 10 000 crédits gratuits par mois (environ 33 morceaux, partagés avec la synthèse vocale) ; voir la fiche distincte. L’API MiniMax Music pour développeurs est indiquée comme arrêtée. En local, environ 24 Go de VRAM (8 Go possibles avec déchargement).",
+  "howTo@ece49d20": "Allez sur huggingface.co/spaces/MiniMaxAI/MiniMax-Music3",
+  "howTo@fafde92c": "Saisissez les paroles et la description du style (genre, tempo, voix)",
+  "howTo@d6e2bf72": "Écoutez le résultat et téléchargez-le en WAV",
+  "tags@15a0c464": "open source",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@5c8cae84": "chansons avec voix",
+  "tags@88400991": "nouveau",
+  "tags@90913dad": "commercial sous conditions"
+}

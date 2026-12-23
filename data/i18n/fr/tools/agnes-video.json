@@ -1,0 +1,15 @@
+{
+  "headline@9d63ea1a": "API gratuite d’Agnes AI : appels gratuits au modèle vidéo Agnes Video 2.5 Flash (Free API officielle, limite non communiquée)",
+  "description@06307a9f": "Modèle de génération vidéo inclus dans l’API gratuite d’Agnes AI. Il est présenté avec un choix 720P/1080P et la génération synchronisée du son. Selon la presse, la vidéo est la plus limitée, à environ 2 appels par minute ; il s’agit d’une API pour développeurs.",
+  "quota@d2dc02de": "Proposé dans la Free API officielle (aucun chiffre sur les pages publiques ; environ 2 par minute pour le modèle précédent selon la presse)",
+  "reset@6b431acc": "Inconnu (limite non communiquée)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@867a67cd": "Inconnu (conditions à vérifier)",
+  "signup@94e447d7": "Clé API délivrée après inscription (e-mail, etc.), sans carte bancaire (selon la presse)",
+  "korea@da671b4c": "Inconnu (aucune restriction d’accès signalée)",
+  "notes@9fe3a4f4": "Le 2026-12-23, la page d’accueil officielle affichait un menu Free API regroupant texte, image et vidéo. Limites et conditions ne sont visibles qu’après connexion et n’ont pas été vérifiées. API pour développeurs, sans interface de chat.",
+  "howTo@f742607a": "Inscrivez-vous sur platform.agnes-ai.com et créez une clé API",
+  "howTo@bd020885": "Vérifiez dans la console les modèles gratuits et leurs limites, puis appelez l’API",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@f722286b": "connexion requise"
+}

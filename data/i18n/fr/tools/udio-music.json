@@ -1,0 +1,20 @@
+{
+  "headline@0382ff81": "Udio gratuit : 10 crédits par jour (100 par mois au maximum) ≈ environ 3 morceaux par jour au maximum, mais aucun téléchargement",
+  "description@110d9be1": "Service de composition IA longtemps rival de Suno pour la qualité audio et l’expressivité des voix. Après ses accords avec Universal Music (UMG) en octobre 2025 et Warner Music en novembre, il a bloqué tous les téléchargements (audio, vidéo, pistes) et évolue vers un service fermé sous licence (« walled garden »). Il ne sert plus qu’à esquisser des idées en créant et écoutant sur le site.",
+  "quota@90699a01": "10 crédits par jour, 100 par mois au maximum (sans report), 3 morceaux par jour au maximum (2 minutes 10), 4 simultanés",
+  "reset@589ca016": "Chaque jour (plafond de 100 crédits par mois)",
+  "watermark@e0bc7d0b": "Inconnu (filigrane inaudible et empreinte numérique prévus selon la presse)",
+  "commercialUse@f45ba038": "Interdit — ni extraction de fichiers ni publication externe, quelle que soit l’offre",
+  "signup@70c4f3ad": "Compte requis (Google, etc.)",
+  "korea@9614672b": "Oui",
+  "notes@240fc729": "Téléchargements désactivés pour toutes les offres depuis le 2025-10-29 (rouverts 48 heures en novembre 2025, puis de nouveau bloqués) ; en septembre 2026, aucune reprise prévue. La nouvelle plateforme sous licence (application mobile « Starstruck » selon la presse) est attendue en 2026, elle aussi sans téléchargement. Procès en cours avec Sony Music.",
+  "howTo@482d4c97": "Allez sur udio.com et connectez-vous",
+  "howTo@8a20a08e": "Saisissez un prompt ou des paroles pour créer un morceau",
+  "howTo@e8c7f882": "Écoute et partage sur le site uniquement (pas de téléchargement)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@5c8cae84": "chansons avec voix",
+  "tags@d17511f4": "téléchargement impossible",
+  "tags@c18759b8": "usage commercial interdit",
+  "tags@f722286b": "connexion requise",
+  "source@6d5fa22b": "Tarifs Udio"
+}

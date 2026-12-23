@@ -1,0 +1,23 @@
+{
+  "headline@c0d8c6df": "ChatGPT gratuit : conversations texte illimitées avec GPT-5.6 Luna + bouton Think, mais publicités sous les réponses, y compris en Corée",
+  "description@213d9c50": "Le chatbot IA généraliste le plus utilisé. Depuis le 6 août 2026, GPT-5.6 Luna est le modèle par défaut des utilisateurs gratuits et Go : la limite de messages a disparu pour les conversations texte ordinaires, et le bouton « Think » permet une réflexion plus longue sur les questions difficiles. GPT-6 Luna, sorti le 22 septembre, est accessible aux utilisateurs gratuits dans l’application de bureau. Les outils (envoi de fichiers, images, voix, etc.) gardent leurs propres limites.",
+  "models@17ddb247": "GPT-6 Luna (application de bureau)",
+  "quota@3a0f62e8": "Conversations texte illimitées (avec dispositif anti-abus), raisonnement renforcé possible avec le bouton Think. Limites distinctes pour les outils : fichiers, images, voix, analyse de données (pour les images, environ 2 à 3 par jour selon la communauté)",
+  "reset@9cf71104": "Texte illimité / limites des outils sur fenêtre glissante (imprécis)",
+  "watermark@acb4a24f": "Aucun (sortie texte)",
+  "commercialUse@7d5687ac": "Selon les conditions d’OpenAI, les droits sur les résultats reviennent à l’utilisateur, usage commercial possible (sous réserve des conditions et règles)",
+  "signup@0283a3d6": "Utilisable sans connexion de façon limitée ; le texte illimité et Luna sont réservés aux comptes gratuits connectés (e-mail/Google/Apple/Microsoft)",
+  "korea@4c16e314": "Oui (disponible en coréen)",
+  "notes@c78129dc": "Depuis le 19 juin 2026, en Corée aussi, des publicités « Sponsored » en format carte s’affichent sous les réponses pour les adultes connectés des offres gratuite et Go. Le modèle payant GPT-5.6 Sol et le curseur de raisonnement nécessitent Plus ou plus. GPT-6 Luna n’est proposé aux comptes gratuits que dans l’application de bureau.",
+  "howTo@ae2787e0": "Allez sur chatgpt.com ou installez l’application mobile ou de bureau",
+  "howTo@48829194": "Connectez-vous avec un compte gratuit (nécessaire pour les conversations texte illimitées)",
+  "howTo@57d75afa": "Pour les questions difficiles, activez le bouton « Think » du champ de saisie",
+  "howTo@5b84767c": "Pour essayer GPT-6 Luna, sélectionnez le modèle dans l’application de bureau ChatGPT",
+  "tags@e5f6eb94": "texte illimité",
+  "tags@f7081dc8": "avec publicité",
+  "tags@2acd491f": "connexion conseillée",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@a0dc6c24": "mode raisonnement",
+  "source@31ce0947": "OpenAI lance la publicité dans ChatGPT en Corée… pour les offres gratuite et Go - Asia Economy (en coréen)",
+  "source@fffef16b": "Étendue de l’accès gratuit illimité à ChatGPT et conditions publicitaires - blog Junyiappa (en coréen)"
+}

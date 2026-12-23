@@ -1,0 +1,21 @@
+{
+  "headline@bfc48b08": "Gratuit → 5 000 complétions par mois + usage limité de l’agent (modèle Auto uniquement, file d’attente normale)",
+  "description@cea7afe9": "IDE IA de ByteDance fondé sur VS Code, avec chat, agents et un mode de développement autonome, SOLO. L’offre gratuite comprend 5 000 complétions par mois, une utilisation limitée de l’agent et 2 tâches cloud simultanées. Depuis le passage, en février 2026, à quatre offres fondées sur les tokens, le gratuit est limité au mode Auto, sans choix du modèle.",
+  "models@a457a40b": "Mode Auto",
+  "quota@c1963b61": "5 000 complétions par mois + utilisation mensuelle « limitée » (coût en tokens converti en dollars, chiffre non communiqué), 2 tâches cloud simultanées",
+  "reset@6154acb5": "Chaque mois",
+  "watermark@5207bb2a": "Sans objet (génération de code)",
+  "commercialUse@3832d435": "Inconnu (pas d’interdiction explicite)",
+  "signup@5ca6a33a": "E-mail, compte Google ou GitHub",
+  "korea@9614672b": "Oui",
+  "notes@4f6d127f": "Les requêtes gratuites passent par la file normale (Standard), avec attente aux heures de pointe. Pas de choix du modèle (mode Auto uniquement). Selon la documentation officielle, le mode TraeCode SOLO est réservé au payant. La version chinoise (trae.cn) est distincte, centrée sur des modèles chinois, et fonctionnerait avec des points de présence quotidienne (200→150) (V2EX, 2026-09). La communauté s’inquiète de la collecte de données et de la politique de confidentialité",
+  "howTo@9bedc010": "Téléchargez l’IDE sur trae.ai",
+  "howTo@fcbc03b9": "Créez un compte, puis importez vos réglages VS Code",
+  "howTo@32fd15bf": "Confiez une tâche en mode chat/Builder (mode SOLO réservé au payant)",
+  "tags@56772507": "éditeur IA",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@e10b8589": "complétion",
+  "tags@e1cef8bc": "file d’attente",
+  "tags@f722286b": "connexion requise",
+  "source@169bf8e1": "有没有可能，AI 始于 token，也止于 token（信任） (V2EX, avis sur les points de présence de Trae)"
+}

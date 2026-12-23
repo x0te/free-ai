@@ -1,0 +1,21 @@
+{
+  "headline@d0ad76be": "Gratuit → 5 crédits par jour (30 par mois au maximum) + 20 crédits Cloud par mois, publication gratuite sur lovable.app",
+  "description@d21ba210": "Un créateur d’applications emblématique du vibe coding : on crée une application web en discutant et on la publie aussitôt. Il met en place d’un coup le frontend, la connexion et la base de données (Lovable Cloud), et exporte le code vers GitHub. Les crédits gratuits étant peu nombreux, il sert plutôt à valider une idée ou à essayer qu’à créer un vrai produit.",
+  "models@088d4ff1": "Agent Lovable",
+  "quota@0b27623a": "5 crédits de build par jour (30 par mois au maximum), 20 crédits Cloud par mois, 4 crédits par mois pour les fonctions IA dans l’application. Corriger plusieurs fois une même fonction consomme 3 à 4 crédits",
+  "reset@cb276c4f": "Chaque jour (minuit UTC, 9 h heure de Corée) / arrêt pour le reste du mois une fois 30 crédits atteints",
+  "watermark@60191f01": "Badge Lovable sur les applications publiées",
+  "commercialUse@3832d435": "Inconnu (pas d’interdiction explicite)",
+  "signup@5ca6a33a": "E-mail, compte Google ou GitHub",
+  "korea@9614672b": "Oui",
+  "notes@bb329368": "En gratuit, ni achat de crédits ni domaine personnalisé. Avec le plafond de 30 crédits par mois, un usage quotidien les épuise en général le 6e jour",
+  "howTo@0a627192": "Allez sur lovable.dev et inscrivez-vous",
+  "howTo@8b08d4bb": "Décrivez l’application voulue dans le champ de la page d’accueil",
+  "howTo@fa512759": "Vérifiez l’aperçu, modifiez, puis publiez avec Publish sur une adresse lovable.app",
+  "tags@93c03f6f": "création d’applications",
+  "tags@cc0bedc6": "vibe coding",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@5ebdfb92": "publication gratuite",
+  "tags@a2a9b53f": "badge",
+  "tags@f722286b": "connexion requise"
+}

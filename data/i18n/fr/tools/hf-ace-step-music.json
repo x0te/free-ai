@@ -1,0 +1,21 @@
+{
+  "headline@7000a90b": "ACE-Step 1.5 (Hugging Face) : gratuit même sans connexion, morceaux jusqu’à 10 minutes, licence MIT",
+  "description@1702f954": "Démo gratuite officielle du modèle de musique open source ACE-Step 1.5. À partir de paroles et de tags de style, il crée des chansons dans plus de 50 langues, assez vite pour essayer plusieurs morceaux dans le quota GPU. Un modèle XL plus grand (4B) a été ajouté en avril, et l’interface web officielle (acemusic.ai) est aussi annoncée gratuite.",
+  "quota@f5e036f7": "Quota Hugging Face ZeroGPU : 2 minutes de GPU par jour sans connexion, 5 minutes avec un compte gratuit (modèle rapide : plusieurs morceaux possibles, selon la durée et les réglages)",
+  "reset@501bd4c9": "Chaque jour (remise à zéro 24 heures après la première utilisation du GPU)",
+  "watermark@caeb2d9b": "Aucun (modèle open source, aucune mention de filigrane)",
+  "commercialUse@d89980f0": "Autorisé — licence MIT (il est toutefois conseillé de vérifier l’originalité du résultat et de signaler l’usage de l’IA)",
+  "signup@6e868ec8": "Sans connexion (quota plus élevé avec connexion)",
+  "korea@9614672b": "Oui",
+  "notes@8911378e": "Durée de 10 secondes à 10 minutes. File d’attente en cas d’affluence. En local, 4 Go (quantifié) à 12 Go de VRAM ou plus conseillés. Le README présente l’interface web acemusic.ai comme « 100 % gratuite ».",
+  "howTo@533fd931": "Allez sur huggingface.co/spaces/ACE-Music/Ace-Step-v1.5 (quota plus élevé en vous connectant à Hugging Face)",
+  "howTo@6c83d6e6": "Saisissez les tags de style (genre, instruments, ambiance), les paroles et la durée",
+  "howTo@e970c09a": "Cliquez sur Generate Music, puis écoutez et enregistrez l’audio",
+  "tags@15a0c464": "open source",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@d7998a8a": "usage commercial autorisé",
+  "tags@5c8cae84": "chansons avec voix",
+  "tags@840ed9fa": "recharge quotidienne",
+  "source@f5419926": "ACE-Step v1.5 Space (officiel)",
+  "source@5cb68197": "Spaces ZeroGPU - Hugging Face Docs (quotas des utilisateurs)"
+}

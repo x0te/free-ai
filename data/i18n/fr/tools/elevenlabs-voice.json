@@ -1,0 +1,21 @@
+{
+  "headline@e6cbcaa4": "Compte gratuit → 10 000 crédits par mois (1 caractère = 1 crédit) ≈ environ 10 minutes de voix, Eleven v4 aussi en gratuit (coréen pris en charge)",
+  "description@46e2220b": "La plateforme vocale IA la plus utilisée : même l’offre gratuite donne accès à Eleven v3, modèle très expressif. Outre le TTS, un seul compte permet d’essayer la transcription, les effets sonores, le Voice Design (créer une voix à partir d’un prompt) et les projets Studio. Le coréen est pris en charge par Eleven v3 (plus de 70 langues) comme par Multilingual v2.",
+  "quota@939567e0": "10 000 crédits par mois (TTS : 1 caractère = 1 crédit → environ 10 minutes). 3 projets Studio, bibliothèque de voix de base. Eleven v4, sorti le 2026-09-28, est utilisable avec un compte gratuit (blog officiel : « Create a free account to start generating with Eleven v4 »)",
+  "reset@10e06f46": "Chaque mois (cycle de facturation, sans report en gratuit)",
+  "watermark@9aeef228": "Aucun filigrane visible/audible (mais mention d’ElevenLabs obligatoire)",
+  "commercialUse@12881eb7": "Interdit — pas de licence commerciale en gratuit, mention de la source (ElevenLabs) obligatoire",
+  "signup@b67a530a": "E-mail ou compte Google",
+  "korea@6986342c": "Oui (Eleven v4 et v3 multilingues, coréen compris ; plus de 90 langues pour v4)",
+  "notes@82260b99": "Clonage de voix instantané/professionnel à partir des offres payantes. Qualité 128 kbps/44.1 kHz. Caractères maximum par requête : 10 000 pour Eleven v4, 5 000 pour Eleven v3. L’API puise dans les mêmes crédits mensuels. Le bonus de lancement v4 (usage v4 non décompté jusqu’à 2 fois, crédits triplés jusqu’au 12/10) est réservé aux offres payantes à partir de Creator.",
+  "howTo@605167df": "Inscrivez-vous gratuitement sur elevenlabs.io (compte Google accepté)",
+  "howTo@3344c879": "Dans le menu de gauche, ouvrez Text to Speech, puis choisissez le modèle Eleven v4 (ou v3)",
+  "howTo@dbd15898": "Saisissez un script en coréen → choisissez une voix → générez, puis téléchargez le MP3",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@f722286b": "connexion requise",
+  "tags@4af0e691": "non commercial",
+  "tags@57174d3d": "mention de la source",
+  "source@6d3a5ab6": "ElevenLabs semble désormais seul en tête (DC Inside, forum créateurs)",
+  "source@defa4868": "ElevenLabs Models (limites de caractères et langues d’Eleven v4)"
+}

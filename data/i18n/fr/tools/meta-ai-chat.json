@@ -1,0 +1,18 @@
+{
+  "headline@d0310a6f": "Meta AI gratuit : le nouveau modèle maison Muse Spark remplace Llama, utilisation de base gratuite (le payant augmente les limites)",
+  "description@3414e890": "Assistant IA de Meta, disponible dans Instagram, WhatsApp et Messenger ainsi que dans une application et un site dédiés (meta.ai). En 2026, Muse Spark, le nouveau modèle de Meta Superintelligence Labs (présenté en avril, v1.1 finale en juillet), a remplacé Llama 4. Le chat texte et la génération d’images sont gratuits de base. Les fonctions lourdes de création et de raisonnement sont limitées, et un abonnement payant augmente ces limites.",
+  "quota@13b982ca": "Limite de base gratuite pour le texte et les images (chiffres non communiqués). L’abonnement payant (7,99 $/19,99 $ par mois selon des retours) augmente l’utilisation mensuelle",
+  "reset@d27e7347": "Inconnu",
+  "watermark@cb926fa5": "Aucun (sortie texte) / mention IA sur les images générées",
+  "commercialUse@4abf57ec": "Inconnu (conditions de Meta AI à vérifier)",
+  "signup@6c726b58": "Compte Meta (Facebook/Instagram)",
+  "korea@e117c6a7": "Inconnu (le coréen fait partie des langues prises en charge, mais un lancement officiel en Corée n’est pas confirmé — restriction régionale possible)",
+  "notes@9c7c3f0c": "Disponible dans un nombre limité de pays : le menu peut ne pas apparaître avec un compte coréen. Limites et tarifs tirés d’un wiki communautaire, à vérifier.",
+  "howTo@2c4522d1": "Allez sur meta.ai ou installez l’application Meta AI",
+  "howTo@7bf64e49": "Connectez-vous avec un compte Meta (Facebook/Instagram)",
+  "howTo@5b1a00c2": "Écrivez votre message ou générez une image avec « Créer une image »",
+  "tags@f722286b": "connexion requise",
+  "tags@7eb2e059": "génération d’images",
+  "tags@a3a7251d": "restriction régionale possible",
+  "source@23a2da92": "Meta AI - Namuwiki (en coréen)"
+}

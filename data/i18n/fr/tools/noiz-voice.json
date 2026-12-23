@@ -1,0 +1,20 @@
+{
+  "headline@a6f41eb9": "Noiz AI : 2 000 crédits par jour (selon des retours) ≈ environ 2 minutes de TTS par jour + clonage de voix en 3 secondes, non commercial",
+  "description@5cd38267": "Service vocal IA proposant TTS expressif, clonage de voix à partir de 3 secondes, création de voix et doublage vidéo. Il permet aussi de créer des chansons avec YuE2, ainsi que des images et vidéos IA. Les comptes gratuits fonctionneraient avec des crédits rechargés chaque jour.",
+  "quota@2ea19ac2": "2 000 crédits par jour (selon des annuaires de logiciels externes ; la grille officielle ne donne aucun chiffre gratuit). D’après l’offre officielle Lite, 100 000 crédits ≈ environ 100 minutes d’audio → 2 000 crédits ≈ environ 2 minutes par jour. 1 000 caractères par génération, 3 clonages de voix par mois (selon des retours)",
+  "reset@f277628d": "Chaque jour (selon des retours)",
+  "watermark@fe2137e2": "Inconnu (export d’images et de vidéos sans filigrane à partir de Pro)",
+  "commercialUse@fe2d1960": "Interdit — selon la grille officielle, usage commercial réservé à Pro (14,25 $/mois) et Ultra",
+  "signup@27855c4c": "Compte e-mail/réseau social",
+  "korea@4a496a58": "Inconnu (TTS multilingue ; interface en anglais, chinois, japonais et espagnol)",
+  "notes@7859c0f6": "La démo gratuite a une limite sur la page et se poursuit dans l’éditeur TTS. La FAQ officielle distingue crédits « daily » et « monthly », mais la quantité gratuite n’apparaît pas sur la page.",
+  "howTo@2b7f855a": "Inscrivez-vous sur noiz.ai",
+  "howTo@8cc64a1d": "Dans Text-to-Speech, choisissez une voix (ou clonez-en une avec 3 secondes d’échantillon), puis saisissez un texte",
+  "howTo@682e7307": "Téléchargez le résultat (crédits rechargés chaque jour)",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@4af0e691": "non commercial",
+  "tags@3a17b2f2": "clonage de voix",
+  "tags@89aec3a8": "informations contradictoires",
+  "source@5265ac7f": "Noiz AI Pricing (Lite 100,000 Credits ≈ 100 min audio, usage commercial avec Pro et Ultra)"
+}

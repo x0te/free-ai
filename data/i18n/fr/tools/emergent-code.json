@@ -1,0 +1,23 @@
+{
+  "headline@b4c15d93": "Emergent gratuit : 10 crédits par mois pour un aperçu de la création d’applications web et mobiles (selon des avis, une application simple coûte 50 crédits ou plus)",
+  "description@e545411b": "Créateur d’applications à agents qui réalise des applications web et mobiles à partir d’un prompt. L’offre gratuite comprend toutes les fonctions essentielles et l’intégration de LLM, mais seulement 10 crédits par mois : de quoi faire de petites modifications et des essais. L’hébergement de projets privés et l’achat de crédits commencent avec les offres payantes.",
+  "models@34553dc8": "Utilisation automatique de modèles avancés (officiel : « Instant access to the most advanced models »)",
+  "quota@f86a5a8d": "10 crédits par mois. Selon des avis : 25 à 40 crédits pour une fonction de connexion, 35 à 60 pour Stripe, 50 à 100 ou plus pour une application simple. Pas d’achat de crédits supplémentaires en gratuit",
+  "reset@6154acb5": "Chaque mois",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@bbe59bd5": "Inscription à un compte Emergent, sans carte bancaire (selon des retours)",
+  "korea@aaa54200": "Semble possible",
+  "notes@582ced03": "Hébergement de projets privés à partir de Standard (20 $/mois, 100 crédits). Selon un tiers, garder une application déployée coûte 50 crédits par mois. La consommation élevée rend difficile la création gratuite d’une application complète.",
+  "howTo@1daaf915": "Inscrivez-vous sur emergent.sh",
+  "howTo@1b61aaac": "Décrivez l’application voulue dans un prompt",
+  "howTo@55bf6e53": "Demandez de petites modifications en surveillant vos crédits",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@93c03f6f": "création d’applications",
+  "tags@cc0bedc6": "vibe coding",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@f722286b": "connexion requise",
+  "tags@bca8fb9f": "limite basse",
+  "source@8a10cdc7": "Emergent Free Plan 2026 (CostBench : sans carte bancaire, avis sur la consommation de crédits)",
+  "source@1e9fc212": "Emergent AI review (Preuve, crédits gratuits remis à zéro chaque mois)"
+}

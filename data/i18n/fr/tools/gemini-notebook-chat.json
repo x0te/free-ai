@@ -1,0 +1,21 @@
+{
+  "platform@9df45036": "Gemini Notebook (ex-NotebookLM)",
+  "headline@88227f2a": "Gemini Notebook (ex-NotebookLM) gratuit : 50 questions et 3 résumés audio par jour, 10 Deep Research par mois",
+  "description@094d8f5c": "Carnet de recherche IA : importez vos sources (PDF, Google Docs, liens web, YouTube) et il répond uniquement à partir d’elles, avec citations. Le 16 juillet 2026, NotebookLM a été renommé « Gemini Notebook » (notebooklm.google.com → notebook.google.com). Il crée gratuitement des résumés audio façon podcast, résumés vidéo, cartes mentales, rapports, fiches de révision, infographies et diapositives.",
+  "quota@7309dbaa": "100 carnets, 50 sources par carnet, 50 questions par jour, 3 résumés audio par jour, 3 résumés vidéo par jour, 10 rapports par jour, 10 jeux de fiches par jour, 10 Deep Research par mois ; infographies et diapositives limitées",
+  "reset@f927cf3f": "Chaque jour (Deep Research : chaque mois)",
+  "watermark@acb4a24f": "Aucun (sortie texte)",
+  "commercialUse@cb3be371": "Selon les conditions de Google, aucune revendication de propriété sur le contenu généré — vérifiez séparément les droits d’auteur des documents importés",
+  "signup@116943e5": "Compte Google",
+  "korea@a31d9a9d": "Oui (résumés audio disponibles en coréen)",
+  "notes@34b2b0ed": "Dans un carnet, les réponses s’appuient uniquement sur les sources importées. Si vous ouvrez le carnet dans l’application Gemini, des résultats web peuvent s’y mêler. Limites au moins 2 fois plus élevées avec les offres payantes (AI Plus/Pro/Ultra).",
+  "howTo@21e8843c": "Allez sur notebook.google.com et connectez-vous avec un compte Google",
+  "howTo@4f2d4502": "Créez un carnet → ajoutez des sources (PDF, liens, YouTube, etc.)",
+  "howTo@d779204d": "Posez vos questions dans le chat ou créez un résumé audio/vidéo ou un rapport dans le Studio",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@bdd66869": "fondé sur vos sources",
+  "tags@b8333e10": "résumé audio",
+  "tags@da94025f": "changement de nom",
+  "tags@78e87a77": "disponible en coréen",
+  "source@25a7b605": "Utiliser Gemini Notebook - blog Junyiappa (en coréen)"
+}

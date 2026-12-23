@@ -1,0 +1,23 @@
+{
+  "headline@aefc913f": "Kilo Code gratuit : Auto Free (kilo-auto/free) dirige automatiquement vers un modèle gratuit, sans carte bancaire, dans VS Code, JetBrains et la CLI (limité par le débit des fournisseurs)",
+  "description@6f8783b9": "Agent de code IA open source (extensions VS Code et JetBrains, CLI) qui propose des modèles gratuits via sa propre passerelle. L’option gratuite par défaut, Auto Free, répartit les requêtes entre les modèles gratuits disponibles ; en cherchant « free » dans le sélecteur, on peut aussi en choisir un précis. Les modèles payants demandent des crédits.",
+  "models@08edec41": "Auto Free (kilo-auto/free, routage automatique vers les modèles gratuits)",
+  "models@9bec3ec4": "Modèles marqués (free) dans le sélecteur",
+  "models@60b75e51": "Passage possible par les points d’accès gratuits NVIDIA (famille Nemotron)",
+  "models@5ff53a1b": "Step 5 Preview (gratuit environ 1 semaine à partir du 9/10 selon la presse)",
+  "quota@ef756fcb": "Auto Free et les modèles marqués (free) sont sans frais. Aucun chiffre officiel d’utilisation ; le débit des fournisseurs peut limiter (environ 200 requêtes par heure selon un décompte tiers). Pour un usage entièrement gratuit, il faut régler un modèle gratuit aux trois endroits : chat de l’agent, complétion et tâches de fond (pour la complétion, en saisissant une clé gratuite Mistral Codestral)",
+  "reset@56d9c7c8": "Inconnu (limite de débit)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@4002bd39": "Compte Kilo (e-mail, Google, GitHub, Apple, etc.), sans carte bancaire (pour les modèles gratuits)",
+  "korea@9614672b": "Oui",
+  "notes@a0602bbd": "Avis officiel : Auto Free peut transmettre vos données à des fournisseurs qui conservent prompts et réponses ou s’en servent pour améliorer leur service ; évitez les informations personnelles ou confidentielles. Les points d’accès NVIDIA sont destinés aux essais et l’utilisation y est enregistrée. La liste des modèles gratuits change souvent. L’ancien « bonus de 20 $ au premier achat de crédits » a disparu de la documentation récente.",
+  "howTo@5999ab96": "Installez l’extension Kilo Code dans VS Code ou JetBrains (ou Kilo CLI)",
+  "howTo@71d0bcf5": "Connectez-vous avec un compte Kilo",
+  "howTo@708b99e3": "Choisissez Auto Free comme modèle, ou cherchez « free » pour en sélectionner un gratuit",
+  "tags@c70ebcad": "sans carte bancaire",
+  "tags@15a0c464": "open source",
+  "tags@0250bcd8": "agent de code",
+  "tags@f722286b": "connexion requise",
+  "source@6c112007": "Setting up - Kilo Docs (modes de connexion)"
+}

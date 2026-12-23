@@ -1,0 +1,18 @@
+{
+  "headline@d718c207": "Application YouTube → vidéos gratuites de 10 secondes au maximum avec Gemini Omni Flash (limite quotidienne officielle non communiquée, quelques-unes par jour selon des retours)",
+  "description@d0a77e66": "« Remix with Gemini » dans YouTube Shorts et l’application YouTube Create permettent d’utiliser sans surcoût la génération vidéo Gemini Omni Flash. À partir de texte, de photos ou de la voix, on crée un clip de 10 secondes à publier aussitôt en Short ; dans YouTube Create, on peut aussi conserver le fichier.",
+  "quota@18a46974": "Gratuit (limite quotidienne officielle non communiquée, quelques fois par jour pour les utilisateurs gratuits selon des retours)",
+  "reset@259c6588": "Inconnu (quotidien, suppose-t-on)",
+  "watermark@e7d5a307": "SynthID (invisible) + indication d’origine C2PA",
+  "commercialUse@30651ab8": "Inconnu (conditions d’utilisation de YouTube applicables)",
+  "signup@1884d7e6": "Compte Google/YouTube (18 ans et plus)",
+  "korea@ae9128ca": "Inconnu (déploiement progressif limité à certaines régions)",
+  "notes@b06c6897": "Application mobile uniquement, clips de 10 secondes au maximum (au lancement), génération en une fois seulement : retouche conversationnelle et édition audio désactivées. Déploiement progressif après l’annonce à I/O le 2026-05-19.",
+  "howTo@009ca4dc": "Dans l’application mobile YouTube, « + » → créer un Short (ou ouvrez l’application YouTube Create)",
+  "howTo@707919b7": "Dans les outils de création, choisissez « Remix with Gemini »",
+  "howTo@4551f51f": "Saisissez un texte, une photo ou une voix, puis générez — clip de 10 secondes prêt en environ 20 à 40 secondes",
+  "tags@c01ff744": "entièrement gratuit",
+  "tags@e8d02e2a": "mobile",
+  "tags@71cd76d8": "10 secondes",
+  "tags@f722286b": "connexion requise"
+}

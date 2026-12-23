@@ -1,0 +1,23 @@
+{
+  "headline@0e512f1d": "Compte gratuit → quelques vidéos de 6 secondes avec les crédits d’essai uniques à l’inscription (environ 200, expirant en 3 jours selon des retours). Les crédits quotidiens gratuits semblent avoir disparu",
+  "description@b7646e43": "Service de génération vidéo de MiniMax, qui propose depuis le 2026-07-31 le nouveau modèle MiniMax H3, produisant image et son en une fois. Il offrait autrefois des crédits quotidiens, mais la colonne gratuite de la grille n’indique plus que des « crédits d’essai uniques » : de quoi tester quelques vidéos juste après l’inscription. Les résultats gratuits portent un filigrane, et l’usage commercial exige un abonnement.",
+  "quota@2e9f4ba9": "Crédits d’essai une fois à l’inscription (colonne gratuite de la grille officielle : « One-time trial credits », quantité non communiquée). Environ 200 crédits expirant 3 jours après l’inscription selon des retours → environ 4 à 8 vidéos de test (chiffres rapportés)",
+  "reset@b4ea7276": "Une fois à l’inscription (selon des retours : expiration en 3 jours)",
+  "watermark@363e6088": "Filigrane visible",
+  "commercialUse@c51295ff": "Interdit (usage commercial réservé aux résultats téléchargés pendant un abonnement payant)",
+  "signup@b67a530a": "E-mail ou compte Google",
+  "korea@59b4226e": "Oui (application présente sur l’App Store coréen)",
+  "notes@be54ddc8": "Les crédits de connexion quotidienne auraient été supprimés à l’été 2025. Un comparateur (CostBench) indique encore « crédits quotidiens gratuits (3 à 5 par jour) », mais les tests d’août-septembre 2026 ne trouvent dans la grille que les crédits d’essai uniques. En gratuit : 768p, 6 secondes, file la plus lente. MiniMax H3 s’affiche par défaut, mais on ignore s’il est utilisable avec les crédits d’essai et à quel coût. Des crédits sont parfois offerts lors d’opérations (sondages, etc.). Page d’accueil officielle au 2026-12-23 : « crédits gratuits pour les nouveaux inscrits », « 3 000 crédits en téléchargeant l’application MiniMax Design » (utilisation sur le site vidéo non vérifiée).",
+  "howTo@f31a2cf4": "Allez sur hailuoai.video ou installez l’application Hailuo AI et connectez-vous (les crédits d’essai expirent en quelques jours : utilisez-les vite)",
+  "howTo@e448ef32": "Video → choisissez texte/image→vidéo, avec une durée courte et une basse résolution",
+  "howTo@0f059b12": "Générez, puis téléchargez le fichier avec filigrane",
+  "tags@1f6871f8": "bonus d’inscription",
+  "tags@1f20153a": "filigrane",
+  "tags@f722286b": "connexion requise",
+  "tags@c18759b8": "usage commercial interdit",
+  "tags@cb3da7f9": "application disponible",
+  "source@ec9c6453": "Hailuo AI Review: Pricing, Credits, and H3 Access - Kingy AI (colonne gratuite « One-time trial credits », revérifié le 2026-09-20)",
+  "source@5b590c4e": "Hailuo AI Free Credits Expired? - Atlas Cloud (200 crédits à l’inscription, expiration en 3 jours)",
+  "source@5e51fb18": "Hailuo AI Paid Plans - Age of LLMs (suppression des crédits de connexion quotidienne à l’été 2025)",
+  "source@e8577cc3": "Site officiel de Hailuo AI (MiniMax H3 LIVE NOW)"
+}

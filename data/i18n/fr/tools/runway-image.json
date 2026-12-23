@@ -1,0 +1,21 @@
+{
+  "headline@8be5781d": "Runway gratuit : 125 crédits une fois à l’inscription → environ 6 images Nano Banana Pro en 2K (20 crédits par image, selon des retours) — en gratuit, la vidéo serait bloquée et seules les images fonctionneraient",
+  "description@781f34fb": "Création d’images avec l’offre gratuite de Runway, connu pour ses outils vidéo IA. L’inscription donne une seule fois 125 crédits, sans expiration. Depuis août 2026, la grille officielle ne liste plus les modèles gratuits mais une formule générale ; un test ultérieur rapporte qu’un compte gratuit pouvait créer des images Nano Banana Pro, tandis que la vidéo demandait une offre supérieure.",
+  "models@c3bb2c2b": "Nano Banana Pro (selon des retours)",
+  "models@4433a698": "Gen-4 Image · Gen-4 Image Turbo (accès gratuit inconnu)",
+  "quota@1a2d78ef": "125 crédits une fois à l’inscription (officiel, sans expiration ni recharge). Selon un test (2026-08) : 20 crédits par image Nano Banana Pro 2K → environ 6 images. D’après la grille officielle, Gen-4 Image 1080p coûte 8 crédits (→ environ 15 images) et Gen-4 Image Turbo 2 crédits (→ environ 62 images), mais leur accès en gratuit n’est pas vérifié",
+  "reset@db2aad42": "Une fois à l’inscription (sans expiration ni recharge)",
+  "watermark@44e522ee": "Inconnu (selon un test, pas de filigrane sur l’aperçu 2K. Dans la grille officielle, « sans filigrane » relève de l’offre payante Standard)",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@b67a530a": "E-mail ou compte Google",
+  "korea@9614672b": "Oui",
+  "notes@426be1cc": "Le 2026-08-05, la liste des modèles gratuits de la grille officielle (Gen-4 Turbo, Gen-4 Text-to-Image, Gemini 3 Pro, etc.) a été remplacée par « A selection of generative creative models » (suivi pricingsaas). Un test du même mois signale que la vidéo Seedance 2 était bloquée avec « offre Standard requise ». Certains comptes afficheraient 500 crédits : fiez-vous au solde de votre compte. 5 Go de stockage.",
+  "howTo@a47d7e36": "Inscrivez-vous sur runway.com (125 crédits offerts).",
+  "howTo@667a7db1": "Dans l’outil de génération d’images, choisissez un modèle disponible et vérifiez son coût en crédits.",
+  "howTo@b52b1447": "Une fois les crédits épuisés, il faut une offre payante.",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@f722286b": "connexion requise",
+  "tags@adf47889": "multimodèle",
+  "source@32a324c3": "Tarifs Runway",
+  "source@993c8d68": "Runway Free Plan 2026: It Makes Images, Not Video (Marc Andrews, test Nano Banana Pro 2K à 20 crédits)"
+}

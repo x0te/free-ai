@@ -1,0 +1,19 @@
+{
+  "headline@400a7a6c": "Krea gratuit : 100 unités par jour → 50 images Krea 2 Turbo, environ 31 Z-Image ou environ 30 Flux.1 Dev par jour (Nano Banana et Seedream payants)",
+  "description@7919a9ef": "Outil créatif connu pour sa génération en temps réel : l’image change à mesure que l’on tape ou dessine. L’offre gratuite comprend le nouveau modèle maison Krea 2, les modèles en temps réel, l’agent, un petit entraînement LoRA et l’agrandissement 2K.",
+  "models@2412e77b": "Krea Realtime (génération en temps réel)",
+  "quota@a180cc06": "100 unités de calcul par jour. Production quotidienne gratuite selon la grille officielle (en consacrant tout à un seul modèle) : Krea 2 Turbo 50 images, Z Image environ 31, Flux.1 Dev environ 30, Flux 2 Klein environ 25, Flux.1 Krea environ 22, Krea 1 environ 18, Krea 2 Medium 11, Qwen Image environ 11, Qwen Image 2512 environ 7, Flux Kontext Dev 6, Wan 2.2 Image environ 6, Flux 2 et Krea 2 Large 5. Et aussi, par jour : Realtime 900 images, Edit 33, Enhancer 4, 3D 2 modèles",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@20d40e63": "Interdit (licence commerciale avec les offres payantes)",
+  "signup@e267dc65": "E-mail, Google, etc. (sans carte bancaire)",
+  "korea@9614672b": "Oui",
+  "notes@7be455ad": "Les modèles API commerciaux (Nano Banana toutes versions, Seedream, GPT Image/ChatGPT Image, Flux Pro/Max, Ideogram, Recraft, Qwen Image 2.1/3, etc.) ont une case vide dans la colonne gratuite : ils sont réservés au payant. Accès « Limited » aux modèles image, vidéo, 3D et synchronisation labiale, 1 génération à la fois, 1 entraînement LoRA par jour (50 images au maximum). Nodes, App Builder et licence commerciale payants.",
+  "howTo@acac1b31": "Inscrivez-vous sur krea.ai (sans carte bancaire)",
+  "howTo@5fcb2331": "Dans Image, choisissez un modèle gratuit (Krea 2 Turbo, Flux.1 Dev, Z Image, etc.) — la consommation d’unités varie selon le modèle",
+  "howTo@35f1e1d9": "Saisissez un prompt et générez ; le canevas en temps réel se trouve dans le menu Realtime",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@2e9d4f82": "génération en temps réel",
+  "tags@4af0e691": "non commercial"
+}

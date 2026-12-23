@@ -1,0 +1,19 @@
+{
+  "headline@4000881a": "Voix IA illimitée en gratuit — plus de 80 langues (coréen compris), plus de 400 voix, 10 minutes au maximum par génération",
+  "description@3cef201a": "L’éditeur vidéo de Microsoft dans le navigateur, dont l’offre gratuite inclut sans limite la synthèse vocale (voix off IA). Plusieurs voix coréennes fondées sur Azure sont proposées, pratiques pour ajouter une narration pendant le montage. Export gratuit en 1080p sans filigrane.",
+  "models@5e523809": "Microsoft Neural TTS (fondé sur Azure)",
+  "quota@e5c4d0ba": "Synthèse vocale IA gratuite et illimitée (10 minutes au maximum par voix, limite de caractères selon la langue)",
+  "reset@98a1bf67": "illimité",
+  "watermark@a60e9d20": "Aucun (export gratuit en 1080p sans filigrane)",
+  "commercialUse@1d036819": "Inconnu (conditions de Clipchamp à vérifier)",
+  "signup@8fe9672f": "Compte Microsoft (personnel/professionnel)",
+  "korea@5aaec8fb": "Oui (voix coréennes proposées)",
+  "notes@3ab89b6c": "Aussi inclus dans Windows 11. Pour la voix seule, exportez en audio. Vitesse et hauteur réglables.",
+  "howTo@b942c15f": "Allez sur app.clipchamp.com (ou dans l’application Clipchamp de Windows), puis connectez-vous avec un compte Microsoft",
+  "howTo@bcc6696a": "Créez une vidéo → à gauche, « 녹음 및 만들기 » (enregistrer et créer) → « 텍스트 음성 변환 » (synthèse vocale)",
+  "howTo@7055ce1d": "Choisissez le coréen et une voix → saisissez un texte → ajoutez à la timeline, puis exportez",
+  "tags@98a1bf67": "illimité",
+  "tags@78e87a77": "disponible en coréen",
+  "tags@f722286b": "connexion requise",
+  "tags@8103e666": "sans filigrane"
+}

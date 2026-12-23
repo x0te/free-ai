@@ -1,0 +1,19 @@
+{
+  "headline@c0f56d56": "Stable Audio 3 (Hugging Face) : démo gratuite de musiques de fond sans voix et d’effets sonores, usage commercial possible à petite échelle",
+  "description@1c4e3c93": "Démo officielle de la famille Stable Audio 3.0 (entraînée sur des données sous licence et CC), publiée par Stability AI le 20 mai 2026, avec les modèles Medium et Small Music pour la musique et Small SFX pour les effets sonores. Pas de voix chantée, mais un bon choix pour les instrumentaux et effets de vidéos, jeux et podcasts.",
+  "quota@90b626a0": "Quota Hugging Face ZeroGPU : 2 minutes de GPU par jour sans connexion, 5 minutes avec un compte gratuit",
+  "reset@501bd4c9": "Chaque jour (remise à zéro 24 heures après la première utilisation du GPU)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@c37c1932": "Autorisé sous conditions — Stability AI Community License : usage commercial possible pour les particuliers et entreprises de moins de 1 million de dollars de chiffre d’affaires annuel",
+  "signup@6e868ec8": "Sans connexion (quota plus élevé avec connexion)",
+  "korea@9614672b": "Oui",
+  "notes@2ad9e995": "Ni voix ni paroles (instrumental et effets sonores uniquement). Small : environ 2 minutes au maximum ; Medium : 6 minutes 20 secondes. Le site officiel stableaudio.com a lui aussi une offre gratuite : sa FAQ tarifaire précise que « l’offre gratuite se renouvelle le 1er de chaque mois » (nombre de crédits absent de la grille, 50 par mois selon des tests).",
+  "howTo@61a24d32": "Allez sur huggingface.co/spaces/stabilityai/stable-audio-3",
+  "howTo@61d5cf73": "Choisissez un modèle (Medium / Small Music / Small SFX), puis saisissez un prompt en anglais et la durée",
+  "howTo@a7bb1b7a": "Écoutez l’audio et téléchargez-le",
+  "tags@15a0c464": "open source",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@d711948d": "instrumental",
+  "tags@9c24201a": "effets sonores",
+  "tags@90913dad": "commercial sous conditions"
+}

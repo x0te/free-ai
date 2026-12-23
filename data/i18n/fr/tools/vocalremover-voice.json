@@ -1,0 +1,18 @@
+{
+  "headline@338f2505": "Gratuit sans connexion — sépare une chanson en voix (a cappella) et accompagnement en environ 10 secondes",
+  "description@ef8890f6": "Importez un fichier audio : l’IA sépare la voix et l’accompagnement en deux pistes, karaoké et a cappella. Utilisable dans le navigateur sans inscription ni paiement, avec d’autres outils audio gratuits : changement de tonalité, détection du BPM et de la tonalité, découpe, assemblage. Utile pour préparer reprises IA et remix ou retirer le fond sonore avant un doublage.",
+  "models@1a7bdbc5": "Séparation de sources par IA",
+  "quota@460e360c": "Gratuit (aucun chiffre officiel, financé par les dons)",
+  "reset@98a1bf67": "illimité",
+  "watermark@7b5e0ecf": "Aucun (inconnu)",
+  "commercialUse@18c3645c": "Aucune restriction connue pour l’outil lui-même — les droits d’auteur du morceau d’origine restent à respecter",
+  "signup@596d88e9": "Sans connexion",
+  "korea@9614672b": "Oui",
+  "notes@86710618": "Environ 10 secondes de traitement en général. Séparation détaillée (batterie, basse, etc.) dans le menu Splitter. Taille maximale des fichiers et autres détails non documentés.",
+  "howTo@b47fa08a": "Allez sur vocalremover.org (sans inscription)",
+  "howTo@9256bb77": "Importez un morceau avec Browse my files",
+  "howTo@aa414919": "Préécoutez les pistes voix/accompagnement séparées, puis téléchargez-les",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@98a1bf67": "illimité",
+  "tags@cf53fdf7": "séparation des pistes"
+}

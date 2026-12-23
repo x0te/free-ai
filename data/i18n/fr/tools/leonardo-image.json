@@ -1,0 +1,19 @@
+{
+  "headline@74fd6725": "Lucid, Phoenix, etc. → 150 tokens par jour avec un compte Leonardo.Ai gratuit",
+  "description@aa7ab86d": "Plateforme de génération d’images rachetée par Canva. On y choisit entre modèles maison (Lucid Origin, Phoenix, etc.) et externes, avec de nombreux outils : références de personnage et de style, entraînement de modèles, agrandissement, suppression d’arrière-plan. Très appréciée pour les assets de jeu et l’illustration.",
+  "models@11d71a0d": "Modèles externes comme Nano Banana",
+  "quota@cfdacade": "150 tokens rapides par jour (la consommation dépend du modèle, de la résolution et du nombre d’images : pas de nombre fixe)",
+  "reset@6b1cfdef": "Chaque jour",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@e984043e": "Même les utilisateurs gratuits reçoivent une licence d’usage commercial non exclusive. Leonardo garde toutefois un droit d’utilisation sur les images, qui sont publiques",
+  "signup@4c0ca447": "E-mail, Google, Apple, etc.",
+  "korea@9614672b": "Oui",
+  "notes@8afd7da5": "L’offre gratuite n’a ni report de tokens, ni recharge payante, ni génération Relaxed (lente et illimitée). Les modèles externes comme Nano Banana, GPT-Image et Seedream consomment plus de tokens. Les images gratuites sont visibles par la communauté.",
+  "howTo@c20f36a9": "Inscrivez-vous sur leonardo.ai et ouvrez l’application",
+  "howTo@e435964c": "Dans Image Generation, choisissez le modèle (ex. : Lucid Origin), le nombre d’images et la résolution (coût en tokens affiché)",
+  "howTo@88f8b248": "Saisissez un prompt, générez, puis agrandissez ou retouchez au besoin",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@f722286b": "connexion requise",
+  "tags@d7998a8a": "usage commercial autorisé",
+  "tags@ef1fda17": "galerie publique"
+}
