@@ -1,6 +1,6 @@
 {
-  "headline@fe9e6825": "DeepSeek free: V4-Pro on web and app, a completely free chatbot with no paid plans at all",
-  "description@7a2d2c60": "A chatbot by China's DeepSeek. The web and app versions have no payment button or plans, so an account is all you need to use the latest model. The official release of DeepSeek-V4-Pro reached the app, web and API on August 13, 2026, and the multimodal V4.1-Flash was released through the API on September 10. You can switch reasoning (DeepThink) and web search on and off, and it is strong at math and coding questions.",
+  "headline@f48e6e68": "DeepSeek free: chat with V4.1-Flash and V4-Pro on web and app with no plan (daily limit not published)",
+  "description@c6103a68": "A chatbot by China's DeepSeek. An account is all you need to use it on web and app, with no plan. The official release of DeepSeek-V4-Pro reached the app, web and API on August 13, 2026, and a new version of V4.1-Flash (1214) on December 14. You can switch reasoning (DeepThink) and web search on and off, and it is strong at math and coding questions.",
   "quota@9d906b85": "Free (no plans on web or app). The daily limit is not officially published — you may see a \"server busy\" wait at busy times",
   "reset@d088a045": "Unlimited (official limit not published)",
   "watermark@acb4a24f": "None (text output)",
@@ -17,5 +17,6 @@
   "tags@f722286b": "login required",
   "tags@b80fc6fd": "data caution",
   "tags@78e87a77": "Korean supported",
+  "source@01f85a51": "DeepSeek API Docs - Change Log (V4.1-Flash-1214 applied to web, app and API)",
   "source@5f005c8e": "DeepSeek overview: free use and data handling - Juniappa Blog (Korean)"
 }

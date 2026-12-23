@@ -13,6 +13,7 @@
 | `marble-3d` | 2027-01-08 종료 예정, 새 계정을 받지 않음 |
 | `rovo-dev-code` | 단독 제품을 끝낸다는 안내가 나옴 |
 | `meta-muse-chat` | 미국·캐나다에서만 쓸 수 있음 |
+| `sea-lion-chat`, `typhoon-chat`, `clod-chat`, `publicai-chat`, `bria-image`, `free-ai-site-chat`, `free-ai-site-image`, `free-ai-site-music`, `free-ai-site-voice` | 2026-12-23에 새로 넣은 항목이라 아직 찍지 않음 |
 
 무료가 끝난 항목(`status: "ended"`)은 가이드 파일이 있어도 화면에 나오지 않는다. `ai21-chat`, `google-jules-code`, `ideogram-image`, `reve-image`, `soundful-music`은 파일도 없다.
 

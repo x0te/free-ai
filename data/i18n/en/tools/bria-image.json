@@ -1,0 +1,19 @@
+{
+  "headline@cdc51a5c": "Free plan with 100 generations (one time only) → about 100 Fibo images, no card registration",
+  "description@c56c068d": "A developer platform for Fibo, an image model that Israel's Bria trained only on licensed data. You call image generation, editing and background removal through an API, SDK or MCP. The free plan lets you try all features up to 100 times.",
+  "quota@a5c19b94": "100 free generations in total (API calls). 10 requests a minute",
+  "reset@150832e1": "Once at sign-up (no mention of a monthly refill)",
+  "watermark@eb4512e8": "No mention of a visible mark. Includes C2PA data and an invisible watermark",
+  "commercialUse@746ac7f4": "Unknown (the pricing table does not state commercial use terms for the free plan)",
+  "signup@9fa2a19b": "Account required, no card needed",
+  "korea@b8dfedec": "Unknown (no statement on availability in Korea)",
+  "notes@5094662a": "The 100 covers all calls combined, including image generation and editing. Requests are queued, so it may be slower than paid plans.",
+  "howTo@ba544f10": "Sign up with Try for free at bria.ai/pricing",
+  "howTo@df5c1bb5": "Create an API token in the Bria Console",
+  "howTo@cf698e94": "Put the token in the Quickstart example from the docs and call image/generate",
+  "tags@1cec932f": "sign-up credits",
+  "tags@c70ebcad": "no card needed",
+  "source@80e0f6cb": "Bria pricing",
+  "source@a8d354fa": "Bria developer docs",
+  "source@8683d820": "Bria rate limits"
+}

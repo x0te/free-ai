@@ -1,0 +1,20 @@
+{
+  "headline@71375eac": "Free API: 50 requests and 200,000 tokens a day → Gemma 4 31B and others (no card needed)",
+  "description@4bd32eea": "An API run by LOD Technologies in Vancouver, Canada, that calls many models with one key. Text models marked as free can be used every day without a card.",
+  "quota@7af3a36b": "50 requests and 200,000 tokens a day across all free text models (per team)",
+  "reset@99a3db5b": "Daily (00:00 UTC = 9 a.m. Korea time)",
+  "watermark@f1a3a907": "Not applicable",
+  "commercialUse@d27e7347": "Unknown",
+  "signup@11152770": "CLōD account (no card needed)",
+  "korea@d27e7347": "Unknown",
+  "notes@ef1dc16e": "Up to 8,000 input tokens and 2,000 output tokens per free request. Anything larger is billed as paid use. In the model list on 2026-12-23, only 3 text models were marked as free. The free models may change.",
+  "howTo@d3eaea97": "Create a free account at clod.io.",
+  "howTo@baaea581": "Create an API key in the dashboard.",
+  "howTo@cae926d5": "Pick the name of a model marked Free at app.clod.io/models and call it at api.clod.io/v1.",
+  "tags@05d7919e": "for developers",
+  "tags@840ed9fa": "daily refill",
+  "tags@c70ebcad": "no card needed",
+  "source@2a0df6f2": "CLōD Free usage docs (official)",
+  "source@7842a4fe": "CLōD free API guide (official)",
+  "source@80a4e420": "GitHub: awesome-free-llm-apis (list of free LLM APIs)"
+}

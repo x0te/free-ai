@@ -1,0 +1,5833 @@
+[
+  {
+    "name": "디지털투데이",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.digitaltoday.co.kr/rss/allArticle.xml",
+    "home": "https://www.digitaltoday.co.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 7/50건"
+  },
+  {
+    "name": "전자신문",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://rss.etnews.com/Section901.xml",
+    "home": "https://www.etnews.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 9/30건"
+  },
+  {
+    "name": "전자신문 AI",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://rss.etnews.com/04046.xml",
+    "home": "https://www.etnews.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 34/50건"
+  },
+  {
+    "name": "블로터",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.bloter.net/rss/allArticle.xml",
+    "home": "https://www.bloter.net/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "AI타임스",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.aitimes.com/rss/allArticle.xml",
+    "home": "https://www.aitimes.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 32/50건"
+  },
+  {
+    "name": "인공지능신문",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.aitimes.kr/rss/allArticle.xml",
+    "home": "https://www.aitimes.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 44/50건"
+  },
+  {
+    "name": "한국경제 IT",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.hankyung.com/feed/it",
+    "home": "https://www.hankyung.com/it",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 404 (자동 접속 확인 화면 등). 확인 때 AI 제목 7/50건"
+  },
+  {
+    "name": "플래텀",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://platum.kr/feed",
+    "home": "https://platum.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 11/30건"
+  },
+  {
+    "name": "매일경제 IT",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.mk.co.kr/rss/50300009/",
+    "home": "https://www.mk.co.kr/news/it/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "서울경제 IT",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.sedaily.com/rss/it",
+    "home": "https://www.sedaily.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 16/50건"
+  },
+  {
+    "name": "루리웹 PC 뉴스",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://bbs.ruliweb.com/news/board/1003/rss",
+    "home": "https://bbs.ruliweb.com/news/board/1003",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "루리웹 핫딜",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://bbs.ruliweb.com/market/board/1020/rss",
+    "home": "https://bbs.ruliweb.com/market/board/1020",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "요즘IT",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://yozm.wishket.com/magazine/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "피드에 날짜가 없음. 확인 때 AI 제목 16/30건. GitHub Actions 에서는 막힘 (HTTP 405)"
+  },
+  {
+    "name": "뽐뿌 쿠폰게시판",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.ppomppu.co.kr/rss.php?id=coupon",
+    "home": "https://www.ppomppu.co.kr/zboard/zboard.php?id=coupon",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "기글하드웨어",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://gigglehd.com/gg/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
+  },
+  {
+    "name": "벨로그 (velog)",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://velog.io/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
+  },
+  {
+    "name": "서핏",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.surfit.io/rss",
+    "home": "https://www.surfit.io/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "확인 때 AI 제목 43/100건"
+  },
+  {
+    "name": "파이토치 한국 사용자 모임",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://discuss.pytorch.kr/latest.rss",
+    "home": "https://discuss.pytorch.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "확인 때 AI 제목 13/30건"
+  },
+  {
+    "name": "ZDNet Korea",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://feeds.feedburner.com/zdkorea",
+    "home": "https://zdnet.co.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 8/29건"
+  },
+  {
+    "name": "서버포럼",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://svrforum.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "GitHub Actions 에서는 막힘 (피드가 아닌 응답)"
+  },
+  {
+    "name": "벤처스퀘어",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.venturesquare.net/feed",
+    "home": "https://www.venturesquare.net/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 18/30건"
+  },
+  {
+    "name": "AIPOST",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.aipostkorea.com/rss/allArticle.xml",
+    "home": "https://www.aipostkorea.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 37/50건"
+  },
+  {
+    "name": "더에이아이",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.newstheai.com/rss/allArticle.xml",
+    "home": "https://www.newstheai.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 34/50건"
+  },
+  {
+    "name": "테크M",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.techm.kr/rss/allArticle.xml",
+    "home": "https://www.techm.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 16/50건"
+  },
+  {
+    "name": "보안뉴스",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://cdn.boannews.com/rss/gn_rss_allArticle.xml",
+    "home": "https://www.boannews.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 16/50건"
+  },
+  {
+    "name": "다모앙",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://damoang.net/rss",
+    "home": "https://damoang.net/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "피드는 열리지만 홈 화면은 HTTP 403 (자동 접속 확인 화면 등)"
+  },
+  {
+    "name": "테크42",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://www.tech42.co.kr/feed/",
+    "home": "https://www.tech42.co.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/10건"
+  },
+  {
+    "name": "디자인나침반",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://designcompass.org/feed/",
+    "home": "https://designcompass.org/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 5/15건"
+  },
+  {
+    "name": "DEV #korean",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://dev.to/feed/tag/korean",
+    "home": "https://dev.to/t/korean",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "틸노트",
+    "country": "KR",
+    "lang": "ko",
+    "method": "rss",
+    "url": "https://tilnote.io/rss",
+    "home": "https://tilnote.io/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "확인 때 AI 제목 17/100건"
+  },
+  {
+    "name": "OKKY",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://okky.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "지피터스 (GPTers)",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://www.gpters.org/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. WebSearch 에 무료 크레딧 글이 많이 나옴 (젠스파크·미리캔버스·힉스필드 등)"
+  },
+  {
+    "name": "디스콰이엇",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://disquiet.io/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음. 국내 신규 AI 서비스 소개"
+  },
+  {
+    "name": "커리어리",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://careerly.co.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "인프런 커뮤니티",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://www.inflearn.com/community/questions",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "AI 코리아 커뮤니티",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://www.aikoreacommunity.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "미코 (meeco)",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://meeco.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "SLR클럽",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://www.slrclub.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "인벤",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://www.inven.co.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "82cook",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://www.82cook.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "KBench",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://kbench.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "브런치",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://brunch.co.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "AI 매터스",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://aimatters.co.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "바이라인네트워크",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://byline.network/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "IT동아",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://it.donga.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "ITWorld Korea",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://www.itworld.co.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "CIO Korea",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://www.cio.com/kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "아웃스탠딩",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://outstanding.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "테크니들",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://techneedle.com/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "디지털데일리",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://www.ddaily.co.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "티타임즈",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://www.ttimes.co.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "뉴닉",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://newneek.co/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "위키독스",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://wikidocs.net/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 무료 AI 글이 나오는 것만 확인"
+  },
+  {
+    "name": "아이보스",
+    "country": "KR",
+    "lang": "ko",
+    "method": "search-only",
+    "home": "https://www.i-boss.co.kr/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 무료 AI 글이 나오는 것만 확인"
+  },
+  {
+    "name": "r/hanguk",
+    "country": "KR",
+    "lang": "ko",
+    "method": "reddit-api",
+    "sub": "hanguk",
+    "home": "https://www.reddit.com/r/hanguk/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/Mogong",
+    "country": "KR",
+    "lang": "ko",
+    "method": "reddit-api",
+    "sub": "Mogong",
+    "home": "https://www.reddit.com/r/Mogong/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/korea",
+    "country": "KR",
+    "lang": "ko",
+    "method": "reddit-api",
+    "sub": "korea",
+    "home": "https://www.reddit.com/r/korea/",
+    "query": [
+      "무료 AI",
+      "공짜",
+      "가입 크레딧"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "Лайфхакер",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://lifehacker.ru/feed/",
+    "home": "https://lifehacker.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Habr Machine Learning",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://habr.com/ru/rss/hubs/machine_learning/articles/all/",
+    "home": "https://habr.com/ru/hubs/machine_learning/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "확인 때 AI 제목 15/40건"
+  },
+  {
+    "name": "Habr Новости",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://habr.com/ru/rss/news/?fl=ru",
+    "home": "https://habr.com/ru/news/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "확인 때 AI 제목 9/40건"
+  },
+  {
+    "name": "DTF",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://dtf.ru/rss/all",
+    "home": "https://dtf.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "Habr NLP",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://habr.com/ru/rss/hubs/natural_language_processing/articles/all/",
+    "home": "https://habr.com/ru/hubs/natural_language_processing/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "확인 때 AI 제목 20/40건"
+  },
+  {
+    "name": "iXBT",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://www.ixbt.com/export/news.rss",
+    "home": "https://www.ixbt.com/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 11/50건"
+  },
+  {
+    "name": "Tproger",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://tproger.ru/feed",
+    "home": "https://tproger.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 24/50건"
+  },
+  {
+    "name": "3DNews",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://3dnews.ru/news/rss/",
+    "home": "https://3dnews.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 401 (자동 접속 확인 화면 등). 확인 때 AI 제목 20/65건"
+  },
+  {
+    "name": "iPhones.ru",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://www.iphones.ru/feed",
+    "home": "https://www.iphones.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "CNews",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://www.cnews.ru/inc/rss/news.xml",
+    "home": "https://www.cnews.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 33/200건"
+  },
+  {
+    "name": "Код (журнал Яндекс Практикума)",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://thecode.media/feed/",
+    "home": "https://thecode.media/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 10/20건"
+  },
+  {
+    "name": "Linux.org.ru",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://www.linux.org.ru/section-rss.jsp?section=1",
+    "home": "https://www.linux.org.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "Overclockers.ru",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://overclockers.ru/rss/all.rss",
+    "home": "https://overclockers.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "확인 때 AI 제목 12/50건"
+  },
+  {
+    "name": "OpenNET",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://www.opennet.ru/opennews/opennews_all.rss",
+    "home": "https://www.opennet.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "SecurityLab",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://www.securitylab.ru/_services/export/rss/",
+    "home": "https://www.securitylab.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 401 (자동 접속 확인 화면 등). 확인 때 AI 제목 32/120건"
+  },
+  {
+    "name": "Hi-News",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://hi-news.ru/feed",
+    "home": "https://hi-news.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Trashbox",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://trashbox.ru/feed/",
+    "home": "https://trashbox.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "확인 때 AI 제목 6/30건"
+  },
+  {
+    "name": "Киберфорум",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://www.cyberforum.ru/external.php?type=RSS2",
+    "home": "https://www.cyberforum.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "Kod.ru",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://kod.ru/rss",
+    "home": "https://kod.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "RB.RU (Russian Business)",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://rb.ru/feeds/all/",
+    "home": "https://rb.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Neurohive",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://neurohive.io/ru/feed/",
+    "home": "https://neurohive.io/ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/10건"
+  },
+  {
+    "name": "Ferra",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://www.ferra.ru/exports/rss.xml",
+    "home": "https://www.ferra.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 21/100건"
+  },
+  {
+    "name": "Cossa",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://www.cossa.ru/rss/",
+    "home": "https://www.cossa.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/20건"
+  },
+  {
+    "name": "Shazoo",
+    "country": "RU",
+    "lang": "ru",
+    "method": "atom",
+    "url": "https://shazoo.ru/feed/rss",
+    "home": "https://shazoo.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "AppleInsider.ru",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://appleinsider.ru/feed",
+    "home": "https://appleinsider.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Hi-Tech Mail",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://hi-tech.mail.ru/rss/all/",
+    "home": "https://hi-tech.mail.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "AndroidInsider.ru",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://androidinsider.ru/feed",
+    "home": "https://androidinsider.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "DEV #russian",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://dev.to/feed/tag/russian",
+    "home": "https://dev.to/t/russian",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "Proglib",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://proglib.io/feed",
+    "home": "https://proglib.io/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 9/35건"
+  },
+  {
+    "name": "Toolfox",
+    "country": "RU",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://toolfox.ru/blog/rss.xml",
+    "home": "https://toolfox.ru/blog/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Pikabu",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://pikabu.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 무료 AI 글이 나오는 것만 확인"
+  },
+  {
+    "name": "DTF 검색 (Гайды·НейроИскусство)",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://dtf.ru/neuralart",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "WebSearch 로 무료 AI 글이 많이 나옴. 광고성 순위 글이 많아 공식 페이지로 재확인 필요"
+  },
+  {
+    "name": "Хабр Q&A",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://qna.habr.com/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "iXBT Форум",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://forum.ixbt.com/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "iXBT Live",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://www.ixbt.com/live/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "Overclockers Форум",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://forums.overclockers.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Checkroi",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://checkroi.ru/blog/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지. 무료 신경망 목록 글을 갱신"
+  },
+  {
+    "name": "Postium",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://postium.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "Texterra",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://texterra.ru/blog/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Skillbox Media",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://skillbox.ru/media/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Timeweb Community",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://timeweb.com/ru/community/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Teletype",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://teletype.in/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Pepper.ru",
+    "country": "RU",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://www.pepper.ru/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 할인·무료 이용권 게시판, 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/Pikabu",
+    "country": "RU",
+    "lang": "ru",
+    "method": "reddit-api",
+    "sub": "Pikabu",
+    "home": "https://www.reddit.com/r/Pikabu/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/KafkaFPS",
+    "country": "RU",
+    "lang": "ru",
+    "method": "reddit-api",
+    "sub": "KafkaFPS",
+    "home": "https://www.reddit.com/r/KafkaFPS/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/tjournal_refugees",
+    "country": "RU",
+    "lang": "ru",
+    "method": "reddit-api",
+    "sub": "tjournal_refugees",
+    "home": "https://www.reddit.com/r/tjournal_refugees/",
+    "query": [
+      "бесплатно нейросеть",
+      "бесплатный ИИ",
+      "бесплатные кредиты"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "dev.ua",
+    "country": "UA",
+    "lang": "uk",
+    "method": "rss",
+    "url": "https://dev.ua/rss",
+    "home": "https://dev.ua/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 8/30건"
+  },
+  {
+    "name": "HiTech.Expert",
+    "country": "UA",
+    "lang": "uk",
+    "method": "rss",
+    "url": "https://hitechexpert.top/feed/",
+    "home": "https://hitechexpert.top/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "speka",
+    "country": "UA",
+    "lang": "uk",
+    "method": "rss",
+    "url": "https://speka.ua/rss",
+    "home": "https://speka.ua/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 403 (자동 접속 확인 화면 등). 확인 때 AI 제목 168/1275건"
+  },
+  {
+    "name": "gagadget",
+    "country": "UA",
+    "lang": "uk",
+    "method": "search-only",
+    "home": "https://gagadget.com/uk/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "note": "확인 때 AI 제목 7/57건. GitHub Actions 에서는 막힘 (HTTP 403)"
+  },
+  {
+    "name": "Replace.org.ua (форум програмістів)",
+    "country": "UA",
+    "lang": "uk",
+    "method": "rss",
+    "url": "https://replace.org.ua/extern.php?action=feed&type=rss",
+    "home": "https://replace.org.ua/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "Tokar",
+    "country": "UA",
+    "lang": "uk",
+    "method": "search-only",
+    "home": "https://tokar.ua/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
+  },
+  {
+    "name": "DEV #ukrainian",
+    "country": "UA",
+    "lang": "uk",
+    "method": "rss",
+    "url": "https://dev.to/feed/tag/ukrainian",
+    "home": "https://dev.to/t/ukrainian",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "NV Техно",
+    "country": "UA",
+    "lang": "uk",
+    "method": "rss",
+    "url": "https://nv.ua/ukr/rss/2292.xml",
+    "home": "https://techno.nv.ua/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 403 (자동 접속 확인 화면 등)"
+  },
+  {
+    "name": "hi-Tech.ua",
+    "country": "UA",
+    "lang": "uk",
+    "method": "rss",
+    "url": "https://hi-tech.ua/feed/",
+    "home": "https://hi-tech.ua/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Межа (mezha.net)",
+    "country": "UA",
+    "lang": "uk",
+    "method": "rss",
+    "url": "https://mezha.net/ua/feed/",
+    "home": "https://mezha.net/ua/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "InternetUA",
+    "country": "UA",
+    "lang": "uk",
+    "method": "rss",
+    "url": "https://internetua.com/rss",
+    "home": "https://internetua.com/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 5/20건"
+  },
+  {
+    "name": "Overclockers.ua",
+    "country": "UA",
+    "lang": "uk",
+    "method": "rss",
+    "url": "https://www.overclockers.ua/rss.xml",
+    "home": "https://www.overclockers.ua/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/50건"
+  },
+  {
+    "name": "AIN",
+    "country": "UA",
+    "lang": "uk",
+    "method": "search-only",
+    "home": "https://ain.ua/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "Highload",
+    "country": "UA",
+    "lang": "uk",
+    "method": "search-only",
+    "home": "https://highload.tech/uk/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "Vector",
+    "country": "UA",
+    "lang": "uk",
+    "method": "search-only",
+    "home": "https://vctr.media/ua/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "Медіамейкер",
+    "country": "UA",
+    "lang": "uk",
+    "method": "search-only",
+    "home": "https://mediamaker.me/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "Linux.org.ua",
+    "country": "UA",
+    "lang": "uk",
+    "method": "search-only",
+    "home": "https://linux.org.ua/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "WebPromoExperts",
+    "country": "UA",
+    "lang": "uk",
+    "method": "search-only",
+    "home": "https://webpromoexperts.net/blog/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/ukraina",
+    "country": "UA",
+    "lang": "uk",
+    "method": "reddit-api",
+    "sub": "ukraina",
+    "home": "https://www.reddit.com/r/ukraina/",
+    "query": [
+      "безкоштовно ШІ",
+      "безкоштовна нейромережа"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "Digital Business",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://digitalbusiness.kz/feed/",
+    "home": "https://digitalbusiness.kz/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 11/100건"
+  },
+  {
+    "name": "Tengrinews",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://tengrinews.kz/news.rss",
+    "home": "https://tengrinews.kz/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Profit.kz",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://profit.kz/rss/",
+    "home": "https://profit.kz/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "The Tech KZ",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://the-tech.kz/feed/",
+    "home": "https://the-tech.kz/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 17/50건"
+  },
+  {
+    "name": "Bluescreen",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://bluescreen.kz/feed/",
+    "home": "https://bluescreen.kz/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "The Steppe",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://the-steppe.com/feed",
+    "home": "https://the-steppe.com/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Egemen Qazaqstan",
+    "country": "KZ",
+    "lang": "kk",
+    "method": "rss",
+    "url": "https://egemen.kz/rss",
+    "home": "https://egemen.kz/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Inbusiness.kz",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://inbusiness.kz/ru/rss",
+    "home": "https://inbusiness.kz/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Kursiv",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "rss",
+    "url": "https://kz.kursiv.media/feed/",
+    "home": "https://kz.kursiv.media/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "ER10",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://er10.kz/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "weproject",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://weproject.media/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Forbes Kazakhstan",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://forbes.kz/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Nur.kz Технологии",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "search-only",
+    "home": "https://www.nur.kz/technologies/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 안내문이 자동 수집을 금지해 피드가 있어도 받지 않음"
+  },
+  {
+    "name": "Baribar",
+    "country": "KZ",
+    "lang": "kk",
+    "method": "search-only",
+    "home": "https://baribar.kz/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "Massaget",
+    "country": "KZ",
+    "lang": "kk",
+    "method": "search-only",
+    "home": "https://massaget.kz/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/Kazakhstan",
+    "country": "KZ",
+    "lang": "ru",
+    "method": "reddit-api",
+    "sub": "Kazakhstan",
+    "home": "https://www.reddit.com/r/Kazakhstan/",
+    "query": [
+      "бесплатно нейросеть",
+      "тегін ЖИ"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "Tudocelular",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://www.tudocelular.com/feed/",
+    "home": "https://www.tudocelular.com/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Olhar Digital",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://olhardigital.com.br/feed/",
+    "home": "https://olhardigital.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Manual do Usuário",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://manualdousuario.net/feed/",
+    "home": "https://manualdousuario.net/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Meio Bit",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://meiobit.com/feed/",
+    "home": "https://meiobit.com/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "DEV #braziliandevs",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://dev.to/feed/tag/braziliandevs",
+    "home": "https://dev.to/t/braziliandevs",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "iMasters",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://imasters.com.br/feed",
+    "home": "https://imasters.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 16/30건"
+  },
+  {
+    "name": "Canaltech",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://feeds2.feedburner.com/canaltechbr",
+    "home": "https://canaltech.com.br/inteligencia-artificial/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 9/50건"
+  },
+  {
+    "name": "Showmetech",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://www.showmetech.com.br/feed/",
+    "home": "https://www.showmetech.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 5/50건"
+  },
+  {
+    "name": "Adrenaline",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://www.adrenaline.com.br/feed/",
+    "home": "https://www.adrenaline.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "MacMagazine",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://macmagazine.com.br/feed/",
+    "home": "https://macmagazine.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 5/20건"
+  },
+  {
+    "name": "Mundo Conectado",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://www.mundoconectado.com.br/feed/",
+    "home": "https://www.mundoconectado.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Diolinux",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://diolinux.com.br/feed",
+    "home": "https://diolinux.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 19/100건"
+  },
+  {
+    "name": "Núcleo",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://nucleo.jor.br/rss/",
+    "home": "https://nucleo.jor.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "SempreUpdate",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://sempreupdate.com.br/feed/",
+    "home": "https://sempreupdate.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Techtudo",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://www.techtudo.com.br/rss/techtudo/",
+    "home": "https://www.techtudo.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 10/100건"
+  },
+  {
+    "name": "Diolinux Plus",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://plus.diolinux.com.br/latest.rss",
+    "home": "https://plus.diolinux.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "IA Brasil Notícias",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://iabrasilnoticias.com.br/feed/",
+    "home": "https://iabrasilnoticias.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 8/10건"
+  },
+  {
+    "name": "MIT Tech Review Brasil",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://mittechreview.com.br/feed/",
+    "home": "https://mittechreview.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Viva o Linux",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "rss",
+    "url": "https://www.vivaolinux.com.br/index.rdf",
+    "home": "https://www.vivaolinux.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "확인 때 AI 제목 6/25건"
+  },
+  {
+    "name": "Pelando",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "search-only",
+    "home": "https://www.pelando.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 무료 AI 글이 나오는 것만 확인"
+  },
+  {
+    "name": "Hardmob",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "search-only",
+    "home": "https://www.hardmob.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 무료 AI 글이 나오는 것만 확인"
+  },
+  {
+    "name": "Clube do Hardware",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "search-only",
+    "home": "https://www.clubedohardware.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 에 게시판 글은 나오나 무료 AI 글은 적음"
+  },
+  {
+    "name": "Gatry",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "search-only",
+    "home": "https://gatry.com/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 할인·무료 게시판, 공개 피드 못 찾음"
+  },
+  {
+    "name": "GUJ",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "search-only",
+    "home": "https://www.guj.com.br/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Alura Artigos",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "search-only",
+    "home": "https://www.alura.com.br/artigos",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Fórum Alura",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "search-only",
+    "home": "https://cursos.alura.com.br/forum/todos/1",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Rocketseat Blog",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "search-only",
+    "home": "https://www.rocketseat.com.br/blog",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "StartSe",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "search-only",
+    "home": "https://www.startse.com/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/brasil",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "reddit-api",
+    "sub": "brasil",
+    "home": "https://www.reddit.com/r/brasil/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/InternetBrasil",
+    "country": "BR",
+    "lang": "pt-BR",
+    "method": "reddit-api",
+    "sub": "InternetBrasil",
+    "home": "https://www.reddit.com/r/InternetBrasil/",
+    "query": [
+      "IA grátis",
+      "créditos grátis"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "Xataka México",
+    "country": "MX",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.xataka.com.mx/feedburner.xml",
+    "home": "https://www.xataka.com.mx/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "DPL News",
+    "country": "MX",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://dplnews.com/feed/",
+    "home": "https://dplnews.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "FayerWayer",
+    "country": "MX",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.fayerwayer.com/arc/outboundfeeds/rss/?outputType=xml",
+    "home": "https://www.fayerwayer.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 7/40건"
+  },
+  {
+    "name": "Expansión Tecnología",
+    "country": "MX",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://expansion.mx/rss/tecnologia",
+    "home": "https://expansion.mx/tecnologia",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 10/31건"
+  },
+  {
+    "name": "Merca2.0",
+    "country": "MX",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.merca20.com/feed/",
+    "home": "https://www.merca20.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 18/300건"
+  },
+  {
+    "name": "Wired en Español",
+    "country": "MX",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://es.wired.com/feed/rss",
+    "home": "https://es.wired.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 13/50건"
+  },
+  {
+    "name": "Isopixel",
+    "country": "MX",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://isopixel.net/feed/",
+    "home": "https://isopixel.net/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Sopitas.com",
+    "country": "MX",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.sopitas.com/feed/",
+    "home": "https://www.sopitas.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "WebAdictos",
+    "country": "MX",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://webadictos.com/feed/",
+    "home": "https://webadictos.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 10/40건, 그중 무료 관련 5건"
+  },
+  {
+    "name": "Promodescuentos",
+    "country": "MX",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.promodescuentos.com/grupo/herramientas-de-ia",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 AI 무료 이용권·크레딧 글이 많이 나옴 (학생·통신사 조건 주의)"
+  },
+  {
+    "name": "El Economista Tecnópolis",
+    "country": "MX",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.eleconomista.com.mx/tecnologia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 피드는 403"
+  },
+  {
+    "name": "Forbes México",
+    "country": "MX",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.forbes.com.mx/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 피드는 403"
+  },
+  {
+    "name": "LevelUp",
+    "country": "MX",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.levelup.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Qore",
+    "country": "MX",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.qore.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/mexico",
+    "country": "MX",
+    "lang": "es",
+    "method": "reddit-api",
+    "sub": "mexico",
+    "home": "https://www.reddit.com/r/mexico/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/taquerosprogramadores",
+    "country": "MX",
+    "lang": "es",
+    "method": "reddit-api",
+    "sub": "taquerosprogramadores",
+    "home": "https://www.reddit.com/r/taquerosprogramadores/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "Clarín Tecnología",
+    "country": "AR",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.clarin.com/rss/tecnologia/",
+    "home": "https://www.clarin.com/tecnologia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "iProUP",
+    "country": "AR",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.iproup.com/rss/home",
+    "home": "https://www.iproup.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Perfil Tecnología",
+    "country": "AR",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.perfil.com/feed/tecnologia",
+    "home": "https://www.perfil.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 18/50건"
+  },
+  {
+    "name": "La Nación Tecnología",
+    "country": "AR",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
+    "home": "https://www.lanacion.com.ar/tecnologia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/38건"
+  },
+  {
+    "name": "TN Tecno",
+    "country": "AR",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://tn.com.ar/arc/outboundfeeds/rss/category/tecno/?outputType=xml",
+    "home": "https://tn.com.ar/tecno/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 5/16건"
+  },
+  {
+    "name": "Infobae Tecno",
+    "country": "AR",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/tecno/?outputType=xml",
+    "home": "https://www.infobae.com/tecno/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 32/100건"
+  },
+  {
+    "name": "Tecnovortex",
+    "country": "AR",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://tecnovortex.com/feed/",
+    "home": "https://tecnovortex.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Underc0de",
+    "country": "AR",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://underc0de.org/foro/index.php?action=.xml;type=rss2",
+    "home": "https://underc0de.org/foro/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "iProfesional Tecnología",
+    "country": "AR",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.iprofesional.com/rss/tecnologia",
+    "home": "https://www.iprofesional.com/tecnologia",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/22건"
+  },
+  {
+    "name": "Python Argentina (Discourse)",
+    "country": "AR",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://pyar.discourse.group/latest.rss",
+    "home": "https://pyar.discourse.group/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "PyAr (Python Argentina)",
+    "country": "AR",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.python.org.ar/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Infotechnology (El Cronista)",
+    "country": "AR",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.cronista.com/infotechnology/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "CanalAR",
+    "country": "AR",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.canal-ar.com.ar/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/argentina",
+    "country": "AR",
+    "lang": "es",
+    "method": "reddit-api",
+    "sub": "argentina",
+    "home": "https://www.reddit.com/r/argentina/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/devsarg",
+    "country": "AR",
+    "lang": "es",
+    "method": "reddit-api",
+    "sub": "devsarg",
+    "home": "https://www.reddit.com/r/devsarg/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "Impacto TIC",
+    "country": "CO",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://impactotic.co/feed/",
+    "home": "https://impactotic.co/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/20건"
+  },
+  {
+    "name": "La República",
+    "country": "CO",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.larepublica.co/rss",
+    "home": "https://www.larepublica.co/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "TECHcetera",
+    "country": "CO",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://techcetera.co/feed/",
+    "home": "https://techcetera.co/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Enter.co",
+    "country": "CO",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.enter.co/feed/",
+    "home": "https://www.enter.co/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/30건"
+  },
+  {
+    "name": "Pulzo Tecnología",
+    "country": "CO",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.pulzo.com/rss/tecnologia",
+    "home": "https://www.pulzo.com/tecnologia",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 60/422건"
+  },
+  {
+    "name": "Semana Tecnología",
+    "country": "CO",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.semana.com/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
+    "home": "https://www.semana.com/tecnologia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Colombia.com Tecnología",
+    "country": "CO",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.colombia.com/rss/tecnologia/",
+    "home": "https://www.colombia.com/tecnologia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/60건"
+  },
+  {
+    "name": "Tecnogus",
+    "country": "CO",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://tecnogus.com.co/feed/",
+    "home": "https://tecnogus.com.co/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Social Geek",
+    "country": "CO",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.socialgeek.co/feed/",
+    "home": "https://www.socialgeek.co/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 7/15건"
+  },
+  {
+    "name": "LaneroS",
+    "country": "CO",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.laneros.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 피드는 403"
+  },
+  {
+    "name": "Platzi Blog",
+    "country": "CO",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://platzi.com/blog/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Python Colombia",
+    "country": "CO",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.python.org.co/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Tecnósfera (El Tiempo)",
+    "country": "CO",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.eltiempo.com/tecnosfera",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 안내문이 자동 수집을 금지해 피드가 있어도 받지 않음"
+  },
+  {
+    "name": "Portafolio",
+    "country": "CO",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.portafolio.co/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 안내문이 자동 수집을 금지해 피드가 있어도 받지 않음"
+  },
+  {
+    "name": "r/Colombia",
+    "country": "CO",
+    "lang": "es",
+    "method": "reddit-api",
+    "sub": "Colombia",
+    "home": "https://www.reddit.com/r/Colombia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "Pisapapeles",
+    "country": "CL",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://pisapapeles.net/feed/",
+    "home": "https://pisapapeles.net/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "La Tercera",
+    "country": "CL",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml",
+    "home": "https://www.latercera.com/mouse/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 404 (자동 접속 확인 화면 등). 확인 때 AI 제목 5/100건"
+  },
+  {
+    "name": "Chócale",
+    "country": "CL",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://chocale.cl/feed/",
+    "home": "https://chocale.cl/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Ohmygeek",
+    "country": "CL",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://ohmygeek.net/feed/",
+    "home": "https://ohmygeek.net/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Publimetro Chile",
+    "country": "CL",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.publimetro.cl/arc/outboundfeeds/rss/?outputType=xml",
+    "home": "https://www.publimetro.cl/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Trendtic",
+    "country": "CL",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.trendtic.cl/feed/",
+    "home": "https://www.trendtic.cl/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Diario Financiero",
+    "country": "CL",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.df.cl/noticias/site/list/port/rss.xml",
+    "home": "https://www.df.cl/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Mundo en Línea",
+    "country": "CL",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.mundoenlinea.cl/feed/",
+    "home": "https://www.mundoenlinea.cl/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Cooperativa.cl",
+    "country": "CL",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss_8___1.xml",
+    "home": "https://cooperativa.cl/noticias/tecnologia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 404 (자동 접속 확인 화면 등). 확인 때 AI 제목 5/15건"
+  },
+  {
+    "name": "La Cuarta",
+    "country": "CL",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.lacuarta.com/arc/outboundfeeds/rss/?outputType=xml",
+    "home": "https://www.lacuarta.com/tecnologia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Descuentos Rata",
+    "country": "CL",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://descuentosrata.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 할인·무료 게시판, 공개 피드 못 찾음"
+  },
+  {
+    "name": "Emol Tecnología",
+    "country": "CL",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.emol.com/tecnologia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Revista Gerencia (EMB)",
+    "country": "CL",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.emb.cl/gerencia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/chile",
+    "country": "CL",
+    "lang": "es",
+    "method": "reddit-api",
+    "sub": "chile",
+    "home": "https://www.reddit.com/r/chile/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/chileIT",
+    "country": "CL",
+    "lang": "es",
+    "method": "reddit-api",
+    "sub": "chileIT",
+    "home": "https://www.reddit.com/r/chileIT/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "Gestión Tecnología",
+    "country": "PE",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://gestion.pe/arcio/rss/category/tecnologia/",
+    "home": "https://gestion.pe/tecnologia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "El Comercio Tecnología",
+    "country": "PE",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://elcomercio.pe/arcio/rss/category/tecnologia/",
+    "home": "https://elcomercio.pe/tecnologia/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 7/22건"
+  },
+  {
+    "name": "Diario Correo Tecnología",
+    "country": "PE",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://diariocorreo.pe/arcio/rss/category/tecnologia/",
+    "home": "https://diariocorreo.pe/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "MAG (El Comercio)",
+    "country": "PE",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://elcomercio.pe/arcio/rss/category/mag/",
+    "home": "https://mag.elcomercio.pe/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Exitosa Noticias",
+    "country": "PE",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://www.exitosanoticias.pe/feed/",
+    "home": "https://www.exitosanoticias.pe/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "IT/USERS",
+    "country": "PE",
+    "lang": "es",
+    "method": "rss",
+    "url": "https://itusers.today/feed/",
+    "home": "https://itusers.today/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "RPP Tecnología",
+    "country": "PE",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://rpp.pe/tecnologia",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음. AI 도구 안내 글이 WebSearch 에 나옴"
+  },
+  {
+    "name": "La República Tecnología",
+    "country": "PE",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://larepublica.pe/tecnologia",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Perusmart",
+    "country": "PE",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.perusmart.com/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Infomercado",
+    "country": "PE",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://infomercado.pe/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Python Perú",
+    "country": "PE",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://python.pe/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Publimetro Perú",
+    "country": "PE",
+    "lang": "es",
+    "method": "search-only",
+    "home": "https://www.publimetro.pe/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/PERU",
+    "country": "PE",
+    "lang": "es",
+    "method": "reddit-api",
+    "sub": "PERU",
+    "home": "https://www.reddit.com/r/PERU/",
+    "query": [
+      "IA gratis",
+      "créditos gratis"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "ShiftDelete",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://shiftdelete.net/feed",
+    "home": "https://shiftdelete.net/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 403 (자동 접속 확인 화면 등)"
+  },
+  {
+    "name": "Teknoblog",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://www.teknoblog.com/feed/",
+    "home": "https://www.teknoblog.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "LOG",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://www.log.com.tr/feed/",
+    "home": "https://www.log.com.tr/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Donanım Günlüğü",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://donanimgunlugu.com/feed",
+    "home": "https://donanimgunlugu.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "DEV #turkish",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://dev.to/feed/tag/turkish",
+    "home": "https://dev.to/t/turkish",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "Swipeline",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://swipeline.co/feed/",
+    "home": "https://swipeline.co/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 235/880건"
+  },
+  {
+    "name": "Egirişim",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://egirisim.com/feed/",
+    "home": "https://egirisim.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Hardware Plus",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://hwp.com.tr/feed",
+    "home": "https://hwp.com.tr/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "DonanımHaber",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://www.donanimhaber.com/rss/tum/",
+    "home": "https://www.donanimhaber.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 5/50건"
+  },
+  {
+    "name": "BThaber",
+    "country": "TR",
+    "lang": "tr",
+    "method": "atom",
+    "url": "https://www.bthaber.com/feed/",
+    "home": "https://www.bthaber.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 7/50건"
+  },
+  {
+    "name": "İndir.com Haber",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://www.indir.com/haber/feed",
+    "home": "https://www.indir.com/haber/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Techinside",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://www.techinside.com/feed/",
+    "home": "https://www.techinside.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/50건"
+  },
+  {
+    "name": "PC Hocası",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://pchocasi.com.tr/feed/",
+    "home": "https://pchocasi.com.tr/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Megabayt",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://www.megabayt.com/rss/news",
+    "home": "https://www.megabayt.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/50건"
+  },
+  {
+    "name": "DonanımHaber Forum",
+    "country": "TR",
+    "lang": "tr",
+    "method": "rss",
+    "url": "https://forum.donanimhaber.com/rss/tum/",
+    "home": "https://forum.donanimhaber.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "R10.net Yapay Zeka",
+    "country": "TR",
+    "lang": "tr",
+    "method": "search-only",
+    "home": "https://www.r10.net/yapay-zeka/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 무료 AI 글이 나오는 것만 확인"
+  },
+  {
+    "name": "WM Aracı",
+    "country": "TR",
+    "lang": "tr",
+    "method": "search-only",
+    "home": "https://www.wmaraci.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Webrazzi",
+    "country": "TR",
+    "lang": "tr",
+    "method": "search-only",
+    "home": "https://webrazzi.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "Tamindir",
+    "country": "TR",
+    "lang": "tr",
+    "method": "search-only",
+    "home": "https://www.tamindir.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Miuul Blog",
+    "country": "TR",
+    "lang": "tr",
+    "method": "search-only",
+    "home": "https://miuul.com/blog",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Global AI Hub",
+    "country": "TR",
+    "lang": "tr",
+    "method": "search-only",
+    "home": "https://globalaihub.com/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Evrim Ağacı",
+    "country": "TR",
+    "lang": "tr",
+    "method": "search-only",
+    "home": "https://evrimagaci.org/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 안내문이 자동 수집을 금지해 피드가 있어도 받지 않음"
+  },
+  {
+    "name": "r/Turkey",
+    "country": "TR",
+    "lang": "tr",
+    "method": "reddit-api",
+    "sub": "Turkey",
+    "home": "https://www.reddit.com/r/Turkey/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/KGBTR",
+    "country": "TR",
+    "lang": "tr",
+    "method": "reddit-api",
+    "sub": "KGBTR",
+    "home": "https://www.reddit.com/r/KGBTR/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/CodingTR",
+    "country": "TR",
+    "lang": "tr",
+    "method": "reddit-api",
+    "sub": "CodingTR",
+    "home": "https://www.reddit.com/r/CodingTR/",
+    "query": [
+      "ücretsiz yapay zeka",
+      "bedava yapay zeka"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "عالم التقنية",
+    "country": "SA",
+    "lang": "ar",
+    "method": "rss",
+    "url": "https://www.tech-wd.com/wd/feed/",
+    "home": "https://www.tech-wd.com/wd/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "عكاظ (Okaz)",
+    "country": "SA",
+    "lang": "ar",
+    "method": "rss",
+    "url": "https://www.okaz.com.sa/rssFeed/0",
+    "home": "https://www.okaz.com.sa/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "رقمي (Raqami TV)",
+    "country": "SA",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://www.raqamitv.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
+  },
+  {
+    "name": "Arab News",
+    "country": "SA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.arabnews.com/rss.xml",
+    "home": "https://www.arabnews.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Saudi Shopper",
+    "country": "SA",
+    "lang": "ar",
+    "method": "rss",
+    "url": "https://saudishopper.com.sa/en/feed/",
+    "home": "https://www.saudishopper.com.sa/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "سوالف سوفت (Swalif)",
+    "country": "SA",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://www.swalif.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "سدايا (SDAIA)",
+    "country": "SA",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://sdaia.gov.sa/ar/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "الشرق الأوسط — تقنية المعلومات",
+    "country": "SA",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://aawsat.com/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "الاقتصادية",
+    "country": "SA",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://www.aleqt.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "الموفر (Almowafir)",
+    "country": "SA",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://almowafir.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 쿠폰 사이트"
+  },
+  {
+    "name": "Leaders MENA",
+    "country": "SA",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://www.leaders-mena.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "r/saudiarabia",
+    "country": "SA",
+    "lang": "ar",
+    "method": "reddit-api",
+    "sub": "saudiarabia",
+    "home": "https://www.reddit.com/r/saudiarabia/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "tbreak",
+    "country": "AE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://tbreak.com/feed/",
+    "home": "https://tbreak.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Middle East AI News",
+    "country": "AE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.middleeastainews.com/feed",
+    "home": "https://www.middleeastainews.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 13/20건"
+  },
+  {
+    "name": "The National Tech",
+    "country": "AE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/category/future/?outputType=xml",
+    "home": "https://www.thenationalnews.com/future/technology/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "سكاي نيوز عربية تكنولوجيا",
+    "country": "AE",
+    "lang": "ar",
+    "method": "rss",
+    "url": "https://www.skynewsarabia.com/rss/technology.xml",
+    "home": "https://www.skynewsarabia.com/technology",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 15/100건"
+  },
+  {
+    "name": "Tahawul Tech",
+    "country": "AE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.tahawultech.com/feed/",
+    "home": "https://www.tahawultech.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 8/14건"
+  },
+  {
+    "name": "Wamda",
+    "country": "AE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.wamda.com/feed",
+    "home": "https://www.wamda.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드에 날짜가 없음"
+  },
+  {
+    "name": "Entrepreneur ME",
+    "country": "AE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://mena.entrepreneur.com/feed",
+    "home": "https://www.entrepreneur.com/en-ae",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "IntelligentCIO ME",
+    "country": "AE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.intelligentcio.com/me/feed/",
+    "home": "https://www.intelligentcio.com/me/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 39/100건"
+  },
+  {
+    "name": "Gulf News Technology",
+    "country": "AE",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://gulfnews.com/technology",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 피드 주소는 열리지만 글이 비어 있음"
+  },
+  {
+    "name": "Khaleej Times Tech",
+    "country": "AE",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://www.khaleejtimes.com/tech",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Zawya",
+    "country": "AE",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://www.zawya.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 피드는 403"
+  },
+  {
+    "name": "TII Falcon LLM",
+    "country": "AE",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://falconllm.tii.ae/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. UAE 공개 모델 공식 소식"
+  },
+  {
+    "name": "24.ae",
+    "country": "AE",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://24.ae/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "البيان",
+    "country": "AE",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://www.albayan.ae/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/dubai",
+    "country": "AE",
+    "lang": "en",
+    "method": "reddit-api",
+    "sub": "dubai",
+    "home": "https://www.reddit.com/r/dubai/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/UAE",
+    "country": "AE",
+    "lang": "en",
+    "method": "reddit-api",
+    "sub": "UAE",
+    "home": "https://www.reddit.com/r/UAE/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "المصري اليوم",
+    "country": "EG",
+    "lang": "ar",
+    "method": "rss",
+    "url": "https://www.almasryalyoum.com/rss/rssfeeds",
+    "home": "https://www.almasryalyoum.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 403 (자동 접속 확인 화면 등)"
+  },
+  {
+    "name": "مصراوي تكنولوجيا",
+    "country": "EG",
+    "lang": "ar",
+    "method": "rss",
+    "url": "https://www.masrawy.com/rss/feed/205/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7",
+    "home": "https://www.masrawy.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Digital Boom",
+    "country": "EG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://adigitalboom.com/feed/",
+    "home": "https://adigitalboom.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Egyptian Streets",
+    "country": "EG",
+    "lang": "ar",
+    "method": "rss",
+    "url": "https://egyptianstreets.com/feed/",
+    "home": "https://www.egyptianstreets.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "FollowICT",
+    "country": "EG",
+    "lang": "ar",
+    "method": "rss",
+    "url": "https://followict.news/feed/",
+    "home": "https://followict.news/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "WAYA Media",
+    "country": "EG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://waya.media/feed/",
+    "home": "https://waya.media/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "اليوم السابع — علوم وتكنولوجيا",
+    "country": "EG",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://www.youm7.com/Section/%D8%B9%D9%84%D9%88%D9%85-%D9%88-%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7/328/1",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Enterprise",
+    "country": "EG",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://enterprise.press/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 피드 주소는 열리지만 글이 비어 있음"
+  },
+  {
+    "name": "Startup Scene",
+    "country": "EG",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://thestartupscene.me/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/Egypt",
+    "country": "EG",
+    "lang": "ar",
+    "method": "reddit-api",
+    "sub": "Egypt",
+    "home": "https://www.reddit.com/r/Egypt/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "Ynet דיגיטל",
+    "country": "IL",
+    "lang": "he",
+    "method": "rss",
+    "url": "https://www.ynet.co.il/Integration/StoryRss544.xml",
+    "home": "https://www.ynet.co.il/digital",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 12/30건"
+  },
+  {
+    "name": "אינטרנט ישראל",
+    "country": "IL",
+    "lang": "he",
+    "method": "rss",
+    "url": "https://internet-israel.com/feed/",
+    "home": "https://internet-israel.com/",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "גאדג'טי Gadgety",
+    "country": "IL",
+    "lang": "he",
+    "method": "search-only",
+    "home": "https://www.gadgety.co.il/",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
+  },
+  {
+    "name": "Rotter",
+    "country": "IL",
+    "lang": "he",
+    "method": "rss",
+    "url": "https://rotter.net/rss/rotternews.xml",
+    "home": "https://rotter.net/",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 403 (자동 접속 확인 화면 등)"
+  },
+  {
+    "name": "Whatsup (פורומים)",
+    "country": "IL",
+    "lang": "he",
+    "method": "rss",
+    "url": "http://whatsup.org.il/backend-forums.php",
+    "home": "https://whatsup.org.il/",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "mako דיגיטל",
+    "country": "IL",
+    "lang": "he",
+    "method": "rss",
+    "url": "https://rcs.mako.co.il/rss/cd0c4e8fc83b8310VgnVCM2000002a0c10acRCRD.xml",
+    "home": "https://www.mako.co.il/nexter",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/20건"
+  },
+  {
+    "name": "וואלה טק",
+    "country": "IL",
+    "lang": "he",
+    "method": "rss",
+    "url": "https://rss.walla.co.il/feed/4000",
+    "home": "https://tech.walla.co.il/",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 8/30건"
+  },
+  {
+    "name": "Digital Whisper",
+    "country": "IL",
+    "lang": "he",
+    "method": "rss",
+    "url": "https://www.digitalwhisper.co.il/rss",
+    "home": "https://www.digitalwhisper.co.il/",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Let's AI",
+    "country": "IL",
+    "lang": "he",
+    "method": "search-only",
+    "home": "https://letsai.co.il/",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지. WebSearch 로 무료 AI 도구 글이 많이 나옴"
+  },
+  {
+    "name": "Geektime",
+    "country": "IL",
+    "lang": "he",
+    "method": "search-only",
+    "home": "https://www.geektime.co.il/",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 무료 AI 글이 나오는 것만 확인"
+  },
+  {
+    "name": "אנשים ומחשבים (PC)",
+    "country": "IL",
+    "lang": "he",
+    "method": "search-only",
+    "home": "https://www.pc.co.il/",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 무료 AI 글이 나오는 것만 확인"
+  },
+  {
+    "name": "כלכליסט טכנולוגיה",
+    "country": "IL",
+    "lang": "he",
+    "method": "search-only",
+    "home": "https://www.calcalist.co.il/calcalistech",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "CTech (Calcalist)",
+    "country": "IL",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://www.calcalistech.com/ctechnews",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/Israel",
+    "country": "IL",
+    "lang": "he",
+    "method": "reddit-api",
+    "sub": "Israel",
+    "home": "https://www.reddit.com/r/Israel/",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/ani_bm",
+    "country": "IL",
+    "lang": "he",
+    "method": "reddit-api",
+    "sub": "ani_bm",
+    "home": "https://www.reddit.com/r/ani_bm/",
+    "query": [
+      "AI חינם",
+      "בינה מלאכותית בחינם"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "زومیت",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://www.zoomit.ir/feed/",
+    "home": "https://www.zoomit.ir/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 40/300건"
+  },
+  {
+    "name": "یک پزشک",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://www.1pezeshk.com/feed",
+    "home": "https://www.1pezeshk.com/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "هوشیو",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://hooshio.com/feed/",
+    "home": "https://hooshio.com/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 8/10건"
+  },
+  {
+    "name": "دیجی‌کالا مگ",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://www.digikala.com/mag/feed/",
+    "home": "https://www.digikala.com/mag/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "سخت‌افزار مگ",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://sakhtafzarmag.com/feed",
+    "home": "https://sakhtafzarmag.com/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "پیوست",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://peivast.com/feed/",
+    "home": "https://peivast.com/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "گویا آی‌تی",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://gooyait.com/feed",
+    "home": "https://gooyait.com/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "فرادرس",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://blog.faradars.org/feed/",
+    "home": "https://blog.faradars.org/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "دیجیاتو",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://digiato.com/feed",
+    "home": "https://digiato.com/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "P30World Forums",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://forum.p30world.com/external.php?type=RSS2",
+    "home": "https://forum.p30world.com/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "مکتب‌خونه",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://maktabkhooneh.org/mag/feed/",
+    "home": "https://maktabkhooneh.org/mag/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "خبرآنلاین",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://www.khabaronline.ir/rss/tp/49",
+    "home": "https://www.khabaronline.ir/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "ایسنا (ISNA)",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://www.isna.ir/rss",
+    "home": "https://www.isna.ir/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "برنامه‌نویس (barnamenevis.org)",
+    "country": "IR",
+    "lang": "fa",
+    "method": "rss",
+    "url": "https://barnamenevis.org/rss",
+    "home": "https://barnamenevis.org/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "نی‌نی‌سایت (گفتگو)",
+    "country": "IR",
+    "lang": "fa",
+    "method": "search-only",
+    "home": "https://www.ninisite.com/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. WebSearch 로 무료 AI 추천 글이 나옴"
+  },
+  {
+    "name": "آی‌تی‌رسان",
+    "country": "IR",
+    "lang": "fa",
+    "method": "search-only",
+    "home": "https://itresan.com/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "دیتایاد",
+    "country": "IR",
+    "lang": "fa",
+    "method": "search-only",
+    "home": "https://datayad.com/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. robots.txt 가 피드를 금지"
+  },
+  {
+    "name": "r/iran",
+    "country": "IR",
+    "lang": "fa",
+    "method": "reddit-api",
+    "sub": "iran",
+    "home": "https://www.reddit.com/r/iran/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/NewIran",
+    "country": "IR",
+    "lang": "fa",
+    "method": "reddit-api",
+    "sub": "NewIran",
+    "home": "https://www.reddit.com/r/NewIran/",
+    "query": [
+      "هوش مصنوعی رایگان",
+      "رایگان"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "TechCabal",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://techcabal.com/feed/",
+    "home": "https://techcabal.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 403 (자동 접속 확인 화면 등)"
+  },
+  {
+    "name": "Technext",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://technext24.com/feed/",
+    "home": "https://technext24.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Legit.ng",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.legit.ng/rss/all.rss",
+    "home": "https://www.legit.ng/business-economy/technology/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Condia",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://thecondia.com/feed/",
+    "home": "https://thecondia.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 7/100건"
+  },
+  {
+    "name": "Naijaknowhow",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://naijaknowhow.net/feed/",
+    "home": "https://naijaknowhow.net/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "TechCity",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.techcityng.com/feed/",
+    "home": "https://www.techcityng.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Techeconomy",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://techeconomy.ng/feed.xml",
+    "home": "https://techeconomy.ng/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 5/50건"
+  },
+  {
+    "name": "TechBooky",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.techbooky.com/feed/",
+    "home": "https://www.techbooky.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 6/10건"
+  },
+  {
+    "name": "Nigeria Communications Week",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://nigeriacommunicationsweek.com.ng/feed.xml",
+    "home": "https://www.nigeriacommunicationsweek.com.ng/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "DEV #nigeria",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://dev.to/feed/tag/nigeria",
+    "home": "https://dev.to/t/nigeria",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "Nairametrics Tech",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://nairametrics.com/category/industries/tech-news/feed/",
+    "home": "https://nairametrics.com/category/industries/tech-news/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 7/20건"
+  },
+  {
+    "name": "MobilityArena",
+    "country": "NG",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://mobilityarena.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
+  },
+  {
+    "name": "Pulse Nigeria",
+    "country": "NG",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.pulse.ng/rss-articles.xml",
+    "home": "https://www.pulse.ng/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Nairaland",
+    "country": "NG",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://www.nairaland.com/programming",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 무료 AI 글이 나오는 것만 확인"
+  },
+  {
+    "name": "Techpoint Africa",
+    "country": "NG",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://techpoint.africa/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 무료 AI 글이 나오는 것만 확인"
+  },
+  {
+    "name": "Hashnode #nigeria",
+    "country": "NG",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://hashnode.com/n/nigeria",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/Nigeria",
+    "country": "NG",
+    "lang": "en",
+    "method": "reddit-api",
+    "sub": "Nigeria",
+    "home": "https://www.reddit.com/r/Nigeria/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "Tech-ish",
+    "country": "KE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://tech-ish.com/feed/",
+    "home": "https://tech-ish.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "TechTrendsKE",
+    "country": "KE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://techtrendske.co.ke/feed/",
+    "home": "https://techtrendske.co.ke/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 7/41건"
+  },
+  {
+    "name": "Tuko",
+    "country": "KE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.tuko.co.ke/rss/all.rss",
+    "home": "https://www.tuko.co.ke/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "HapaKenya",
+    "country": "KE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://hapakenya.com/feed/",
+    "home": "https://hapakenya.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "CIO Africa",
+    "country": "KE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://cioafrica.co/feed/",
+    "home": "https://cioafrica.co/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 13/50건"
+  },
+  {
+    "name": "Techarena",
+    "country": "KE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://techarena.co.ke/feed/",
+    "home": "https://techarena.co.ke/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "DEV #kenya",
+    "country": "KE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://dev.to/feed/tag/kenya",
+    "home": "https://dev.to/t/kenya",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "TechMoran",
+    "country": "KE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://techmoran.com/feed/",
+    "home": "https://techmoran.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Kenyans.co.ke",
+    "country": "KE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.kenyans.co.ke/feeds/news",
+    "home": "https://www.kenyans.co.ke/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Capital FM",
+    "country": "KE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.capitalfm.co.ke/business/feed/",
+    "home": "https://www.capitalfm.co.ke/business/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 403 (자동 접속 확인 화면 등)"
+  },
+  {
+    "name": "Pulse Kenya",
+    "country": "KE",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.pulse.co.ke/rss-articles.xml",
+    "home": "https://www.pulselive.co.ke/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Techweez",
+    "country": "KE",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://techweez.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 피드 주소가 글 대신 화면을 돌려줌"
+  },
+  {
+    "name": "KICTANet",
+    "country": "KE",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://www.kictanet.or.ke/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Business Daily Technology",
+    "country": "KE",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://www.businessdailyafrica.com/bd/corporate/technology",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/Kenya",
+    "country": "KE",
+    "lang": "en",
+    "method": "reddit-api",
+    "sub": "Kenya",
+    "home": "https://www.reddit.com/r/Kenya/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/nairobi",
+    "country": "KE",
+    "lang": "en",
+    "method": "reddit-api",
+    "sub": "nairobi",
+    "home": "https://www.reddit.com/r/nairobi/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "ITWeb",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.itweb.co.za/rss",
+    "home": "https://www.itweb.co.za/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 8/27건"
+  },
+  {
+    "name": "Memeburn",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://memeburn.com/feed/",
+    "home": "https://memeburn.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 5/10건"
+  },
+  {
+    "name": "Ventureburn",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://ventureburn.com/feed/",
+    "home": "https://ventureburn.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 5/10건"
+  },
+  {
+    "name": "Stuff South Africa",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://stuff.co.za/feed/",
+    "home": "https://stuff.co.za/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "TechCentral",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://techcentral.co.za/feed/",
+    "home": "https://techcentral.co.za/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Bizcommunity",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.bizcommunity.com/rss/196/1.html",
+    "home": "https://www.bizcommunity.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Gadget",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://gadget.co.za/feed/",
+    "home": "https://gadget.co.za/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Disrupt Africa",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://disruptafrica.com/feed/",
+    "home": "https://disruptafrica.com/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Carbonite 포럼",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://carbonite.co.za/index.php?forums/-/index.rss",
+    "home": "https://carbonite.co.za/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "TechFinancials",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://techfinancials.co.za/feed/",
+    "home": "https://techfinancials.co.za/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 11/100건"
+  },
+  {
+    "name": "TechSmart",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.techsmart.co.za/news/rss/",
+    "home": "https://www.techsmart.co.za/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Deep Learning Indaba",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://deeplearningindaba.com/feed/",
+    "home": "https://deeplearningindaba.com/blog/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "Daily Maverick",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://www.dailymaverick.co.za/dmrss/",
+    "home": "https://www.dailymaverick.co.za/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "IOL Tech",
+    "country": "ZA",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://iol.co.za/rss/iol/technology/",
+    "home": "https://iol.co.za/technology/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 9/30건"
+  },
+  {
+    "name": "MyBroadband",
+    "country": "ZA",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://mybroadband.co.za/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "직접 열면 봇 확인 화면. WebSearch 로 무료 AI 글이 나오는 것만 확인"
+  },
+  {
+    "name": "OfferZen Blog",
+    "country": "ZA",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://www.offerzen.com/blog",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/southafrica",
+    "country": "ZA",
+    "lang": "en",
+    "method": "reddit-api",
+    "sub": "southafrica",
+    "home": "https://www.reddit.com/r/southafrica/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "r/PersonalFinanceZA",
+    "country": "ZA",
+    "lang": "en",
+    "method": "reddit-api",
+    "sub": "PersonalFinanceZA",
+    "home": "https://www.reddit.com/r/PersonalFinanceZA/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "هسبريس (Hespress)",
+    "country": "MA",
+    "lang": "ar",
+    "method": "rss",
+    "url": "https://www.hespress.com/feed",
+    "home": "https://www.hespress.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Hespress FR",
+    "country": "MA",
+    "lang": "fr",
+    "method": "rss",
+    "url": "https://fr.hespress.com/feed",
+    "home": "https://fr.hespress.com/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Challenge",
+    "country": "MA",
+    "lang": "fr",
+    "method": "rss",
+    "url": "https://www.challenge.ma/feed/",
+    "home": "https://www.challenge.ma/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Le Brief",
+    "country": "MA",
+    "lang": "fr",
+    "method": "rss",
+    "url": "https://www.lebrief.ma/feed/",
+    "home": "https://www.lebrief.ma/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "피드는 열리지만 홈 화면은 HTTP 403 (자동 접속 확인 화면 등)"
+  },
+  {
+    "name": "Bladi",
+    "country": "MA",
+    "lang": "fr",
+    "method": "rss",
+    "url": "https://www.bladi.net/spip.php?page=backend",
+    "home": "https://www.bladi.net/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Consonews",
+    "country": "MA",
+    "lang": "fr",
+    "method": "rss",
+    "url": "https://consonews.ma/feed",
+    "home": "https://consonews.ma/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Le360",
+    "country": "MA",
+    "lang": "fr",
+    "method": "rss",
+    "url": "https://fr.le360.ma/arc/outboundfeeds/rss/?outputType=xml",
+    "home": "https://fr.le360.ma/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "DEV #morocco",
+    "country": "MA",
+    "lang": "fr",
+    "method": "rss",
+    "url": "https://dev.to/feed/tag/morocco",
+    "home": "https://dev.to/t/morocco",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "Yabiladi",
+    "country": "MA",
+    "lang": "fr",
+    "method": "search-only",
+    "home": "https://www.yabiladi.com/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "note": "GitHub Actions 에서는 막힘 (HTTP 403)"
+  },
+  {
+    "name": "العمق المغربي",
+    "country": "MA",
+    "lang": "ar",
+    "method": "rss",
+    "url": "https://al3omk.com/feed",
+    "home": "https://al3omk.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "hot": false
+  },
+  {
+    "name": "Telquel",
+    "country": "MA",
+    "lang": "fr",
+    "method": "rss",
+    "url": "https://telquel.ma/feed",
+    "home": "https://telquel.ma/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 5/100건"
+  },
+  {
+    "name": "Lesinfos.ma",
+    "country": "MA",
+    "lang": "fr",
+    "method": "search-only",
+    "home": "https://www.lesinfos.ma/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 피드는 서버 오류"
+  },
+  {
+    "name": "Industrie du Maroc",
+    "country": "MA",
+    "lang": "fr",
+    "method": "search-only",
+    "home": "https://industries.ma/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 피드는 403"
+  },
+  {
+    "name": "H24info",
+    "country": "MA",
+    "lang": "fr",
+    "method": "search-only",
+    "home": "https://h24info.ma/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "كود (Goud)",
+    "country": "MA",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://www.goud.ma/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "r/Morocco",
+    "country": "MA",
+    "lang": "fr",
+    "method": "reddit-api",
+    "sub": "Morocco",
+    "home": "https://www.reddit.com/r/Morocco/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "note": "Reddit 은 열지 않고 이름만 적음. 존재·활동은 API 로 처음 읽을 때 확인"
+  },
+  {
+    "name": "أراجيك (AraGeek)",
+    "country": "ZZ",
+    "lang": "ar",
+    "method": "rss",
+    "url": "https://www.arageek.com/feed",
+    "home": "https://www.arageek.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 12/50건"
+  },
+  {
+    "name": "DEV #africa",
+    "country": "ZZ",
+    "lang": "en",
+    "method": "rss",
+    "url": "https://dev.to/feed/tag/africa",
+    "home": "https://dev.to/t/africa",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
+    "name": "CIO Mag",
+    "country": "ZZ",
+    "lang": "fr",
+    "method": "rss",
+    "url": "https://cio-mag.com/feed/",
+    "home": "https://cio-mag.com/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "hot": false,
+    "note": "확인 때 AI 제목 5/10건"
+  },
+  {
+    "name": "أكاديمية حسوب",
+    "country": "ZZ",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://academy.hsoub.com/programming/artificial-intelligence/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "robots.txt 를 읽지 못해 직접 열지 않음. WebSearch 로 글이 나오는 것 확인"
+  },
+  {
+    "name": "مدونة خمسات",
+    "country": "ZZ",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://blog.khamsat.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "مدونة مستقل",
+    "country": "ZZ",
+    "lang": "ar",
+    "method": "search-only",
+    "home": "https://blog.mostaql.com/",
+    "query": [
+      "ذكاء اصطناعي مجاني",
+      "مجانا"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 공개 피드 못 찾음"
+  },
+  {
+    "name": "Masakhane",
+    "country": "ZZ",
+    "lang": "en",
+    "method": "search-only",
+    "home": "https://www.masakhane.io/",
+    "query": [
+      "free AI",
+      "free credits"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 아프리카 언어 AI 연구 공동체"
+  },
+  {
+    "name": "We Are Tech Africa",
+    "country": "ZZ",
+    "lang": "fr",
+    "method": "search-only",
+    "home": "https://www.wearetech.africa/",
+    "query": [
+      "IA gratuite",
+      "IA gratuit"
+    ],
+    "checked": "2026-12-23",
+    "note": "로그인 없이 열림. 피드는 서버 오류"
+  }
+]
