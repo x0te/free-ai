@@ -2720,5 +2720,133 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "id": "sea-lion-chat",
+    "category": "chat",
+    "platform": "SEA-LION",
+    "vendor": "AI Singapore",
+    "access": "official",
+    "url": "https://playground.sea-lion.ai/",
+    "logo": "sea-lion",
+    "logoDomain": "sea-lion.ai",
+    "models": [
+      "Qwen-SEA-LION v5 27B"
+    ],
+    "headline": "Google 로그인만으로 무료 체험 API 키 1개 → SEA-LION v5 분당 10회 호출",
+    "description": "싱가포르 국가 AI 기관 AI Singapore가 만든 동남아시아 언어 특화 모델입니다. 웹 플레이그라운드에서 무료 체험용 API 키를 받아 대화·번역·요약에 쓸 수 있고, OpenAI 호환 방식이라 기존 도구에 바로 붙습니다.",
+    "freeTier": {
+      "quota": "계정당 체험 API 키 1개, 분당 10회 (2026-06-04 공식 문서 기준). 하루 총량은 공개되지 않음",
+      "reset": "불명 (분당 제한만 공개)",
+      "watermark": "불명",
+      "commercialUse": "불명 (약관 확인 필요)",
+      "signup": "Google 계정",
+      "korea": "불명 (사이트는 한국에서 열림, 로그인 뒤는 미확인)",
+      "notes": "인도네시아어·태국어·베트남어 등 동남아시아 언어용 모델이라 한국어 품질은 확인하지 못함. 쓸 수 있는 모델은 수시로 바뀌며 API의 모델 목록이 기준."
+    },
+    "flags": {
+      "reset": "unknown",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "playground.sea-lion.ai에서 Google 계정으로 로그인합니다.",
+      "API Key 메뉴에서 \"Create New Trial API Key\"를 눌러 키를 만듭니다. 키는 다시 볼 수 없으니 저장합니다.",
+      "주소를 https://api.sea-lion.ai/v1 로 바꿔 OpenAI 호환 도구에서 호출합니다."
+    ],
+    "tags": [
+      "API",
+      "동남아언어",
+      "로그인필요"
+    ],
+    "confidence": "medium",
+    "sources": [
+      {
+        "title": "SEA-LION API 안내(공식)",
+        "url": "https://docs.sea-lion.ai/guides/inferencing/api",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Free LLM API List: SEA-LION",
+        "url": "https://free-llm.com/provider/sea-lion",
+        "type": "community",
+        "date": "2026-12"
+      }
+    ],
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "id": "typhoon-chat",
+    "category": "chat",
+    "platform": "Typhoon",
+    "vendor": "SCB DataX (SCB 10X)",
+    "access": "official",
+    "url": "https://playground.opentyphoon.ai/",
+    "logo": "typhoon",
+    "logoDomain": "opentyphoon.ai",
+    "models": [
+      "Typhoon 2.5 30B",
+      "Typhoon 2.1 12B",
+      "Typhoon OCR",
+      "Typhoon ASR"
+    ],
+    "headline": "태국어 특화 AI를 웹과 API로 무료 사용 → Typhoon 2.5 분당 200회, 문서 읽기(OCR) 분당 20회",
+    "description": "태국 SCB 그룹이 공개한 태국어·영어 모델입니다. 웹 플레이그라운드에서 대화, 이미지·PDF 글자 읽기, 음성 받아쓰기를 할 수 있습니다. 공식 문서는 API를 \"연구 공개용이며 무료\"라고 안내합니다.",
+    "freeTier": {
+      "quota": "API 무료. Typhoon 2.5·2.1은 초당 5회·분당 200회, OCR은 초당 2회·분당 20회, 음성 인식은 분당 100회",
+      "reset": "불명 (초·분 단위 제한만 공개)",
+      "watermark": "불명",
+      "commercialUse": "불명 (약관 확인 필요)",
+      "signup": "Google 계정",
+      "korea": "불명 (사이트는 한국에서 열림, 로그인 뒤는 미확인)",
+      "notes": "사용 데이터를 모델 개선에 쓴다고 밝히고 있어 민감한 내용은 넣지 않는 것이 좋음. 한국어 품질은 확인하지 못함."
+    },
+    "flags": {
+      "reset": "unknown",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "playground.opentyphoon.ai에서 Google 계정으로 로그인합니다.",
+      "Text·OCR·ASR 중 하나를 골라 글, 문서, 음성을 넣습니다.",
+      "API로 쓰려면 API 키를 발급받아 OpenAI 호환 방식으로 호출합니다."
+    ],
+    "tags": [
+      "API",
+      "태국어",
+      "OCR",
+      "로그인필요"
+    ],
+    "confidence": "high",
+    "sources": [
+      {
+        "title": "Typhoon API 사용량 제한(공식)",
+        "url": "https://docs.opentyphoon.ai/en/rate-limits/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Typhoon FAQ: 무료 안내(공식)",
+        "url": "https://docs.opentyphoon.ai/en/faq/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Free LLM API List: OpenTyphoon",
+        "url": "https://free-llm.com/provider/opentyphoon",
+        "type": "community",
+        "date": "2026-12"
+      }
+    ],
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23"
   }
 ]

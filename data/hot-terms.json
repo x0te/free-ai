@@ -1722,5 +1722,25 @@
     "en": [
       "Stable Audio"
     ]
+  },
+  "sea-lion": {
+    "ko": [],
+    "en": [
+      "SEA-LION v5",
+      "SEA-LION API"
+    ]
+  },
+  "typhoon": {
+    "ko": [],
+    "en": [
+      "OpenTyphoon",
+      "Typhoon 2.5"
+    ]
+  },
+  "sarvam": {
+    "ko": [],
+    "en": [
+      "Sarvam AI"
+    ]
   }
 }
