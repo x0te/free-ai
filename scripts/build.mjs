@@ -7,6 +7,8 @@ import { categoryMeta, toolMeta, toolModified, maxDate, jsonLdTag, createLd } fr
 import { articlePages, eligible } from './pages/articles.mjs';
 import { weeklyPages } from './pages/weekly.mjs';
 import { endingPage, endNoticeError, endNoticeHtml } from './pages/ending.mjs';
+import { modelKey, modelAnchors, modelsPage } from './models.mjs';
+import { pickPage, pickPanel } from './pick.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.resolve(ROOT, process.env.DIST_DIR || 'dist'); // 테스트는 임시 폴더에 빌드한다
@@ -140,9 +142,6 @@ const hotKeys = new Set([...new Set(byScore.map((t) => t.hotKey))].slice(0, HOT_
 for (const t of byScore) t.isHot = t.status === 'active' && hotKeys.has(t.hotKey);
 for (const c of categories) byScore.filter((t) => t.category === c.id && t.status === 'active' && t.rank >= 0.3).slice(0, 3).forEach((t) => (t.isHot = true));
 const hotBadge = (t) => (t.isHot ? '<span class="hot" title="최근 30일 커뮤니티 언급 상위">🔥</span>' : '');
-
-// 모델명 정규화: 괄호 부연 제거
-const modelKey = (m) => m.replace(/\s*[\(（].*?[\)）]\s*/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
 
 // ── HTML 헬퍼 ───────────────────────────────────────────────────
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -284,9 +283,10 @@ ${css ? `<link rel="stylesheet" href="${url('pages.css')}">\n` : ''}${jsonLdTag(
   <div class="wrap head-top">
     <a class="brand" href="${url()}"><span class="brand-dot" aria-hidden="true"></span>${esc(config.title)}</a>
     <nav class="head-links">
+      <a href="${url('pick/')}"${active === 'pick' ? ' aria-current="page"' : ''}>고르기</a>
       <a href="${url('models/')}"${active === 'models' ? ' aria-current="page"' : ''}>모델별</a>
       <a href="${url('updates/')}"${active === 'updates' ? ' aria-current="page"' : ''}>업데이트</a>
-      <a href="${url('board/')}"${active === 'board' ? ' aria-current="page"' : ''}>제보·질문</a>
+      <a href="${url('board/')}"${active === 'board' ? ' aria-current="page"' : ''}>제보<span class="head-wide">·질문</span></a>
       <button type="button" class="theme-toggle" id="theme-toggle" aria-label="라이트/다크 테마 전환" title="테마 전환">
         <svg class="i-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
         <svg class="i-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -418,6 +418,7 @@ const PROMO_LIMIT = 3;
     hero,
     body: `
 ${toolbar()}
+${pickPanel(tools, { esc, url })}
 ${promos.length ? `<section class="panel panel-promo" data-browse><h2>진행 중인 무료 이벤트 <span class="count">${promos.length}</span></h2>${promoList(promos.slice(0, PROMO_LIMIT))}${promos.length > PROMO_LIMIT ? `<details class="promo-rest"><summary>이벤트 ${promos.length - PROMO_LIMIT}개 더 보기</summary>${promoList(promos.slice(PROMO_LIMIT))}</details>` : ''}</section>` : ''}
 ${latest ? `<section class="panel" data-browse><h2>${latest.date} 변경 사항 <a class="panel-more" href="${url('updates/')}">전체 로그</a></h2>${latest.summary ? `<p class="muted">${esc(latest.summary)}</p>` : ''}${changeItems(latest, 8)}</section>` : ''}
 ${articles.made.length ? `<section class="panel" data-browse><h2>안내 글 <a class="panel-more" href="${url('articles/')}">모두 보기</a></h2><ul class="model-chips" style="margin-top:0">${articles.made.map((a) => `<li><a href="${url(a.path)}">${esc(a.title)}</a></li>`).join('')}</ul></section>` : ''}
@@ -453,8 +454,16 @@ const byModel = {};
 const modelLabel = (m) => m.replace(/\s*[\(（].*?[\)）]/g, '').trim();
 for (const t of tools) {
   if (t.status === 'ended') continue;
-  for (const m of t.models) (byModel[t.category + ':' + modelKey(m)] ||= { label: modelLabel(m), cat: t.category, list: [] }).list.push(t);
+  for (const m of t.models) {
+    const { list } = (byModel[t.category + ':' + modelKey(m)] ||= { label: modelLabel(m), cat: t.category, list: [] });
+    if (!list.includes(t)) list.push(t);
+  }
 }
+const anchors = modelAnchors(byModel);
+const modelChip = (t, m) => {
+  const a = t.status !== 'ended' && anchors[t.category + ':' + modelKey(m)];
+  return `<li>${a ? `<a href="${url('models/')}#${a}" title="사이트별 무료 한도 비교">${esc(m)}</a>` : esc(m)}</li>`;
+};
 
 for (const t of tools) {
   const c = catById[t.category];
@@ -496,7 +505,7 @@ for (const t of tools) {
       <p class="muted">${esc(t.vendor || '')}${t.vendor ? ' · ' : ''}<span class="tag tag-line">${ACCESS_LABEL[t.access] || esc(t.access)}</span>${t.status === 'ended' ? ' <span class="badge badge-end">무료 불가</span>' : t.status === 'limited' ? ' <span class="badge">제한적</span>' : ''} · <time datetime="${checkedDate(t)}" title="마지막 확인 ${checkedDate(t)} · 마지막 변경 ${t.updated}">확인 ${shortDate(checkedDate(t))}</time></p>
     </div>
   </header>
-  ${t.models.length ? `<ul class="model-chips">${t.models.map((m) => `<li>${esc(m)}</li>`).join('')}</ul>` : ''}
+  ${t.models.length ? `<ul class="model-chips">${t.models.map((m) => modelChip(t, m)).join('')}</ul>` : ''}
   <p class="headline">${esc(t.headline)}</p>
   ${isPromoActive(t) ? `<div class="promo-box"><b>이벤트</b> ${esc(t.promo.text)}${promoUntil(t) ? ` <span class="muted">(${esc(promoUntil(t))})</span>` : ''}</div>` : ''}
   ${endNoticeHtml(t, today, esc)}
@@ -517,35 +526,21 @@ for (const t of tools) {
   });
 }
 
-// 모델별
-{
-  const groups = categories
-    .map((c) => {
-      const models = Object.values(byModel)
-        .filter((m) => m.cat === c.id)
-        .sort((a, b) => b.list.length - a.list.length || a.label.localeCompare(b.label));
-      if (!models.length) return '';
-      return `<section class="board" data-board><div class="board-head"><h2>${esc(c.name)}</h2><span class="count">${models.length}</span></div>
-<dl class="model-index">${models
-        .map(
-          (m) => `<div class="model-item" data-q="${esc((m.label + ' ' + m.list.map((t) => t.platform).join(' ')).toLowerCase())}"><dt>${esc(m.label)}</dt><dd>${sortTools(m.list)
-            .map((t) => `<a href="${url('t/' + t.id + '/')}" title="${esc(t.headline)}">${logo(t, 16)}${esc(t.platform)}</a>`)
-            .join('')}</dd></div>`
-        )
-        .join('')}</dl></section>`;
-    })
-    .join('');
-  pages['models/index.html'] = layout({
-    title: '모델별 무료 사용처',
-    desc: 'Nano Banana, Veo, Suno 등 모델별로 무료로 쓸 수 있는 사이트 모음',
-    path: 'models/',
-    active: 'models',
-    body: `<section class="intro intro-sm"><h1>모델별 보기</h1><p class="muted">같은 모델이라도 사이트마다 무료 한도가 다릅니다. 모델 이름 → 무료로 쓸 수 있는 곳.</p></section>
-<div class="toolbar" role="search"><div class="searchbar"><input id="q" type="search" placeholder="모델 검색 (예: nano banana, veo 3.1, seedance)" autocomplete="off" aria-label="모델 검색"></div></div>
-<p class="empty" id="empty" hidden>찾는 모델이 없습니다.</p>
-${groups}`,
-  });
-}
+// 모델별 비교표 · 하려는 일로 고르기
+pages['models/index.html'] = layout({
+  title: '모델별 무료 한도 비교',
+  desc: 'Nano Banana, Veo, Seedance 등 같은 모델을 무료로 쓸 수 있는 사이트와 무료 한도 비교표',
+  path: 'models/',
+  active: 'models',
+  body: modelsPage({ tools, byModel, anchors, categories, sortTools, esc, url, logo, shortDate }),
+});
+pages['pick/index.html'] = layout({
+  title: '하려는 일로 무료 AI 고르기',
+  desc: '워터마크 없는 영상, 로그인 없는 이미지, 상업 이용 가능한 음악 등 하려는 일에 맞는 무료 AI 찾기',
+  path: 'pick/',
+  active: 'pick',
+  body: pickPage(sortTools(tools), categories, { esc, url, logo, catById }),
+});
 
 // 업데이트 로그
 pages['updates/index.html'] = layout({

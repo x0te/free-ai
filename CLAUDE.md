@@ -19,6 +19,8 @@
 - `public/og.png`, `apple-touch-icon.png`, `icon-512.png` — 링크 미리보기 썸네일·앱 아이콘 (`node scripts/make-og.mjs`, 로컬 Chrome 필요)
 - `scripts/pages/` — 제목·설명·구조화 데이터(`seo.mjs`), 안내 글(`articles.mjs`), 주간 요약·`weekly.xml`(`weekly.mjs`), 무료 종료 안내(`ending.mjs`). 전부 `data/`에서 자동으로 만들어지므로 매일 업데이트에서 손댈 것은 없다. 글 틀에 특정 서비스의 수치를 직접 적지 않고, 화면에 없는 내용을 구조화 데이터에 넣지 않는다
 - `site.config.json` — 사이트 이름, 주소, giscus 댓글 설정
+- `scripts/pick.mjs` · `src/pick.js` — `/pick/` 하려는 일로 고르기. `flags` 로만 고르고, `unknown`·`null` 은 "확인되지 않은 곳"에 묶인다. 그래서 `flags` 를 추측으로 채우면 안 된다
+- `scripts/models.mjs` — `/models/` 모델별 비교표. `models` 표기가 같은 항목끼리 한 표로 묶인다(하이픈·단어 순서는 무시). 모델 이름은 한 칸에 하나씩, 다른 항목과 같은 표기로 쓴다
 
 ## 매일 업데이트 절차
 
