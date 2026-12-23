@@ -1,18 +1,11 @@
 {
   "url": "https://makerworld.com/",
-  "end": "login",
+  "end": "human",
   "shots": [
     {
       "on": "d",
       "acts": [
         { "click": "@MakerLab" }
-      ],
-      "settle": 7000
-    },
-    {
-      "on": "d",
-      "acts": [
-        { "text": "(확인용)" }
       ]
     }
   ]

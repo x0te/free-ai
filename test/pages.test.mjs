@@ -59,6 +59,10 @@ test('빌드 결과: 링크, 제목, 구조화 데이터, 피드', { concurrency
       await promisify(execFile)(process.execPath, ['scripts/build.mjs'], { cwd: ROOT, env: { ...process.env, BASE_PATH: base, DIST_DIR: dist } });
       const exists = (p) => fs.existsSync(path.join(dist, decodeURIComponent(p), p === '' || p.endsWith('/') ? 'index.html' : ''));
       const files = fs.readdirSync(dist, { recursive: true }).map((f) => f.replaceAll('\\', '/')).filter((f) => /(^|\/)index\.html$/.test(f));
+      const tools = fs.readdirSync(path.join(ROOT, 'data/tools')).flatMap((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tools', f), 'utf8')));
+      for (const t of tools.filter((t) => t.status === 'ended')) {
+        assert.ok(!fs.readFileSync(path.join(dist, 't', t.id, 'index.html'), 'utf8').includes('화면 보고 따라 하기'), `${t.id}: 무료가 끝났는데 가이드가 보임`);
+      }
       const titles = new Map();
       for (const f of files) {
         const html = fs.readFileSync(path.join(dist, f), 'utf8');

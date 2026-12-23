@@ -1,0 +1,21 @@
+{
+  "url": "https://printpal.io/",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "text": "Google 로그인 버튼을 누르세요. 이메일로 가입하려면 화면을 아래로 내려 가입 창을 여세요.", "mark": "a:has-text('SIGN IN WITH'):visible" }
+      ]
+    },
+    {
+      "on": "m",
+      "acts": [
+        {
+          "text": "Google 로그인 버튼을 누르세요.",
+          "mark": "a:has(img[alt*='Google']):visible, a:has-text('SIGN IN WITH'):visible"
+        }
+      ]
+    }
+  ]
+}

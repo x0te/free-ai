@@ -1,0 +1,23 @@
+{
+  "url": "https://platform.stability.ai/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign in" }
+      ],
+      "settle": 5000
+    },
+    {
+      "acts": [
+        { "click": "@회원가입|Sign up" }
+      ],
+      "settle": 4000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

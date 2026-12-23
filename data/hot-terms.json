@@ -446,11 +446,13 @@
   "cursor": {
     "ko": [
       "커서 AI",
-      "커서 에디터"
+      "커서 에디터",
+      "그록 빌드"
     ],
     "en": [
       "Cursor AI",
-      "Cursor IDE"
+      "Cursor IDE",
+      "Grok Build"
     ]
   },
   "devin-desktop": {
@@ -1204,10 +1206,12 @@
   },
   "codebuddy": {
     "ko": [
-      "코드버디"
+      "코드버디",
+      "워크버디"
     ],
     "en": [
-      "CodeBuddy"
+      "CodeBuddy",
+      "WorkBuddy"
     ]
   },
   "qoder": {
@@ -1610,6 +1614,113 @@
     ],
     "en": [
       "Freebeat AI"
+    ]
+  },
+  "cloudflare": {
+    "ko": [],
+    "en": [
+      "Workers AI"
+    ]
+  },
+  "nvidia": {
+    "ko": [
+      "엔비디아 NIM"
+    ],
+    "en": [
+      "NVIDIA NIM",
+      "build.nvidia.com"
+    ]
+  },
+  "liner": {
+    "ko": [
+      "라이너 AI"
+    ],
+    "en": [
+      "Liner AI"
+    ]
+  },
+  "kavel": {
+    "ko": [
+      "카벨 AI"
+    ],
+    "en": [
+      "Kavel AI",
+      "kavel.ai"
+    ]
+  },
+  "aivideomaker": {
+    "ko": [],
+    "en": [
+      "aivideomaker.ai"
+    ]
+  },
+  "fliki": {
+    "ko": [
+      "플리키 AI"
+    ],
+    "en": [
+      "Fliki"
+    ]
+  },
+  "dezgo": {
+    "ko": [],
+    "en": [
+      "Dezgo"
+    ]
+  },
+  "kittl": {
+    "ko": [
+      "키틀 디자인"
+    ],
+    "en": [
+      "Kittl"
+    ]
+  },
+  "printpal": {
+    "ko": [
+      "프린트팔"
+    ],
+    "en": [
+      "PrintPal"
+    ]
+  },
+  "softr": {
+    "ko": [],
+    "en": [
+      "Softr.io",
+      "Softr AI"
+    ]
+  },
+  "rime": {
+    "ko": [],
+    "en": [
+      "Rime AI",
+      "Rime TTS"
+    ]
+  },
+  "inworld": {
+    "ko": [
+      "인월드 AI"
+    ],
+    "en": [
+      "Inworld AI",
+      "Inworld TTS"
+    ]
+  },
+  "deepgram": {
+    "ko": [
+      "딥그램"
+    ],
+    "en": [
+      "Deepgram"
+    ]
+  },
+  "stability": {
+    "ko": [
+      "스테이블 오디오"
+    ],
+    "en": [
+      "Stable Audio"
     ]
   }
 }

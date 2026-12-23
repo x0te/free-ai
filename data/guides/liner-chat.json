@@ -1,0 +1,24 @@
+{
+  "url": "https://liner.com/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@시작하기" }
+      ],
+      "settle": 5000
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "click": "@로그인" }
+      ],
+      "settle": 4000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

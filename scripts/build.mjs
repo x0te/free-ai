@@ -449,6 +449,8 @@ ${toolbar()}
 
 // 글 상세
 const guides = loadGuides(ROOT);
+// 무료가 끝난 곳은 따라 해도 쓸 수 없으므로 가이드를 보이지 않는다. 다시 무료가 되면 도로 나온다
+for (const t of tools) if (t.status === 'ended') delete guides[t.id];
 // 모델 → 무료 사용처 (같은 카테고리, 무료 불가 항목 제외)
 const byModel = {};
 const modelLabel = (m) => m.replace(/\s*[\(（].*?[\)）]/g, '').trim();

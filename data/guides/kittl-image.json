@@ -1,0 +1,17 @@
+{
+  "url": "https://www.kittl.com/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign Up|Start for Free" }
+      ],
+      "settle": 5000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

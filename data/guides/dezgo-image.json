@@ -1,0 +1,19 @@
+{
+  "url": "https://dezgo.com/app/text2image",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        { "text": "만들 그림을 영어로 적으세요.", "fill": "textarea", "value": "a cat sleeping by the window, watercolor" },
+        { "click": "@Run" }
+      ],
+      "settle": 60000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "text": "차례가 되면 오른쪽에 그림이 나옵니다. 1분 넘게 걸릴 때도 있습니다." }
+      ]
+    }
+  ]
+}

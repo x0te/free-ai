@@ -1,0 +1,17 @@
+{
+  "url": "https://www.rime.ai/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Try for free" }
+      ],
+      "settle": 7000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

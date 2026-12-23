@@ -1,0 +1,17 @@
+{
+  "url": "https://inworld.ai/tts",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Log in|Get Started" }
+      ],
+      "settle": 5000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

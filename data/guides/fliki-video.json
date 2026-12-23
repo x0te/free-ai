@@ -1,0 +1,35 @@
+{
+  "url": "https://fliki.ai/",
+  "end": {
+    "d": "login",
+    "m": "install"
+  },
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Sign Up" }
+      ],
+      "settle": 5000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "login": true }
+      ]
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "click": "@Sign Up" }
+      ],
+      "settle": 6000
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "text": "휴대폰에서는 앱 설치 화면이 나옵니다. 설치를 누르세요.", "mark": "button:has-text('설치')" }
+      ]
+    }
+  ]
+}
