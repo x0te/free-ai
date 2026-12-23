@@ -1,0 +1,21 @@
+{
+  "headline@048e1e79": "Google AI Studio: Gemini 3.8 Flashまで無料、100万トークンのコンテキスト",
+  "description@19b87dce": "Googleの開発者向けWebツールで、Geminiモデルをチャット形式で直接試し、アプリまで作れます。公式の価格表では「AI Studioの利用はすべての提供地域で無料」とされ、2026年9月2日に正式リリースされたGemini 3.8 Flash（最も賢いFlash、100万トークンのコンテキスト）と、8月13日リリースの3.7 Flash、3.6 Flash、3.5 Flash-Liteのすべてに無料API枠があります。Geminiアプリ（無料32K）よりはるかに長いコンテキストと、温度・システムプロンプトなどの細かい設定を使えるのが利点です。",
+  "quota@973620c9": "AI Studioの利用は無料。Gemini 3.8 Flash・3.7 Flash・3.6 Flash・3.5 Flash-Liteは無料API枠あり（1分・1日あたりのリクエスト上限はアカウントごとにAI Studioで確認）。Gemini 3.1 Pro Previewは無料API枠なし",
+  "reset@0eab1ce4": "毎日（1日のリクエスト上限による）",
+  "watermark@acb4a24f": "なし（テキスト出力）",
+  "commercialUse@fc32ca03": "可（Gemini API規約の順守）— ただし無料枠の入力・出力はGoogle製品の改善に使われる場合がある",
+  "signup@116943e5": "Googleアカウント",
+  "korea@9614672b": "可",
+  "notes@ed845d3e": "Gemini 3.8 Flashの入力上限は1,048,576トークン。2026-09-18からGemini 2.5系は既存ユーザーにのみ提供（新規プロジェクトは3.5 Flash-Lite・3.8 Flashを推奨）。Proモデル・画像生成モデルは無料枠がなく、支払いアカウントが必要な場合がある。Google検索グラウンディングは有料枠で月5,000回無料。共有したアプリがAPIを呼び出す場合や、Cloud Runにデプロイする場合は費用が発生する可能性あり。",
+  "howTo@b2015b0e": "aistudio.google.comを開き、Googleアカウントでログイン",
+  "howTo@0503acda": "Chat（Playground）でモデルをGemini 3.8 Flashに設定",
+  "howTo@fc6acf25": "システム指示・温度などを調整しながら会話",
+  "howTo@d58c22c5": "必要なら「Get API key」で無料のAPIキーを発行",
+  "tags@05d7919e": "開発者向け",
+  "tags@5969679d": "長いコンテキスト",
+  "tags@ab3558e4": "無料API",
+  "tags@f722286b": "ログイン必要",
+  "source@2d1d4f66": "Gemini API release notes（2026-09-02 Gemini 3.8 Flash GA、2026-08-13 3.7 Flash GA、2026-09-18 2.5のアクセス制限）",
+  "source@ecf69044": "Google AI Studioの使い方: Geminiでアプリとサイトを作る - ジュニパパブログ"
+}

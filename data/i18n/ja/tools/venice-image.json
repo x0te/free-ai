@@ -1,0 +1,21 @@
+{
+  "headline@24674b7f": "Venice無料: 登録すると1日画像15回（基本モデル、透かしあり）— Nano Banana ProなどのフロンティアモデルはProクレジット専用",
+  "description@e67f3449": "会話と生成物をサーバーに保存しないとうたう、プライバシー重視のAIサービスの画像生成機能です。無料アカウントは基本（Base）のオープンモデルで1日15回画像を作れます。Nano Banana Pro、GPT Image 2.5、Grok Imagine、Flux 3などのフロンティアモデルと、アップスケール・背景除去などの編集ツールは、有料（Pro）クレジットでのみ使えます。",
+  "models@0b4a24c9": "Venice基本画像モデル（Base models、モデル名は非公開）",
+  "quota@43bab586": "1日画像プロンプト15回 + テキスト10回（公式料金表、「Base AI models」のみ）。フロンティア画像モデル（Nano Banana Pro・GPT Image 2.5・Grok Imagine・Flux 3）はProクレジット専用",
+  "reset@6b1cfdef": "毎日",
+  "watermark@054ed388": "見える透かしあり（公式FAQ: 透かしの除去は有料）",
+  "commercialUse@d27e7347": "不明",
+  "signup@96f82049": "アカウント登録が必要（Sign up for free）",
+  "korea@aaa54200": "可とみられる",
+  "notes@4777edce": "無検閲モデルの特性上、成人向けコンテンツフィルター（Mature Filter）の設定がある — 利用に注意。2025年の報道（Xataka）は未ログインで1日画像5枚と紹介したが、現状は未確認。アップスケール・背景除去・生成編集はProの項目として表記。Pro $18/月からテキスト無制限・画像1日1,000枚。",
+  "howTo@8f1d7181": "venice.aiの「Sign Up for Free」から登録します。",
+  "howTo@7a5d0eae": "画像モードを選び、プロンプトを入力します（基本モデル）。",
+  "howTo@887440bc": "1日15回まで生成し、ダウンロードします（透かし入り）。",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@1f20153a": "透かしあり",
+  "tags@15fb0349": "プライバシー",
+  "source@fea66c58": "Venice Pricing（Free: Base AI models、15 image prompts per day、Watermark removalはPro）",
+  "source@e5ec8193": "Venice FAQs（透かしの除去について）"
+}

@@ -1,0 +1,17 @@
+{
+  "headline@ed72c103": "WaveSpeedAI無料: 新規$1クレジット1回 → MiniMax H3 5秒5本、またはWan 3.0 5秒4本（Veo 3.1 Fastなど一部のプレミアムモデルは体験クレジットで使えない場合あり）",
+  "description@cd89b847": "WaveSpeedAIは、Seedance・Veo・Kling・Wan・MiniMaxなどの最新動画モデルを秒単位の課金で提供する、API/プレイグラウンドのアグリゲーターです。カードなしで登録した新規アカウントに$1の無料クレジットが付与されるので、公開された1秒あたりの単価から、何秒作れるかを正確に計算できます。Webプレイグラウンドではコーディングなしでも使えます。",
+  "quota@23fbc107": "新規登録で$1の無料クレジット（対象アカウント限定）。公式の最低単価: MiniMax H3 $0.04/秒（→25秒、5秒5本）、Wan 3.0 $0.05/秒（→20秒、5秒4本）、Kling 3.0 Std $0.084/秒（→11.9秒）、Veo 3.1 Fast $0.10/秒（→10秒）、Seedance 2.0 $0.12/秒（→8.3秒）、Seedance 2.5 $0.18/秒（→5.5秒）",
+  "reset@6cb80b53": "登録時1回",
+  "watermark@b3583a0a": "不明（APIの元ファイル出力）",
+  "commercialUse@cdb5516b": "不明（モデルごとの規約の確認が必要）",
+  "signup@fbe1a15d": "メール/Googleアカウント、クレジットカード不要",
+  "korea@9614672b": "可",
+  "notes@d5cfdf29": "公式FAQ:「Some premium models may not be available with trial credits」→ Veo 3.1 Fast・Seedanceなどは体験クレジットで使えない場合がある。価格は最低解像度での表示価格。開発者向けのためUIがシンプル。以後は前払いチャージ。",
+  "howTo@0390e409": "wavespeed.aiに登録（カードなしで$1クレジット）",
+  "howTo@87ab7f5b": "Modelsでveo3.1-fast・minimax-h3・wan-3.0などを選び、プレイグラウンドを開く",
+  "howTo@04c88c52": "長さ（秒）を短く設定して生成 — 1秒あたりの単価で消費",
+  "tags@1f6871f8": "登録ボーナス",
+  "tags@ede25838": "1回限り",
+  "tags@c70ebcad": "カード不要"
+}

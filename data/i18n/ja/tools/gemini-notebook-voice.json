@@ -1,0 +1,21 @@
+{
+  "platform@9df45036": "Gemini Notebook（旧NotebookLM）",
+  "headline@fb716175": "無料アカウント → 資料をポッドキャストに: AI音声解説を1日3件 + 動画解説を1日3件（韓国語対応）",
+  "description@aa28ca84": "PDF・Webページ・YouTubeなどの資料をアップロードすると、2人のAI進行役が対話するポッドキャスト形式の「音声解説」を作ってくれます。2026年7月16日にNotebookLMからGemini Notebookへ名前が変わり、9月からGemini 3.8 Flash TTSが適用されました。ディープダイブ・要約・批評・討論などの形式を選べ、韓国語で生成できます。",
+  "quota@8b5ff397": "音声解説1日3件、動画解説1日3件、チャット1日50回、ノートブック100個、ノートブックあたりソース50件、Deep Research月10回。シネマティック動画は無料では提供なし",
+  "reset@f32e8ca3": "毎日（最初の利用から24時間基準と報告）",
+  "watermark@b8b9bb6b": "音声はSynthIDなど見えない透かし。韓国居住者は生成画像・動画に見える透かしを自動適用",
+  "commercialUse@1ef289c1": "不明（個人の学習・研究用ツール）",
+  "signup@116943e5": "Googleアカウント",
+  "korea@6516a3f7": "可（韓国語の音声・動画解説に対応）",
+  "notes@24c56a3d": "従来のnotebooklm.google.comのリンクはnotebook.google.comへ自動転送。有料（Plus 6件/日、Pro 20件/日）で上限が増える。韓国・インド・ベトナムでは見える透かしが自動適用され、解除できるのはPro/Ultraのみ。",
+  "howTo@21e8843c": "notebook.google.comを開き、Googleアカウントでログイン",
+  "howTo@4f2d4502": "新しいノートブックを作成 → PDF・リンク・YouTubeなどのソースを追加",
+  "howTo@1bd66fa4": "スタジオパネルで「AI音声解説」（または動画解説）を選び、カスタマイズで韓国語・形式を指定して生成",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@78e87a77": "韓国語対応",
+  "tags@f722286b": "ログイン必要",
+  "tags@6e8d8b9b": "ポッドキャスト",
+  "source@54687aee": "Upgrade Gemini Notebook - Gemini Notebook Help（利用上限の表）",
+  "source@5741ff6b": "NotebookLMの動画解説およびAI音声解説のアップデート（Google Koreaブログ）"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@ead16a4c": "HuggingChatの無料クレジット終了: 無料アカウントには月間クレジットがなく、購入またはPROが必要（公式ドキュメントで確認）",
+  "description@3c0a43cd": "Hugging Faceが運営する、オープンソースモデル専用のチャットアプリです。推論費用をInference Providersのクレジットで支払う方式ですが、無料アカウントに付与されていた月間クレジットがなくなり、クレジットの購入かPROの契約が必要になりました。",
+  "models@236c9ad7": "Omni（自動ルーター）",
+  "models@8a6b733d": "オープンモデル約136種",
+  "quota@431025bd": "なし（Inference Providersの公式表: Free Users「None」、クレジットの購入が必要）。PROは月$2分を含む",
+  "reset@d58fa73a": "なし",
+  "watermark@1f889a8e": "該当なし（テキスト）",
+  "commercialUse@94e32530": "モデルのライセンスごとに異なる",
+  "signup@595c08d1": "Hugging Faceアカウントでのログインが必要",
+  "korea@9614672b": "可",
+  "notes@bc7f450b": "2026-12-23に公式ドキュメントで確認。外部の追跡サイトは2026-10-15になくなったと報告。未ログインのチャットは始まらず、無料アカウントでログインした画面は確認できていない。",
+  "howTo@9cd404a2": "オープンモデルを無料で使いたい場合は、OpenRouter・Groq・Qwen Chatの項目を参考にしてください",
+  "tags@cafdc61b": "終了",
+  "tags@15a0c464": "オープンソース",
+  "tags@f722286b": "ログイン必要",
+  "source@b7fbe03d": "Inference Providersの料金・クレジット"
+}

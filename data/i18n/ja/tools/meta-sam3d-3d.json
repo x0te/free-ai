@@ -1,0 +1,19 @@
+{
+  "headline@b00baeae": "写真1枚 → 物や人をテクスチャ付き3Dに復元、Webデモ無料（上限は非公開）",
+  "description@c79290c2": "Metaが2025年11月に公開したSAM 3Dは、普通の写真に写った物やシーン（SAM 3D Objects）、人の姿勢と体型（SAM 3D Body）を3Dに再構成します。Segment Anything Playgroundで自分の画像をアップロードして無料で試せ、コードと重みはGitHubで公開されています。複数の物が写った実写写真から特定の物だけを選んで3Dにしたいときに便利です。",
+  "quota@81ab1c5f": "公式の利用上限は非公開（Webデモとして無料提供）",
+  "reset@d27e7347": "不明",
+  "watermark@d27e7347": "不明",
+  "commercialUse@47a280e6": "不可（Segment Anything Playgroundは個人・非商用専用の研究デモ。オープンソースのモデルコードと人体パラメトリックモデルMHRは別ライセンス）",
+  "signup@2df6285d": "不明（利用前にPlaygroundの規約への同意が必要、ログインボタンあり）",
+  "korea@d27e7347": "不明",
+  "notes@5831b4be": "Playgroundの「Create 3D scenes」（SAM 3D Objects）・「Create 3D bodies」（SAM 3D Body）メニューから利用（2026-09確認）。研究用デモのため、予告なく変わったり地域制限があったりする可能性がある。ローカルで使う場合はGitHubのsam-3d-objects、sam-3d-bodyリポジトリを利用",
+  "howTo@e2006c3f": "aidemos.meta.com/segment-anything/galleryを開き、規約に同意します。",
+  "howTo@016811a5": "「Create 3D scenes」（物・シーン）または「Create 3D bodies」（人）を選びます。",
+  "howTo@5b4ff02c": "画像をアップロードし、3Dにする対象をクリックで選んでから結果を確認します。",
+  "tags@1dec2499": "無料デモ",
+  "tags@dfda6373": "画像→3D",
+  "tags@15a0c464": "オープンソース",
+  "tags@ffa68ac0": "研究用",
+  "tags@4af0e691": "非商用"
+}

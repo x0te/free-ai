@@ -1,0 +1,19 @@
+{
+  "headline@88dd4bbf": "Civitai無料: 毎日たまるBuzz（ブースト25 + リアクション最大100など）でコミュニティモデル・LoRAを使って生成",
+  "description@b399fdf3": "世界最大のオープンソース画像モデル・LoRA共有コミュニティで、サイト内の生成ツールで数多くのコミュニティモデルをすぐに動かせます。支払いなしでも、毎日のアクセス・活動でBuzz（サイト内通貨）をためて生成に使えます。",
+  "models@e1c0dc47": "SDXL・SD1.5のコミュニティチェックポイント/LoRA",
+  "models@c6041745": "Flux系",
+  "quota@20a221f9": "毎日、Daily Boost 25 Buzz（生成ツールで受け取り）+ 画像へのリアクション1回2 Buzz（1日最大100）+ 初投稿25 + 広告視聴1 Buzz（1日最大100）など — 活動量によって1日約150〜250 Buzz",
+  "reset@0e55d35e": "毎日（UTC）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@209c6af0": "モデルごとにライセンスが異なる",
+  "signup@585112b1": "メール/Google/Discordアカウント",
+  "korea@9614672b": "可",
+  "notes@d7c9a911": "1枚あたりのBuzz消費量はモデル・解像度・設定によって異なる。制限のない（成人向け）コンテンツの生成はcivitai.redに分離。有料メンバーシップはBronze $10（月10,000 Buzz）から。獲得量はCivitaiのオープンソースコードの報酬設定による。",
+  "howTo@cedac8b9": "civitai.comに登録",
+  "howTo@fdc12e3c": "上部のGenerateを開いてDaily Boost Buzzを受け取り、画像にリアクションして追加獲得",
+  "howTo@4369eaa8": "使いたいチェックポイント/LoRAを選び、Buzzで生成",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@d04728b6": "コミュニティモデル"
+}

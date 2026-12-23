@@ -1,0 +1,22 @@
+{
+  "platform@c1b43e07": "Treblo（旧Sonauto）",
+  "headline@36fdbc47": "Treblo（旧Sonauto）: 最新のMelodia v3で歌を無制限に無料生成 + MP3・WAV・FLACダウンロード、商用利用の制限なし",
+  "description@4654125d": "歌詞や雰囲気の説明を入れるとボーカル入りの完成曲を作れるAI音楽サービスで、6月3日にSonautoからTrebloへ改名しました。Web・アプリでは、クレジットや1日の上限なしに最新モデルで曲を無制限に作れ、ダウンロードも無料です。8月には、ビルボードHot 100に入った曲「Rubberz」がTrebloで作られたと知られ、話題になりました。",
+  "quota@c7751bc9": "無制限（1日の上限・クレジットなし、最新のMelodia v3）。インペインティング・曲の延長・ステム抽出も無料と報告",
+  "reset@98a1bf67": "無制限",
+  "watermark@ea726db6": "聞こえる透かしなし（報告）— その代わり、Trebloの生成曲を判別するオープンソースの分類器を公開している",
+  "commercialUse@67c93573": "可 — 無料枠でも生成曲の使用に制限を設けず、権利はユーザーにあると公式FAQに明記（入れた歌詞などは本人のものである必要あり）",
+  "signup@0c2c35fe": "Google・Discord・Appleまたはメール",
+  "korea@cd5d8f9f": "可とみられる（地域制限の告知なし）",
+  "notes@b9c1e6ef": "ダウンロード形式はOGG・MP3・WAV・FLAC・M4A。iOS・Androidアプリあり。有料は開発者向けのMelodia API（$11/月〜）のみ。曲は約15秒でストリーミング開始。以前のsonauto.aiのアドレスはtreblo.comにつながる。",
+  "howTo@dd2ad59e": "treblo.comを開き、Google・メールなどで登録",
+  "howTo@36069b8d": "歌詞を入れるか、作りたい曲の雰囲気・ジャンルを入力し、Make my song",
+  "howTo@14a143e4": "完成した曲をMP3・WAV・FLACなどでダウンロード",
+  "tags@98a1bf67": "無制限",
+  "tags@c01ff744": "完全無料",
+  "tags@5c8cae84": "ボーカル曲",
+  "tags@d7998a8a": "商用利用可",
+  "tags@da94025f": "リブランディング",
+  "tags@f722286b": "ログイン必要",
+  "source@92c31817": "Treblo — 「Truly free. Unlimited songs with our latest model.」（公式ホーム・FAQ）"
+}

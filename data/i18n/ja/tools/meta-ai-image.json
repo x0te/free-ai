@@ -1,0 +1,20 @@
+{
+  "headline@e03c1b7b": "Meta AI（Muse Image）→ 無料（1日約25枚と報告、2026年5月に韓国で提供開始）",
+  "description@08383f2d": "MetaのAIチャットボットMeta AI（meta.ai、Meta AIアプリ、Instagram、WhatsApp）で画像を作り、写真を編集できます。2026年7月にMeta Superintelligence Labs（MSL）が作った初の画像モデル「Muse Image」が公開され、Instagramのストーリーズなどと直接つながります。Meta AIは2026年5月に韓国で正式に提供が始まりました。",
+  "quota@da59204d": "公式の数値は非公開（「日常的な利用は無料」）。上限に達すると、Meta Oneにアップグレードするか補充まで待つよう案内が出る。独立したテストでは1日約25枚と報告",
+  "reset@15ae8a11": "毎日（公式ヘルプの「1日の無料利用上限」、ローリングとの報告）",
+  "watermark@84585820": "見える透かし「Imagined with Meta AI」との報告 + 不可視の標識（Content Seal）",
+  "commercialUse@eab25276": "不明（Metaの規約に従う）",
+  "signup@1ac0a44e": "Metaアカウント（Facebook・Instagramなど）",
+  "korea@b99ec113": "可（2026-05-13に韓国で提供開始、画像生成を含む）。ただし新モデルのMuse Imageは一部の国に先行適用",
+  "notes@1f0f5eab": "2026年9月15日、有料サブスクリプションMeta Oneが全世界で始まった（Core 月7.99ドル、Premium 月19.99ドル）。Metaは「Meta AIは日常的な利用では引き続き無料」としており、契約すると画像・動画生成の上限が増える。モデルは選べない。Instagramの公開写真をタグ付けして画像に反映する機能がある（拒否設定可）。",
+  "howTo@19a22d17": "meta.aiまたはMeta AIアプリに、Metaアカウントでログイン（Instagram・WhatsAppのMeta AIチャットも可）",
+  "howTo@e2777ae7": "「Imagine 〜」または「〜の画像を作って」と入力",
+  "howTo@b4f4769a": "結果を編集・アニメーション化するか、ストーリーズで共有",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@1f20153a": "透かしあり",
+  "tags@78e87a77": "韓国語対応",
+  "source@adbe82a9": "Meta AIが韓国上陸…自社モデル「Muse Spark」がベース",
+  "source@348a3607": "Meta、画像生成AIモデル「Muse Image」をリリース - 電子新聞"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@e6cbcaa4": "無料アカウント → 月1万クレジット（1文字=1クレジット）≈ 約10分の音声、Eleven v4も無料で利用可（韓国語対応）",
+  "description@46e2220b": "最も広く使われているAI音声プラットフォームで、感情表現が豊かなEleven v3モデルを無料プランでも使えます。TTSのほかに、音声→テキスト、効果音、ボイスデザイン（プロンプトで声を作る）、Studioプロジェクトまで1つのアカウントで体験できます。韓国語はEleven v3（70以上の言語）とMultilingual v2の両方が対応しています。",
+  "quota@939567e0": "月10,000クレジット（TTS 1文字=1クレジット → 約10分分）。Studioプロジェクト3個、基本ボイスライブラリーを利用可。2026-09-28リリースのEleven v4を無料アカウントでも生成可能（公式ブログ「Create a free account to start generating with Eleven v4」）",
+  "reset@10e06f46": "毎月（請求サイクル基準、無料プランは繰り越しなし）",
+  "watermark@9aeef228": "見える/聞こえる透かしなし（ただしElevenLabsの出典表記が必要）",
+  "commercialUse@12881eb7": "不可 — 無料プランは商用ライセンスなし、出典（ElevenLabs）表記必須",
+  "signup@b67a530a": "メールまたはGoogleアカウント",
+  "korea@6986342c": "可（Eleven v4・v3とも韓国語を含む多言語対応、v4は90以上の言語）",
+  "notes@82260b99": "インスタント/プロフェッショナル音声クローンは有料プランから。音質128kbps/44.1kHz。1リクエストの最大文字数: Eleven v4 10,000文字、Eleven v3 5,000文字。APIも同じ月間クレジットから消費。v4リリース記念のクレジットボーナス（v4利用分は最大2倍まで消費なし、10/12まで3倍クレジット）はCreator以上の有料プラン専用。",
+  "howTo@605167df": "elevenlabs.ioで無料登録（Googleアカウント可）",
+  "howTo@3344c879": "左メニューのText to Speechを選び、モデルをEleven v4（またはv3）に指定",
+  "howTo@dbd15898": "韓国語の台本を入力 → ボイスを選択 → 生成後にMP3をダウンロード",
+  "tags@5dbb598f": "毎月リセット",
+  "tags@78e87a77": "韓国語対応",
+  "tags@f722286b": "ログイン必要",
+  "tags@4af0e691": "非商用",
+  "tags@57174d3d": "出典表記",
+  "source@6d3a5ab6": "もうElevenLabsが一強みたいだ（DCインサイド クリエイターギャラリー）",
+  "source@defa4868": "ElevenLabs Models（Eleven v4の文字数上限・対応言語）"
+}

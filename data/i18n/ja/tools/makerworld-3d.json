@@ -1,0 +1,22 @@
+{
+  "headline@5e9500ce": "MakerWorld MakerLab: 1アカウントにつきImage to 3Dの無料体験2回（公式ガイド）→ Tripo・Hunyuan 3D・Meshyなどを試せる、以後は1回24〜45クレジット",
+  "description@2cb5aa6f": "Bambu Labの3Dプリントモデル共有サイトMakerWorldの中にあるAIツール集（MakerLab）の、画像→3D機能です。Tripo、Hitem3D、Hunyuan 3D、Meshy、Rodinなどの外部モデルを選んで、プリント用のモデルを作ります。2026年6月の改編で、毎月の無料クレジットに代わり、アカウントごとに決まった体験回数を付与する方式に変わりました。",
+  "quota@55075c4b": "1アカウントにつきImage to 3Dの無料体験2回（公式ガイド、毎月のリセットなし・使い切り後の補充なし。キャンペーンで追加付与の可能性あり）。体験を使い切った後のクレジット消費: Tripo AI 3.1 24、Hitem3D 2.1 24、Hunyuan 3D 3.1 28、Meshy 6 45、Rodin Gen-2 45クレジット/回。コミュニティ活動でためたMakerWorldポイントを80ポイント → 600クレジットで交換可",
+  "reset@83ebe772": "登録時1回（Image to 3D体験2回）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@f21933cc": "Bambu Lab / MakerWorldアカウント",
+  "korea@4a3569fb": "可（MakerWorldの韓国語ページあり）",
+  "notes@acd9f1d6": "2026-06の告知: 毎月の無料クレジット付与をアカウント単位の体験回数に置き換え、一部の生成機能は「書き出し時に消費」から「生成時に消費」へ変更、従来の1:10のポイント交換を廃止。体験回数があればクレジットより先に使われる。Basic Image to Keychain（画像→キーホルダー）は引き続き無料。購入クレジットに有効期限はない。",
+  "howTo@d1d11695": "makerworld.comにBambu Labアカウントでログインします。",
+  "howTo@b7120018": "MakerLab → Image to 3Dで画像をアップロードし、モデル（Tripo・Hunyuan 3Dなど）を選びます。",
+  "howTo@d6824d05": "無料体験の回数が残っていれば先に消費され、その後はクレジット（ポイント交換または購入）が必要です。",
+  "tags@becc78b7": "登録時1回",
+  "tags@f722286b": "ログイン必要",
+  "tags@adf47889": "マルチモデル",
+  "tags@6ca6b935": "3Dプリント",
+  "tags@dfda6373": "画像→3D",
+  "tags@1f07774f": "体験2回",
+  "source@7f227f55": "MakerLabクレジットの案内",
+  "source@fd972876": "MakerLabクレジット規則の改編のお知らせ（月次の無料クレジット → アカウントごとの体験回数、2026-06末に適用）"
+}

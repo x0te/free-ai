@@ -1,0 +1,22 @@
+{
+  "headline@38f54825": "単独製品は終了予定（日付未定）: 現在はJiraサイトごとに月350クレジットの無料を維持",
+  "description@80bda8fd": "AtlassianのAIコーディングエージェントで、ターミナル・VS Code拡張・コードレビューで使えます。Atlassianは単独製品を終了し、機能をJiraのサブスクリプションに移すと告知しました。終了日は少なくとも60日前に知らせるとしており、それまでは今までどおり使えます。",
+  "models@f8c1f5d4": "不明（Atlassianがモデルを自動選択）",
+  "quota@ab9703ac": "Rovo Dev Freeが有効なJiraサイトごとに、1ユーザー月350クレジット（公式の推算: コードレビュー約2〜8回、またはCLI作業約1〜10件）。使い切ると次の請求周期まで停止",
+  "reset@e131bc15": "毎月（請求周期基準）",
+  "watermark@d58fa73a": "なし",
+  "commercialUse@d27e7347": "不明",
+  "signup@c05d8b7c": "Atlassianアカウント + Rovo Dev FreeがオンのJiraサイトのメンバー",
+  "korea@aaa54200": "可とみられる",
+  "notes@3919786f": "終了日はまだ発表されていない。Jiraに移った後も無料分が残るかは確認できなかった。無料350クレジットは、今回は再確認できなかった従来の案内による。",
+  "howTo@4e149a24": "Atlassianアカウントで、Rovo Dev FreeがオンのJiraサイトにメンバーとして参加",
+  "howTo@cfc7a6dd": "Rovo Dev CLIまたはVS Code拡張機能をインストールしてログイン",
+  "howTo@c7ec5009": "Rovo Devの使用量画面で残りのクレジットを確認",
+  "tags@5dbb598f": "毎月リセット",
+  "tags@0250bcd8": "コーディングエージェント",
+  "tags@c0614364": "Jira連携",
+  "tags@f722286b": "ログイン必要",
+  "source@7415c0c5": "Rovo Dev終了FAQ（公式）",
+  "source@17e50903": "Token limits and usage in Rovo Dev CLI（ベータの上限）",
+  "source@7f2fee6b": "Rovo Dev無料350クレジットの解説（issoh、日本語）"
+}

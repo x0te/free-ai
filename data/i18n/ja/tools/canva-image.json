@@ -1,0 +1,20 @@
+{
+  "headline@45375bf7": "Canva AI → 無料アカウントは月最大20回のAI利用（画像生成を含む）",
+  "description@3b2b54e8": "デザインツールCanvaに組み込まれたAI画像生成機能です。作った画像をそのままSNS投稿、サムネイル、プレゼン資料に入れられます。無料プランでは、画像生成・アップスケール・マジックレイヤーなどが共有する月間AI使用量を受け取ります。",
+  "models@00835271": "Canva AI（Dream Lab・Magic Media系）",
+  "models@3cb8e639": "Canva AI画像生成（Magic Media・Dream Lab、Standard品質）",
+  "quota@a948f4d5": "月最大20回のStandardまたはPremium AI利用（画像生成を含み、すべてのAI機能で共有）。高度な機能ほど多く消費",
+  "reset@f6b27669": "毎月1日00:00 UTC（日本・韓国時間午前9時）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@aa7ad9fa": "無料プランのAI画像は商用の権利が制限されるとの報告（Canvaの規約の確認が必要）",
+  "signup@7b30fb2e": "Canvaアカウント（メール、Googleなど）",
+  "korea@4c16e314": "可（韓国語対応）",
+  "notes@55bd1fdc": "「Canva AIで画像を作成」は機能によってStandard、Premium、Ultraの等級に分かれ、等級ごとに消費量が異なる。無料アカウントはAffinityのPremium AIツールを使えない。",
+  "howTo@97b5fc99": "canva.comにログインし、デザインエディターを開く",
+  "howTo@077e7cda": "Canva AI（またはアプリ → AI画像生成）を選び、プロンプトを入力",
+  "howTo@ad35d423": "生成された画像をデザインに入れて編集し、ダウンロード",
+  "tags@5dbb598f": "毎月リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@78e87a77": "韓国語対応",
+  "tags@1d0acaa4": "デザイン連携"
+}

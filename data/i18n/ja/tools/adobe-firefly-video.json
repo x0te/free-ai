@@ -1,0 +1,20 @@
+{
+  "headline@07c0d197": "Adobe Firefly無料: 毎日の無料生成（本数は非公開）でLuma Ray3.14の短い動画 — Veo 3.1・Kling 3.0・Runwayは有料クレジット",
+  "description@7924b123": "Fireflyは、Adobe独自のモデルとGoogle Veo・Kling・Runway・Lumaなどのパートナーモデルを、1つのワークスペースで使えるサービスです。2026年8月20日からプランがなくても画像・動画・音声を「毎日無料生成」できるようになり、公式の料金ページは無料モデルとしてNano Banana（画像）とLuma Ray3.14（動画）を明記しています。1日に何本かは公開していません。",
+  "quota@59656c53": "無料の日次生成上限（数値は非公開）— 動画はLuma Ray3.14が使えると案内",
+  "reset@6b1cfdef": "毎日",
+  "watermark@ea99a43d": "不明（Fireflyの成果物にはContent Credentialsメタデータが付く）",
+  "commercialUse@98308d20": "不明（AdobeはFirefly独自モデルの成果物のみ商用で安全と案内）",
+  "signup@f1c9c618": "Adobe ID（無料アカウント）",
+  "korea@70acd91c": "可（韓国語ページあり）",
+  "notes@0d50be84": "有料専用（クレジット消費）: Veo 3.1 / Veo 3.1 Fast、Kling 3.0、Runway Gen-4.5、Firefly Videoなど。Standard（$9.99/月）2,000クレジット = 5秒動画約40本。有料プランの「無制限生成」特典は無料アカウントには適用されない。",
+  "howTo@bf4746f6": "firefly.adobe.comを開く → 無料のAdobeアカウントでログイン",
+  "howTo@246d83cb": "Video > Generate Videoで、モデルをLuma Ray3.14に設定",
+  "howTo@10902c5b": "プロンプトまたは画像から生成（1日の無料分を使い切ると翌日に補充）",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@78e87a77": "韓国語対応",
+  "tags@2eaa6691": "新しい無料枠",
+  "source@f3c9c297": "Adobe Firefly料金プラン（Not ready to buy a plan? … free daily generations … Nano Banana and Luma Ray3.14）",
+  "source@e35415fc": "Adobe Firefly AI Video Generator（パートナーモデル Veo 3.1 Fast・Ray3.14・Runway Gen-4.5・Kling 3.0）"
+}

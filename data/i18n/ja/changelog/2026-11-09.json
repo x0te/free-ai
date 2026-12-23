@@ -1,0 +1,6 @@
+{
+  "summary@b483801c": "QoderのQwen3.8-Flash 0クレジット無料イベントの11/7終了を反映、OpenCodeの無料モデル一覧の不一致に注意を表記 — 新規なし、14項目を再確認（米・中・韓・日のコミュニティおよび項目の検索で点検。公式ページに直接アクセスできず、検索スニペットで確認）",
+  "item@fa14d908": "Qoder — Qwen3.8-Flashのクレジット0イベントが11/7（SGT 00:00）に終了。毎日100クレジットは継続しているか要確認に調整",
+  "item@4ac8bded": "OpenCode — 公式Zen文書と無料モデルの一覧が一部異なるため、信頼度をlowに調整",
+  "item@03a4ea8c": "14項目を再確認（Moescape・Cartesia・ChatGPT・Cohere・Coverr・Creatify・DeeVid・EaseMate・CodeBuddy・カカオChatGPT・Media.io + Qoder・OpenCode）— Craiyon・Canva（画像/3D）は報道の食い違い、Musicful・Tencent Yuanbao画像・VocalRemover・Dream Trackは根拠不足のため更新せず"
+}

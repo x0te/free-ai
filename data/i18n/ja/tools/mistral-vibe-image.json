@@ -1,0 +1,20 @@
+{
+  "platform@00adebfa": "Mistral Vibe（旧Le Chat）",
+  "headline@d2d3f9fe": "Mistral Vibe（旧Le Chat）→ 無料アカウントでもチャットで画像生成（上限は非公開、Proは無料の最大40倍）",
+  "description@6aa4763e": "フランスのMistral AIのAIアシスタントVibe（2026年5月にLe Chatから改名）は、チャットの中ですぐに画像を作れます。無料プランにも画像生成が含まれますが、公式の料金プランには、有料のProは無料より最大40倍多く画像を作れるとしか書かれていません。2025年2月のLe Chat刷新時に、Black Forest LabsのFlux Ultraで画像を作ると発表しました。",
+  "models@310cead6": "FLUX Ultra（Black Forest Labs、2025年の発表による）",
+  "quota@a020dbd2": "無料プランに画像生成を含む。何枚かは公開されていない（公式の料金プランは「Proは無料に比べ画像生成が最大40倍」とだけ表記）",
+  "reset@d27e7347": "不明",
+  "watermark@d27e7347": "不明",
+  "commercialUse@c7a3548e": "可（公式ヘルプによるとVibeの入力・出力はユーザーの所有で、Mistralは出力の権利を主張しない）",
+  "signup@bfa644f1": "メール/Google/Appleアカウント",
+  "korea@9614672b": "可",
+  "notes@ce9ee943": "画像生成は、無料の使用量を通常の会話より速く消費するとの報告がある。現在使われている画像モデルは、公式ドキュメントに改めて書かれていない（2025年2月の発表ではFlux Ultra）。Proは月14.99ドル（学生5.99ドル）。",
+  "howTo@5e090faa": "chat.mistral.aiを開くか、Vibe（旧Le Chat）アプリをインストールして登録",
+  "howTo@ab232e6c": "チャットに「〜の画像を描いて」と入力するか、入力欄のツールから画像生成を選択",
+  "howTo@80a1c360": "作った画像をダウンロード",
+  "tags@f722286b": "ログイン必要",
+  "tags@d7998a8a": "商用利用可",
+  "tags@0ba676ae": "チャットボット",
+  "tags@dbd7d66c": "欧州"
+}

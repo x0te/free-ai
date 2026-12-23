@@ -1,0 +1,23 @@
+{
+  "headline@4f9ed3ff": "Kimi無料: 通常チャットのみ無料（K2.6と報告）、最新のK3・エージェント・Deep Researchは有料メンバーシップ（月49元〜）のクレジットを消費",
+  "description@606b089a": "中国Moonshot AIのチャットボットです。2026年7月に公開されたKimi K3（100万トークンのコンテキスト、画像・動画理解）が最新モデルですが、公式ヘルプによると、K3・K3 Agent Swarm・Deep Research・PPT・Webサイトのデプロイ・Kimi Codeはすべて有料メンバーシップのクレジットを消費する機能です。無料アカウントは通常チャットが中心で、コミュニティの報告ではK2.6モデルが応答し、K3フル版へのリクエストはブロックされます。",
+  "models@2c1752dd": "Kimi K2.6（無料チャット、コミュニティの報告）",
+  "models@77df69e3": "Kimi K3（有料メンバーシップ）",
+  "quota@c2714dd2": "通常チャットは無料（具体的な数値は非公開、コミュニティの報告ではK2.6）。K3・エージェント・Deep Research・PPT・Kimi Codeはメンバーシップのクレジットが必要",
+  "reset@d27e7347": "不明",
+  "watermark@acb4a24f": "なし（テキスト出力）",
+  "commercialUse@867a67cd": "不明（規約の確認が必要）",
+  "signup@7c1304d0": "kimi.ai: 携帯電話番号（韓国の+82可）またはGoogleアカウント",
+  "korea@6dea3055": "可（kimi.aiが韓国語画面と+82でのログインに対応。kimi.comは中国本土向けで+86・WeChatログイン）",
+  "notes@a74211a7": "メンバーシップ: Andante ¥49/ Moderato ¥99 / Allegretto ¥199 / Allegro ¥699（月額・人民元）、すべての機能が1つのクレジットプールを共有。K3の100万トークン会話はAllegro専用。無料アカウントのプレミアムリクエストは、下位モデルに切り替わらずブロックされるとの報告（zentor、9/24更新）。2026年9月、AnthropicがMoonshotによるClaudeの応答の無断抽出疑惑を提起。中国企業のサービスのため、機密情報の入力に注意。",
+  "howTo@470593ea": "韓国からはkimi.comではなくkimi.aiを開きます。",
+  "howTo@0649e53b": "Googleアカウントか、+82の携帯電話番号でログインします。",
+  "howTo@f9c2e1ec": "標準のチャットモデルで質問するか、文書をアップロードします。",
+  "tags@531d1e95": "長い文書",
+  "tags@65bf675a": "オープンモデル",
+  "tags@f722286b": "ログイン必要",
+  "tags@1efa0404": "上限非公開",
+  "source@860f2acc": "Kimi国際版（公式）",
+  "source@07d55f2c": "Kimi料金プラン",
+  "source@49d16987": "Kimi Membership Plans - Kimi Help Center（K3・K3 Swarmなどはメンバーシップのクレジットを消費）"
+}

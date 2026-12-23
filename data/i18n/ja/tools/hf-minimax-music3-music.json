@@ -1,0 +1,19 @@
+{
+  "headline@d012b4c0": "MiniMax Music 3（Hugging Face）: オープンモデルで最大5分のボーカル曲の無料デモ",
+  "description@802eb31b": "中国MiniMaxが2026年8月13日にオープンウェイトで公開した作曲モデルMiniMax-Music3の公式デモです。歌詞と音楽の説明を入れると、作曲・編曲・ミキシングまで済んだ最大5分の完成曲（32kHzステレオ）を作ります。公開直後、コミュニティで派生Spaceが数十個生まれるほど話題になりました。",
+  "quota@700eb390": "Hugging Face ZeroGPUの割り当て: 未ログインは1日GPU 2分、無料アカウントは1日5分（曲の長さによって1日数曲程度）",
+  "reset@501bd4c9": "毎日（最初にGPUを使ってから24時間後にリセット）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@59c1d92f": "条件付きで可 — MiniMax-Music3 Community License: 商用製品に「MiniMax-Music3」の表記、年間売上2千万ドル超は別途許可、AI生成物の告知が必要",
+  "signup@6e868ec8": "ログイン不要（ログインすると割り当てが増加）",
+  "korea@682514db": "可（韓国語の歌詞の品質は未確認）",
+  "notes@1ab2d926": "例は主に英語・中国語。MiniMax AudioのWeb（minimax.io/audio/music）でも、Music-3.0を無料の月1万クレジット（約33曲、TTSと共有）で使える（別項目）。開発者向けのMiniMax Music APIは提供終了の表記。ローカル実行には約24GBのVRAM（オフロードすれば8GB級でも可）。",
+  "howTo@ece49d20": "huggingface.co/spaces/MiniMaxAI/MiniMax-Music3を開く",
+  "howTo@fafde92c": "歌詞と曲のスタイルの説明（ジャンル・テンポ・ボーカル）を入力",
+  "howTo@d6e2bf72": "生成後、WAVの結果を再生・ダウンロード",
+  "tags@15a0c464": "オープンソース",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@5c8cae84": "ボーカル曲",
+  "tags@88400991": "新規",
+  "tags@90913dad": "条件付き商用利用"
+}

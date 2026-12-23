@@ -1,0 +1,19 @@
+{
+  "headline@d422ee7b": "Adobe Firefly無料: プランなしで毎日無料生成 — パートナーモデルのNano Bananaを含む（1日の回数は非公開）",
+  "description@db056600": "Adobe独自のFireflyモデルと、Google・OpenAI・Lumaなどのパートナーモデルを1つのアプリで使えるサービスです。プランがなくても、画像・動画・音声の「無料の日次生成」を提供し、AdobeはNano Bananaを無料で使える代表的なモデルとして紹介しています。1日の回数は公開していません。",
+  "models@5ea6a404": "Firefly Image（Adobe独自）",
+  "quota@36e5e91d": "無料の日次生成（画像・動画・音声）— 1日の正確な回数は非公開",
+  "reset@6b1cfdef": "毎日",
+  "watermark@bb9324d8": "不明（AdobeはContent Credentialsメタデータを付与）",
+  "commercialUse@5500eb19": "不明 — 無料枠の商用利用条件の明記なし",
+  "signup@47bb2218": "Adobeアカウント（無料）",
+  "korea@9614672b": "可",
+  "notes@796ccd48": "無料の日次生成の範囲外となるパートナーモデル・プレミアム動画/音声機能には、生成クレジットが必要。「Generate Image無制限」はStandard以上の有料プランの特典。Adobe独自モデルのサービスのため、公式（official）の調査項目と重なる場合がある。",
+  "howTo@d0873b86": "firefly.adobe.comを開き、Adobeアカウントでログイン",
+  "howTo@655b6bfc": "画像生成で、モデルをNano BananaまたはFirefly Imageに設定",
+  "howTo@cb3c747a": "1日の無料分を使い切ると翌日に補充",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@1efa0404": "上限非公開",
+  "source@49527ecd": "Best free AI image generator（Fireflyの項目）"
+}
