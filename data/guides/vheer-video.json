@@ -1,0 +1,16 @@
+{
+  "url": "https://vheer.com/ai-image-to-video",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign in to create a video" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

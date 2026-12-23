@@ -1,0 +1,11 @@
+{
+  "url": "https://copilot.microsoft.com/labs/audio-expression",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

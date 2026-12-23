@@ -1,0 +1,35 @@
+{
+  "url": "https://www.easemate.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Create Video" }
+      ],
+      "settle": 9000
+    },
+    {
+      "acts": [
+        { "click": "@Text to Video" }
+      ],
+      "settle": 3000
+    },
+    {
+      "acts": [
+        { "text": "만들 영상을 적으세요.", "fill": "textarea", "value": "a cat slowly opens its eyes by the window", "clear": true }
+      ],
+      "settle": 2000
+    },
+    {
+      "acts": [
+        { "click": "last:@Generate|Create" }
+      ],
+      "settle": 5000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

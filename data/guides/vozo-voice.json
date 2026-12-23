@@ -1,0 +1,16 @@
+{
+  "url": "https://www.vozo.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign Up - It's Free|Start for Free" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

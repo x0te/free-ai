@@ -1,0 +1,16 @@
+{
+  "url": "https://sorceress.games/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign in" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

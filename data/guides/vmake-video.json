@@ -1,0 +1,16 @@
+{
+  "url": "https://vmake.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Log in" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

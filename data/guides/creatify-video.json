@@ -1,0 +1,16 @@
+{
+  "url": "https://creatify.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@LOG IN" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

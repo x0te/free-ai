@@ -1,0 +1,35 @@
+{
+  "url": "https://www.easemate.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Create Image" }
+      ],
+      "settle": 9000
+    },
+    {
+      "acts": [
+        { "click": "@Text to Image" }
+      ],
+      "settle": 3000
+    },
+    {
+      "acts": [
+        { "text": "만들 그림을 적으세요.", "fill": "textarea", "value": "a cat sleeping by the window, watercolor", "clear": true }
+      ],
+      "settle": 2000
+    },
+    {
+      "acts": [
+        { "click": "last:@Generate|Create" }
+      ],
+      "settle": 9000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

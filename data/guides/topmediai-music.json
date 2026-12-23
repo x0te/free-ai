@@ -1,0 +1,19 @@
+{
+  "url": "https://www.topmediai.com/app/ai-music/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Log in" }
+      ]
+    },
+    {
+      "acts": [
+        {
+          "text": "처음이면 아래쪽 Create account에서 가입하세요. Google, Discord, Facebook, Apple 아이콘으로도 들어갈 수 있습니다.",
+          "mark": "input[placeholder*='email' i]"
+        }
+      ]
+    }
+  ]
+}

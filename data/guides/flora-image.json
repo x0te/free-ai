@@ -1,0 +1,17 @@
+{
+  "url": "https://www.flora.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "text": "Go to app을 누르세요.", "click": "a:has-text('Go to app')" }
+      ],
+      "settle": 8000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

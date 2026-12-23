@@ -1,0 +1,16 @@
+{
+  "url": "https://coverr.co",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign up|Login" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

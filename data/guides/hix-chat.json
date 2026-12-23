@@ -1,0 +1,17 @@
+{
+  "url": "https://hix.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Try for free|Login" }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

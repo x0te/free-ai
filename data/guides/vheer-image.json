@@ -1,0 +1,20 @@
+{
+  "url": "https://vheer.com/app/text-to-image",
+  "end": "done",
+  "shots": [
+    {
+      "on": "m",
+      "acts": [
+        { "text": "만들 그림을 적으세요.", "fill": "textarea", "value": "a cat sleeping by the window, watercolor" },
+        { "click": "@Generate|생성|생성하기" }
+      ],
+      "settle": 50000
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "text": "그림이 나옵니다. 로그인하지 않으면 기록에 남지 않으니 바로 내려받으세요." }
+      ]
+    }
+  ]
+}

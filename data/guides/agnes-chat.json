@@ -1,0 +1,16 @@
+{
+  "url": "https://platform.agnes-ai.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign Up" }
+      ]
+    },
+    {
+      "acts": [
+        { "text": "이메일을 적고 인증 코드를 받아 가입하세요.", "mark": "input >> nth=0" }
+      ]
+    }
+  ]
+}

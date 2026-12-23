@@ -1,0 +1,16 @@
+{
+  "url": "https://raomusic.com",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign Up|Sign In" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

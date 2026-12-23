@@ -1,0 +1,22 @@
+{
+  "url": "https://www.media.io/ai/image-to-image/unlimited-ai-image-generator",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@로그인" }
+      ],
+      "settle": 6000
+    },
+    {
+      "on": "d",
+      "acts": [
+        {
+          "text": "Google, 카카오, Apple, Facebook, X, 이메일 중 하나로 가입하세요.",
+          "mark": "input[type=email], input[placeholder*='메일']"
+        }
+      ]
+    }
+  ]
+}

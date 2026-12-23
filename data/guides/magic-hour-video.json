@@ -1,0 +1,16 @@
+{
+  "url": "https://magichour.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign Up" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}
