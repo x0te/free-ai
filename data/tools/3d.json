@@ -1165,7 +1165,7 @@
       "commercialUse": "불명",
       "signup": "Bambu Lab / MakerWorld 계정",
       "korea": "가능 (MakerWorld 한국어 페이지 운영)",
-      "notes": "2026-06 공지: 매월 무료 크레딧 지급을 계정 단위 체험 횟수로 대체, 일부 생성 기능은 '내보낼 때 차감'에서 '생성할 때 차감'으로 변경, 기존 1:10 포인트 교환 폐지. 체험 횟수가 있으면 크레딧보다 먼저 쓰임. Basic Image to Keychain(이미지→키링)은 계속 무료. 구매 크레딧은 만료 없음. 공식 페이지가 봇 차단(Cloudflare)으로 직접 확인되지 않아 수치는 검색 요약 기준."
+      "notes": "2026-06 공지: 매월 무료 크레딧 지급을 계정 단위 체험 횟수로 대체, 일부 생성 기능은 '내보낼 때 차감'에서 '생성할 때 차감'으로 변경, 기존 1:10 포인트 교환 폐지. 체험 횟수가 있으면 크레딧보다 먼저 쓰임. Basic Image to Keychain(이미지→키링)은 계속 무료. 구매 크레딧은 만료 없음."
     },
     "flags": {
       "reset": "once",
@@ -1186,17 +1186,17 @@
       "이미지→3D",
       "체험2회"
     ],
-    "confidence": "low",
+    "confidence": "high",
     "status": "limited",
     "added": "2026-10-15",
     "updated": "2026-12-07",
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "MakerLab Credits: Complete Guide (Image to 3D 모델별 차감량, 무료 체험 우선 적용)",
-        "url": "https://makerworld.com/makerlab-credit-full-guide",
+        "title": "MakerLab 크레딧 안내",
+        "url": "https://makerworld.com/en/makerlab-credit-full-guide",
         "type": "official",
-        "date": "2026"
+        "date": "2026-12"
       },
       {
         "title": "MakerLab 크레딧 규칙 개편 공지 (월 무료 크레딧 → 계정당 체험 횟수, 2026-06 말 적용)",

@@ -530,22 +530,21 @@
     "models": [
       "Grok 4.6 (무료는 Fast/경량 모드)"
     ],
-    "headline": "Grok 무료: 텍스트 채팅·음성·X/웹 실시간 검색만 무료 (이미지·영상 생성은 3월부터 유료), 한도 수치 비공개",
-    "description": "xAI의 챗봇으로 X(트위터) 게시물과 웹을 실시간으로 검색해 답하는 것이 강점입니다. 무료 계정은 텍스트 채팅과 음성 모드, 기본 실시간 검색을 쓸 수 있지만, 2026년 3월 19일 마지막 무료 이미지 접근이 종료되어 이미지·영상 생성은 유료(SuperGrok Lite 이상) 전용입니다. 6월 한도 개편 이후 무료 한도 수치는 공식적으로 공개되지 않으며, 8월 말~9월 초에는 1~3회 만에 한도에 걸렸다는 보고가 잇따랐습니다.",
+    "headline": "Grok 무료: 로그인하면 채팅·음성 무료 (한도 수치 비공개), 이미지·영상은 유료 플랜 기능",
+    "description": "xAI의 챗봇으로 X(트위터) 게시물과 웹을 실시간으로 검색해 답하는 것이 강점입니다. 공식 FAQ는 무료 등급의 한도가 채팅과 음성에 따로 있고 각자 주기로 초기화된다고 안내합니다. 이미지·영상 생성(Imagine)은 유료 플랜에 포함됩니다.",
     "freeTier": {
-      "quota": "공식 수치 비공개(텍스트 채팅·음성만). 설정 > 사용량에서 퍼센트로 확인. 과거 '2시간당 약 10회' 수치는 2026년 6월 이전 기준이며, 8월 말~9월 초 1~3회 만에 'Free limit reached'가 떴다는 보고 다수",
-      "reset": "불명 (6월 개편으로 주간 풀 통합이라는 보도와, 무료는 채팅·음성 별도 주기로 초기화된다는 보도가 엇갈림)",
+      "quota": "무료 등급은 채팅·음성 한도가 따로 있음 (공식 FAQ, 수치 비공개). 8월 말~9월 초에는 1~3회 만에 한도에 걸렸다는 보고가 있었음",
+      "reset": "불명 (채팅·음성 각각의 주기로 초기화, 공식)",
       "watermark": "없음 (텍스트 출력)",
       "commercialUse": "불명 (xAI 약관 확인 필요)",
-      "signup": "로그인 없이 일부 사용 가능, X/Google/이메일 계정 권장 (카드 불필요)",
+      "signup": "X/Google/이메일 계정 (2026-12-23 비로그인 질문은 답변 없이 가입 안내가 표시됨)",
       "korea": "가능 (한국어 지원)",
-      "notes": "이미지·영상 생성은 2026-03-19 이후 무료 제공 없음(유료 SuperGrok Lite/SuperGrok/Plus/Heavy). 요금제 페이지는 모델로 Grok 4.6을 표기, 최신 Grok 4.7(9/21)은 API 중심 출시. DeepSearch·Expert 등 고급 모드는 유료 중심."
+      "notes": "유료 플랜은 Plus(월 ₩10,000)·Premium·Super·Ultra로 바뀜. 유료 주간 한도를 다 써도 무료 등급의 채팅·음성은 계속 쓸 수 있음."
     },
     "howTo": [
-      "grok.com 접속 또는 Grok 앱/X 앱에서 Grok 탭 열기",
-      "X 또는 Google 계정으로 로그인(선택)",
+      "grok.com 또는 Grok 앱/X 앱에서 로그인",
       "질문 입력 — 최신 이슈는 실시간 검색 결과와 함께 답변",
-      "설정 > 사용량에서 남은 주간 한도(%) 확인"
+      "설정 > 사용량에서 남은 한도 확인"
     ],
     "tags": [
       "실시간검색",
@@ -555,8 +554,20 @@
     ],
     "confidence": "medium",
     "status": "limited",
-    "lastVerified": "2026-12-21",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Grok FAQ",
+        "url": "https://docs.grok.com/grok/faq",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Grok 요금제",
+        "url": "https://grok.com/plans",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Grok Pricing 2026: Plans, Weekly Usage Limits and API Costs - Fello AI (xAI removed the last free image access on March 19, 2026)",
         "url": "https://felloai.com/grok-pricing/",
@@ -570,28 +581,10 @@
         "date": "2026-09"
       },
       {
-        "title": "Grok plans (SuperGrok Lite / SuperGrok / Plus / Heavy)",
-        "url": "https://grok.com/plans",
-        "type": "official",
-        "date": "2026-09-30"
-      },
-      {
         "title": "Grok Limits in 2026: One Weekly Pool, a Percentage Bar, and No Published Numbers",
         "url": "https://www.izzedo.chat/blog/grok-limits",
         "type": "community",
         "date": "2026-09-22"
-      },
-      {
-        "title": "Is Grok Free? Grok Pricing and Limits (2026) - Omid Saffari",
-        "url": "https://omidsaffari.com/blog/is-grok-free",
-        "type": "community",
-        "date": "2026-09-24"
-      },
-      {
-        "title": "Grok Is No Longer Free and Here Is What to Use Instead Now - Robo Rhythms",
-        "url": "https://www.roborhythms.com/grok-no-longer-free/",
-        "type": "community",
-        "date": "2026-09-21"
       },
       {
         "title": "그록(Grok) 사용법 총정리: 가입, 무료 한도, 요금제 - 준이아빠블로그",
@@ -602,7 +595,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "unknown",
       "watermark": "na",
@@ -624,42 +617,40 @@
       "DeepSeek V4.1 Flash",
       "오픈 모델 약 136종"
     ],
-    "headline": "HuggingChat: 오픈모델 136종 채팅 앱이지만 무료 계정은 월 $0.10 크레딧 수준이라 사실상 맛보기",
-    "description": "Hugging Face가 운영하는 오픈소스 모델 전용 채팅 앱. Omni 라우터가 질문에 맞는 오픈모델을 골라주고, DeepSeek·Qwen·Kimi 같은 모델을 직접 선택할 수도 있다. 2025년 이후 Inference Providers 크레딧 기반으로 바뀌면서 무료 사용량이 크게 줄었다.",
+    "headline": "HuggingChat 무료 크레딧 종료: 무료 계정은 월 크레딧이 없고 구매하거나 PRO여야 함 (공식 문서 확인)",
+    "description": "Hugging Face가 운영하는 오픈소스 모델 전용 채팅 앱입니다. 추론 비용을 Inference Providers 크레딧으로 내는 방식인데, 무료 계정에 주던 월 크레딧이 없어져 크레딧을 사거나 PRO를 구독해야 합니다.",
     "freeTier": {
-      "quota": "무료 계정은 Inference Providers 월 $0.10 크레딧(변동 가능) 범위 내 — 사용자 보고로는 대형 모델 메시지 1회 후 'PRO로 업그레이드' 안내가 뜨기도 함",
-      "reset": "매월",
+      "quota": "없음 (Inference Providers 공식 표: Free Users 'None', 크레딧 구매 필요). PRO는 월 $2 포함",
+      "reset": "없음",
       "watermark": "해당 없음 (텍스트)",
       "commercialUse": "모델 라이선스별 상이",
       "signup": "Hugging Face 계정 로그인 필요",
       "korea": "가능",
-      "notes": "PRO 구독은 월 $2 크레딧(ZeroGPU 등 다른 HF 컴퓨트에도 사용). 작은 모델을 고르면 무료 크레딧으로 조금 더 쓸 수 있음. 자주 쓸 거라면 OpenRouter·Groq 무료 모델이 현실적. [11/24 주의] 제3자 추적 사이트가 2026-10-15 무료 계정 월 크레딧 제거를 보고했으나 공식 문서에서는 확인하지 못했다. 실제 사용 가능 여부는 계정 화면에서 확인."
+      "notes": "2026-12-23 공식 문서 확인. 외부 추적 사이트는 2026-10-15에 없어졌다고 보고. 비로그인 채팅은 시작되지 않았고, 무료 계정으로 로그인한 화면은 확인하지 못함."
     },
     "howTo": [
-      "huggingface.co/chat 접속 후 HF 계정 로그인",
-      "모델 목록에서 Omni 또는 원하는 오픈모델 선택",
-      "한도 메시지가 뜨면 다음 달 크레딧 충전까지 대기"
+      "오픈 모델을 무료로 쓰려면 OpenRouter·Groq·Qwen Chat 항목을 참고하세요"
     ],
     "tags": [
+      "종료",
       "오픈소스",
-      "월충전",
-      "로그인필요",
-      "한도적음"
+      "로그인필요"
     ],
-    "confidence": "low",
-    "status": "limited",
-    "lastVerified": "2026-11-25",
+    "confidence": "medium",
+    "status": "ended",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Inference Providers 요금·크레딧",
+        "url": "https://huggingface.co/docs/inference-providers/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "HuggingChat",
         "url": "https://huggingface.co/chat/",
         "type": "official",
         "date": "2026-09-29"
-      },
-      {
-        "title": "Inference Providers Pricing and Billing (무료 계정 월 $0.10)",
-        "url": "https://huggingface.co/docs/inference-providers/pricing",
-        "type": "official"
       },
       {
         "title": "How to use Huggingchat for free? (Discussion #779)",
@@ -669,9 +660,9 @@
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-11-24",
+    "updated": "2026-12-23",
     "flags": {
-      "reset": "monthly",
+      "reset": "unknown",
       "watermark": "na",
       "login": true,
       "commercial": null
@@ -713,8 +704,14 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-11-25",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Kimi 요금제",
+        "url": "https://www.kimi.com/membership/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Kimi Membership Plans - Kimi Help Center (K3·K3 Swarm 등 멤버십 크레딧 차감)",
         "url": "https://www.kimi.com/en/help/membership/membership-overview",
@@ -940,25 +937,31 @@
       "reset": "불명 (용량 기반 동적 한도)",
       "watermark": "없음 (텍스트 출력)",
       "commercialUse": "불명 (Microsoft 서비스 약관 확인 필요)",
-      "signup": "로그인 불필요 (Microsoft 계정 로그인 시 대화 기록·긴 대화·이미지 생성·음성 등 추가)",
+      "signup": "Microsoft 계정 로그인 필요 (2026-12-23 비로그인은 로그인 안내 화면만 표시)",
       "korea": "가능 (한국어 지원)",
       "notes": "2026-08-18 무료 Deep Research·AI 팟캐스트·그룹 채팅·Copilot Labs·Mico 종료(기존 리서치 보고서는 채팅 기록에서 열람 가능). 통합 앱은 모바일·웹 8월 중순, Windows·Mac 9월 중순 배포되며 개인·회사 계정 전환 지원. 파일 업로드 대화당 최대 20개·파일당 50MB로 보고됨(2025년 기준). Word·Excel 등 Office 앱 내 Copilot은 유료."
     },
     "howTo": [
-      "copilot.microsoft.com 접속 또는 Windows의 Copilot 앱/Edge 사이드바 열기",
-      "로그인 없이 바로 질문(기록 저장·이미지 생성은 Microsoft 계정 로그인)",
+      "copilot.microsoft.com 또는 Copilot 앱에서 Microsoft 계정으로 로그인",
+      "질문을 입력하거나 이미지 생성을 요청",
       "복잡한 질문은 Smart/Think Deeper 모드 선택"
     ],
     "tags": [
-      "로그인불필요",
+      "로그인필요",
       "웹검색",
       "한도비공개",
       "한국어지원"
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-11-28",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Copilot 개인용 요금제",
+        "url": "https://www.microsoft.com/en-us/copilot/pricing/individuals",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Microsoft Strips Copilot's Free Features — and Puts Deep Research Behind a Subscription (DEV Community)",
         "url": "https://dev.to/theaidownside/microsoft-strips-copilots-free-features-and-puts-deep-research-behind-a-subscription-6g6",
@@ -992,11 +995,11 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "unknown",
       "watermark": "na",
-      "login": false,
+      "login": true,
       "commercial": null
     }
   },
@@ -1081,33 +1084,39 @@
     "models": [
       "기본 검색 모델 (모델 선택은 Pro 이상)"
     ],
-    "headline": "Perplexity 무료: 출처 달린 AI 검색 무제한에 가깝게, 고급 검색·딥리서치는 하루 소량",
-    "description": "질문하면 웹을 검색해 출처(인용)를 붙여 답해 주는 AI 검색 엔진입니다. 로그인 없이도 기본 검색을 쓸 수 있고, 무료 계정은 기본 모델로 제한되며 고급 검색·딥리서치는 하루 사용량이 제한됩니다. 무료 AI 브라우저 Comet(Windows·macOS·모바일)도 함께 제공합니다.",
+    "headline": "Perplexity 무료: 로그인하면 출처 달린 AI 검색, 고급 검색·딥리서치는 하루 소량",
+    "description": "질문하면 웹을 검색해 출처(인용)를 붙여 답해 주는 AI 검색 엔진입니다. 첫 화면에서 질문은 입력할 수 있지만 답을 보려면 로그인해야 합니다. 무료 계정은 기본 모델로 제한되며 고급 검색·딥리서치는 하루 사용량이 제한됩니다. 무료 AI 브라우저 Comet(Windows·macOS·모바일)도 함께 제공합니다.",
     "freeTier": {
       "quota": "기본 검색은 사실상 무제한, 고급(Pro) 검색·딥리서치는 하루 소량 — 정확한 횟수는 공식 비공개(계정 화면에서 확인)",
       "reset": "매일",
       "watermark": "없음 (텍스트 출력)",
       "commercialUse": "불명 (Perplexity 약관 확인 필요)",
-      "signup": "로그인 불필요(기본 검색), 이메일/Google/Apple 계정 가입 시 기록 저장·추가 기능",
+      "signup": "Google/Apple/이메일 계정 (2026-12-23 비로그인 질문은 'Sign in to continue'로 막힘)",
       "korea": "가능 (한국어 지원)",
       "notes": "모델 직접 선택·Labs(문서/앱 생성)·높은 딥리서치 한도는 Pro($20) 이상. SKT 제휴 무료 Pro 혜택은 조건이 여러 번 바뀌어 통신사 공지 확인 필요."
     },
     "howTo": [
-      "perplexity.ai 접속(로그인 없이 바로 검색 가능)",
-      "질문 입력 → 답변 아래 출처 링크로 원문 확인",
-      "계정 가입 후 딥리서치 모드를 선택하면 하루 제한 횟수 내에서 보고서 생성"
+      "perplexity.ai에서 Google·Apple·이메일로 로그인",
+      "질문 입력 → 답변의 출처 링크로 원문 확인",
+      "딥리서치 모드는 하루 제한 횟수 안에서 사용"
     ],
     "tags": [
       "출처표시",
-      "로그인불필요",
+      "로그인필요",
       "매일충전",
       "한국어지원",
       "AI검색"
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Perplexity",
+        "url": "https://www.perplexity.ai",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "퍼플렉시티(Perplexity) 사용법: 검색 모드와 출처 확인, 요금제 정리 - 준이아빠블로그",
         "url": "https://www.digitalmarketer.co.kr/insights/perplexity-usage-guide",
@@ -1122,11 +1131,11 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "daily",
       "watermark": "na",
-      "login": false,
+      "login": true,
       "commercial": null
     }
   },
@@ -1169,6 +1178,12 @@
     "status": "active",
     "lastVerified": "2026-12-02",
     "sources": [
+      {
+        "title": "Qwen Chat",
+        "url": "https://chat.qwen.ai/",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Qwen - Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Qwen",
@@ -1298,8 +1313,14 @@
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-08",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "뤼튼",
+        "url": "https://wrtn.ai/",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "뤼튼(Wrtn) 사용법 정리: 도구 19종과 무료 범위 - 준이아빠블로그",
         "url": "https://www.digitalmarketer.co.kr/insights/wrtn-usage-guide",
@@ -1343,26 +1364,32 @@
       "reset": "불명 (속도 제한은 일정 시간 후 해제)",
       "watermark": "해당 없음 (텍스트)",
       "commercialUse": "불명 — 대화가 비식별화되어 공개 연구 데이터셋·모델 제공사에 공유될 수 있음",
-      "signup": "텍스트 배틀은 로그인 선택 사항(이력 저장 등은 계정 필요)",
+      "signup": "Google 또는 이메일 계정 필요 (2026-12-23 비로그인 질문은 'Log In or Create Account' 창으로 막힘)",
       "korea": "가능",
       "notes": "Arena는 한도를 없애는 유료 서비스를 제공하지 않는다고 명시. 배틀 모드 투표만 리더보드에 반영. 코딩용 Agent 모드(GitHub 연동, 2026-08 블로그 소개)도 제공. 민감 정보 입력 금지 권고."
     },
     "howTo": [
-      "arena.ai 접속",
+      "arena.ai에 Google 또는 이메일로 로그인",
       "상단에서 Battle / Side by Side / Direct 중 모드 선택",
       "Direct에서 원하는 모델을 고르거나 Battle에서 익명 두 모델 답변 비교 후 투표"
     ],
     "tags": [
       "무료",
-      "로그인불필요",
+      "로그인필요",
       "최신모델",
       "모델비교",
       "데이터공유주의"
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-11",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Arena",
+        "url": "https://arena.ai/",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Arena FAQ",
         "url": "https://arena.ai/faq",
@@ -1389,15 +1416,10 @@
         "url": "https://en.wikipedia.org/wiki/LMArena",
         "type": "news",
         "date": "2026-01"
-      },
-      {
-        "title": "Arena AI: The Official AI Ranking & LLM Leaderboard",
-        "url": "https://arena.ai/",
-        "type": "official"
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "unknown",
       "watermark": "na",
@@ -1642,9 +1664,9 @@
       "월충전",
       "로그인필요"
     ],
-    "confidence": "low",
+    "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-22",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
         "title": "HIX AI Pricing",
@@ -1671,19 +1693,20 @@
     "logo": "monica",
     "logoDomain": "monica.im",
     "models": [
-      "Claude 4.5 Haiku",
-      "Gemini 3.1 Flash-Lite 등 기본(Standard) 모델"
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite",
+      "GPT-6 Luna"
     ],
-    "headline": "Monica 무료: Claude 4.5 Haiku·Gemini 3.1 Flash-Lite급 기본 모델로 채팅·웹페이지 요약 (일일 한도, 고급 모델은 유료)",
-    "description": "크롬 확장·웹·앱으로 제공되는 AI 비서. 페이지 요약, 번역, 글쓰기 보조를 브라우저 옆 사이드바에서 바로 쓸 수 있다. GPT-5.5·Claude·Gemini·Nano Banana·Sora 2 등 많은 모델을 내세우지만 무료로는 기본 모델 위주.",
+    "headline": "Monica 무료: Claude Haiku 5.5·Gemini 3.5 Flash-Lite·GPT-6 Luna로 하루 40회 채팅·요약",
+    "description": "크롬 확장·웹·앱으로 제공되는 AI 비서. 페이지 요약, 번역, 글쓰기 보조를 브라우저 옆 사이드바에서 바로 쓸 수 있다. 무료로는 기본 모델을 하루 40회 쓸 수 있고, 고급 모델은 유료다.",
     "freeTier": {
-      "quota": "일일 사용 한도 있음 (정확한 횟수 비공개). 기본(Standard) 쿼리는 Claude 4.5 Haiku·Gemini 3.1 Flash-Lite 같은 기본 모델에 사용",
+      "quota": "기본 모델 하루 40회. 이미지·영상 생성, ChatPDF, AI 에이전트는 소량 체험",
       "reset": "매일",
       "watermark": "해당 없음 (텍스트)",
       "commercialUse": "불명",
       "signup": "Google·이메일 계정",
       "korea": "가능 (한국어 UI)",
-      "notes": "무료는 PDF 번역 처음 5페이지까지, 스마트(웹) 검색은 수동 실행만. 유료 전용(보고): GPT-5.5·Claude 4.7 Opus·Gemini 3.1 Pro 등 고급 모델, 이미지·영상 생성(Nano Banana 2, Sora 2 등). 친구 초대로 추가 사용량 획득 가능. Pro는 월 $9.90부터."
+      "notes": "2026-12-23 공식 요금표 확인. 고급 모델은 Pro부터. 친구 초대로 추가 사용량을 받을 수 있음."
     },
     "howTo": [
       "monica.im에서 'Add to Chrome' 설치 또는 웹 앱 접속",
@@ -1695,15 +1718,15 @@
       "매일충전",
       "로그인필요"
     ],
-    "confidence": "low",
+    "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-11-29",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "Monica Plans & Pricing (Standard queries: Claude 4.5 Haiku, Gemini 3.1 Flash-Lite)",
+        "title": "Monica 요금표",
         "url": "https://monica.im/pricing",
         "type": "official",
-        "date": "2026-09-30"
+        "date": "2026-12"
       },
       {
         "title": "Monica - Your ChatGPT AI Assistant",
@@ -1718,7 +1741,7 @@
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "daily",
       "watermark": "na",
@@ -1847,8 +1870,14 @@
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Poe FAQ (무료 포인트 매일 초기화)",
+        "url": "https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Poe AI Compute Points Explained (2026-04 업데이트)",
         "url": "https://carletontorpin.com/ai/poe-ai-compute-points-explained/",
@@ -2234,49 +2263,45 @@
     "logo": "ollama",
     "logoDomain": "ollama.com",
     "models": [
-      "스타터 모델 (무료, 목록 비공개)",
-      "gpt-oss·DeepSeek·GLM·Kimi 등 클라우드 모델 (전체는 크레딧 구매 시)"
+      "클라우드 모델 전체 유료 (로컬 모델은 무료)"
     ],
-    "headline": "Ollama Cloud 무료: 가입하면 스타터 모델 소량 사용량을 가입일 기준 매월 제공, 동시 1요청 — 앱·CLI·API로 클라우드 모델 실행",
-    "description": "로컬 LLM 실행기로 유명한 Ollama의 클라우드 추론 서비스입니다. ollama.com에 가입하고 앱이나 CLI에서 로그인하면 일부 스타터 모델을 내 PC가 아닌 Ollama 서버에서 돌릴 수 있습니다. 무료 사용량은 소량이고, 전체 모델은 사용량 크레딧을 사야 열립니다.",
+    "headline": "Ollama Cloud 무료 사용량 종료: 지금은 크레딧을 사야 쓰는 종량제 (2026년 10월 말 변경). 내 PC에서 돌리는 로컬 모델은 계속 무료",
+    "description": "로컬 LLM 실행기로 유명한 Ollama의 클라우드 추론 서비스입니다. 예전에는 가입만 하면 스타터 모델을 소량 무료로 돌릴 수 있었지만, 지금은 크레딧을 사거나 구독해야 합니다. 내 PC에서 직접 돌리는 모델은 그대로 무료입니다.",
     "freeTier": {
-      "quota": "무료 계정: 스타터 모델 대상 소량 사용량(정확한 수치 비공개, GPU 사용 시간 기준), 가입일 기준 매월 초기화, 동시 요청 1개. 로컬 모델 실행은 무료",
-      "reset": "매월 (가입일 기준)",
+      "quota": "클라우드 무료 사용량 없음 (Pay as you go는 월 $0이지만 요청마다 구매한 크레딧 차감). 로컬 모델 실행은 무제한 무료",
+      "reset": "없음",
       "watermark": "없음",
       "commercialUse": "불명",
       "signup": "ollama.com 계정",
       "korea": "가능",
-      "notes": "2026년 8월 31일 요금 개편으로 무료는 '스타터 모델 소량'으로 정리됨. 클라우드 모델은 이름에 :cloud 또는 -cloud 태그가 붙음. Pro $20/월(무료 대비 약 50배), Max $100/월. [12/8] 11월 말 서드파티 가이드는 10/26~27에 가입 스타터 크레딧이 사라져 무료 클라우드가 없어졌다고 보도(공식 미확인, 8월 요금 개편 글과 상충) — 계정 화면에서 실제 사용 가능 여부 확인 필요."
+      "notes": "2026-12-23 공식 요금표 확인: Pay as you go·Pro·Max만 있음. 변경 시점(10/26~27)은 외부 보도 기준."
     },
     "flags": {
-      "reset": "monthly",
+      "reset": "unknown",
       "watermark": "na",
       "login": true,
       "commercial": null
     },
     "howTo": [
-      "ollama.com 가입 후 Ollama 앱 설치",
-      "앱 또는 터미널에서 ollama signin 으로 로그인",
-      "클라우드 태그가 붙은 스타터 모델 선택 후 대화"
+      "클라우드 대신 Ollama 앱을 설치해 내 PC에서 모델을 실행하면 무료",
+      "클라우드 모델은 ollama.com에서 크레딧 구매 또는 구독 필요"
     ],
     "tags": [
-      "매월충전",
-      "API",
+      "종료",
       "오픈모델",
-      "로그인필요",
-      "한도적음"
+      "로그인필요"
     ],
-    "confidence": "low",
-    "status": "limited",
+    "confidence": "high",
+    "status": "ended",
     "added": "2026-10-15",
-    "updated": "2026-12-08",
-    "lastVerified": "2026-12-08",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "Ollama Pricing (Free: starter models, 1 concurrent request)",
+        "title": "Ollama 요금표",
         "url": "https://ollama.com/pricing",
         "type": "official",
-        "date": "2026-10"
+        "date": "2026-12"
       },
       {
         "title": "Ollama Cloud (Free 사용량은 가입일 기준 매월 초기화)",
@@ -2368,41 +2393,46 @@
     "logo": "agnes",
     "logoDomain": "agnes-ai.com",
     "models": [
-      "Agnes-2.0-Flash"
+      "Agnes 3.0 Flash"
     ],
-    "headline": "Agnes AI 무료 API: 텍스트 모델 Agnes-2.0-Flash(1M 컨텍스트)를 카드 없이 무제한 호출 (보도 기준)",
-    "description": "Agnes AI가 6월부터 OpenAI 호환 API로 텍스트·이미지·영상 모델을 무료 개방한 서비스입니다. 텍스트 모델은 컨텍스트 창 1M을 내세웁니다. 코딩 에이전트·자동화 스크립트에 붙여 쓰는 용도입니다.",
+    "headline": "Agnes AI 무료 API: 텍스트 모델 Agnes 3.0 Flash 무료 호출 (공식 Free API, 한도 비공개)",
+    "description": "Agnes AI가 텍스트·이미지·영상 모델을 API로 무료 개방한 서비스입니다. 텍스트 모델은 Agnes 3.0 Flash이며, 코딩 에이전트나 자동화 스크립트에 붙여 쓰는 용도입니다.",
     "freeTier": {
-      "quota": "Agnes-2.0-Flash 텍스트 API 무료, 호출량 상한 미공개 (분당 약 20~30요청이라는 보도, 출처마다 다름)",
-      "reset": "무제한 (기간 한정 여부 미공개, 속도 제한만 있음)",
+      "quota": "공식 Free API로 제공 (한도 수치는 공개 페이지에 없음, 분당 약 20~30회라는 보도)",
+      "reset": "불명 (한도 비공개)",
       "watermark": "불명",
       "commercialUse": "불명 (약관 확인 필요)",
       "signup": "이메일 등으로 가입 후 API 키 발급, 카드 불필요(보도 기준)",
       "korea": "불명 (접속 제한 보도 없음)",
-      "notes": "2026-06-01 발표로 텍스트·이미지·영상 API를 '무기한 무료' 개방했다는 보도 기반이며, 공식 약관·콘솔은 직접 열람하지 못함(WebFetch 차단). 출처마다 엔드포인트·모델명·요청 한도(분당 20~30회)가 엇갈려 확인 필요. 프로모션 기간 중 무료이며 이후 유료화될 수 있다는 지적도 있음. 개발자용 API라 일반 채팅 UI는 없음."
+      "notes": "2026-12-23 공식 첫 화면에서 텍스트·이미지·영상 모델을 묶은 Free API 메뉴를 확인. 한도와 약관은 로그인해야 보여 확인하지 못함. 개발자용 API라 일반 채팅 UI는 없음."
     },
     "flags": {
-      "reset": "unlimited",
+      "reset": "unknown",
       "watermark": "unknown",
       "login": true,
       "commercial": null
     },
     "howTo": [
       "platform.agnes-ai.com 가입 후 API 키 발급",
-      "OpenAI 호환 엔드포인트(base URL은 콘솔 표시값 확인)에 키를 넣어 호출 — Cline·Trae 등 클라이언트에 연결 가능"
+      "콘솔에 표시된 무료 모델과 한도를 확인하고 API로 호출"
     ],
     "tags": [
       "API",
-      "무제한",
       "카드불필요",
       "로그인필요"
     ],
     "confidence": "low",
     "status": "active",
     "added": "2026-11-14",
-    "updated": "2026-11-14",
-    "lastVerified": "2026-12-09",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Agnes AI",
+        "url": "https://agnes-ai.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Show HN: Agnes AI – Free multimodal API (text, image, video), OpenAI-compatible",
         "url": "https://hn.svelte.dev/item/48657403",
@@ -2427,18 +2457,18 @@
     "logo": "lg-exaone",
     "logoDomain": "exaone.ai",
     "models": [
-      "K-EXAONE 2.5"
+      "K-EXAONE (구 K-EXAONE 2.5)"
     ],
-    "headline": "LG AI연구원 K-EXAONE 2.5 API 무료 개방 (11/9~): API 키만 발급받으면 무료, 비상업 조건·하루 약 100회 보고됨",
+    "headline": "LG AI연구원 K-EXAONE API 무료: 키만 발급받으면 사용 (하루 한도 있음, 수치 비공개)",
     "description": "LG AI연구원이 11월 9일 엔비디아 AI 데이 서울 2026에서 K-EXAONE 2.5 API를 자체 플랫폼으로 전면 무료 공개했습니다. 실사용 검증 목적의 개방이라 종료 시점은 공지되지 않았습니다. 개발자용 API라 채팅 UI는 없고 코딩 에이전트·앱에 연결해 씁니다.",
     "freeTier": {
-      "quota": "API 키 발급 후 무료 호출. 한도는 공식 미확인 — 개인 후기에서 '하루 100회·키 30일 만료'로 보고됨(블로그 1건)",
+      "quota": "무료 (공식 변경 기록: 'currently available free of charge'). 분·하루 단위 요청 한도가 있고 수치는 응답 헤더로 확인, 데이터 활용에 동의하면 하루 한도가 늘어남. 개인 후기에는 하루 약 100회로 보고",
       "reset": "불명 (무료 기간 미공지, 실사용 검증 기간)",
       "watermark": "해당 없음",
       "commercialUse": "불가로 보고됨 (약관상 비상업적 이용만 허용이라는 해석, 보도자료는 '개발·연구 활용'으로 표현)",
       "signup": "docs.exaone.ai에서 가입 후 API 키 발급 (카드 불필요로 보도)",
       "korea": "가능",
-      "notes": "모델 규모·컨텍스트 수치가 출처마다 엇갈림(236B vs 750B). 입력 데이터가 학습에 쓰일 수 있다는 후기 있음. 오픈 웨이트는 아직 미공개. 공식 문서 직접 열람은 못 해 보도·후기 기준."
+      "notes": "2026-12-23 공식 문서 확인. 무료 종료일은 공지되지 않음. 키 30일 만료·비상업 조건은 개인 후기 기준."
     },
     "flags": {
       "reset": "unknown",
@@ -2457,12 +2487,24 @@
       "로그인필요",
       "비상업"
     ],
-    "confidence": "low",
+    "confidence": "medium",
     "status": "active",
     "added": "2026-11-15",
-    "updated": "2026-11-15",
-    "lastVerified": "2026-12-11",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "EXAONE API 변경 기록",
+        "url": "https://docs.exaone.ai/en/docs/changelog",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "EXAONE API 요청 한도",
+        "url": "https://docs.exaone.ai/en/docs/rate-limits",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "LG AI Research opens K-EXAONE 2.5 API free of charge (Korea Times)",
         "url": "https://www.koreatimes.co.kr/business/companies/20261109/lg-ai-research-opens-k-exaone-25-api-free-of-charge",

@@ -875,7 +875,7 @@
     "headline": "Udio 무료: 하루 10크레딧(월 100 한도) ≈ 하루 최대 약 3곡, 단 다운로드는 전면 불가",
     "description": "음질과 보컬 표현으로 Suno와 양강을 이루던 AI 작곡 서비스입니다. 2025년 10월 유니버설뮤직(UMG), 11월 워너뮤직과 합의한 뒤 오디오·영상·스템 다운로드를 모두 막았고, 라이선스 기반 '월드 가든(walled garden)' 서비스로 전환 중입니다. 지금은 사이트 안에서 만들고 듣는 아이디어 스케치 용도로만 쓸 수 있습니다.",
     "freeTier": {
-      "quota": "하루 10크레딧, 월 최대 100크레딧 → 하루 약 3곡(곡당 약 2분 10초) 수준",
+      "quota": "하루 10크레딧, 월 최대 100크레딧 (이월 없음), 하루 최대 3곡 (2분 10초), 동시 4곡",
       "reset": "매일 (월 100크레딧 상한)",
       "watermark": "불명 (향후 비가청 워터마크·핑거프린팅 도입 예정으로 보도)",
       "commercialUse": "불가 — 모든 플랜에서 파일 추출·외부 업로드 불가",
@@ -897,8 +897,14 @@
     ],
     "confidence": "medium",
     "status": "limited",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Udio 요금표",
+        "url": "https://www.udio.com/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Udio Review 2026: Pricing, Free Plan and the Download Ban",
         "url": "https://undetectr.com/blog/udio-review-2026",
@@ -1877,11 +1883,11 @@
       "한도적음",
       "상업이용불명"
     ],
-    "confidence": "low",
+    "confidence": "medium",
     "status": "limited",
     "added": "2026-12-07",
     "updated": "2026-12-07",
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
         "title": "Tad AI Plans & Pricing (Free 21 credits)",
@@ -1906,35 +1912,54 @@
     "url": "https://raomusic.com",
     "logo": "raomusic",
     "logoDomain": "raomusic.com",
-    "models": [],
-    "headline": "가입 시 1회 50크레딧 → 노래 약 2곡 (카드 불필요, 매월 충전 여부는 출처마다 달라 불명)",
-    "description": "텍스트나 가사를 입력하면 보컬이 들어간 완성곡과 연주곡을 만들어 주는 AI 작곡 서비스입니다. 신규 가입자에게 50크레딧을 주고, 이후에는 크레딧을 사서 쓰는 방식으로 보고됩니다.",
+    "models": [
+      "Rao Free (무료 2곡)",
+      "Suno, Google Lyria, ElevenLabs 등 (크레딧)"
+    ],
+    "headline": "RaoMusic 무료: 로그인하면 매일 2곡 + 월 50크레딧, MP3 다운로드·상업 이용 가능",
+    "description": "텍스트나 가사를 넣으면 보컬이 들어간 완성곡이나 연주곡을 약 1분 만에 만들어 주는 AI 작곡 사이트입니다. 자체 엔진 Rao Free로 매일 2곡을 크레딧 없이 만들 수 있고, 매월 주는 50크레딧으로 Suno·Google Lyria·ElevenLabs 같은 다른 엔진도 써 볼 수 있습니다.",
     "freeTier": {
-      "quota": "가입 시 50크레딧(약 2곡 분량으로 보고). WAV 다운로드는 4크레딧, 뮤직비디오 생성은 6크레딧이 추가로 든다고 보고됨",
-      "reset": "가입 시 1회 (월 50크레딧 충전이라는 리뷰도 있어 불명)",
+      "quota": "Rao Free 하루 2곡 (크레딧 불필요) + 월 50크레딧 (다른 엔진용), 저장공간 500MB",
+      "reset": "매일 (2곡) + 매월 (50크레딧)",
       "watermark": "불명",
-      "commercialUse": "불명",
+      "commercialUse": "가능 (공식: 생성한 모든 곡에 로열티 프리 상업 라이선스, 출처 표기 불필요)",
       "signup": "이메일/소셜 계정",
       "korea": "불명",
-      "notes": "출처마다 무료 플랜 유무가 엇갈림(한 곳은 무료 플랜 없음으로 표기). 공식 페이지는 이 세션에서 열지 못해 검색 요약으로만 확인함"
+      "notes": "2026-12-23 공식 첫 화면·요금표 확인. 라이선스 증명서 PDF는 구독자만. 다른 엔진은 1회 10~40크레딧 이상."
     },
     "howTo": [
-      "raomusic.com 가입",
-      "가사 또는 설명 입력 후 생성"
+      "raomusic.com 가입 (카드 불필요)",
+      "Rao Free 엔진을 골라 설명이나 가사 입력",
+      "하루 2곡까지 생성해 MP3로 다운로드"
     ],
     "tags": [
-      "가입시1회",
-      "신규"
+      "매일충전",
+      "로그인필요",
+      "보컬곡",
+      "다운로드가능",
+      "상업이용가능"
     ],
-    "confidence": "low",
-    "status": "limited",
+    "confidence": "high",
+    "status": "active",
     "flags": {
-      "reset": "once",
+      "reset": "daily",
       "watermark": "unknown",
       "login": true,
-      "commercial": false
+      "commercial": true
     },
     "sources": [
+      {
+        "title": "RaoMusic",
+        "url": "https://www.raomusic.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "RaoMusic 요금표",
+        "url": "https://www.raomusic.com/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "RaoMusic — Product Hunt",
         "url": "https://www.producthunt.com/products/raomusic/reviews",
@@ -1948,8 +1973,8 @@
         "date": "2026-12"
       }
     ],
-    "lastVerified": "2026-12-21",
-    "updated": "2026-12-21",
+    "lastVerified": "2026-12-23",
+    "updated": "2026-12-23",
     "added": "2026-12-21"
   }
 ]
