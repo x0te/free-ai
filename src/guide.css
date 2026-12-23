@@ -1,0 +1,20 @@
+/* 클릭 가이드 (scripts/guides.mjs). 가이드가 있는 상세 페이지에서만 불러온다 */
+.guide { --pin: #e11d48; }
+.guide-view > p { margin: 0 0 14px; font-size: 13px; }
+.guide-narrow { display: none; }
+.guide-shots, .guide-acts { list-style: none; margin: 0; padding: 0; }
+.guide-shots { display: grid; gap: 28px; }
+.guide-acts { display: grid; gap: 6px; margin-bottom: 10px; }
+.guide-acts li { display: flex; gap: 8px; align-items: flex-start; }
+.guide-n { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--pin); color: #fff; font: 700 13px/1 system-ui, sans-serif; }
+.guide-shot { position: relative; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.guide-shot img { display: block; width: 100%; height: auto; }
+.guide-shots-m .guide-shot { max-width: 390px; }
+.guide-box { position: absolute; border: 3px solid var(--pin); border-radius: 8px; box-shadow: 0 0 0 2px #fff; }
+/* 번호는 테두리 왼쪽 바깥에 두어 누를 글자를 가리지 않는다 */
+.guide-box .guide-n { position: absolute; right: 100%; top: 50%; transform: translateY(-50%); margin-right: 2px; box-shadow: 0 0 0 2px #fff; }
+.guide-end { margin: 20px 0 0; padding: 10px 14px; border-radius: var(--radius); background: var(--soft); font-size: 14px; }
+@media (max-width: 640px) {
+  .guide-wide { display: none; }
+  .guide-narrow { display: block; }
+}

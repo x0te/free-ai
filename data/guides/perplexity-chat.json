@@ -1,0 +1,13 @@
+{
+  "url": "https://www.perplexity.ai",
+  "end": "login",
+  "settle": 11000,
+  "dismiss": ["button:has-text('필수 항목만')", "button[aria-label='닫기']", "button[aria-label='닫기']"],
+  "shots": [
+    { "acts": [
+      { "text": "입력창에 질문을 적으세요.", "fill": "[contenteditable=true]", "value": "회의 일정이 바뀌었다고 알리는 메일을 세 문장으로 써줘" },
+      { "text": "화살표를 눌러 보내세요.", "click": "button[aria-label='제출']", "press": "Escape" }
+    ], "settle": 14000 },
+    { "acts": [{ "text": "Google, Apple, 이메일 중 하나로 로그인하세요.", "mark": ["button:has-text('Google로 계속하기')", "button:has-text('이메일로 계속하기')"] }] }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "url": "https://chat.mistral.ai",
+  "end": "login",
+  "shots": [
+    { "acts": [{ "text": "가입하기를 누르세요. 질문을 먼저 보내도 같은 화면이 나옵니다.", "click": "a:has-text('가입하기')" }], "settle": 6000 },
+    { "acts": [{ "text": "이메일을 적거나 아래 Apple, Google, Microsoft 버튼을 누르세요.", "mark": "xpath=//form/.." }] }
+  ]
+}

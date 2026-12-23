@@ -1,0 +1,12 @@
+{
+  "url": "https://chat.qwen.ai",
+  "end": "login",
+  "dismiss": ["button:has-text('필수 쿠키만 사용')"],
+  "shots": [
+    { "acts": [{ "text": "왼쪽 위 모델 이름을 누르세요.", "click": "text=/^Qwen3/" }] },
+    { "acts": [{ "text": "쓸 모델을 고르세요.", "click": "text=/^Qwen3.8-Max$/" }] },
+    { "acts": [{ "text": "오른쪽 위 로그인을 누르세요.", "click": "button:has-text('로그인')" }], "settle": 7000 },
+    { "on": "d", "acts": [{ "text": "이메일을 적거나 Google, GitHub, Apple 중 하나를 누르세요.", "mark": ["input", "button:has-text('Apple로 계속하기')"] }] },
+    { "on": "m", "acts": [{ "text": "Google, GitHub, Apple, 이메일 중 하나를 고르세요.", "mark": ["button:has-text('Google로 계속하기')", "button:has-text('Email로 로그인하기')"] }] }
+  ]
+}

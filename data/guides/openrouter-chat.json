@@ -1,0 +1,14 @@
+{
+  "url": "https://openrouter.ai/models",
+  "end": "login",
+  "dismiss": ["button:has-text('Dismiss')"],
+  "shots": [
+    { "acts": [
+      { "text": "모델 검색창에 free를 적으세요.", "fill": "main input[placeholder*='earch'], input[placeholder*='ilter']", "value": "free" },
+      { "text": "이름 끝에 (free)가 붙은 모델을 누르세요.", "click": "a[aria-label*='(free)']" }
+    ], "settle": 6000 },
+    { "acts": [{ "text": "Try this model(휴대폰은 Try)을 누르세요.", "click": "button:has-text('Try')" }], "settle": 7000 },
+    { "acts": [{ "text": "로그인하라는 안내(Sign in to try this model)가 나옵니다. Sign up을 누르세요.", "click": "button:text-matches('^sign up$', 'i')" }], "settle": 7000 },
+    { "acts": [{ "text": "위쪽 GitHub, Google 같은 아이콘을 누르거나 이메일과 비밀번호를 적어 가입하세요.", "mark": ["input[placeholder='Enter your email address']", "input[placeholder='Create a password']"] }] }
+  ]
+}
