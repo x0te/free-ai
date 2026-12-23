@@ -1,0 +1,23 @@
+{
+  "headline@6f97d547": "Soundverse：注册时一次性 1,000 代币（音乐 1 秒 = 1 代币）→ 约 5 首 3 分钟歌曲，每月可导出 MP3 10 次（据报告），非商用",
+  "description@c00ba616": "在同一界面完成 AI 作曲、声音克隆、音源分离的音乐制作平台。可用文字作曲，用 Extend 工具延长，或在多轨编辑器中打磨。免费账号只能使用注册时获得的代币，属于一次性体验。",
+  "models@a0573392": "Soundverse 自研模型（Text to Music 等）",
+  "quota@fda147e2": "注册时一次性 1,000 代币（官方价目表）。Text to Music 按长度计算：15 秒 = 15，1 分钟 = 60，3 分钟 = 180，5 分钟 = 300 代币 → 约 5 首 3 分钟歌曲或 3 首 5 分钟歌曲。音源分离和声音模型也使用同一份代币",
+  "reset@c721d26f": "注册时一次（官方帮助文档 FAQ 仍写着“免费 100 代币”，标注互相矛盾）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@bafd76ea": "不可以 — 商用权属于付费方案（免费成果为非商用）",
+  "signup@49c3f33c": "邮箱/Google 账号",
+  "korea@0ba4e528": "可用（海外网页，没有国家限制说明）",
+  "notes@a7dfb8df": "据评测网站，免费版含每月 10 次 MP3 导出和音源分离（据报告）。WAV 和分轨导出需付费。帮助文档 FAQ（100 代币）与价目表（1,000 代币）不一致，实际发放量需要核实。",
+  "howTo@d0947964": "在 soundverse.ai 免费注册（发放 1,000 代币）",
+  "howTo@c3dd6a86": "在 Text to Music 中输入类型和氛围，选择长度（15 秒~5 分钟）",
+  "howTo@fe3d98f6": "把结果导出为 MP3（按长度扣除代币）",
+  "tags@becc78b7": "注册时一次",
+  "tags@f722286b": "需要登录",
+  "tags@4af0e691": "非商用",
+  "tags@3a17b2f2": "声音克隆",
+  "tags@cf53fdf7": "音源分离",
+  "tags@89aec3a8": "信息矛盾",
+  "source@b7c49f33": "Soundverse 帮助文档 FAQ — 各长度的代币消耗（3 分钟 = 180 代币）",
+  "source@121d4853": "Soundverse AI 评测 — Free: 1,000 tokens, 10 MP3 exports/month, non-commercial"
+}

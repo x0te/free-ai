@@ -1,0 +1,16 @@
+{
+  "headline@07ed4198": "Bing Video Creator：视频生成页面已消失（2026-12-23 核实，未找到官方结束公告）",
+  "description@2d893c71": "2025 年 6 月以 Sora 开放免费视频生成、2026 年 3 月换成 Sora 2 的服务。2026-12-23 亲自打开时，视频生成网址全部跳转到图像生成器，菜单和帮助文档中也没有视频项目。Azure 的 Sora 2 也定于 2026-10-15 停用。",
+  "quota@a06f239d": "无（视频生成页面已消失）",
+  "reset@d27e7347": "不明",
+  "watermark@67bbcdcc": "不明（包含 C2PA 内容凭据元数据）",
+  "commercialUse@a36f0d25": "不明（条款称其为“娱乐目的”服务，并授予 Microsoft 使用生成内容的权利）",
+  "signup@6a4b7b05": "Microsoft 账号",
+  "korea@3bf22c46": "可用（在中国、俄罗斯以外的全球推出）",
+  "notes@b0241689": "未能确认登录后的页面。如果重新开放，本站会恢复。",
+  "howTo@5dfbc250": "目前只能生成图像 — 请参考 Bing Image Creator 条目",
+  "tags@cafdc61b": "已结束",
+  "source@e6331a1c": "Bing Image Creator / Video Creator 生成页面",
+  "source@32708a95": "Introducing Bing Video Creator（Bing 博客）",
+  "source@52d2e765": "Foundry Models retirement schedule（sora-2 于 2026-10-15 停用）"
+}

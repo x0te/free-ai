@@ -1,0 +1,20 @@
+{
+  "headline@f915f013": "每天免费：背景移除、2 倍放大、Cleanup、Relight 各 20 次，文字移除 50 次",
+  "description@757ada9f": "汇集多种照片编辑 AI 工具的网页服务，可移除背景、擦除多余物体（Cleanup）、改变光照（Relight）、去除图片中的文字、放大图片等。每个工具的免费次数每 24 小时重新补满，适合经常做简单修图的人。",
+  "quota@463fdcda": "每 24 小时：背景移除 20 次、图片放大（2 倍）20 次、Cleanup 20 次、Relight 20 次、文字移除 50 次",
+  "reset@d68acc72": "每日（以 24 小时为单位）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@bf9ea044": "部分工具无需登录即可使用。免费登录后次数会增加",
+  "korea@9614672b": "可用",
+  "notes@615e6010": "价目表中 Text to image、Uncrop、更换背景（Replace Background）标注为免费方案不含（删除线）→ Pro 专用。免费版一次只能处理一张（不支持批量处理），且有分辨率限制（Pro 支持高分辨率，最高放大 16 倍）。用户较多时，免费队列可能会排满",
+  "howTo@8ef2e125": "打开 clipdrop.co，选择要用的工具（例如 Remove background）。",
+  "howTo@778cd252": "上传图片，几秒钟就能得到结果。",
+  "howTo@948cd4f6": "下载结果；次数不够时，可免费登录来提高额度。",
+  "tags@840ed9fa": "每日刷新",
+  "tags@18d8b9e7": "无需登录",
+  "tags@f8158b8b": "背景移除",
+  "tags@b35990b2": "图片放大",
+  "tags@2ee38691": "照片编辑",
+  "source@3bdbc998": "Clipdrop Pricing（官方）"
+}

@@ -1,0 +1,20 @@
+{
+  "headline@78ba95fd": "通过免费端点调用 Nemotron 3 Ultra、Kimi K3.1 Pro（据报告每分钟约 40 次请求）",
+  "description@fa7bd812": "可以通过 API 测试 NVIDIA 自家服务器上运行的模型。标有“Free Endpoint”的模型，只需加入开发者计划即可使用。仅供开发、测试和研究，不能用于实际服务运营。",
+  "quota@6d7eb622": "免费调用标有 Free Endpoint 的模型。官方页面没有额度数值，开发者论坛用户报告为每分钟 40 次请求",
+  "reset@087132d6": "不明（据报告按每分钟请求数限制）",
+  "watermark@f1a3a907": "不适用",
+  "commercialUse@340bf788": "不可以（生产环境需付费许可，仅供开发、测试、研究）",
+  "signup@6dbe091e": "NVIDIA 开发者账号",
+  "korea@a5b9ea3c": "网站在韩国可以打开（注册步骤未核实）",
+  "notes@fc6ae75a": "各模型是否有免费端点不一，且随时变动。许多报告称超出限制会返回 429 错误。",
+  "howTo@31940a2b": "注册 build.nvidia.com。",
+  "howTo@7790bc50": "选择标有“Free Endpoint”的模型。",
+  "howTo@61c8ccdf": "用 Generate API Key 创建密钥，通过兼容 OpenAI 的地址调用。",
+  "tags@05d7919e": "面向开发者",
+  "tags@5b29fcb2": "开放权重",
+  "tags@4af0e691": "非商用",
+  "source@05b2cbd8": "NVIDIA Build 模型列表（官方）",
+  "source@a303c71e": "NIM 开发者计划说明（官方）",
+  "source@c5f5a62d": "NVIDIA 开发者论坛：Is NIM free?"
+}

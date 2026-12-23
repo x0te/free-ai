@@ -1,0 +1,17 @@
+{
+  "headline@1ee8f2f9": "Cohereの無料体験キー: 登録するだけでCommand A・Command A Reasoningなど全モデルを月1,000回呼び出し（Chatは毎分20回）",
+  "description@796dea66": "カナダCohereの開発者ダッシュボードで、登録すると無料体験（trial）APIキーがすぐ発行されます。体験キーでCommand A系を含むすべてのモデルとAPIを使え、ダッシュボードのプレイグラウンドでチャットのように試せます。体験キーは試作・テスト用です。",
+  "quota@67f22bbf": "体験キー: 月1,000回のAPI呼び出し、Chatモデルは毎分20回（Command A・A+・Reasoning・Vision・Translate・R系・North Mini Code）。埋め込みは毎分2,000入力、音声認識は毎分5回",
+  "reset@6154acb5": "毎月",
+  "watermark@d58fa73a": "なし",
+  "commercialUse@4848ad61": "不可（体験キーはテスト・試作用、商用は有料のプロダクションキー）",
+  "signup@c621dba9": "Cohereアカウント登録、カード不要",
+  "korea@9614672b": "可",
+  "notes@a0826942": "Command A Reasoningのような新しい派生モデルは、プロダクションキーでも体験キーと同じく月1,000回に制限。コミュニティの出典は未確保。",
+  "howTo@efeefb6b": "dashboard.cohere.comで登録（体験キーを自動発行）",
+  "howTo@ef4042c3": "PlaygroundでCommand Aなどのモデルを選んで会話",
+  "howTo@c8885629": "API Keysメニューで体験キーをコピーし、ほかのアプリに接続",
+  "tags@5dbb598f": "毎月リセット",
+  "tags@c70ebcad": "カード不要",
+  "tags@f722286b": "ログイン必要"
+}

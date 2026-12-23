@@ -1,0 +1,21 @@
+{
+  "platform@9df45036": "Gemini Notebook（旧NotebookLM）",
+  "headline@88227f2a": "Gemini Notebook（旧NotebookLM）無料: 1日チャット50回・音声解説3本、Deep Research月10回",
+  "description@094d8f5c": "PDF・Googleドキュメント・Webリンク・YouTubeなど自分の資料をアップロードすると、その資料だけを根拠に引用付きで答えてくれるAIリサーチノートです。2026年7月16日にNotebookLMから「Gemini Notebook」に改名し（notebooklm.google.com → notebook.google.com）、ポッドキャスト形式の音声解説・動画解説・マインドマップ・レポート・フラッシュカード・インフォグラフィック・スライドを無料で作れます。",
+  "quota@7309dbaa": "ノートブック100個、ノートブックごとにソース50個、チャット1日50回、音声解説1日3本、動画解説1日3本、レポート1日10本、フラッシュカード1日10個、Deep Research月10回、インフォグラフィック・スライドは制限付き",
+  "reset@f927cf3f": "毎日（Deep Researchは毎月）",
+  "watermark@acb4a24f": "なし（テキスト出力）",
+  "commercialUse@cb3be371": "Googleの規約上、生成コンテンツの所有権は主張しない — アップロードした資料の著作権は別途確認が必要",
+  "signup@116943e5": "Googleアカウント",
+  "korea@a31d9a9d": "可（韓国語の音声解説に対応）",
+  "notes@34b2b0ed": "ノートブック内では、アップロードしたソースだけを根拠に回答。Geminiアプリでノートブックを読み込むと、Web検索などが混ざる場合がある。有料（AI Plus/Pro/Ultra）は上限が2倍以上。",
+  "howTo@21e8843c": "notebook.google.comを開き、Googleアカウントでログイン",
+  "howTo@4f2d4502": "新しいノートブックを作成 → PDF・リンク・YouTubeなどのソースを追加",
+  "howTo@d779204d": "チャットで質問するか、スタジオで音声/動画解説・レポートを生成",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@bdd66869": "出典ベース",
+  "tags@b8333e10": "音声解説",
+  "tags@da94025f": "リブランディング",
+  "tags@78e87a77": "韓国語対応",
+  "source@25a7b605": "Gemini Notebookの使い方 - ジュニパパブログ"
+}

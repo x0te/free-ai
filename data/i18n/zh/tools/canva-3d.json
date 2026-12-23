@@ -1,0 +1,21 @@
+{
+  "headline@0b15f6f8": "每月最多 20 次 AI 使用（每月 1 日重置）→ 可生成设计、文案、图像，用完后等待片刻仍可继续使用",
+  "description@2b09ca64": "设计平台 Canva 内置的 AI 功能合集。可以用提示词制作演示文稿、社交媒体图片和图表，用 Magic Write 写文案，生成图像，或用 Magic Layers 把平面图片拆分成图层。免费账号的标准（Standard）和高级（Premium）AI 工具合计每月约可使用 20 次。",
+  "models@449143a3": "Canva 图像生成",
+  "quota@c7e41648": "标准或高级 AI 工具合计每月最多 20 次（估算值，随任务复杂度变化）。超出额度后，标准和高级工具仍可继续使用，只是两次生成之间需要短暂等待",
+  "reset@11a89cf3": "每月（1 日 00:00 UTC = 韩国时间上午 9 点）",
+  "watermark@34140f18": "不明（未见 Canva 说明其自有 AI 生成内容带有可见水印）",
+  "commercialUse@893267e2": "基本可以（须遵守 Canva 内容许可和 AI 条款）",
+  "signup@6c3efefa": "Canva 账号（邮箱、Google 等）",
+  "korea@4c16e314": "可用（支持韩语）",
+  "notes@7d406f23": "Ultra AI 工具（Canva AI 2.0 对话式设计、AI 视频片段生成等）和 Affinity 高级 AI 不对免费用户开放。背景移除、魔法调整尺寸等为 Pro 专用。用量可在“设置 → 付款 → AI 用量”查看。",
+  "howTo@a3d23034": "在 canva.com 注册，打开首页的 Canva AI 输入框。",
+  "howTo@e1f89da8": "用韩语提出要求，例如“帮我做一份演示文稿”“生成海报图片”，或使用 Magic Write。",
+  "howTo@dafe1c4f": "在编辑器中修改结果并下载。剩余 AI 用量可在“设置 → 付款”查看。",
+  "tags@5dbb598f": "每月刷新",
+  "tags@f722286b": "需要登录",
+  "tags@78e87a77": "支持韩语",
+  "tags@9484a47c": "设计",
+  "tags@6f2fdfea": "演示文稿",
+  "source@a5d671d6": "Canva Pricing（官方）"
+}

@@ -1,0 +1,10 @@
+{
+  "url": "https://bria.ai/pricing",
+  "end": "login",
+  "dismiss": [".cky-btn-reject"],
+  "shots": [
+    { "on": "d", "acts": [{ "text": "Free 요금제의 Try for free를 누르면 로그인 화면으로 갑니다.", "mark": "a:has-text('Try for free')" }] },
+    { "on": "m", "acts": [{ "text": "Free 요금제의 Try for free를 누르세요.", "click": "a:has-text('Try for free')" }], "settle": 20000 },
+    { "on": "m", "acts": [{ "login": true }] }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "headline@f212bad5": "無料 → 月2,000回のコード自動補完 + 少量のチャット・エージェント（AIクレジット上限）、エージェントモード・Copilot CLIを含む",
+  "description@bf71387b": "VS Code、JetBrains、Visual Studioなどの主要エディターとGitHub.com、ターミナル（Copilot CLI）で使える、GitHubのAIコーディング支援ツールです。無料プランでもエージェントモードとCLIを使えるため、今のエディターを変えずにAIコーディングを試せます。2026年6月から料金体系がトークンベースのGitHub AI Creditsに変わり、コード補完は別の上限で維持されています。",
+  "models@b64a54cf": "Autoモデル選択（Anthropic・OpenAI・Googleなど）",
+  "quota@0d8f4d1c": "月2,000回のコード自動補完。チャット・エージェントは「limited usage」とだけ表記され、月のAIクレジット上限で計測（以前の「チャット50回」の表記は料金ページから消え、具体的な数値は非公開）",
+  "reset@6154acb5": "毎月",
+  "watermark@5207bb2a": "該当なし（コード生成）",
+  "commercialUse@3832d435": "不明（明示的な禁止なし）",
+  "signup@ebe3704a": "GitHubアカウント",
+  "korea@9614672b": "可",
+  "notes@527bc884": "2026-06-01に従量課金（1 AI Credit = 0.01ドル）へ移行。無料は自動モデル選択のみで、追加クレジットの購入は不可（上限に達したら待機）。認証済みの学生は別のCopilot Studentプランで無料利用可",
+  "howTo@f6f8b3a8": "GitHubアカウントでログインし、github.com/features/copilotでFreeを開始",
+  "howTo@2b36b092": "VS CodeなどのエディターにGitHub Copilot拡張機能をインストールしてログイン",
+  "howTo@2b7b307a": "チャットパネルでAsk/Agentモードを選んで利用、ターミナルではCopilot CLIをインストール",
+  "tags@5dbb598f": "毎月リセット",
+  "tags@e10b8589": "自動補完",
+  "tags@14b38229": "エージェントモード",
+  "tags@f722286b": "ログイン必要"
+}

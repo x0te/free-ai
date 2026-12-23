@@ -1,0 +1,21 @@
+{
+  "headline@a09494b3": "免费账号 → 用注册体验积分 + 每日登录积分（数量未公开）制作 Vidu Q4 540p 视频（每秒 2 积分，5 秒约 10 积分，有水印）",
+  "description@d1a8d5fa": "中国生数科技（Shengshu）与清华大学开发的视频生成服务。强项是参考（角色一致性）功能，目前的代表模型为 Vidu Q4。官方价目表的免费方案没有每月积分，只说明有注册体验积分、每日登录积分和活动积分。利用空闲时段的 Off-Peak 生成是 Premium 及以上的付费福利。",
+  "quota@283cadcc": "注册体验积分 + 每日登录积分（官方 FAQ，数量未公开）。价目表免费栏只标注“Log in to Get Bonus Credits”。单价为 Vidu Q4 540p 每秒 2 积分 → 5 秒约 10 积分",
+  "reset@a79db9d1": "每日（登录奖励，官方）+ 注册时一次",
+  "watermark@92e4bc8a": "有可见水印（无水印下载需付费）",
+  "commercialUse@e2579ab5": "不可以（商用需付费方案）",
+  "signup@a4a36a78": "邮箱、Google、Apple 账号",
+  "korea@58af76af": "可用（国际版网页服务）",
+  "notes@f0fae55a": "2026-12-23 核实官方价目表。免费参考每月 10 个。无水印下载和商用需付费。Off-Peak 为 Premium 每天 20 个、Ultimate 每天 200 个，免费版没有。Standard 每月 $10，800 积分。",
+  "howTo@4c717f42": "打开 vidu.com 并登录（每天登录领取积分）",
+  "howTo@36a59582": "选择文字/图片/参考转视频，设为 Q4、540p、较短长度",
+  "howTo@afec6c4d": "在剩余积分内生成",
+  "tags@840ed9fa": "每日刷新",
+  "tags@1f20153a": "有水印",
+  "tags@f722286b": "需要登录",
+  "tags@c18759b8": "不可商用",
+  "source@cc4a7fe9": "Vidu 价目表与 FAQ",
+  "source@6b8ec9ab": "Vidu Free Tier Details - yangmao.ai（报告为每月 80 积分 + Off-Peak 不限量）",
+  "source@7348c21c": "Vidu AI 官方网站"
+}

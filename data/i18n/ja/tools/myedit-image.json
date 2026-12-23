@@ -1,0 +1,21 @@
+{
+  "platform@fecd1abd": "MyEdit",
+  "headline@4d6efbbb": "MyEdit無料: AI画像を1日5枚（公式の韓国語FAQ）— Nano Banana Pro・Flux対応、無料で使えるモデルの範囲は不明",
+  "description@7050226b": "PowerDirector・PhotoDirectorを開発した台湾CyberLinkのWeb編集ツール集MyEditの、AI画像生成ツールです。韓国語ページがあり、公式FAQに1日5枚を無料で作れると書かれています。Nano Banana Pro・Fluxなどのモデルと50種類以上のスタイル、参照画像のアップロードに対応します。",
+  "models@8549caa3": "その他（無料で使えるモデルの範囲は不明）",
+  "quota@99ceeb7a": "1日5枚の無料生成（公式の韓国語FAQ:「1日に5枚の画像を無料で生成できます」）。無料で選べるモデル・解像度は未確認",
+  "reset@6b1cfdef": "毎日",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@ccbe18ea": "不明（生成・ダウンロード時にログインを求められるかは確認が必要）",
+  "korea@70acd91c": "可（韓国語ページあり）",
+  "notes@3b51eacb": "出力はJPG。背景除去・アップスケール・写真復元など、ほかのAIツールは別のクレジット。iOS/Androidアプリもあり（無料、アプリ内課金）。",
+  "howTo@630c9672": "myedit.onlineのAI画像生成ツール（韓国語）を開きます。",
+  "howTo@5d474b34": "モデルとスタイルを選び、プロンプトを入力します。",
+  "howTo@e5def4fc": "1日5枚まで無料で生成します。",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@78e87a77": "韓国語対応",
+  "tags@adf47889": "マルチモデル",
+  "source@ee59c8b6": "MyEdit AI画像生成ツール（公式FAQ: 1日5枚無料）",
+  "source@bd83afd3": "MyEdit AI画像生成ツール 2026年レビュー: 機能と価格（FlyPix）"
+}

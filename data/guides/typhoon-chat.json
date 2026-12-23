@@ -1,0 +1,7 @@
+{
+  "url": "https://playground.opentyphoon.ai/",
+  "end": "login",
+  "shots": [
+    { "acts": [{ "login": true }] }
+  ]
+}

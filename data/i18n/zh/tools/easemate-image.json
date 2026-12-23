@@ -1,0 +1,21 @@
+{
+  "headline@c24d9ac7": "EaseMate 免费：用基础模型每天 5 张图像 + 注册一次性送 30 积分（Nano Banana Pro 等高级模型需积分）",
+  "description@a4a61903": "把聊天、图像、视频 AI 集中在一个网站的服务的图像生成功能。免费 Basic 方案可用基础模型每天制作 5 张图像，另外注册送 30 积分，还有签到积分。Nano Banana Pro、GPT Image 2.5、Seedream 等模型需要消耗积分。",
+  "models@d49d4629": "基础图像模型（模型名称未公开）",
+  "models@a1e92f64": "Nano Banana Pro · GPT Image 2.5 · Seedream 5.0 等（需要积分）",
+  "quota@c6e4db14": "Basic（免费）：每天 5 张图像 + 2 个视频（官方价目表，基础模型）。注册一次性送 30 积分，每日签到可获额外积分。500 积分包 = 最多 50 张图像（每张约 10 积分）→ 30 积分约可做 3 张高级模型图像（推测）",
+  "reset@5506f5b6": "每日（注册积分仅一次）",
+  "watermark@8ede14ff": "不明（官方 FAQ 说明“生成内容没有水印”，但是否包括免费方案不明）",
+  "commercialUse@d27e7347": "不明",
+  "signup@49c3f33c": "邮箱/Google 账号",
+  "korea@9614672b": "可用",
+  "notes@58fdca56": "价目表的对比栏把免费图像模型只标为“Limited”，模型名称未公开。非会员也可免费生成 1 次图像（第三方报告）。聊天每天免费 200K token。",
+  "howTo@50fe5eeb": "在 easemate.ai 注册（发放 30 积分）。",
+  "howTo@bfb58df1": "在 AI Image Generator 中选择基础模型，每天最多免费 5 张。",
+  "howTo@9d251aa3": "高级模型会扣积分，选择前请确认扣除量。",
+  "tags@840ed9fa": "每日刷新",
+  "tags@becc78b7": "注册时一次",
+  "tags@f722286b": "需要登录",
+  "tags@adf47889": "多模型",
+  "source@e40d75c8": "EaseMate AI（Creati.ai — 非会员免费生成 1 次，注册送 30 积分，500 积分 = 最多 50 张图像）"
+}

@@ -1,0 +1,22 @@
+{
+  "headline@d81bad6a": "PicLumen無料: 毎日10 Lumen → 基本モデルの画像を1日約10枚、使い切ってもRelaxモード（低速）で生成を継続（透かしあり・非商用）",
+  "description@3fb2c3df": "独自の画像モデルと複数の外部モデルを1か所で使える、AI画像・動画生成サイトです。無料のBasicプランは毎日Lumen（クレジット）を受け取って画像を作り、公式FAQはLumenがなくなっても優先度の低いRelaxモードで生成を続けられると案内しています。無料の画像は商用利用できません。",
+  "models@cf6351ee": "PicLumen独自モデル（Realistic・Animeなど）",
+  "models@d6a109e1": "Seedance 2.5 · Wan 3.0 · GPT-Image-2.5など（有料クレジットの消費が大きい、無料で使える範囲は不明）",
+  "quota@124daa0f": "Basic（無料）は毎日10 Lumen（公式FAQ「receive 10 Lumens per day」）。料金表では750 Lumen ≈ 画像750枚 → 基本モデル1枚約1 Lumen、1日約10枚。Lumenを使い切った後もRelaxモード（低優先度）で生成を継続可（公式FAQ、PicLumen独自モデル）",
+  "reset@6b1cfdef": "毎日",
+  "watermark@106407b8": "見える透かしあり（料金表では「透かしなしの生成」は有料、レビューの報告も一致）",
+  "commercialUse@2ea49b6c": "不可（公式FAQ:「Basic: No commercial use rights」）",
+  "signup@eca50e9b": "アカウント登録が必要（メール/Google）",
+  "korea@aaa54200": "可とみられる",
+  "notes@f9a5a3b4": "無料はNormalモードで、1日の生成上限が別に適用（数値は非公開）。Relaxモードが無料アカウントにどこまで適用されるかは、料金表とFAQの表現が異なるため確認が必要。未使用のLumenは繰り越し不可。友だち招待で双方にボーナスLumen。",
+  "howTo@3a8e9af8": "piclumen.comで登録します。",
+  "howTo@1b4abfb2": "Text to ImageでPicLumen独自モデルを選んで生成します（1枚約1 Lumen）。",
+  "howTo@9b926785": "Lumenを使い切ると、Relaxモードで待ってから生成されます。",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@1f20153a": "透かしあり",
+  "tags@4af0e691": "非商用",
+  "source@2d6d0b30": "PicLumen FAQ（Basic(Free) plan: 10 Lumens per day、Lumenを使い切るとRelax Mode）",
+  "source@8df558d6": "PicLumen Alternative（Pixo — 無料は1日10 Lumen、透かしあり）"
+}

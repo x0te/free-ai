@@ -1,0 +1,19 @@
+{
+  "headline@f212bad5": "免费 → 每月 2,000 次代码自动补全 + 少量聊天和智能体（AI 积分上限），含智能体模式和 Copilot CLI",
+  "description@bf71387b": "GitHub 的 AI 编程助手，可在 VS Code、JetBrains、Visual Studio 等主流编辑器以及 GitHub.com、终端（Copilot CLI）中使用。免费方案也能使用智能体模式和 CLI，适合在不更换编辑器的情况下体验 AI 编程。2026 年 6 月起计费改为基于 token 的 GitHub AI Credits，代码补全仍有单独的额度。",
+  "models@b64a54cf": "Auto 模型选择（Anthropic、OpenAI、Google 等）",
+  "quota@0d8f4d1c": "每月 2,000 次代码自动补全。聊天和智能体只标注“limited usage”，按每月 AI 积分上限计算（原先“聊天 50 次”的说明已从方案页面消失，具体数值未公开）",
+  "reset@6154acb5": "每月",
+  "watermark@5207bb2a": "不适用（代码生成）",
+  "commercialUse@3832d435": "不明（没有明确禁止）",
+  "signup@ebe3704a": "GitHub 账号",
+  "korea@9614672b": "可用",
+  "notes@527bc884": "2026-06-01 改为按用量计费（1 AI Credit = 0.01 美元）。免费版只能自动选择模型，且不能额外购买积分（达到上限需等待）。通过认证的学生可使用单独的 Copilot Student 免费方案",
+  "howTo@f6f8b3a8": "用 GitHub 账号登录后，在 github.com/features/copilot 开始 Free 方案",
+  "howTo@2b36b092": "在 VS Code 等编辑器中安装 GitHub Copilot 扩展并登录",
+  "howTo@2b7b307a": "在聊天面板中选择 Ask/Agent 模式使用，终端则安装 Copilot CLI",
+  "tags@5dbb598f": "每月刷新",
+  "tags@e10b8589": "自动补全",
+  "tags@14b38229": "智能体模式",
+  "tags@f722286b": "需要登录"
+}

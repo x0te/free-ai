@@ -1,0 +1,18 @@
+{
+  "headline@ea6e80eb": "MAI-Image 系列 → 在 Copilot 聊天中免费生成（额度未公开，达到上限会提示“稍后再试”）",
+  "description@113a2019": "在微软 Copilot 应用和网页中边聊边做图像。微软于 2026 年 6 月发布自研模型 MAI-Image-2.5，称其 Arena 得分高于 Nano Banana Pro，并陆续用于 Copilot 和 Bing。原来 Designer 的图像生成功能也逐渐并入 Copilot。",
+  "quota@97f1e890": "官方数值未公开。以前“每天 15 次加速”的机制已在 Copilot 中取消，达到上限时会提示“请升级或稍后再来”",
+  "reset@8235cca3": "不明（按容量）",
+  "watermark@abccc364": "不明（可能包含内容凭据元数据）",
+  "commercialUse@889ceab0": "不明（遵循 Microsoft 条款）",
+  "signup@059dbfb4": "需要登录 Microsoft 账号",
+  "korea@4c16e314": "可用（支持韩语）",
+  "notes@0bb4b124": "Copilot 界面可能不会明确显示使用的是哪个图像模型。如果想清楚知道快速生成次数，Bing Image Creator 的额度更透明。",
+  "howTo@31e89f69": "打开 copilot.microsoft.com 或 Copilot 应用并登录",
+  "howTo@8be23d9d": "在聊天中输入“帮我画一张……的图片”",
+  "howTo@a5f1f56a": "下载生成的图像，或继续提出修改要求",
+  "tags@1efa0404": "额度未公开",
+  "tags@78e87a77": "支持韩语",
+  "tags@2acd491f": "建议登录",
+  "source@cdbfcd3c": "Copilot 个人版价格方案"
+}

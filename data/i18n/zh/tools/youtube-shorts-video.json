@@ -1,0 +1,18 @@
+{
+  "headline@d718c207": "YouTube 应用 → 用 Gemini Omni Flash 免费生成最长 10 秒的视频（官方每日额度未公开，据报告每天几个）",
+  "description@d0a77e66": "在 YouTube Shorts 的“Remix with Gemini”和 YouTube Create 应用中，无需额外付费即可使用 Gemini Omni Flash 生成视频。可用文字、照片、语音制作 10 秒片段并直接发布为 Shorts，在 YouTube Create 应用中还能单独保存成品文件。",
+  "quota@18a46974": "免费（官方每日额度未公开，据报告免费用户每天约几次）",
+  "reset@259c6588": "不明（推测按天计算）",
+  "watermark@e7d5a307": "SynthID（隐形）+ C2PA 来源标识",
+  "commercialUse@30651ab8": "不明（适用 YouTube 服务条款）",
+  "signup@1884d7e6": "Google/YouTube 账号（年满 18 岁）",
+  "korea@ae9128ca": "不明（仅限支持地区，逐步推出）",
+  "notes@b06c6897": "仅限手机应用，片段最长 10 秒（以推出时为准），只能一次性生成，不支持对话式编辑和音频编辑。2026-05-19 在 I/O 发布后逐步推出。",
+  "howTo@009ca4dc": "在 YouTube 手机应用中点击“+”→ 制作 Shorts（或打开 YouTube Create 应用）",
+  "howTo@707919b7": "在生成工具中选择“Remix with Gemini”",
+  "howTo@4551f51f": "输入文字、照片或语音后生成 — 约 20~40 秒后完成 10 秒片段",
+  "tags@c01ff744": "完全免费",
+  "tags@e8d02e2a": "手机",
+  "tags@71cd76d8": "10 秒",
+  "tags@f722286b": "需要登录"
+}

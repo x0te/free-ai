@@ -1,0 +1,20 @@
+{
+  "headline@e5079e92": "無料は月10回 → 3Dプリント用モデルを生成、STL・OBJでダウンロード（非商用）",
+  "description@f287a1ff": "3Dプリンターで出力するモデルをAIで作るサイトです。無料アカウントは毎月10回まで基本解像度で作り、STLとOBJで受け取れます。文章からCADを作るモードと高解像度、商用利用は有料です。",
+  "models@9c90259c": "モデル名は非公開",
+  "quota@1a3aaa1f": "月10回の基本AI生成",
+  "reset@6154acb5": "毎月",
+  "watermark@d27e7347": "不明",
+  "commercialUse@fd969b14": "不可（商用利用の権利は有料プランから）",
+  "signup@b3a9eb16": "Googleアカウント / メール、カード不要",
+  "korea@a5b9ea3c": "サイトは韓国から開ける（登録の手順は未確認）",
+  "notes@8897de9d": "基本解像度と標準の待機列。Text-to-CAD、プリントデザインツール、GLB・PLYの書き出しは有料。",
+  "howTo@f55e8da0": "printpal.ioに登録します。",
+  "howTo@39a54c1b": "作りたいモデルを説明するか、画像を入れて生成します。",
+  "howTo@52df45ed": "STLやOBJで受け取り、スライサーで確認します。",
+  "tags@5dbb598f": "毎月リセット",
+  "tags@6ca6b935": "3Dプリント",
+  "tags@c70ebcad": "カード不要",
+  "tags@4af0e691": "非商用",
+  "source@008bedf9": "PrintPal料金プラン（公式）"
+}

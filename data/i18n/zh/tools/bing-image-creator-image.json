@@ -1,0 +1,18 @@
+{
+  "headline@13404ea3": "MAI-Image-2.6-Flash → 无需登录每天 5 张，登录后每天 15 次快速生成 + 之后标准速度",
+  "description@5df54469": "微软的免费图像生成工具。自动使用自研模型 MAI-Image-2.6-Flash，不登录也能马上制作。登录后每天可快速生成 15 次，之后以较慢的标准速度继续制作。",
+  "quota@15b6a493": "未登录每天最多 5 张。登录后快速生成每天 15 次，之后自动切换到标准速度（Microsoft 可酌情限制）",
+  "reset@6b1cfdef": "每日",
+  "watermark@74888dd2": "未登录时有“Made with AI”可见水印。登录后可在设置中关闭",
+  "commercialUse@a2c4310a": "据报告，Image Creator 条款以个人、非商业用途为原则（需要核实）",
+  "signup@148f1a8d": "无需登录（上传和编辑图片需要 Microsoft 个人账号，公司和学校账号不可用）",
+  "korea@8a9f6366": "可用（提供韩语帮助文档）",
+  "notes@22c09787": "2026-12-23 亲自确认未登录可生成 4 张图像。不能选择模型。生成的图像最多保存 90 天。可用 Rewards 积分增加快速生成次数。",
+  "howTo@8357420b": "在 bing.com/images/create 输入提示词并点击 Generate（无需登录）",
+  "howTo@354bd8e1": "想多做一些，或上传图片编辑，请用 Microsoft 个人账号登录",
+  "howTo@815eb6a7": "下载满意的结果",
+  "tags@18d8b9e7": "无需登录",
+  "tags@840ed9fa": "每日刷新",
+  "tags@78e87a77": "支持韩语",
+  "source@9e677599": "Bing Image Creator 帮助文档"
+}

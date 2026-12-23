@@ -1,0 +1,21 @@
+{
+  "headline@048e1e79": "Google AI Studio：Gemini 3.8 Flash 也免费，100 万 token 上下文",
+  "description@19b87dce": "Google 面向开发者的网页工具，可以用聊天方式直接测试 Gemini 模型，还能制作应用。官方价格表写明“AI Studio 在所有提供地区均可免费使用”，2026 年 9 月 2 日正式发布的 Gemini 3.8 Flash（最聪明的 Flash，100 万 token 上下文）、8 月 13 日发布的 3.7 Flash，以及 3.6 Flash、3.5 Flash-Lite 都有 API 免费层级。优点是上下文远长于 Gemini 应用（免费版 32K），还能使用温度、系统提示词等细致设置。",
+  "quota@973620c9": "AI Studio 免费使用。Gemini 3.8 Flash、3.7 Flash、3.6 Flash、3.5 Flash-Lite 有 API 免费层级（每分钟和每日请求上限因账号而异，请在 AI Studio 查看）。Gemini 3.1 Pro Preview 没有 API 免费层级",
+  "reset@0eab1ce4": "每日（以每日请求上限为准）",
+  "watermark@acb4a24f": "无（文字输出）",
+  "commercialUse@fc32ca03": "可以（须遵守 Gemini API 条款）— 但免费层级的输入和输出可能用于改进 Google 产品",
+  "signup@116943e5": "Google 账号",
+  "korea@9614672b": "可用",
+  "notes@ed845d3e": "Gemini 3.8 Flash 输入上限为 1,048,576 token。自 2026-09-18 起，Gemini 2.5 系列只提供给现有用户（新项目建议使用 3.5 Flash-Lite、3.8 Flash）。Pro 模型和图像生成模型没有免费层级，可能需要结算账号。Google 搜索 grounding 在付费层级每月免费 5,000 次。分享的应用调用 API 或部署到 Cloud Run 时可能产生费用。",
+  "howTo@b2015b0e": "打开 aistudio.google.com，用 Google 账号登录",
+  "howTo@0503acda": "在 Chat（Playground）中将模型选为 Gemini 3.8 Flash",
+  "howTo@fc6acf25": "调整系统指令、温度等设置进行对话",
+  "howTo@d58c22c5": "需要时点击“Get API key”获取免费 API 密钥",
+  "tags@05d7919e": "面向开发者",
+  "tags@5969679d": "长上下文",
+  "tags@ab3558e4": "免费 API",
+  "tags@f722286b": "需要登录",
+  "source@2d1d4f66": "Gemini API release notes（2026-09-02 Gemini 3.8 Flash GA，2026-08-13 3.7 Flash GA，2026-09-18 限制访问 2.5）",
+  "source@ecf69044": "Google AI Studio 使用方法：用 Gemini 制作应用和网站 - “준이아빠”博客"
+}

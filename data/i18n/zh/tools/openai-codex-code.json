@@ -1,0 +1,18 @@
+{
+  "headline@84742308": "免费 ChatGPT 账号 → 在 ChatGPT 桌面应用中用 Codex 做轻量编程（GPT-6 Luna Standard 速度，额度未公开）",
+  "description@21ffe8e8": "OpenAI 的编程智能体 Codex 可在桌面应用、CLI、IDE 扩展和网页（云端）中读取、修改代码并执行命令。按官方价格说明，ChatGPT Free 方案也包含 Codex，但免费版仅限在 ChatGPT 桌面应用中用 GPT-6 Luna 做“快速编程任务”。免费额度未公开，许多人反映第一次实战任务就很快用完，最好当作尝鲜。",
+  "quota@2a6b4066": "数值未公开。官方价目表只说明“用于体验快速编程任务”，据报告免费版不能购买额外用量",
+  "reset@ac3b81d9": "不明（付费方案为 5 小时窗口 + 每周上限，免费版没有官方数值）",
+  "watermark@5207bb2a": "不适用（代码生成）",
+  "commercialUse@3832d435": "不明（没有明确禁止）",
+  "signup@3dd01935": "ChatGPT 账号",
+  "korea@9614672b": "可用",
+  "notes@6b3082ba": "官方价目表：免费和 Go 只能在 ChatGPT 桌面应用中使用 GPT-6 Luna（Standard 速度），并逐步推送。Codex CLI、IDE 扩展、网页（云端）任务、自动代码审查、Slack 集成标注为 Plus 及以上，据报道免费版不能用 CLI。Codex 内的图像生成免费版也不能用",
+  "howTo@09d777bf": "用免费账号登录 chatgpt.com",
+  "howTo@25383593": "安装 ChatGPT 桌面应用并打开 Codex（免费版逐步推送）",
+  "howTo@24ed4e5e": "打开工作文件夹，从简单的修改任务开始",
+  "tags@0250bcd8": "编程智能体",
+  "tags@1efa0404": "额度未公开",
+  "tags@f703083e": "体验用",
+  "tags@f722286b": "需要登录"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@4783a30b": "NightCafe無料: 基本SDが無制限 + 毎日5〜8 RelaxクレジットでZ-Image・Flux Schnellなど（Nano Banana・Seedream・GPT ImageはPRO専用）",
+  "description@0a18f6e0": "歴史の長いAIアートコミュニティで、デイリーチャレンジと投票が活発です。基本のStable Diffusion生成は無料で無制限、毎日もらえるクレジットで、Flux 2、Nano Banana、Seedream、GPT Image、Ideogram 3.0などの最新モデルも少しずつ使えます。",
+  "models@38b24e0b": "Stable Diffusion 1.5・DreamShaper v8（0クレジット、無制限）",
+  "quota@582689d4": "基本（base）のSD 1.5・DreamShaper v8の生成は無制限（0クレジット）。さらに、ログインやアプリの利用で毎日5 Relaxクレジット、デイリーチャレンジの参加・投票で+3、5日連続アクセスで10。Z-Image Turbo・Flux Schnell・Flux 2 Klein 4Bは1枚約0.5クレジットなので、1日5〜8クレジットで約10〜16枚",
+  "reset@3bb05d86": "毎日（クレジットは期限なしで蓄積）",
+  "watermark@24868fab": "不明（無料はNightCafeのブランド表示ありとの報告）",
+  "commercialUse@d27e7347": "不明",
+  "signup@49c3f33c": "メール/Googleアカウント",
+  "korea@9614672b": "可",
+  "notes@6315f940": "無料クレジットはRelaxクレジットのため優先度が低い（通常は数秒〜1分待ち）。公式モデルガイドによると、Nano Banana 2 Lite（約3.5）・Seedream 4.0（約3.5）・GPT Image 2/2.5 Low（約1）・Qwen Image 2512・Muse ImageはPROの契約が必要で、Nano Banana Pro（約11）・GPT Image 2 High（約22）はFastクレジット（有料）専用。「base生成」は、開始画像・ControlNetなどの追加オプションがない基本生成のみが対象。",
+  "howTo@fd1e95e2": "creator.nightcafe.studioに登録",
+  "howTo@ad4135e9": "毎日ログインして無料（Relax）クレジットを受け取り、デイリーチャレンジの投票で追加クレジット",
+  "howTo@3554aa4e": "SD 1.5・DreamShaperは無制限、Z-Image Turbo・Flux Schnellなどはクレジットで生成",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@5e1e6df4": "無制限（基本モデル）",
+  "tags@f722286b": "ログイン必要",
+  "tags@68718210": "コミュニティ"
+}

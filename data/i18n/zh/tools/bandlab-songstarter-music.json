@@ -1,0 +1,20 @@
+{
+  "headline@6980c5a9": "BandLab SongStarter：免费不限量生成 AI 伴奏创意 → 以 MIDI 音轨打开，在 BandLab Studio 中编辑（免版税）",
+  "description@5948d97c": "全球 1 亿多人使用的免费在线 DAW BandLab 内置的 AI 作曲创意生成器。选择类型（11 种）后，每个创意会生成 3 种伴奏（节拍、旋律、和弦），还可更改氛围（Bright、Chill、Moody）、音高和速度反复重新生成。选中的创意会以可编辑的 MIDI 音轨在 Studio 中打开，可用 385 种以上的虚拟乐器做成完整歌曲。",
+  "models@acca1275": "SongStarter（BandLab 自研 AI）",
+  "quota@67de8739": "不限量（官方：“unlimited, royalty-free musical ideas”）。每个创意提供 3 种组合，重新生成不限次",
+  "reset@98a1bf67": "不限量",
+  "watermark@d1a77ca9": "看起来没有（以 MIDI 音轨打开，在 Studio 中自行混音导出）",
+  "commercialUse@cc91d0f2": "据报告可以 — 官方页面标注“免版税”，评测介绍为个人和商业均可使用",
+  "signup@c80194e3": "BandLab 账号（Google 等）— 在 Studio 中编辑和保存需要登录",
+  "korea@749792c2": "可用（界面不支持韩语）",
+  "notes@c7ba49f8": "生成的不是完整歌曲，而是简短的伴奏草稿（无人声），再在 Studio 中继续制作。类型：Acoustic Pop、Ambient、Drift Phonk、Hip Hop、House、Latin、Lofi、Pop、R&B、Retrowave、Trap。网页和手机应用均支持。",
+  "howTo@9efd70d6": "打开 bandlab.com/songstarter → 选择类型后点击 Generate",
+  "howTo@b14d7b7d": "从 3 种结果中挑选，并更改氛围、音高、速度重新生成",
+  "howTo@34a4a56a": "登录 BandLab 后，在 Studio 中以 MIDI 音轨打开，编辑并导出",
+  "tags@98a1bf67": "不限量",
+  "tags@f722286b": "需要登录",
+  "tags@d711948d": "纯音乐",
+  "tags@1d6ff4c4": "免版税",
+  "tags@c01ff744": "完全免费"
+}

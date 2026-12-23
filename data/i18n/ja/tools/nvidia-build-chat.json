@@ -1,0 +1,20 @@
+{
+  "headline@78ba95fd": "無料エンドポイントでNemotron 3 Ultra・Kimi K3.1 Proを呼び出し（毎分約40リクエストと報告）",
+  "description@fa7bd812": "NVIDIAが自社サーバーで動かすモデルをAPIで試せる場所です。「Free Endpoint」の表示があるモデルは、開発者プログラムに登録するだけで使えます。開発・テスト・研究用で、実際のサービス運用には使えません。",
+  "quota@6d7eb622": "Free Endpoint表示のモデルを無料で呼び出し。公式ページに上限の数値はなく、開発者フォーラムの利用者は毎分40リクエストと報告",
+  "reset@087132d6": "不明（毎分のリクエスト制限方式と報告）",
+  "watermark@f1a3a907": "該当なし",
+  "commercialUse@340bf788": "不可（プロダクションは有料ライセンスが必要、開発・テスト・研究用）",
+  "signup@6dbe091e": "NVIDIA開発者アカウント",
+  "korea@a5b9ea3c": "サイトは韓国から開ける（登録の手順は未確認）",
+  "notes@fc6ae75a": "無料エンドポイントの有無はモデルごとに異なり、随時変わる。上限を超えると429エラーが出るとの報告が多い。",
+  "howTo@31940a2b": "build.nvidia.comに登録します。",
+  "howTo@7790bc50": "「Free Endpoint」の表示があるモデルを選びます。",
+  "howTo@61c8ccdf": "Generate API Keyでキーを作り、OpenAI互換のアドレスで呼び出します。",
+  "tags@05d7919e": "開発者向け",
+  "tags@5b29fcb2": "オープンウェイト",
+  "tags@4af0e691": "非商用",
+  "source@05b2cbd8": "NVIDIA Buildモデル一覧（公式）",
+  "source@a303c71e": "NIM開発者プログラムの案内（公式）",
+  "source@c5f5a62d": "NVIDIA開発者フォーラム: Is NIM free?"
+}

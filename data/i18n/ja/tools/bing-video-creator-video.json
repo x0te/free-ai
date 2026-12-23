@@ -1,0 +1,16 @@
+{
+  "headline@07ed4198": "Bing Video Creator: 動画生成画面がなくなった（2026-12-23確認、公式の終了告知は見つからず）",
+  "description@2d893c71": "2025年6月にSoraで無料の動画生成を始め、2026年3月にSora 2へ変わったサービスです。2026-12-23に実際に開いてみると、動画生成のURLはすべて画像生成ツールに転送され、メニューとヘルプにも動画の項目がありません。AzureのSora 2も2026-10-15に引退の予定でした。",
+  "quota@a06f239d": "なし（動画生成画面がなくなった）",
+  "reset@d27e7347": "不明",
+  "watermark@67bbcdcc": "不明（C2PAコンテンツ資格情報のメタデータを含む）",
+  "commercialUse@a36f0d25": "不明（規約上は「娯楽目的」のサービス、Microsoftに生成物の使用権を付与）",
+  "signup@6a4b7b05": "Microsoftアカウント",
+  "korea@3bf22c46": "可（中国・ロシアを除く全世界で提供）",
+  "notes@b0241689": "ログインした画面は確認できていません。再開されたら元に戻します。",
+  "howTo@5dfbc250": "現在は画像生成のみ可能です — Bing Image Creatorの項目を参考にしてください",
+  "tags@cafdc61b": "終了",
+  "source@e6331a1c": "Bing Image Creator / Video Creator生成ページ",
+  "source@32708a95": "Introducing Bing Video Creator（Bingブログ）",
+  "source@52d2e765": "Foundry Models retirement schedule（sora-2引退 2026-10-15）"
+}

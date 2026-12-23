@@ -1,0 +1,18 @@
+{
+  "headline@58d5d8be": "Hy Image 3.5 preview → Tencent Yuanbaoで無料生成（最大2K、回数は非公開）",
+  "description@318f9092": "TencentのHunyuanモデル群が「Hy」に改名し、2026年9月21日にHy Image 3.5 previewが公開されました。TencentのAIアシスタントアプリYuanbao（元宝）がこのモデルを先行採用し、ポスター、ナレッジカード、人物画像、写真編集に使っています。中国語・英語の小さな文字の表現が良くなったと評価されています。",
+  "quota@c864e9e1": "無料。Yuanbao（アプリ・PC・Web）の「创作（創作）」ですぐに生成でき、課金はない。1日の回数は公式には公開されておらず、中国のコミュニティとメディアは、Yuanbaoの無料生成を「長期の標準機能」と紹介している。最大2K解像度",
+  "reset@d27e7347": "不明",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@9fd7dad0": "WeChat QR、中国の携帯電話（+86）、QQのいずれかでのみログイン可",
+  "korea@4d78bcd5": "制限付き（メール・Google・+82でのログインなし。WeChatかQQのアカウントが必要で、韓国のアカウントで使えるかは未確認）",
+  "notes@3e4c0008": "Hy Image 3.5 previewは2026年9月22日に正式発表され、その前の約2か月間、Yuanbaoに段階的に先行適用された。テキスト→画像、画像→画像、会話しながらの修正に対応する。企業向けAPI（Tencent Cloud TokenHub）は2K 1枚0.15元。TencentのMiora・WorkRally・OnSoloは発表日から2週間の無料体験（10/6前後まで）。海外には国際版のHy AI Studio（aistudio.tencent.ai）もある（無料の範囲は未確認）。",
+  "howTo@a7bc59e1": "yuanbao.tencent.comで登录（ログイン）を押します。",
+  "howTo@da9ce2de": "WeChatアプリでQRを読み取るか、QQでログインします。",
+  "howTo@1c6e6952": "AI 创作（AI創作）でプロンプトを入れて画像を作ります。",
+  "tags@72f26edc": "中国のサービス",
+  "tags@f6f0b0ec": "新モデル",
+  "tags@f722286b": "ログイン必要",
+  "source@a6028618": "Yuanbaoログイン画面（公式）"
+}

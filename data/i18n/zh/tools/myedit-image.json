@@ -1,0 +1,21 @@
+{
+  "platform@fecd1abd": "MyEdit",
+  "headline@4d6efbbb": "MyEdit 免费：每天 5 张 AI 图像（官方韩语 FAQ）— 支持 Nano Banana Pro、Flux，免费模型范围不明",
+  "description@7050226b": "开发 PowerDirector、PhotoDirector 的台湾讯连科技（CyberLink）推出的网页编辑工具合集 MyEdit 的 AI 图像生成器。有韩语页面，官方 FAQ 写明每天可免费制作 5 张。支持 Nano Banana Pro、Flux 等模型、50 多种风格以及上传参考图。",
+  "models@8549caa3": "其他（免费可用的模型范围不明）",
+  "quota@99ceeb7a": "每天免费生成 5 张（官方 FAQ：“每天可免费生成 5 张图像”）。免费可选的模型和分辨率未核实",
+  "reset@6b1cfdef": "每日",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@ccbe18ea": "不明（生成和下载时是否要求登录需要核实）",
+  "korea@70acd91c": "可用（提供韩语页面）",
+  "notes@3b51eacb": "输出为 JPG。背景移除、放大、照片修复等其他 AI 工具另需积分。也有 iOS/Android 应用（免费，含内购）。",
+  "howTo@630c9672": "打开 myedit.online 的 AI 图像生成器（韩语）。",
+  "howTo@5d474b34": "选择模型和风格，输入提示词。",
+  "howTo@e5def4fc": "每天最多免费生成 5 张。",
+  "tags@840ed9fa": "每日刷新",
+  "tags@78e87a77": "支持韩语",
+  "tags@adf47889": "多模型",
+  "source@ee59c8b6": "MyEdit AI 图像生成器（官方 FAQ：每天免费 5 张）",
+  "source@bd83afd3": "MyEdit AI 图像生成器 2026 年评测：功能与价格（FlyPix）"
+}

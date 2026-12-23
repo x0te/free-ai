@@ -1,0 +1,19 @@
+{
+  "platform@9d4a93a7": "Cloudflare Workers AI（画像）",
+  "headline@47404388": "無料API 1日10,000ニューロン → FLUX.1 Schnell 1024×1024 約170枚（4ステップで計算）",
+  "description@40601833": "Cloudflareの開発者向けAI APIで画像を作る方法です。毎日10,000ニューロンが無料で、軽いFLUX.1 Schnellを使えば枚数に余裕があります。Lucid Originは1枚にかかるニューロンがはるかに多く、1日に数枚程度です。",
+  "quota@fc3df8a4": "1日10,000ニューロン。FLUX.1 Schnellは512×512タイルあたり4.8ニューロン + ステップあたり9.6ニューロン → 1024×1024・4ステップで約58ニューロン",
+  "reset@85b89d8b": "毎日（UTC 0時 = 日本・韓国時間午前9時）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@98718113": "不明（モデルごとのライセンスの確認が必要）",
+  "signup@75179225": "Cloudflareアカウント",
+  "korea@a5b9ea3c": "サイトは韓国から開ける（登録の手順は未確認）",
+  "notes@8279543c": "Web画面ではなくAPIで呼び出す。テキストモデルとニューロンの上限を共有する。枚数は公式単価で計算した値。",
+  "howTo@5294a34c": "Cloudflareに登録し、Workers AIを開きます。",
+  "howTo@921f2c93": "APIトークンを作ります。",
+  "howTo@c58e0673": "flux-1-schnellモデルにプロンプトを送り、画像を受け取ります。",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@05d7919e": "開発者向け",
+  "tags@65bf675a": "オープンモデル",
+  "source@78b1bfe7": "Workers AI料金（公式）"
+}

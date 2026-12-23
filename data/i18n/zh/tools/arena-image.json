@@ -1,0 +1,18 @@
+{
+  "platform@e7378c33": "Arena（原 LMArena）",
+  "headline@dbee3223": "Arena（原 LMArena）免费：用对战和直接模式免费对比 Nano Banana、Seedream 5.0、GPT Image、Qwen 等最新模型",
+  "description@ed2417c7": "为 AI 模型性能排名的评测平台。在图像竞技场中，可以对两个模型的结果投票（对战），也可以选定模型（Direct）免费生成。对战中有时会匿名混入尚未发布的最新模型，因此常被用来“免费试用最新模型”。lmarena.ai 已迁移到 arena.ai。",
+  "quota@e6ceae4f": "免费 — 官方每日额度未公开（可能随流量受限）。对战模式对比 2 个匿名模型的结果，Direct 模式可指定模型",
+  "reset@d27e7347": "不明",
+  "watermark@68dc6934": "不明（模型提供商的水印可能保留，例如 Google SynthID）",
+  "commercialUse@7be91196": "不明 — 以研究和评估为目的的平台",
+  "signup@0ae1bc7f": "不明（生成图像时可能要求登录）",
+  "korea@9614672b": "可用",
+  "notes@2b7952d8": "2026-09-24 排行榜前列：gpt-image-2.5、mai-image-2.6、reve-2.1、grok-imagine-image-2.0、gemini-3.1-flash-image、seedream-5.0-pro、qwen-image-3.0-pro 等 — 对战中可能随机出现这类最新/未公开模型。Direct 列表依据网站数据（2026-09-29）。输入内容由第三方 AI 处理，数据可能用于研究共享，上传个人照片请谨慎。",
+  "howTo@5e8284e2": "打开 arena.ai/image",
+  "howTo@14ee3e95": "选择 Battle（匿名对比）或 Direct（选择模型）模式",
+  "howTo@6e8f2b2f": "输入提示词 → 保存结果，对战在投票后公开模型名称",
+  "tags@9caae35a": "免费",
+  "tags@ae42dd3d": "最新模型",
+  "tags@1efa0404": "额度未公开"
+}

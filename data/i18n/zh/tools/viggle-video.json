@@ -1,0 +1,19 @@
+{
+  "headline@2c3c72f6": "Viggle 免费：每天 5 个视频（让照片人物跳舞、角色替换），有水印",
+  "description@faa2d24a": "专做趣味视频的服务，可让照片中的人物按另一段视频的动作活动（动作迁移），或把视频中的人物换成自己的角色。免费账号每天可制作 5 个视频，还能体验 5 分钟在镜头前实时更换角色的 Real-Time Swap。Kling、Veo、Wan、Nano Banana 等外部模型需要付费积分。",
+  "models@9143a430": "Viggle 自研动作迁移、角色替换模型",
+  "quota@0b08d7bc": "每天 5 个视频（同时生成 1 个），Real-Time Swap 会话 5 分钟，上传视频最长 1 分钟。每月积分为 0 → 不能使用需积分的外部模型（Kling、Veo、Wan、Nano Banana、Seedance 等）",
+  "reset@6b1cfdef": "每日",
+  "watermark@2cccd2af": "有可见水印（付费后去除）",
+  "commercialUse@d27e7347": "不明",
+  "signup@83da9a5b": "需要注册账号",
+  "korea@cd5d8f9f": "看起来可用（没有地区限制公告）",
+  "notes@d3fe7a43": "生成内容和素材只保存 7 天。多角色多轨会话受限。付费 Pro 每月 $9.99（按年付费 $7.99）起视频不限量。",
+  "howTo@c804a132": "注册 viggle.ai",
+  "howTo@73406d66": "选择要让其活动的人物照片，以及要模仿的动作视频（或模板）",
+  "howTo@686bf520": "生成后 7 天内下载（免费版有水印）",
+  "tags@840ed9fa": "每日刷新",
+  "tags@1f20153a": "有水印",
+  "tags@8c2f54e0": "角色替换",
+  "tags@f722286b": "需要登录"
+}

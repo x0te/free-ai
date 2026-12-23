@@ -1,0 +1,22 @@
+{
+  "headline@3122094a": "Musicful 免费：每天少量积分用 V1.0 模型作曲 + 最新 V3.0 体验 1 次（不可下载，仅供欣赏）",
+  "description@63c77a01": "用文字、歌词或哼唱制作歌曲的 AI 音乐网站，支持 100 多种风格和音乐视频生成。韩国社区评价付费 V3.0 的韩语歌词可与 Suno、Mureka 相比，但免费版只能用旧款 V1.0。",
+  "models@d22facd7": "Musicful V1.0（免费）",
+  "models@540adba5": "Musicful V3.0（标注免费体验 1 次）",
+  "quota@55261eea": "每天少量免费积分（确切数值未公开）。生成页面上最新 V3.0 标有“1 Free”（看起来是免费体验 1 次）",
+  "reset@6b1cfdef": "每日",
+  "watermark@b3324846": "有（据报告）",
+  "commercialUse@c656c669": "不可以（免费歌曲禁止商用 — 官方 FAQ 的“可商用”看起来是指可下载的付费歌曲）",
+  "signup@c78c0b78": "邮箱、Google 账号，无需绑卡",
+  "korea@311357c4": "可用（支持韩语歌词）",
+  "notes@4d8a5afe": "免费版不能下载（据报告）。模型列表：V3.0、V2.0、V1.5X、V1.5、V1.0，除体验外高级模型需付费。可在 Growth Center 的“Earn Free Credits”获得额外积分。低价 Basic 订阅也不可商用，生成歌曲 7 天后删除（社区报告）。模型来源（自研/第三方）未公开。",
+  "howTo@f58eab50": "打开 musicful.ai 并注册",
+  "howTo@dd124d97": "在 AI Music Generator 中输入文字或歌词，或上传哼唱",
+  "howTo@50a45a22": "免费歌曲在网站内收听",
+  "tags@840ed9fa": "每日刷新",
+  "tags@1f20153a": "有水印",
+  "tags@d17511f4": "不可下载",
+  "tags@f722286b": "需要登录",
+  "source@b6874b93": "suno 与 musicful 音乐生成对比（DC Inside Suno AI 版）",
+  "source@3e598526": "Musicful 官方网站"
+}

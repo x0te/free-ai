@@ -1,0 +1,22 @@
+{
+  "headline@e0e78655": "ZCode 新注册免费体验 5 天：GLM-5.3、GLM-5-Turbo 每日配额（7 月时据报道每天 500 万 token），体验后需 GLM Coding Plan",
+  "description@321f3ad7": "中国 Z.ai（智谱）推出的 GLM 官方桌面编程智能体（macOS、Windows，Linux 测试版）。应用免费，首次运行时关联 Z.ai 账号，新用户可获得 5 天体验，在每日配额内使用 GLM-5.3、GLM-5-Turbo。体验结束后需要订阅 GLM Coding Plan（原价每月 $18，目前优惠价 $12.6 起）或使用自己的 API 密钥。",
+  "quota@2dc1bd04": "新用户体验 5 天，期间 GLM-5.3、GLM-5-Turbo 有每日配额（据报道 2026 年 7 月时每天 500 万 token：GLM-5.2 300 万 + GLM-5-Turbo 200 万。当前数值未获官方确认）",
+  "reset@23157a88": "注册时一次（5 天体验，体验期间每天分配）",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d27e7347": "不明",
+  "signup@38c7b903": "Z.ai 账号（海外用。也可关联面向中国大陆的 BigModel 账号）",
+  "korea@dd3bd65c": "可用（Z.ai 国际服务）",
+  "notes@b5bf4222": "官方价格页面没有体验条件，依据评测（10 月 6 日更新的文章也确认为 5 天体验）。是否需要绑卡不明。可连接自己的 API 密钥和其他公司的模型。付费方案按点数扣除，非高峰时段和周末调用减半扣除。",
+  "howTo@686141d9": "在 zcode.z.ai 安装桌面应用",
+  "howTo@4b2268f3": "首次运行时关联 Z.ai 账号（开始 5 天体验）",
+  "howTo@804ed732": "体验期间用 GLM-5.3 或 GLM-5-Turbo 工作",
+  "tags@becc78b7": "注册时一次",
+  "tags@690e16bc": "试用版",
+  "tags@0250bcd8": "编程智能体",
+  "tags@f722286b": "需要登录",
+  "source@d786fba3": "ZCode 官方页面（GLM Coding Plan 价格）",
+  "source@a34340e0": "A deep dive into ZCode（Flavio Copes，2026-10-06 更新：新用户体验 5 天）",
+  "source@64065bf1": "Zcode Review（Bitdoze：体验 5 天，每天 5M token）",
+  "source@fa336321": "Z.ai 发布 GLM-5.2 编程智能体 ZCode（Digital Today）"
+}

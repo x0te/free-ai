@@ -1,0 +1,22 @@
+{
+  "platform@a3a4259f": "Magnific（旧Freepik）",
+  "headline@7770f8b2": "Magnific（旧Freepik）無料: 独自モデルで1日最大約20枚（Nano Banana・Seedreamなどは有料）",
+  "description@1afbab47": "Freepikが2026年4月にMagnificへリブランディングし、ストック素材・画像・動画・音声のAIツールを1か所にまとめました。有料プランではNano Banana、Seedream、Flux、GPT Imageなど30以上のモデルを使えますが、無料アカウントは独自（in-house）の「Auto」モデルだけを毎日少量使えます。ストック素材とAI生成を一緒に使う個人制作に向いています。",
+  "models@6a8f03a7": "Magnific独自の画像モデル（Auto）",
+  "models@a0013edb": "Mysticなど",
+  "quota@97b8082e": "独自モデルで1日最大約20枚のAI画像 + 無料ストック素材を1日10点ダウンロード",
+  "reset@6b1cfdef": "毎日",
+  "watermark@12ba1fbe": "不明（ストック素材の使用時は出典表記が必要）",
+  "commercialUse@8ecce5e0": "不可 — 個人・非商用の用途のみ、出典表記が必要",
+  "signup@7184cedc": "無料アカウント（メール/Googleなど）、カード不要",
+  "korea@9614672b": "可",
+  "notes@8505e77e": "有料専用: Nano Banana Pro/2、Seedream、Flux、GPT Image、Klingなどのプレミアムモデルすべて。無料プランには自由に使えるAIクレジット残高がなく、追加購入も不可。2026-09-30時点で、公式の料金ページ（magnific.com/pricing）には無料プランのカードがない（Premium $20から）。ただし、公式ヘルプ「How can I use the AI tools as a free user?」と複数のレビューが、無料アカウントは独自モデルで1日20枚と案内している。freepik.comはmagnific.comにリダイレクトされる。",
+  "howTo@742fa570": "magnific.comを開き、無料アカウントに登録",
+  "howTo@a72adb50": "AI Image GeneratorでモデルをAuto（無料）のままにして、プロンプトを入力",
+  "howTo@f3f810a4": "1日の上限（約20枚）の範囲で生成・ダウンロード",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@8b07f234": "非商用のみ",
+  "tags@0b70bbed": "独自モデルのみ",
+  "source@0af20847": "Free AI Image Generator | Magnific（FAQ: 無料プランの1日の割り当て）"
+}

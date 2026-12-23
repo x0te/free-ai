@@ -1,0 +1,21 @@
+{
+  "headline@e091e810": "LTX Studio 免费：注册一次性送 800 积分 → 体验 Z-Image 图像 + LTX-2.5 视频（个人许可，有水印）",
+  "description@8711346a": "Lightricks 的 AI 视频制作工作室，从图像生成到分镜和视频都能在一处完成。免费方案注册时一次性赠送 800 积分，可使用图像模型 Z-Image 和自研视频模型 LTX-2.5、2.3。Nano Banana、FLUX.2 Pro、ChatGPT Images、Veo、Kling 等外部模型需付费。",
+  "models@9e8a2405": "Z-Image（免费方案图像模型）",
+  "models@25aca8dc": "LTX-2.5 · LTX-2.3（视频）",
+  "quota@8055c47e": "注册一次性送 800 积分（官方价目表“Free $0 Forever — 800 credits (one time)”）。免费方案模型：图像 Z-Image，视频 LTX-2.5、LTX-2.3。每张扣除量官方未公开（请看应用顶部的余额），与视频共用积分",
+  "reset@6cb80b53": "注册时一次",
+  "watermark@30274e47": "看起来有可见水印（付费方案项目中有“No watermarking”）",
+  "commercialUse@8d0cde7d": "不可以（免费版为个人许可 — 不能用于业务、营销和付费工作）",
+  "signup@73b84559": "注册账号（无需绑卡，“No billing”）",
+  "korea@894d9917": "可用（官方价格页面的免费方案提供国家列表包含 KR）",
+  "notes@9dea30cb": "Nano Banana 2、Pro，FLUX.2 Pro，ChatGPT Images 2.0，Veo 3.1，Kling，Seedance 为付费方案专用。免费方案只在部分国家提供（列表外的地区只显示“Start now”）。包含分镜、镜头控制、Flows（节点自动化）、音频转视频等制作工具。",
+  "howTo@439a19d7": "在 ltx.io/studio 点击“Start for free”注册（800 积分）。",
+  "howTo@ba811f01": "在图像生成中用 Z-Image 模型输入提示词生成。",
+  "howTo@48ce6ed5": "同一份积分也能制作 LTX-2.5 视频，如果主要做图像，请节省使用视频。",
+  "tags@becc78b7": "注册时一次",
+  "tags@f722286b": "需要登录",
+  "tags@1f20153a": "有水印",
+  "tags@4af0e691": "非商用",
+  "tags@9dedc36c": "也可做视频"
+}

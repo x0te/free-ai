@@ -1,0 +1,19 @@
+{
+  "headline@571d5d18": "免费 → Tab 自动补全和 Command 不限量 + Gemini 智能体有每周基本额度，含 CLI（免费版不含 Claude）",
+  "description@125b3005": "Google 以智能体为中心的开发平台，由 IDE、终端用的 Antigravity CLI（agy）和智能体管理器组成。2026 年 6 月合并了 Gemini CLI。原先免费个人方案可用的 Claude Sonnet、Opus 4.6 和 gpt-oss-120b 已于 11 月 2 日移除，后续的 Claude 5.5 为付费（Pro、Ultra）专用，因此免费版使用 Gemini 模型。智能体会制定计划、修改多个文件并用浏览器确认结果，适合氛围编程。",
+  "quota@a126719e": "Tab 自动补全和 Command 请求不限量，Gemini 智能体模型为“每周基本额度”（数值未公开）。社区报告为每天约 20 次智能体请求",
+  "reset@e00dde07": "每周（付费版每 5 小时更新）",
+  "watermark@5207bb2a": "不适用（代码生成）",
+  "commercialUse@3832d435": "不明（没有明确禁止）",
+  "signup@116943e5": "Google 账号",
+  "korea@526f5ec7": "可用（韩语界面需安装 Korean Language Pack）",
+  "notes@4203ec2f": "额度按处理工作量而非提示次数计算，Gemini 模型从共享池中扣除（Flash 比 Pro 消耗得慢）。免费版不能购买 AI 积分或超额使用。Google 明确表示“额度不作保证”，自 2025 年 11 月发布以来已多次缩减免费额度",
+  "howTo@8ac65529": "在 antigravity.google 下载 Windows/macOS/Linux 应用",
+  "howTo@37aadd2d": "用个人 Google 账号登录，选择 Individual（免费）方案",
+  "howTo@bfac123a": "在智能体管理器中选择模型（Gemini 3.1 Pro 等）并下达任务",
+  "howTo@654380fc": "想在终端使用，请安装 Antigravity CLI（agy）并用同一账号登录",
+  "tags@0250bcd8": "编程智能体",
+  "tags@4ddfa9d5": "每周刷新额度",
+  "tags@f722286b": "需要登录",
+  "source@4536243c": "Google Antigravity 全整理：免费条件及与 Claude Code 对比"
+}

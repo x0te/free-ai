@@ -391,6 +391,31 @@
         "type": "update",
         "id": "deepseek-chat",
         "text": "DeepSeek — 웹·앱 모델이 V4.1-Flash 새 버전(12월 14일)으로 갱신된 것을 공식 변경 기록으로 확인"
+      },
+      {
+        "type": "fix",
+        "id": "free-ai-site-image",
+        "text": "Free.ai 이미지 — 1장 1,000토큰은 Stable Diffusion XL만 해당. FLUX.2 Klein 약 5,000토큰 등 모델별 토큰 반영"
+      },
+      {
+        "type": "fix",
+        "id": "free-ai-site-chat",
+        "text": "Free.ai 채팅 — 메시지당 약 100토큰 기준으로 로그인 없이 약 60회, 무료 계정 약 300회로 정정"
+      },
+      {
+        "type": "fix",
+        "id": "free-ai-site-music",
+        "text": "Free.ai 음악 — 로그인 없이는 ACE-Step 1분 곡까지, MiniMax-Music3 추가"
+      },
+      {
+        "type": "fix",
+        "id": "free-ai-site-voice",
+        "text": "Free.ai 음성 — 한국어 목소리 4종 확인"
+      },
+      {
+        "type": "fix",
+        "id": "clod-chat",
+        "text": "CLōD — 한도를 넘는 요청의 과금 안내가 공식 페이지끼리 다른 점과 이미지·영상 무료 안내 추가"
       }
     ]
   },

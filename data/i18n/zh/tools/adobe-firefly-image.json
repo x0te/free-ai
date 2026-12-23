@@ -1,0 +1,19 @@
+{
+  "headline@d422ee7b": "Adobe Firefly 免费：没有方案也能每天免费生成 — 包括合作模型 Nano Banana（每日次数未公开）",
+  "description@db056600": "在同一个应用中使用 Adobe 自家 Firefly 模型以及 Google、OpenAI、Luma 等合作模型的服务。没有方案也提供图像、视频、音频的“每日免费生成”，Adobe 把 Nano Banana 作为可免费使用的代表模型来介绍。每日次数未公开。",
+  "models@5ea6a404": "Firefly Image（Adobe 自研）",
+  "quota@36e5e91d": "每日免费生成（图像、视频、音频）— 确切每日次数未公开",
+  "reset@6b1cfdef": "每日",
+  "watermark@bb9324d8": "不明（Adobe 会附加 Content Credentials 元数据）",
+  "commercialUse@5500eb19": "不明 — 未写明免费等级的商用条件",
+  "signup@47bb2218": "Adobe 账号（免费）",
+  "korea@9614672b": "可用",
+  "notes@796ccd48": "不在每日免费生成范围内的合作模型和高级视频/音频功能需要生成积分。“Generate Image 不限量”是 Standard 及以上付费方案的福利。由于是 Adobe 自家模型的服务，可能与官方（official）调查条目重复。",
+  "howTo@d0873b86": "打开 firefly.adobe.com，登录 Adobe 账号",
+  "howTo@655b6bfc": "在图像生成中把模型选为 Nano Banana 或 Firefly Image",
+  "howTo@cb3c747a": "每日免费额度用完后，次日补充",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@1efa0404": "额度未公开",
+  "source@49527ecd": "Best free AI image generator（Firefly 条目）"
+}

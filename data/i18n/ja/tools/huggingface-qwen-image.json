@@ -1,0 +1,19 @@
+{
+  "platform@077c5e23": "Hugging Face Spaces（Qwen-Image 2.1デモ）",
+  "headline@2bc3d618": "Qwen-Image 2.1 → Hugging Faceの公式デモでログインなしで無料",
+  "description@54ca564c": "AlibabaのQwenチームが2026年9月20日にオープンウェイトで公開したQwen-Image 2.1を、Hugging Faceの公式デモページですぐに試せます。アカウントなしでプロンプトを試せ、ログインするとGPU使用時間が増えます。",
+  "quota@a167d7ae": "無料（公開された固定の上限なし、混雑時は待機列）。Hugging Face ZeroGPUの1日あたりGPU時間の上限が適用され、未ログインが最も少ない（報告）",
+  "reset@4b03de70": "毎日（ZeroGPUの割り当て、報告）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@1ca935b6": "不可（Qwen Research License、研究・評価用途。商用利用は別ライセンス）",
+  "signup@53c1924f": "ログイン不要（Hugging Faceアカウントでログインすると上限が増加）",
+  "korea@9614672b": "可",
+  "notes@9bba7b2a": "ModelScope API-Inferenceでも1日約250回の無料呼び出しが可能だが、Alibaba Cloudの実名認証アカウントが必要。16〜24GB VRAMのGPUがあればローカルで動かせる。",
+  "howTo@6c8c6b9c": "huggingface.co/spaces/Qwen/Qwen-Image-2.1を開く",
+  "howTo@f127c863": "プロンプトとオプション（比率など）を入力して生成（待機列があれば待つ）",
+  "howTo@37c9d122": "結果の画像を保存（非商用・研究用途）",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@5b29fcb2": "オープンウェイト",
+  "tags@4af0e691": "非商用",
+  "tags@f6f0b0ec": "新モデル"
+}

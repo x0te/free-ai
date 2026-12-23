@@ -1,0 +1,18 @@
+{
+  "platform@e7378c33": "Arena（旧LMArena）",
+  "headline@dbee3223": "Arena（旧LMArena）無料: バトル・直接モードでNano Banana・Seedream 5.0・GPT Image・Qwenなど最新モデルを無料で比較",
+  "description@ed2417c7": "AIモデルの性能ランキングを付ける評価プラットフォームで、画像アリーナで2つのモデルの結果を比べて投票したり（バトル）、好きなモデルを選んだり（Direct）して無料で生成できます。バトルにはリリース前の最新モデルが匿名で混ざることもあり、「無料で最新モデルを試す」用途で人気です。lmarena.aiのアドレスはarena.aiに移転しました。",
+  "quota@e6ceae4f": "無料 — 公式の1日の上限は非公開（トラフィックによって制限される場合あり）。バトルモードは匿名モデル2つの結果比較、Directモードはモデルを指定",
+  "reset@d27e7347": "不明",
+  "watermark@68dc6934": "不明（モデル提供元の透かし、例: Google SynthIDが残る場合あり）",
+  "commercialUse@7be91196": "不明 — 研究・評価目的のプラットフォーム",
+  "signup@0ae1bc7f": "不明（画像生成時にログインを求められる場合あり）",
+  "korea@9614672b": "可",
+  "notes@2b7952d8": "2026-09-24のリーダーボード上位: gpt-image-2.5、mai-image-2.6、reve-2.1、grok-imagine-image-2.0、gemini-3.1-flash-image、seedream-5.0-pro、qwen-image-3.0-proなど — バトルではこうした最新/未公開モデルがランダムに出る場合がある。Directの一覧はサイトのデータによる（2026-09-29）。入力は第三者のAIで処理され、データが研究用に共有される場合があるため、個人の写真のアップロードに注意。",
+  "howTo@5e8284e2": "arena.ai/imageを開く",
+  "howTo@14ee3e95": "Battle（匿名比較）またはDirect（モデル選択）モードを選択",
+  "howTo@6e8f2b2f": "プロンプトを入力 → 結果を保存、バトルは投票後にモデル名を公開",
+  "tags@9caae35a": "無料",
+  "tags@ae42dd3d": "最新モデル",
+  "tags@1efa0404": "上限非公開"
+}

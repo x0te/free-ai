@@ -1,0 +1,23 @@
+{
+  "headline@aefc913f": "Kilo Code 免费：Auto Free（kilo-auto/free）自动接入免费模型，无需绑卡即可在 VS Code、JetBrains、CLI 中使用（额度受上游提供商速率限制）",
+  "description@6f8783b9": "开源 AI 编程智能体（VS Code、JetBrains 扩展和 CLI），通过自家网关提供免费模型。默认免费选项 Auto Free 会把请求自动分配给当时可用的免费模型；在模型选择器中搜索“free”，也能挑选单个免费模型。付费模型需要充值积分。",
+  "models@08edec41": "Auto Free（kilo-auto/free，自动路由到免费模型）",
+  "models@9bec3ec4": "模型选择器中标有 (free) 的模型",
+  "models@60b75e51": "可经由 NVIDIA 免费端点（Nemotron 系列）",
+  "models@5ff53a1b": "Step 5 Preview（据报道自 10/9 起免费约 1 周）",
+  "quota@ef756fcb": "Auto Free 和标有 (free) 的模型使用费为 0 元。没有官方用量数值，可能受上游提供商速率限制（第三方统计报告约每小时 200 次请求）。想完全免费使用，需要把智能体聊天、自动补全、后台任务三处都设为免费模型（自动补全需自行填入 Mistral Codestral 免费密钥）",
+  "reset@56d9c7c8": "不明（按速率限制）",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d27e7347": "不明",
+  "signup@4002bd39": "Kilo 账号（邮箱、Google、GitHub、Apple 等），无需绑卡（以免费模型为准）",
+  "korea@9614672b": "可用",
+  "notes@a0602bbd": "官方说明：Auto Free 可能把请求发给会保留提示词和输出或用于改进服务的提供商，请避免输入个人和机密信息。NVIDIA 端点为试用性质，会收集使用记录。免费模型列表随时变动。以前的“首次充值送 $20”已从最新文档中移除。",
+  "howTo@5999ab96": "在 VS Code、JetBrains 中安装 Kilo Code 扩展（或 Kilo CLI）",
+  "howTo@71d0bcf5": "用 Kilo 账号登录",
+  "howTo@708b99e3": "在模型中选择 Auto Free，或搜索“free”挑选免费模型",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@15a0c464": "开源",
+  "tags@0250bcd8": "编程智能体",
+  "tags@f722286b": "需要登录",
+  "source@6c112007": "Setting up - Kilo Docs（登录方法）"
+}

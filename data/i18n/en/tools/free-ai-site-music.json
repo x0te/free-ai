@@ -7,7 +7,7 @@
   "commercialUse@a0d036d0": "Allowed (official tool page: \"Commercial use OK\")",
   "signup@9bdf7554": "No login needed (6,000 tokens a day). 30,000 tokens a day for accounts with a verified email",
   "korea@2ebb4fd3": "Yes (official: available worldwide)",
-  "notes@7a624173": "The daily tokens are shared by chat, images, music and voice. Video generation is for paid accounts only. Long songs of 3–10 minutes need sign-up and cost about 9,000–23,000 tokens. The pricing page also lists about 2,000 tokens per song, so check the token cost on screen before generating. We did not generate a song ourselves; we only checked the token cost shown on the official screen.",
+  "notes@7a9c26b8": "Daily tokens are shared across chat, images, music and voice. Video generation is for paid accounts only. ACE-Step costs about 5,000 tokens for up to 1 minute and about 7,000 for 2 minutes, so without logging in the limit is 1 minute. MiniMax-Music3 costs about 4,000 tokens for 15 seconds and about 6,000 for 30 seconds. Longer tracks of 3–10 minutes require an account and cost about 9,000–23,000 tokens. The pricing page also says about 2,000 tokens per song, so check the token cost on screen before generating. We did not generate a track ourselves; we only checked the token cost shown on the official page.",
   "howTo@02b5fdb7": "Open free.ai/music (no sign-up needed)",
   "howTo@cff4ad61": "Describe the genre, instruments and mood and choose a length",
   "howTo@e7c3ac21": "Check the token cost shown, generate, then download as WAV",

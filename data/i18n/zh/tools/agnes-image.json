@@ -1,0 +1,15 @@
+{
+  "headline@6e6f0095": "Agnes AI 免费 API：免费调用图像模型 Agnes Image 2.5 Flash（官方 Free API，额度未公开）",
+  "description@120e84c7": "Agnes AI 免费 API 中包含的图像生成模型（Agnes-Image-2.x-Flash）。据报道，4K 输出正在部分账号中逐步启用。需用代码调用 API，面向开发者。",
+  "quota@a88e7066": "以官方 Free API 形式提供（公开页面没有额度数值）",
+  "reset@6b431acc": "不明（额度未公开）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@867a67cd": "不明（需查看条款）",
+  "signup@94e447d7": "用邮箱等注册后获取 API 密钥，无需绑卡（据报道）",
+  "korea@da671b4c": "不明（没有关于访问限制的报道）",
+  "notes@9fe3a4f4": "2026-12-23 在官方首页确认了整合文本、图像、视频模型的 Free API 菜单。额度和条款需登录才能看到，未能核实。这是开发者 API，没有普通聊天界面。",
+  "howTo@f742607a": "注册 platform.agnes-ai.com 后获取 API 密钥",
+  "howTo@bd020885": "查看控制台显示的免费模型和额度，然后通过 API 调用",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@f722286b": "需要登录"
+}

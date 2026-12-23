@@ -1,0 +1,19 @@
+{
+  "headline@571d5d18": "無料 → Tab自動補完・Commandが無制限 + Geminiエージェントは週間の基本上限、CLI付き（Claudeは無料対象外）",
+  "description@125b3005": "Googleのエージェント中心の開発プラットフォームで、IDE、ターミナル用のAntigravity CLI（agy）、エージェントマネージャーで構成されます。2026年6月にGemini CLIを吸収しました。無料の個人プランで使えたClaude Sonnet・Opus 4.6とgpt-oss-120bは11月2日に削除され、後継のClaude 5.5は有料（Pro・Ultra）専用のため、無料ではGeminiモデルを使います。エージェントが計画を立てて複数のファイルを修正し、ブラウザで結果を確認する方式なので、バイブコーディングに向いています。",
+  "quota@a126719e": "Tab自動補完・Commandリクエストは無制限、Geminiエージェントモデルは「基本の週間上限」（数値は非公開）。コミュニティでは1日約20回程度のエージェントリクエストと報告",
+  "reset@e00dde07": "毎週（有料は5時間周期で更新）",
+  "watermark@5207bb2a": "該当なし（コード生成）",
+  "commercialUse@3832d435": "不明（明示的な禁止なし）",
+  "signup@116943e5": "Googleアカウント",
+  "korea@526f5ec7": "可（韓国語UIはKorean Language Packのインストールが必要）",
+  "notes@4203ec2f": "上限はプロンプト数ではなく処理した作業量が基準で、Geminiモデルは共有プールから消費（FlashはProよりゆっくり減る）。無料はAIクレジットの購入・超過利用が不可。Googleは「上限は保証されない」と明記しており、2025年11月のリリース以降、無料の上限を何度も縮小",
+  "howTo@8ac65529": "antigravity.googleからWindows/macOS/Linux用アプリをダウンロード",
+  "howTo@37aadd2d": "個人のGoogleアカウントでログインし、Individual（無料）プランを選択",
+  "howTo@bfac123a": "エージェントマネージャーでモデル（Gemini 3.1 Proなど）を選び、作業を指示",
+  "howTo@654380fc": "ターミナルで使うには、Antigravity CLI（agy）をインストールして同じアカウントでログイン",
+  "tags@0250bcd8": "コーディングエージェント",
+  "tags@4ddfa9d5": "毎週リセット",
+  "tags@f722286b": "ログイン必要",
+  "source@4536243c": "Google Antigravity総まとめ: 無料の条件とClaude Codeとの比較"
+}

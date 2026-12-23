@@ -1,0 +1,21 @@
+{
+  "headline@e4a6e1cf": "Groq 免费 API 和 Playground：gpt-oss-120b、Qwen3.8 27B 每天 1,000 次请求，每秒 500~1000 token 的超高速",
+  "description@1cd194df": "用自研 LPU 芯片对开放权重模型进行超高速推理的云服务。在开发者控制台的 Playground 中可以像聊天一样直接使用，无需绑卡也能获取 API 密钥。响应速度极快，适合翻译和摘要自动化。",
+  "models@84eefb1e": "Whisper Large v3 / v3 Turbo（语音识别）",
+  "models@f21469f9": "Orpheus TTS（英语、阿拉伯语）",
+  "quota@246084c7": "gpt-oss-120b、gpt-oss-20b、Qwen3.8 27B：每分钟 30 次、每天 1,000 次请求，每分钟 8K、每天 200K token / Whisper：每分钟 20 次、每天 2,000 次请求 / Orpheus TTS：每天 100 次请求",
+  "reset@6b1cfdef": "每日",
+  "watermark@f1a3a907": "不适用",
+  "commercialUse@e9a309f4": "遵循模型许可和 Groq 条款",
+  "signup@2dd2cfd8": "GroqCloud 账号（邮箱、Google、GitHub），无需绑卡",
+  "korea@9614672b": "可用",
+  "notes@b17f0ff8": "额度按组织计算，个别账号可能例外。界面是开发者控制台，而非面向普通消费者的聊天应用。MiniMax M2.7 等预览模型仅供评估。",
+  "howTo@c3c43314": "在 console.groq.com 注册",
+  "howTo@269cb736": "在 Playground 中选择模型（gpt-oss-120b 等）后对话",
+  "howTo@9129cd83": "需要时在 API Keys 中获取免费密钥",
+  "tags@840ed9fa": "每日刷新",
+  "tags@9b67a5be": "超高速",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@f722286b": "需要登录",
+  "source@ff86dbd8": "awesome-free-models（Groq：免费，无需绑卡）"
+}

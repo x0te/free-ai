@@ -1,0 +1,18 @@
+{
+  "headline@d718c207": "YouTubeアプリ → Gemini Omni Flashで最大10秒の動画を無料生成（公式の1日の上限は非公開、1日数本程度と報告）",
+  "description@d0a77e66": "YouTube Shortsの「Remix with Gemini」とYouTube Createアプリで、Gemini Omni Flashの動画生成を追加料金なしで使えます。テキスト・写真・音声から10秒のクリップを作ってそのままショートに投稿でき、YouTube Createアプリでは結果のファイルを別に保存することもできます。",
+  "quota@18a46974": "無料（公式の1日の上限は非公開、無料ユーザーは1日数回程度と報告）",
+  "reset@259c6588": "不明（1日単位と推定）",
+  "watermark@e7d5a307": "SynthID（不可視）+ C2PA出所表示",
+  "commercialUse@30651ab8": "不明（YouTubeの利用規約を適用）",
+  "signup@1884d7e6": "Google/YouTubeアカウント（満18歳以上）",
+  "korea@ae9128ca": "不明（対応地域限定で順次提供）",
+  "notes@b06c6897": "モバイルアプリ専用、クリップは最大10秒（リリース時点）、1回ごとの生成のみで、対話型の編集・音声編集は使えない。2026-05-19のI/O発表後に順次適用。",
+  "howTo@009ca4dc": "YouTubeモバイルアプリで「+」→ ショートを作成（またはYouTube Createアプリを起動）",
+  "howTo@707919b7": "生成ツールで「Remix with Gemini」を選択",
+  "howTo@4551f51f": "テキスト・写真・音声を入力して生成 — 約20〜40秒後に10秒のクリップが完成",
+  "tags@c01ff744": "完全無料",
+  "tags@e8d02e2a": "モバイル",
+  "tags@71cd76d8": "10秒",
+  "tags@f722286b": "ログイン必要"
+}

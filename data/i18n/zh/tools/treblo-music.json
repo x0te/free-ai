@@ -1,0 +1,22 @@
+{
+  "platform@c1b43e07": "Treblo（原 Sonauto）",
+  "headline@36fdbc47": "Treblo（原 Sonauto）：用最新 Melodia v3 免费不限量生成歌曲 + 下载 MP3、WAV、FLAC，商用无限制",
+  "description@4654125d": "输入歌词或氛围描述就能做出带人声完整歌曲的 AI 音乐服务，6 月 3 日由 Sonauto 更名为 Treblo。在网页和应用中没有积分和每日上限，可用最新模型不限量作曲，下载也免费。8 月，登上 Billboard Hot 100 的歌曲“Rubberz”据悉由 Treblo 制作，引发热议。",
+  "quota@c7751bc9": "不限量（没有每日上限和积分，最新 Melodia v3）。据报告局部重绘、歌曲延长、提取分轨也免费",
+  "reset@98a1bf67": "不限量",
+  "watermark@ea726db6": "没有可听水印（据报告）— 但公开了用于识别 Treblo 生成歌曲的开源分类器",
+  "commercialUse@67c93573": "可以 — 官方 FAQ 写明免费层级也不限制使用生成的歌曲，权利归用户（所输入的歌词等必须是自己的）",
+  "signup@0c2c35fe": "Google、Discord、Apple 或邮箱",
+  "korea@cd5d8f9f": "看起来可用（没有地区限制公告）",
+  "notes@b9c1e6ef": "下载格式有 OGG、MP3、WAV、FLAC、M4A。提供 iOS、Android 应用。付费项目只有面向开发者的 Melodia API（每月 $11 起）。歌曲约 15 秒即可开始播放。以前的 sonauto.ai 会跳转到 treblo.com。",
+  "howTo@dd2ad59e": "打开 treblo.com，用 Google、邮箱等注册",
+  "howTo@36069b8d": "填入歌词，或输入想要的氛围和类型，然后点击 Make my song",
+  "howTo@14a143e4": "把完成的歌曲下载为 MP3、WAV、FLAC 等",
+  "tags@98a1bf67": "不限量",
+  "tags@c01ff744": "完全免费",
+  "tags@5c8cae84": "人声歌曲",
+  "tags@d7998a8a": "可商用",
+  "tags@da94025f": "更名",
+  "tags@f722286b": "需要登录",
+  "source@92c31817": "Treblo — “Truly free. Unlimited songs with our latest model.”（官方首页、FAQ）"
+}

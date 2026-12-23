@@ -1,0 +1,19 @@
+{
+  "headline@c0f56d56": "Stable Audio 3（Hugging Face）: ボーカルなしのBGM・効果音の無料デモ、小規模な商用利用可",
+  "description@1c4e3c93": "Stability AIが2026年5月20日に公開したStable Audio 3.0系（ライセンス・CCデータで学習）の公式デモで、音楽用のMedium・Small Musicと効果音用のSmall SFXモデルを選んで使えます。歌（ボーカル）は作れませんが、動画・ゲーム・ポッドキャスト用のインスト曲と効果音の制作に強いです。",
+  "quota@90b626a0": "Hugging Face ZeroGPUの割り当て: 未ログインは1日GPU 2分、無料アカウントは1日5分",
+  "reset@501bd4c9": "毎日（最初にGPUを使ってから24時間後にリセット）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@c37c1932": "条件付きで可 — Stability AI Community License: 年間売上100万ドル未満の個人・企業は成果物を商用利用可",
+  "signup@6e868ec8": "ログイン不要（ログインすると割り当てが増加）",
+  "korea@9614672b": "可",
+  "notes@2ad9e995": "ボーカル・歌詞の生成は不可（インスト曲・効果音専用）。Smallは最大約2分、Mediumは最大6分20秒。公式Webのstableaudio.comも、料金FAQに「無料プランは毎月1日に更新」と書かれており、無料プランがある（無料クレジットの数値は料金表になく、レビューでは月50クレジット）。",
+  "howTo@61a24d32": "huggingface.co/spaces/stabilityai/stable-audio-3を開く",
+  "howTo@61d5cf73": "モデル（Medium / Small Music / Small SFX）を選び、英語のプロンプトと長さを入力",
+  "howTo@a7bb1b7a": "生成後、音声を再生・ダウンロード",
+  "tags@15a0c464": "オープンソース",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@d711948d": "インスト曲",
+  "tags@9c24201a": "効果音",
+  "tags@90913dad": "条件付き商用利用"
+}

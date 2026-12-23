@@ -1,0 +1,21 @@
+{
+  "headline@a19c956a": "Microsoft Copilot無料: 会話・Bing検索・画像生成（Deep Research・AIポッドキャストは無料対象外）",
+  "description@3f85213e": "Microsoftの無料AIアシスタントで、Web、Windows、Edge、モバイルで使えます。GPT-5ベースのSmartモードが質問の難しさに応じて速い回答と深い推論（Think Deeper）を切り替え、Bing Web検索（出典リンク付き）・画像生成・音声会話を無料で使えます。2026年8月18日に消費者向けCopilotとMicrosoft 365 Copilotアプリが1つに統合され、無料のDeep Research・AIポッドキャスト・グループチャット・Copilot Labs・Micoキャラクターが終了し、詳細リサーチの後継機能（Researcher）は有料のMicrosoft 365 Premium専用になりました。",
+  "models@bd5b6ff3": "GPT-5系（Smartモード）",
+  "quota@11915425": "公式の数値は非公開（「標準使用量」、混雑時は制限）。会話・Web回答・画像生成・音声は無料。有料（Microsoft 365 Personal/Family/Premium）は混雑時の優先処理やResearcherなどを追加",
+  "reset@c61bb292": "不明（容量に応じた動的な上限）",
+  "watermark@acb4a24f": "なし（テキスト出力）",
+  "commercialUse@8616d947": "不明（Microsoftサービス規約の確認が必要）",
+  "signup@9504297d": "Microsoftアカウントでのログインが必要（2026-12-23時点、未ログインではログイン案内の画面のみ表示）",
+  "korea@4c16e314": "可（韓国語対応）",
+  "notes@3e3705c2": "2026-08-18に無料のDeep Research・AIポッドキャスト・グループチャット・Copilot Labs・Micoが終了（既存のリサーチレポートはチャット履歴で閲覧可）。統合アプリはモバイル・Webが8月中旬、Windows・Macが9月中旬に配布され、個人・会社アカウントの切り替えに対応。ファイルのアップロードは1会話あたり最大20個・1ファイル50MBと報告（2025年時点）。Word・ExcelなどOfficeアプリ内のCopilotは有料。",
+  "howTo@35ca7e31": "copilot.microsoft.comまたはCopilotアプリで、Microsoftアカウントにログイン",
+  "howTo@45d5bbeb": "質問を入力するか、画像生成を依頼",
+  "howTo@6e138412": "複雑な質問はSmart/Think Deeperモードを選択",
+  "tags@f722286b": "ログイン必要",
+  "tags@2444d1ed": "Web検索",
+  "tags@1efa0404": "上限非公開",
+  "tags@78e87a77": "韓国語対応",
+  "source@cdbfcd3c": "Copilot個人向け料金プラン",
+  "source@63e1a10a": "Microsoft Copilot - Wikipedia（2026年8月、消費者向け・M365 Copilotの統合発表）"
+}

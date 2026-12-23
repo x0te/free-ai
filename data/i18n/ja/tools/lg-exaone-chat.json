@@ -1,0 +1,22 @@
+{
+  "headline@63dc2d71": "LG AI研究院のK-EXAONE API無料: キーを発行するだけで利用可（1日の上限あり、数値は非公開）",
+  "description@c0279be1": "LG AI研究院が11月9日、NVIDIA AI Day Seoul 2026で、K-EXAONE 2.5 APIを自社プラットフォームで全面無料公開しました。実使用での検証を目的とした開放で、終了時期は告知されていません。開発者向けAPIのためチャットUIはなく、コーディングエージェントやアプリに接続して使います。",
+  "models@3de72ddb": "K-EXAONE（旧K-EXAONE 2.5）",
+  "quota@52eddfa8": "無料（公式の変更履歴:「currently available free of charge」）。分・日単位のリクエスト上限があり、数値はレスポンスヘッダーで確認。データ活用に同意すると1日の上限が増える。個人のレビューでは1日約100回と報告",
+  "reset@6392bad1": "不明（無料期間は未告知、実使用の検証期間）",
+  "watermark@f1a3a907": "該当なし",
+  "commercialUse@0be4ba49": "不可と報告（規約上は非商用利用のみ許可という解釈、プレスリリースでは「開発・研究での活用」と表現）",
+  "signup@63d03e41": "docs.exaone.aiで登録し、APIキーを発行（カード不要と報道）",
+  "korea@9614672b": "可",
+  "notes@92b9ebfc": "2026-12-23に公式ドキュメントで確認。無料の終了日は告知されていない。キーの30日失効・非商用の条件は個人のレビューによる。",
+  "howTo@7b000449": "docs.exaone.aiでアカウントを作り、APIキーを発行",
+  "howTo@607223ed": "OpenAI互換クライアントか、公式ドキュメントのエンドポイントで呼び出し（30日ごとにキーの更新が必要と報告）",
+  "tags@6e081b59": "韓国語",
+  "tags@c70ebcad": "カード不要",
+  "tags@f722286b": "ログイン必要",
+  "tags@4af0e691": "非商用",
+  "source@bf3f7e09": "EXAONE APIの変更履歴",
+  "source@2ce2dc2a": "EXAONE APIのリクエスト上限",
+  "source@7003a1a7": "LG AI研究院、独自AI基盤モデル「K-EXAONE 2.5」APIを無料開放（ニュース・トマト）",
+  "source@29ba46ca": "LG EXAONE無料APIを実際に使ってみた"
+}

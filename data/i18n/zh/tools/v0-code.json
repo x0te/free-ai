@@ -1,0 +1,21 @@
+{
+  "headline@5b212039": "免费 → 注册时一次性 5 美元积分（据报告）+ 每天 7 条消息，可直接部署到 Vercel",
+  "description@b97d1dcd": "Vercel 推出的 AI 应用和 UI 生成工具，用提示词生成基于 React/Next.js 的界面和全栈应用。可用设计模式直接调整界面，支持 GitHub 同步和一键部署到 Vercel，对开发者很友好。免费版每天的消息数较少，适合制作简短的 UI 样稿。",
+  "models@2a371cd9": "v0 模型",
+  "quota@36a46d17": "新注册时一次性赠送价值 5 美元的积分（价格跟踪网站报告称 10 月初由原来的“每月 5 美元”改成，需官方核实）+ 每天限 7 条消息",
+  "reset@6beac729": "注册时一次（积分，据报告）/ 每日（消息）",
+  "watermark@5207bb2a": "不适用（代码生成）",
+  "commercialUse@3832d435": "不明（没有明确禁止）",
+  "signup@942f80ea": "Vercel 账号（邮箱、GitHub 等）",
+  "korea@9614672b": "可用",
+  "notes@33bedb09": "免费版不能共享项目。Design Mode、GitHub 同步、Vercel 部署在免费版也可使用",
+  "howTo@3fc523b7": "打开 v0.app，用 Vercel 账号登录",
+  "howTo@bbee6ee3": "描述要做的界面或应用",
+  "howTo@45d77710": "修改结果后用 Deploy 部署到 Vercel，或同步到 GitHub",
+  "tags@93c03f6f": "应用生成",
+  "tags@5bac21fb": "UI 生成",
+  "tags@1f6871f8": "注册奖励",
+  "tags@7160f0c6": "Vercel 部署",
+  "tags@f722286b": "需要登录",
+  "source@e3b31ffc": "UsagePricing — v0 Free 积分改为一次性的变更记录"
+}

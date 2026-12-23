@@ -1,0 +1,23 @@
+{
+  "vendor@382a5b7f": "Hugging Face（社区/模型公司演示）",
+  "headline@3f2a6890": "Hugging Face Spaces 免费：免费账号每天 ZeroGPU 5 分钟 → Wan 2.2 14B Fast 480p 5 秒约 4 个（MiniMax H3 为 1~2 个）",
+  "description@09937364": "用 Hugging Face 的免费 GPU（ZeroGPU）演示运行开源视频模型的方法。可在浏览器中免费使用最受欢迎的 Wan 2.2 14B Fast 图片转视频 Space、2026 年 7 月发布并跻身视频排行前列的开放权重 MiniMax H3（同时生成声音）官方 Space、Lightricks LTX-2.3 Space 等。额度按账号等级的每日 GPU 使用时间计算。",
+  "models@ed104daa": "MiniMax H3（开放权重）",
+  "models@c0cdab64": "Wan 2.2 图片转视频（FP8、AoTI 加速 Space）",
+  "models@78f3477d": "Wan 2.2 I2V 社区 Space",
+  "quota@a23c8d01": "ZeroGPU 每日 GPU 时间：未登录 2 分钟，免费账号 5 分钟（PRO 40 分钟）。Wan 2.2 14B Fast：5 秒（81 帧）480p、6 步时每个约需 GPU 70 秒 → 免费账号每天约 4 个（默认 3.5 秒则约 6 个）。MiniMax H3：每次至少预留 60 秒以上 → 每天约 1~2 个",
+  "reset@6b1cfdef": "每日",
+  "watermark@477c44f3": "无（开放模型原始输出）",
+  "commercialUse@5f0597c5": "遵循模型许可（Wan 2.2 为 Apache 2.0，MiniMax H3 为自有社区许可，LTX-2 为 Lightricks 许可）",
+  "signup@ddf97c7c": "无需登录（2 分钟）/ Hugging Face 免费账号（5 分钟）。部分 Space 要求 HF 登录（OAuth）",
+  "korea@9614672b": "可用",
+  "notes@4aedcf4c": "繁忙时需排队，Space 会随时关闭或更换。上述数量按 Space 代码中的 GPU 时间公式推算。分辨率大多为 480p~720p。",
+  "howTo@643a0e1c": "免费注册 huggingface.co 并登录（GPU 额度 2 分钟→5 分钟）",
+  "howTo@7c59a098": "在 Spaces 中搜索“wan2-2-fp8da-aoti-faster”（Wan 2.2）或“MiniMaxAI/MiniMax-H3-Turbo-Lora”",
+  "howTo@9a4facf2": "输入图片和提示词后点击 Generate — 超出额度则次日重置",
+  "tags@15a0c464": "开源",
+  "tags@840ed9fa": "每日刷新",
+  "tags@8103e666": "无水印",
+  "tags@791d258c": "可选登录",
+  "source@81fac83e": "Space: MiniMax H3 Turbo LoRA（MiniMaxAI 官方）"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@7000a90b": "ACE-Step 1.5（Hugging Face）: ログインなしでも無料、最大10分の曲を生成・MITライセンス",
+  "description@1702f954": "オープンソースの音楽生成モデルACE-Step 1.5の公式無料デモです。歌詞とスタイルタグを入れるとボーカル曲を作り、50以上の言語に対応します。生成が非常に速いため、GPUの割り当て内で何曲も試せます。4月により大きなXL（4B）モデルが追加され、公式Web UI（acemusic.ai）も無料と案内されています。",
+  "quota@f5e036f7": "Hugging Face ZeroGPUの割り当て: 未ログインは1日GPU 2分、無料アカウントは1日5分（モデルが速いため複数曲可、曲数は長さ・設定によって異なる）",
+  "reset@501bd4c9": "毎日（最初にGPUを使ってから24時間後にリセット）",
+  "watermark@caeb2d9b": "なし（オープンソースモデル、透かし機能への言及なし）",
+  "commercialUse@d89980f0": "可 — MITライセンス（ただし、成果物の独自性の確認・AI使用の告知を推奨）",
+  "signup@6e868ec8": "ログイン不要（ログインすると割り当てが増加）",
+  "korea@9614672b": "可",
+  "notes@8911378e": "10秒〜10分の長さを生成。利用者が集中すると待機列が発生。ローカルインストールではVRAM 4GB（量子化）〜12GB以上を推奨。READMEではacemusic.aiのWeb UIが「100%無料」と紹介されている。",
+  "howTo@533fd931": "huggingface.co/spaces/ACE-Music/Ace-Step-v1.5を開く（Hugging Faceにログインすると割り当てが増加）",
+  "howTo@6c83d6e6": "スタイルタグ（ジャンル・楽器・雰囲気）と歌詞、長さを入力",
+  "howTo@e970c09a": "Generate Musicを押し、できた音声を再生・保存",
+  "tags@15a0c464": "オープンソース",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@d7998a8a": "商用利用可",
+  "tags@5c8cae84": "ボーカル曲",
+  "tags@840ed9fa": "毎日リセット",
+  "source@f5419926": "ACE-Step v1.5 Space（公式）",
+  "source@5cb68197": "Spaces ZeroGPU - Hugging Face Docs（ユーザーの割り当て）"
+}

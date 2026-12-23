@@ -1,0 +1,20 @@
+{
+  "headline@71375eac": "無料API 1日50リクエスト・20万トークン → Gemma 4 31Bなど（カード不要）",
+  "description@4bd32eea": "カナダ・バンクーバーのLOD Technologiesが運営するAPIで、1つのキーで複数のモデルを呼び出せます。無料と表示されたテキストモデルは、カードなしで毎日使えます。",
+  "quota@7af3a36b": "無料テキストモデルの合計で1日50リクエスト・200,000トークン（チーム単位）",
+  "reset@99a3db5b": "毎日（00:00 UTC = 日本・韓国時間午前9時）",
+  "watermark@f1a3a907": "該当なし",
+  "commercialUse@d27e7347": "不明",
+  "signup@11152770": "CLōDアカウント（カード不要）",
+  "korea@d27e7347": "不明",
+  "notes@ef1dc16e": "無料リクエスト1件につき入力8,000トークン・出力2,000トークンまで。これを超えると有料として計算される。2026-12-23のモデル一覧で無料と表示されているのは、テキストモデル3つのみ。無料モデルは変わる場合がある。",
+  "howTo@d3eaea97": "clod.ioで無料アカウントを作ります。",
+  "howTo@baaea581": "ダッシュボードでAPIキーを作ります。",
+  "howTo@cae926d5": "app.clod.io/modelsでFreeの表示があるモデル名を選び、api.clod.io/v1で呼び出します。",
+  "tags@05d7919e": "開発者向け",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@c70ebcad": "カード不要",
+  "source@2a0df6f2": "CLōD Free usage文書（公式）",
+  "source@7842a4fe": "CLōD 無料APIの案内（公式）",
+  "source@80a4e420": "GitHub: awesome-free-llm-apis（無料LLM APIの一覧）"
+}

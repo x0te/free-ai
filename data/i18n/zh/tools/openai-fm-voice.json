@@ -1,0 +1,19 @@
+{
+  "headline@d5e49c6f": "无需登录免费 — 用 gpt-4o-mini-tts 语音配合“语气（Vibe）”指示，立即生成并下载",
+  "description@0d925f11": "OpenAI 公开的 TTS 演示网站，可选择语音，并附上“沉稳的客服”“体育解说员”等语气指示（Vibe）来朗读句子。无需注册即可试听和保存，适合测试配音语气。也能朗读韩语句子（相当于 Whisper 支持的语言范围）。",
+  "quota@0fa59aff": "无需登录免费体验（官方未公开具体上限，请求过多可能被拦截）",
+  "reset@d27e7347": "不明",
+  "watermark@7b5e0ecf": "无（不明）",
+  "commercialUse@fcdd00d0": "不明 — 按 OpenAI 使用政策，需告知听众这是 AI 生成的语音",
+  "signup@596d88e9": "无需登录",
+  "korea@9614672b": "可用",
+  "notes@28b98478": "这是演示网站，不适合长稿和大量生成。有机器人拦截（Vercel 安全检查），需用浏览器访问。源代码以 MIT 公开。",
+  "howTo@d3587c88": "打开 openai.fm（无需注册）",
+  "howTo@5b8a9786": "选择语音和 Vibe（语气）预设，或自行撰写指示",
+  "howTo@6e10318f": "输入韩语脚本 → 用 Play 试听并用 Download 保存",
+  "tags@18d8b9e7": "无需登录",
+  "tags@98a1bf67": "不限量",
+  "tags@78e87a77": "支持韩语",
+  "tags@ac9d7edf": "演示",
+  "source@672478eb": "Text to speech | OpenAI API（提及 OpenAI.fm）"
+}
