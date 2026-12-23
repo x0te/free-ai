@@ -1,0 +1,77 @@
+name: community
+
+# data/sources/*.json 의 나라별 커뮤니티에서 무료 AI 새 글을 모아 community-feed 브랜치에 올린다 (매번 커밋 1개로 덮어씀).
+# main 을 건드리지 않으므로 배포가 돌지 않는다. 매일 22시(KST) 조사가 이 결과를 먼저 읽는다.
+
+on:
+  schedule:
+    # 03:47, 14:47 KST. 빨리 밀려나는 피드를 놓치지 않게 두 번. GitHub 예약은 몇 시간 늦을 수 있다
+    - cron: '47 18 * * *'
+    - cron: '47 5 * * *'
+  workflow_dispatch:
+  # 출처나 스크립트를 고친 PR 에서는 수집만 해 보고 올리지 않는다
+  pull_request:
+    paths:
+      - data/sources/**
+      - scripts/collect-community.mjs
+      - scripts/lib/**
+      - .github/workflows/community.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: community-${{ github.ref }}
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: 이전 결과 가져오기
+        run: |
+          mkdir -p prev
+          if git ls-remote --exit-code origin refs/heads/community-feed; then
+            git fetch --depth 1 origin community-feed
+            git show FETCH_HEAD:state.json > prev/state.json
+          fi
+      - name: 수집
+        run: node --max-http-header-size=65536 scripts/collect-community.mjs --out out --prev prev
+        env:
+          # 키가 없으면 빈 값이 되어 Reddit 만 건너뛴다. PR 에서는 키를 넘기지 않는다
+          REDDIT_CLIENT_ID: ${{ github.event_name != 'pull_request' && secrets.REDDIT_CLIENT_ID || '' }}
+          REDDIT_CLIENT_SECRET: ${{ github.event_name != 'pull_request' && secrets.REDDIT_CLIENT_SECRET || '' }}
+          REDDIT_USERNAME: ${{ github.event_name != 'pull_request' && secrets.REDDIT_USERNAME || '' }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: community-feed
+          path: out/
+          if-no-files-found: error
+          retention-days: 3
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: collect
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: community-feed
+          path: out/
+      - name: community-feed 브랜치에 올리기
+        working-directory: out
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b community-feed
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -q -m "community-feed: $(TZ=Asia/Seoul date '+%F %H:%M')"
+          git push --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" community-feed

@@ -1,14 +1,15 @@
 // 화제성(🔥) 점수: 최근 30일 커뮤니티 언급량 → data/hot.json
-// 소스: 디시인사이드 통합검색, Hacker News(Algolia API), 해외·국내 커뮤니티 공개 RSS/API(scripts/lib/feeds.mjs)
+// 소스: 디시인사이드 통합검색, Hacker News(Algolia API), 나라별 커뮤니티(community-feed 브랜치의 mentions.json)
 // 디시는 검색 결과 첫 페이지가 며칠치를 덮는지로 30일 언급량을 추정한다 (많이 언급될수록 첫 페이지가 짧은 기간에 꽉 참).
-// 피드는 지금 올라와 있는 글 중 이름이 나온 글 수를 그대로 센다.
+// 나라별 커뮤니티는 collect-community.mjs 가 하루 두 번 모은 글 중 이름이 나온 글 수다 (여기서 다시 긁지 않는다).
 // 클리앙은 robots.txt 가 검색(/service/search)을 금지해 2026-12-23 에 뺐다.
 // 사용: node scripts/hot.mjs
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { politeGet, sleep } from './lib/http.mjs';
-import { FEEDS, collectFeeds, mentions } from './lib/feeds.mjs';
+import { hotKeys } from './lib/hot-keys.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'data/hot.json');
@@ -17,18 +18,9 @@ const WINDOW = 30;
 const WEIGHT = { dc: 0.45, hn: 0.3, intl: 0.25 };
 const SRC = Object.keys(WEIGHT);
 
-const terms = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hot-terms.json'), 'utf8'));
 const prev = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : { items: {} };
 
-// 항목 → 화제성 키 (항목 id에 검색어가 있으면 id, 아니면 logo)
-const keys = new Map();
-for (const f of fs.readdirSync(path.join(ROOT, 'data/tools')).filter((f) => f.endsWith('.json'))) {
-  for (const t of JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tools', f), 'utf8'))) {
-    if (t.status === 'ended') continue;
-    const key = terms[t.id] ? t.id : t.logo;
-    if (!keys.has(key)) keys.set(key, terms[key] || { ko: [], en: [t.platform.replace(/\s*[\(（].*?[\)）]/g, '').trim()] });
-  }
-}
+const keys = hotKeys(ROOT);
 
 async function get(url) {
   for (let attempt = 0; attempt < 2; attempt++) {
@@ -75,7 +67,6 @@ const SOURCES = {
 };
 
 // 소스별로 순차 + 간격 (사이트 부담 최소화), 소스끼리는 병렬
-const feedsJob = collectFeeds(FEEDS.filter((f) => f.hot));
 const jobs = { dc: [], hn: [] };
 const results = {};
 for (const [key, t] of keys) {
@@ -104,18 +95,29 @@ await Promise.all(
   })
 );
 
-const feeds = await feedsJob;
-const posts = [...new Map(feeds.flatMap((f) => f.posts).map((p) => [p.link, p])).values()];
-okCount.intl = posts.length;
-for (const [key, t] of keys) {
-  if (!posts.length) results[key].failed.add('intl');
-  else for (const q of new Set([...(t.ko || []), ...(t.en || [])])) results[key].intl += mentions(posts, q);
+// 나라별 커뮤니티 언급 수. 브랜치가 없거나 일주일 넘게 멈췄으면 이전 값을 쓴다
+let community = null;
+let communityNote = '';
+try {
+  const git = (...a) => execFileSync('git', a, { cwd: ROOT, encoding: 'utf8', timeout: 60e3, maxBuffer: 20e6, stdio: ['ignore', 'pipe', 'ignore'] });
+  git('fetch', '--depth', '1', '--force', 'origin', 'community-feed:refs/remotes/origin/community-feed');
+  const data = JSON.parse(git('show', 'refs/remotes/origin/community-feed:mentions.json'));
+  if (Date.now() - Date.parse(data.updated) > 7 * DAY) communityNote = `${data.updated} 이후 멈춤 → 이전 값 사용`;
+  else community = data;
+} catch {
+  communityNote = 'community-feed 브랜치를 읽지 못함 → 이전 값 사용';
 }
+if (community) okCount.intl = 1;
+for (const key of keys.keys()) {
+  if (community) results[key].intl = community.counts[key] || 0;
+  else results[key].failed.add('intl');
+}
+const communityLabel = community ? `${community.countries}개국 커뮤니티 ${community.sources}곳` : prev.sources?.find((x) => x.includes('커뮤니티')) || '해외 등 커뮤니티';
 
 const status = [
   `디시인사이드 검색 ${okCount.dc}/${jobs.dc.length}`,
   `Hacker News 검색 ${okCount.hn}/${jobs.hn.length}`,
-  ...feeds.map((f) => `${f.region} ${f.name}: ${f.posts.length ? `글 ${f.posts.length}개` : '실패'}${f.errors.length ? ` (${f.errors.join(', ')})` : ''}`),
+  `${communityLabel}: ${community ? `${community.updated} 기준` : communityNote}`,
 ];
 console.log(status.join('\n'));
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `### 화제성 수집\n\n${status.map((x) => `- ${x}`).join('\n')}\n`);
@@ -141,7 +143,7 @@ const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 const failedCount = Object.values(results).filter((r) => r.failed.size).length;
 fs.writeFileSync(
   OUT,
-  JSON.stringify({ updated: today, windowDays: WINDOW, sources: ['디시인사이드', 'Hacker News', `해외 등 커뮤니티 ${feeds.filter((f) => f.posts.length).length}곳`], items: Object.fromEntries(Object.entries(items).sort((a, b) => b[1].score - a[1].score)) }, null, 1) + '\n'
+  JSON.stringify({ updated: today, windowDays: WINDOW, sources: ['디시인사이드', 'Hacker News', communityLabel], items: Object.fromEntries(Object.entries(items).sort((a, b) => b[1].score - a[1].score)) }, null, 1) + '\n'
 );
 const top = Object.entries(items).sort((a, b) => b[1].score - a[1].score).slice(0, 25);
 console.log(`화제성 갱신: ${keys.size}개 (일부 소스 실패 ${failedCount}개 → 이전 값 사용)`);

@@ -52,7 +52,14 @@ async function request(url, { timeout, maxBytes, headers }) {
       if ((size += c.length) >= maxBytes) break;
     }
   }
-  return { status: res.status, headers: res.headers, body: Buffer.concat(chunks).toString('utf8') };
+  return { status: res.status, headers: res.headers, body: decodeBody(Buffer.concat(chunks), res.headers.get('content-type') || '') };
+}
+
+// UTF-8 이 아닌 사이트(EUC-KR, GBK, Shift_JIS, windows-1251 …)도 읽는다
+export function decodeBody(buf, type) {
+  const head = buf.subarray(0, 1024).toString('latin1');
+  const name = type.match(/charset=["']?([\w-]+)/i)?.[1] || head.match(/<\?xml[^>]*encoding=["']([\w-]+)/i)?.[1] || head.match(/<meta[^>]*charset=["']?([\w-]+)/i)?.[1] || 'utf-8';
+  try { return new TextDecoder(name).decode(buf); } catch { return buf.toString('utf8'); }
 }
 
 const robotsCache = new Map();
