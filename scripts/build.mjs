@@ -9,28 +9,29 @@ import { weeklyPages } from './pages/weekly.mjs';
 import { endingPage, endNoticeError, endNoticeHtml } from './pages/ending.mjs';
 import { modelKey, modelAnchors, modelsPage } from './models.mjs';
 import { pickPage, pickPanel } from './pick.mjs';
+import { collectSources, listLangs, loadLang, original, publishState } from './lib/i18n.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.resolve(ROOT, process.env.DIST_DIR || 'dist'); // 테스트는 임시 폴더에 빌드한다
 const readJSON = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 
 const config = readJSON('site.config.json');
-const categories = readJSON('data/categories.json');
-const changelog = readJSON('data/changelog.json').sort((a, b) => b.date.localeCompare(a.date));
-const catById = Object.fromEntries(categories.map((c) => [c.id, c]));
+const baseCategories = readJSON('data/categories.json');
+const baseChangelog = readJSON('data/changelog.json').sort((a, b) => b.date.localeCompare(a.date));
+const baseCatById = Object.fromEntries(baseCategories.map((c) => [c.id, c]));
 // BASE_PATH 환경변수로 덮어쓸 수 있음: free-ai.today 용은 '', x0te.github.io/free-ai 용은 '/free-ai'
 const BASE = (process.env.BASE_PATH ?? config.basePath).replace(/\/$/, '');
-const url = (p = '') => `${BASE}/${p}`.replace(/\/+/g, '/');
-const abs = (p = '') => config.baseUrl.replace(/\/$/, '') + '/' + p.replace(/^\//, '');
+const SITE = config.baseUrl.replace(/\/$/, '') + '/';
 
 // ── 날짜 (KST 기준) ──────────────────────────────────────────────
 const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+const lastUpdate = baseChangelog[0]?.date || today;
+const lastmod = {}; // 경로 → 내용이 바뀐 날 (sitemap)
 const daysBetween = (a, b) => Math.round((new Date(b) - new Date(a)) / 86400e3);
-const shortDate = (d) => (d ? d.slice(5).replace('-', '.') : '');
 
 // ── 데이터 로드 & 검증 ──────────────────────────────────────────
 const errors = [];
-const tools = [];
+const baseTools = [];
 for (const file of fs.readdirSync(path.join(ROOT, 'data/tools')).filter((f) => f.endsWith('.json')).sort()) {
   let arr;
   try {
@@ -44,9 +45,9 @@ for (const file of fs.readdirSync(path.join(ROOT, 'data/tools')).filter((f) => f
       if (!t[k]) errors.push(`${file} → ${t.id || '(id 없음)'}: '${k}' 누락`);
     }
     if (endNoticeError(t)) errors.push(`${file} → ${t.id}: ${endNoticeError(t)}`);
-    if (t.category && !catById[t.category]) errors.push(`${file} → ${t.id}: 알 수 없는 category '${t.category}'`);
+    if (t.category && !baseCatById[t.category]) errors.push(`${file} → ${t.id}: 알 수 없는 category '${t.category}'`);
     if (!/^[a-z0-9][a-z0-9-]*$/.test(t.id || '')) errors.push(`${file} → ${t.id}: id는 소문자 kebab-case`);
-    tools.push({
+    baseTools.push({
       access: 'official',
       status: 'active',
       confidence: 'medium',
@@ -62,7 +63,7 @@ for (const file of fs.readdirSync(path.join(ROOT, 'data/tools')).filter((f) => f
   }
 }
 const seen = new Set();
-for (const t of tools) {
+for (const t of baseTools) {
   if (seen.has(t.id)) errors.push(`중복 id: ${t.id}`);
   seen.add(t.id);
 }
@@ -100,27 +101,21 @@ function deriveFlags(t) {
   out.commercial = /^\s*(가능|허용|yes)/i.test(com) ? true : /불가|금지|비상업|no/i.test(com) ? false : null;
   return { ...out, ...(t.flags || {}) };
 }
-for (const t of tools) t.flags = deriveFlags(t);
+for (const t of baseTools) t.flags = deriveFlags(t);
 
 // ── 화제성 (scripts/hot.mjs 가 만든 data/hot.json) ─────────────────
 const hotData = fs.existsSync(path.join(ROOT, 'data/hot.json')) ? readJSON('data/hot.json') : { items: {} };
 const hotTerms = readJSON('data/hot-terms.json');
-for (const t of tools) {
+for (const t of baseTools) {
   t.hotKey = hotTerms[t.id] ? t.id : t.logo;
   t.hot = { score: 0, dc: 0, hn: 0, intl: 0, ...hotData.items[t.hotKey] };
   // 정렬용 점수: 무료가 제한적인 항목은 조금 뒤로
   t.rank = t.hot.score * (t.status === 'limited' ? 0.5 : 1);
 }
 
-const RESET_LABEL = { unlimited: '무제한', daily: '매일 충전', weekly: '매주 충전', monthly: '매월 충전', once: '가입 시 1회' };
-const WM_LABEL = { none: '워터마크 없음', invisible: '비가시 워터마크', visible: '워터마크' };
-const CONF_LABEL = { high: '확실', medium: '대체로 확실', low: '확인 필요' };
-const ACCESS_LABEL = { official: '공식', wrapper: 'Wrapper', opensource: '오픈소스' };
-const TYPE_LABEL = { new: '신규', update: '변경', ended: '종료', promo: '이벤트', check: '점검', fix: '정정' };
-
 const isPromoActive = (t) => t.promo && t.promo.text && (!/^\d{4}-\d{2}-\d{2}$/.test(t.promo.until || '') || t.promo.until >= today);
 // 사이트 오픈일에 일괄 등록된 항목에는 NEW를 달지 않는다
-const launchDate = changelog.length ? changelog[changelog.length - 1].date : today;
+const launchDate = baseChangelog.length ? baseChangelog[baseChangelog.length - 1].date : today;
 const isNew = (t) => t.added > launchDate && daysBetween(t.added, today) <= 3;
 const isUpdated = (t) => !isNew(t) && t.updated > launchDate && daysBetween(t.updated, today) <= 3;
 
@@ -132,444 +127,521 @@ const sortTools = (list) =>
       b.rank - a.rank ||
       (CONF_RANK[b.confidence] || 0) - (CONF_RANK[a.confidence] || 0) ||
       (a.access === 'wrapper') - (b.access === 'wrapper') ||
-      a.platform.localeCompare(b.platform)
+      original(a).platform.localeCompare(original(b).platform)
   );
 
 // 🔥: 전체 화제성 상위 HOT_TOP개 플랫폼 + 카테고리별 상위 3개(점수 0.3 이상)
 const HOT_TOP = 12;
-const byScore = tools.filter((t) => t.status !== 'ended').sort((a, b) => b.rank - a.rank);
+const byScore = baseTools.filter((t) => t.status !== 'ended').sort((a, b) => b.rank - a.rank);
 const hotKeys = new Set([...new Set(byScore.map((t) => t.hotKey))].slice(0, HOT_TOP));
 for (const t of byScore) t.isHot = t.status === 'active' && hotKeys.has(t.hotKey);
-for (const c of categories) byScore.filter((t) => t.category === c.id && t.status === 'active' && t.rank >= 0.3).slice(0, 3).forEach((t) => (t.isHot = true));
-const hotBadge = (t) => (t.isHot ? '<span class="hot" title="최근 30일 커뮤니티 언급 상위">🔥</span>' : '');
+for (const c of baseCategories) byScore.filter((t) => t.category === c.id && t.status === 'active' && t.rank >= 0.3).slice(0, 3).forEach((t) => (t.isHot = true));
 
 // ── HTML 헬퍼 ───────────────────────────────────────────────────
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const safeHref = (u) => (/^https?:\/\//i.test(u || '') ? esc(u) : '#');
 
-function logo(t, size = 28) {
-  const f = logoMap[t.logo];
-  if (f) return `<img class="logo" src="${url('logos/' + f)}" alt="${esc(t.platform)} 로고" width="${size}" height="${size}" loading="lazy">`;
-  return `<span class="logo logo-fallback" style="width:${size}px;height:${size}px" aria-hidden="true">${esc(t.platform.trim()[0] || '?')}</span>`;
-}
-
-// 화면에 보이는 날짜는 마지막 확인일. '최신순' 정렬은 마지막 변경일(updated)을 그대로 쓴다
-const checkedDate = (t) => t.lastVerified || t.updated;
-
-// 이벤트 마감 표시: 날짜면 '~MM.DD', '소진 시까지' 같은 조건이면 그 문구, 불명이면 표시하지 않음
-const promoUntil = (t) => {
-  const u = t.promo?.until || '';
-  if (/^\d{4}-\d{2}-\d{2}$/.test(u)) return `~${shortDate(u)}`;
-  return !u || /^불명/.test(u) ? '' : u;
-};
-
-function flagData(t) {
-  const f = t.flags;
-  return [
-    t.access,
-    f.reset === 'daily' || f.reset === 'unlimited' ? 'daily' : '',
-    f.watermark === 'none' ? 'nowm' : '',
-    f.login ? '' : 'nologin',
-    f.commercial === true ? 'commercial' : '',
-    isPromoActive(t) ? 'promo' : '',
-  ].filter(Boolean).join(' ');
-}
-
-function row(t, { showCat = true } = {}) {
-  const f = t.flags;
-  const meta = [
-    showCat ? `<span class="tag">${esc(catById[t.category].name)}</span>` : '',
-    t.access !== 'official' ? `<span class="tag tag-line">${ACCESS_LABEL[t.access] || t.access}</span>` : '',
-    RESET_LABEL[f.reset] ? `<span>${RESET_LABEL[f.reset]}</span>` : '',
-    WM_LABEL[f.watermark] ? `<span>${WM_LABEL[f.watermark]}</span>` : '',
-    !f.login ? '<span>로그인 불필요</span>' : '',
-    f.commercial === true ? '<span>상업 이용 가능</span>' : '',
-    `<span class="row-checked">확인 ${shortDate(checkedDate(t))}</span>`, // 좁은 화면용 (넓은 화면은 오른쪽 .row-date)
-  ].filter(Boolean).join('');
-  const badges = [
-    t.status === 'ended' ? '<span class="badge badge-end">무료 불가</span>' : '',
-    t.status === 'limited' ? '<span class="badge">제한적</span>' : '',
-    isPromoActive(t) ? '<span class="badge badge-promo">이벤트</span>' : '',
-    isNew(t) ? '<span class="badge badge-new">NEW</span>' : isUpdated(t) ? '<span class="badge">UP</span>' : '',
-  ].join('');
-  const q = [t.platform, t.vendor, ...t.models, t.headline, ...t.tags, catById[t.category].name].join(' ').toLowerCase();
-  return `<li class="row${t.status === 'ended' ? ' is-ended' : ''}" data-flags="${flagData(t)}" data-q="${esc(q)}" data-score="${t.status === 'ended' ? -1 : t.rank.toFixed(3)}" data-updated="${t.updated}">
-  <a href="${url('t/' + t.id + '/')}">
-    ${logo(t)}
-    <div class="row-main">
-      <div class="row-title">${hotBadge(t)}<strong>${esc(t.platform)}</strong>${t.models.length ? `<span class="row-models">${esc(t.models.slice(0, 4).join(' · '))}${t.models.length > 4 ? ` 외 ${t.models.length - 4}` : ''}</span>` : ''}${badges}</div>
-      <div class="row-head">${esc(t.headline)}</div>
-      <div class="row-meta">${meta}</div>
-    </div>
-    <time class="row-date" datetime="${checkedDate(t)}" title="마지막 확인 ${checkedDate(t)} · 마지막 변경 ${t.updated}">확인 ${shortDate(checkedDate(t))}</time>
-  </a>
-</li>`;
-}
-
-const toolbar = () => `<div class="toolbar" role="search">
-  <div class="searchbar"><input id="q" type="search" placeholder="모델·사이트 검색  (예: 나노바나나, veo, suno)" autocomplete="off" aria-label="검색"></div>
-  <div class="chips" role="group" aria-label="필터">
-    <button type="button" class="chip" data-f="official">공식</button>
-    <button type="button" class="chip" data-f="wrapper">Wrapper</button>
-    <button type="button" class="chip" data-f="daily">매일 충전</button>
-    <button type="button" class="chip" data-f="nowm">워터마크 없음</button>
-    <button type="button" class="chip" data-f="nologin">로그인 불필요</button>
-    <button type="button" class="chip" data-f="commercial">상업 이용 가능</button>
-    <button type="button" class="chip" data-f="promo">이벤트 중</button>
-  </div>
-  <div class="sortbar">
-    <div class="seg" role="group" aria-label="정렬">
-      <button type="button" data-sort="hot" aria-pressed="true">🔥 인기순</button>
-      <button type="button" data-sort="new" aria-pressed="false" title="마지막 변경일 순">최신순</button>
-    </div>
-    <span class="hot-note">🔥 최근 30일 ${esc((hotData.sources || []).join('·'))} 언급량 상위${hotData.updated ? ` · ${hotData.updated} 기준` : ''}</span>
-  </div>
-</div>
-<p class="empty" id="empty" hidden>조건에 맞는 글이 없습니다.</p>`;
-
-const lastUpdate = changelog[0]?.date || today;
-
-// 새 페이지들(scripts/pages/)과 함께 쓰는 도구
-const ld = createLd({ config, abs });
-const crumbs = (trail) => `<nav class="crumbs" aria-label="현재 위치">${trail
-  .map(([n, p], i) => (i < trail.length - 1 ? `<a href="${url(p)}">${esc(n)}</a><span aria-hidden="true">/</span>` : `<span aria-current="page">${esc(n)}</span>`))
-  .join('')}</nav>`;
-const lastmod = {}; // 경로 → 내용이 바뀐 날 (sitemap)
-
-function layout({ title, desc, path: p, body, active = '', hero = '', modified, jsonLd, css }) {
-  lastmod[p] = modified || lastUpdate;
-  const fullTitle = title ? `${title} · ${config.title}` : `${config.title} — 무료 생성형 AI 게시판`;
-  const nav = [
-    ['', '전체'],
-    ...categories.map((c) => [`c/${c.id}/`, c.name]),
-  ];
-  return `<!doctype html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${esc(fullTitle)}</title>
-<meta name="description" content="${esc(desc || config.tagline)}">
-<link rel="canonical" href="${abs(p)}">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="${esc(config.title)}">
-<meta property="og:title" content="${esc(fullTitle)}">
-<meta property="og:description" content="${esc(desc || config.tagline)}">
-<meta property="og:url" content="${abs(p)}">
-<meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="${abs('og.png')}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${esc(config.title)} — 지금 무료로 쓸 수 있는 생성형 AI, 매일 정리">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(fullTitle)}">
-<meta name="twitter:description" content="${esc(desc || config.tagline)}">
-<meta name="twitter:image" content="${abs('og.png')}">
-<script>try{var m=localStorage.getItem('theme');if(m==='light'||m==='dark')document.documentElement.dataset.theme=m}catch(e){}document.documentElement.classList.add('js')</script>
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="${url('favicon.svg')}" type="image/svg+xml">
-<link rel="icon" href="${url('icon-512.png')}" type="image/png" sizes="512x512">
-<link rel="apple-touch-icon" href="${url('apple-touch-icon.png')}">
-<link rel="alternate" type="application/rss+xml" title="${esc(config.title)} 업데이트" href="${url('feed.xml')}">
-<link rel="alternate" type="application/rss+xml" title="${esc(config.title)} 주간 요약" href="${url('weekly.xml')}">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="${url('style.css')}">
-${css ? `<link rel="stylesheet" href="${url('pages.css')}">\n` : ''}${jsonLdTag(jsonLd)}
-</head>
-<body>
-<header class="site-head">
-  <div class="wrap head-top">
-    <a class="brand" href="${url()}"><span class="brand-dot" aria-hidden="true"></span>${esc(config.title)}</a>
-    <nav class="head-links">
-      <a href="${url('pick/')}"${active === 'pick' ? ' aria-current="page"' : ''}>고르기</a>
-      <a href="${url('models/')}"${active === 'models' ? ' aria-current="page"' : ''}>모델별</a>
-      <a href="${url('updates/')}"${active === 'updates' ? ' aria-current="page"' : ''}>업데이트</a>
-      <a href="${url('board/')}"${active === 'board' ? ' aria-current="page"' : ''}>제보<span class="head-wide">·질문</span></a>
-      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="라이트/다크 테마 전환" title="테마 전환">
-        <svg class="i-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-        <svg class="i-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      </button>
-    </nav>
-  </div>
-  <nav class="wrap cat-nav" aria-label="카테고리">
-    ${nav.map(([h, n]) => `<a href="${url(h)}"${active === (h || 'home') ? ' aria-current="page"' : ''}>${esc(n)}</a>`).join('')}
-  </nav>
-</header>
-${hero}
-<main class="wrap">
-${body}
-</main>
-<footer class="wrap site-foot">
-  <p><a href="${url('articles/')}">안내 글</a> · <a href="${url('weekly/')}">주간 요약</a> · <a href="${url('ending/')}">무료 종료 안내</a></p>
-  <p>${esc(config.title)} · 마지막 업데이트 ${lastUpdate} · 무료 정책은 수시로 바뀌니 사용 전 공식 페이지를 확인하세요.</p>
-  <p>로고와 상표는 각 회사의 소유입니다. · <a href="${url('feed.xml')}">RSS</a> · <a href="${url('data.json')}">JSON</a> · <a href="https://github.com/${config.repo}">GitHub</a></p>
-</footer>
-<script src="${url('app.js')}" defer></script>
-</body>
-</html>`;
-}
-
-function comments(term) {
-  const g = config.giscus;
-  if (!g.repoId || !g.categoryId) {
-    return `<p class="muted">댓글 기능 준비 중입니다. <a href="https://github.com/${config.repo}/discussions">GitHub 토론</a>에 남겨주세요.</p>`;
-  }
-  // giscus 스크립트는 app.js가 현재 테마(라이트/다크)에 맞춰 삽입
-  return `<div class="giscus-slot"
-  data-repo="${esc(config.repo)}" data-repo-id="${esc(g.repoId)}"
-  data-category="${esc(g.category)}" data-category-id="${esc(g.categoryId)}"
-  data-mapping="specific" data-term="${esc(term)}" data-strict="1"
-  data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
-  data-lang="ko" data-loading="lazy"></div>`;
-}
-
-function changeItems(entry, limit = Infinity) {
-  const items = entry.items.slice(0, limit);
-  return `<ul class="changes">${items
-    .map((it) => {
-      const t = tools.find((x) => x.id === it.id);
-      const label = `<span class="ctype ctype-${esc(it.type)}">${TYPE_LABEL[it.type] || esc(it.type)}</span>`;
-      const text = t ? `<a href="${url('t/' + t.id + '/')}">${esc(it.text)}</a>` : esc(it.text);
-      return `<li>${label}${text}</li>`;
-    })
-    .join('')}${entry.items.length > limit ? `<li class="more"><a href="${url('updates/')}">외 ${entry.items.length - limit}건 더 보기</a></li>` : ''}</ul>`;
-}
-
-// ── 페이지 ─────────────────────────────────────────────────────
-const pages = {};
-const pageHelpers = { esc, url, abs, logo, crumbs, ld, config };
-const articles = articlePages({ tools, categories, sortTools, isPromoActive, lastUpdate, h: pageHelpers });
-const weekly = weeklyPages({ changelog, tools, today, h: pageHelpers });
-for (const [rel, p] of Object.entries({
-  ...articles.pages,
-  ...weekly.pages,
-  ...endingPage({ tools, categories, changelog, today, sortTools, eligible, h: pageHelpers }),
-})) pages[rel] = layout(p);
-
-// 홈: 카테고리마다 HOME_LIMIT개, 이벤트는 PROMO_LIMIT개만 펼친다. 나머지도 HTML에는 모두 들어 있다(검색·필터·SEO)
-const HOME_LIMIT = 10; // style.css 의 .rows-limited 규칙과 같은 값
-const PROMO_LIMIT = 3;
-{
-  const promoList = (list) =>
-    `<ul class="promo-list">${list
-      .map((t) => `<li><a href="${url('t/' + t.id + '/')}">${logo(t, 18)}<b>${esc(t.platform)}</b><span>${esc(t.promo.text)}</span>${promoUntil(t) ? `<time>${esc(promoUntil(t))}</time>` : ''}</a></li>`)
-      .join('')}</ul>`;
-  const promos = sortTools(tools.filter(isPromoActive));
-  const latest = changelog[0];
-  const active = tools.filter((t) => t.status !== 'ended');
-  const sections = categories
-    .map((c) => {
-      const list = sortTools(tools.filter((t) => t.category === c.id));
-      if (!list.length) return '';
-      return `<section class="board" data-board>
-  <div class="board-head"><h2><a href="${url('c/' + c.id + '/')}">${esc(c.name)}</a></h2><span class="count">${list.length}</span><a class="board-more" href="${url('c/' + c.id + '/')}">게시판 보기</a></div>
-  <ol class="rows${list.length > HOME_LIMIT ? ' rows-limited' : ''}" id="rows-${c.id}">${list.map((t) => row(t, { showCat: false })).join('')}</ol>
-  ${list.length > HOME_LIMIT ? `<button type="button" class="more-btn" aria-expanded="false" aria-controls="rows-${c.id}" data-more="${esc(c.name)} ${list.length - HOME_LIMIT}개 더 보기">${esc(c.name)} ${list.length - HOME_LIMIT}개 더 보기</button>` : ''}
-</section>`;
-    })
-    .join('');
-  // 히어로 배경: 화제성 순 단색 로고 마크(public/marks, data/marks.json)가 위·아래 두 줄로 흐름.
-  // 마크는 한 번만 <symbol>로 정의하고 <use>로 재사용. 한 줄의 절반(=한 바퀴)이 넓은 화면보다 길도록
-  // 반복해 채운 뒤 통째로 한 번 더 이어 붙여 -50% 이동으로 끊김 없이 순환한다.
-  const marks = readJSON('data/marks.json');
-  const markTools = [];
-  const seenMark = new Set();
-  for (const t of byScore) {
-    const m = marks[t.id] || marks[t.logo];
-    if (!m || seenMark.has(m) || !fs.existsSync(path.join(ROOT, 'public/marks', m + '.svg'))) continue;
-    seenMark.add(m);
-    markTools.push({ t, m });
-  }
-  const sprite = markTools
-    .map(({ m }) => {
-      const svg = fs.readFileSync(path.join(ROOT, 'public/marks', m + '.svg'), 'utf8');
-      const viewBox = svg.match(/viewBox="([^"]+)"/)?.[1] || '0 0 24 24';
-      const inner = svg.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '').replace(/<title>[\s\S]*?<\/title>/, '');
-      return `<symbol id="mk-${m}" viewBox="${viewBox}">${inner}</symbol>`;
-    })
-    .join('');
-  const ITEM_W = 84; // CSS .mq-item 폭(마크 30 + 좌우 여백 27×2)
-  const MIN_HALF = 2600; // 한 바퀴 최소 폭(px) — 초광폭 화면에서도 빈 곳이 보이지 않게
-  const rowsOf = [markTools.filter((_, i) => i % 2 === 0), markTools.filter((_, i) => i % 2 === 1)].filter((r) => r.length);
-  const item = ({ t, m }, hidden) =>
-    `<a class="mq-item" href="${url('t/' + t.id + '/')}" title="${esc(t.platform)}"${hidden ? ' tabindex="-1" aria-hidden="true"' : ''}><svg aria-hidden="true"><use href="#mk-${m}"/></svg>${hidden ? '' : `<span class="sr-only">${esc(t.platform)}</span>`}</a>`;
-  const rowHtml = (list, i) => {
-    let half = [...list];
-    while (half.length * ITEM_W < MIN_HALF) half = half.concat(list);
-    const seconds = Math.round((half.length * ITEM_W) / 38); // 약 38px/s
-    return `<div class="mq-row mq-row-${i}"><div class="mq-track" style="--dur:${seconds}s">${half.map((x, j) => item(x, j >= list.length)).join('')}${half.map((x) => item(x, true)).join('')}</div></div>`;
-  };
-  const hero = `<section class="hero">
-  <svg class="mq-sprite" aria-hidden="true">${sprite}</svg>
-  <div class="hero-bg">${rowsOf.map(rowHtml).join('')}</div>
-  <div class="hero-fg wrap">
-    <p class="hero-kicker">무료 생성형 AI 종합 게시판</p>
-    <h1>${esc(config.tagline)}</h1>
-    <p class="muted">공식 서비스부터 Magnific(구 Freepik)·Krea·Higgsfield 같은 Wrapper 사이트까지, 무료 계정으로 무엇을 몇 개 만들 수 있는지 적어둡니다. 매일 커뮤니티와 공식 공지를 확인해 갱신합니다.</p>
-    <p class="stats"><span><b>${active.length}</b>개 서비스</span><span><b>${new Set(tools.flatMap((t) => t.models.map(modelKey))).size}</b>개 모델</span><span>업데이트 <b>${lastUpdate}</b></span></p>
-  </div>
-</section>`;
-  pages['index.html'] = layout({
-    path: '',
-    active: 'home',
-    jsonLd: ld.site(),
-    hero,
-    body: `
-${toolbar()}
-${pickPanel(tools, { esc, url })}
-${promos.length ? `<section class="panel panel-promo" data-browse><h2>진행 중인 무료 이벤트 <span class="count">${promos.length}</span></h2>${promoList(promos.slice(0, PROMO_LIMIT))}${promos.length > PROMO_LIMIT ? `<details class="promo-rest"><summary>이벤트 ${promos.length - PROMO_LIMIT}개 더 보기</summary>${promoList(promos.slice(PROMO_LIMIT))}</details>` : ''}</section>` : ''}
-${latest ? `<section class="panel" data-browse><h2>${latest.date} 변경 사항 <a class="panel-more" href="${url('updates/')}">전체 로그</a></h2>${latest.summary ? `<p class="muted">${esc(latest.summary)}</p>` : ''}${changeItems(latest, 8)}</section>` : ''}
-${articles.made.length ? `<section class="panel" data-browse><h2>안내 글 <a class="panel-more" href="${url('articles/')}">모두 보기</a></h2><ul class="model-chips" style="margin-top:0">${articles.made.map((a) => `<li><a href="${url(a.path)}">${esc(a.title)}</a></li>`).join('')}</ul></section>` : ''}
-${sections}`,
-  });
-}
-
-// 카테고리
-for (const c of categories) {
-  const list = sortTools(tools.filter((t) => t.category === c.id));
-  const meta = categoryMeta(c, list, lastUpdate);
-  const path = `c/${c.id}/`;
-  const modified = maxDate(list.map(toolModified));
-  const trail = [['홈', ''], [c.name, path]];
-  const article = articles.made.find((a) => a.category === c.id);
-  pages[`c/${c.id}/index.html`] = layout({
-    title: meta.title,
-    desc: meta.desc,
-    path,
-    modified,
-    jsonLd: [ld.page('CollectionPage', { path, name: meta.heading, desc: meta.desc, modified }), ld.crumbs(trail), ld.list(meta.heading, list)],
-    active: `c/${c.id}/`,
-    body: `<section class="intro intro-sm">${crumbs(trail)}<h1>${esc(meta.heading)} <span class="count">${list.length}</span></h1><p class="muted">${esc(c.desc)}${article ? ` · <a href="${url(article.path)}">${esc(article.title)} 안내 보기</a>` : ''}</p></section>
-${toolbar()}
-<section class="board" data-board><ol class="rows">${list.map((t) => row(t, { showCat: false })).join('')}</ol></section>`,
-  });
-}
-
-// 글 상세
+// ── 언어 ───────────────────────────────────────────────────────
+// 한국어는 '/', 나머지는 '/<lang>/'. 번역이 채워지지 않은 언어는 내보내지 않는다 (lib/i18n.mjs publishState).
+// 번역 중인 언어를 미리 보려면 I18N_PREVIEW=ja (여럿이면 쉼표)
+const preview = (process.env.I18N_PREVIEW || '').split(',').filter(Boolean);
+const i18nUnits = collectSources(ROOT);
+const langs = listLangs(ROOT)
+  .filter((l) => {
+    const { ok, why } = publishState(ROOT, l, i18nUnits);
+    if (!ok && why) console.warn(`언어 제외 ${l}: ${why}`);
+    return ok || preview.includes(l);
+  })
+  .map((l) => loadLang(ROOT, l));
+// 맞는 언어가 없는 방문자에게 보일 판: 영어가 있으면 영어
+const defaultLang = langs.find((l) => l.id === 'en') || langs[0];
+// 이미지·CSS·스크립트는 언어와 상관없이 한 벌만 둔다
+const isAsset = (p) => /\.(?!(?:xml|json|html)$)[a-z0-9]+$/i.test(p);
 const guides = loadGuides(ROOT);
 // 무료가 끝난 곳은 따라 해도 쓸 수 없으므로 가이드를 보이지 않는다. 다시 무료가 되면 도로 나온다
-for (const t of tools) if (t.status === 'ended') delete guides[t.id];
-// 모델 → 무료 사용처 (같은 카테고리, 무료 불가 항목 제외)
-const byModel = {};
-const modelLabel = (m) => m.replace(/\s*[\(（].*?[\)）]/g, '').trim();
-for (const t of tools) {
-  if (t.status === 'ended') continue;
-  for (const m of t.models) {
-    const { list } = (byModel[t.category + ':' + modelKey(m)] ||= { label: modelLabel(m), cat: t.category, list: [] });
-    if (!list.includes(t)) list.push(t);
-  }
-}
-const anchors = modelAnchors(byModel);
-const modelChip = (t, m) => {
-  const a = t.status !== 'ended' && anchors[t.category + ':' + modelKey(m)];
-  return `<li>${a ? `<a href="${url('models/')}#${a}" title="사이트별 무료 한도 비교">${esc(m)}</a>` : esc(m)}</li>`;
-};
+for (const t of baseTools) if (t.status === 'ended') delete guides[t.id];
 
-for (const t of tools) {
-  const c = catById[t.category];
-  const f = t.freeTier;
-  const facts = [
-    ['무료 한도', f.quota],
-    ['충전 주기', f.reset],
-    ['워터마크', f.watermark],
-    ['상업적 이용', f.commercialUse],
-    ['가입', f.signup],
-    ['한국 사용', f.korea],
-    ['제약·메모', f.notes],
-  ].filter(([, v]) => v);
-  const siblings = tools.filter((x) => x.logo === t.logo && x.id !== t.id);
-  const alsoFree = [];
-  for (const m of t.models) {
-    for (const x of byModel[t.category + ':' + modelKey(m)]?.list || []) if (x.id !== t.id && !alsoFree.includes(x)) alsoFree.push(x);
+// 한 언어의 페이지 전부
+function renderSite(L) {
+  const { t: tt, th, shortDate } = L;
+  const local = (p, l = L) => (isAsset(p) ? '' : l.prefix) + p.replace(/^\//, '');
+  const url = (p = '') => `${BASE}/${local(p)}`.replace(/\/+/g, '/');
+  const abs = (p = '', l = L) => SITE + local(p, l);
+  const site = { ...config, title: tt('site.title'), tagline: tt('site.tagline') };
+  const categories = baseCategories.map((c) => ({ ...c, name: tt(`cat.name.${c.id}`), desc: tt(`cat.about.${c.id}`) }));
+  const catById = Object.fromEntries(categories.map((c) => [c.id, c]));
+  const tools = baseTools.map((t) => L.tool(t));
+  const toolById = Object.fromEntries(tools.map((t) => [t.id, t]));
+  const changelog = baseChangelog.map((e) => L.entry(e));
+  const label = (group, k) => (L.has(`${group}.${k}`) ? th(`${group}.${k}`) : esc(k));
+  const ogImage = L.isSource || !fs.existsSync(path.join(ROOT, `public/og-${L.id}.png`)) ? 'og.png' : `og-${L.id}.png`;
+
+  const hotBadge = (t) => (t.isHot ? `<span class="hot" title="${th('badge.hot')}">🔥</span>` : '');
+  const hotSource = (s) => {
+    const n = s.match(/^해외 등 커뮤니티 (\d+)곳$/)?.[1];
+    return n ? th('hot.intl', { n: Number(n) }) : s === '디시인사이드' ? th('hot.dc') : esc(s);
+  };
+
+  function logo(t, size = 28) {
+    const f = logoMap[t.logo];
+    if (f) return `<img class="logo" src="${url('logos/' + f)}" alt="${th('logo.alt', { name: esc(t.platform) })}" width="${size}" height="${size}" loading="lazy">`;
+    return `<span class="logo logo-fallback" style="width:${size}px;height:${size}px" aria-hidden="true">${esc(t.platform.trim()[0] || '?')}</span>`;
   }
-  const meta = toolMeta(t, c);
-  const path = `t/${t.id}/`;
-  const modified = toolModified(t);
-  const trail = [['홈', ''], [c.name, `c/${c.id}/`], [t.platform, path]];
-  pages[`t/${t.id}/index.html`] = layout({
-    title: meta.title,
-    desc: meta.desc,
-    path,
-    modified,
-    jsonLd: [
-      ld.page('WebPage', { path, name: meta.title, desc: meta.desc, modified, lastReviewed: checkedDate(t), about: { '@type': 'Thing', name: t.platform, url: t.url } }),
-      ld.crumbs(trail),
-    ],
-    active: `c/${t.category}/`,
-    body: `<article class="post">
-  ${crumbs(trail)}
-  <header class="post-head">
-    ${logo(t, 44)}
-    <div>
-      <h1>${hotBadge(t)}${esc(t.platform)}</h1>
-      <p class="muted">${esc(t.vendor || '')}${t.vendor ? ' · ' : ''}<span class="tag tag-line">${ACCESS_LABEL[t.access] || esc(t.access)}</span>${t.status === 'ended' ? ' <span class="badge badge-end">무료 불가</span>' : t.status === 'limited' ? ' <span class="badge">제한적</span>' : ''} · <time datetime="${checkedDate(t)}" title="마지막 확인 ${checkedDate(t)} · 마지막 변경 ${t.updated}">확인 ${shortDate(checkedDate(t))}</time></p>
+
+  // 화면에 보이는 날짜는 마지막 확인일. '최신순' 정렬은 마지막 변경일(updated)을 그대로 쓴다
+  const checkedDate = (t) => t.lastVerified || t.updated;
+
+  // 이벤트 마감 표시: 날짜면 '~MM.DD', '소진 시까지' 같은 조건이면 그 문구, 불명이면 표시하지 않음
+  const promoUntil = (t) => {
+    const u = t.promo?.until || '';
+    if (/^\d{4}-\d{2}-\d{2}$/.test(u)) return tt('promo.until', { date: shortDate(u) });
+    return !u || /^불명/.test(original(t).promo.until) ? '' : u;
+  };
+
+  function flagData(t) {
+    const f = t.flags;
+    return [
+      t.access,
+      f.reset === 'daily' || f.reset === 'unlimited' ? 'daily' : '',
+      f.watermark === 'none' ? 'nowm' : '',
+      f.login ? '' : 'nologin',
+      f.commercial === true ? 'commercial' : '',
+      isPromoActive(t) ? 'promo' : '',
+    ].filter(Boolean).join(' ');
+  }
+
+  function row(t, { showCat = true } = {}) {
+    const f = t.flags;
+    const meta = [
+      showCat ? `<span class="tag">${esc(catById[t.category].name)}</span>` : '',
+      t.access !== 'official' ? `<span class="tag tag-line">${label('access', t.access)}</span>` : '',
+      L.has(`reset.${f.reset}`) ? `<span>${th(`reset.${f.reset}`)}</span>` : '',
+      L.has(`wm.${f.watermark}`) ? `<span>${th(`wm.${f.watermark}`)}</span>` : '',
+      !f.login ? `<span>${th('row.noLogin')}</span>` : '',
+      f.commercial === true ? `<span>${th('row.commercial')}</span>` : '',
+      `<span class="row-checked">${th('row.checked', { date: shortDate(checkedDate(t)) })}</span>`, // 좁은 화면용 (넓은 화면은 오른쪽 .row-date)
+    ].filter(Boolean).join('');
+    const badges = [
+      t.status === 'ended' ? `<span class="badge badge-end">${th('badge.ended')}</span>` : '',
+      t.status === 'limited' ? `<span class="badge">${th('badge.limited')}</span>` : '',
+      isPromoActive(t) ? `<span class="badge badge-promo">${th('badge.promo')}</span>` : '',
+      isNew(t) ? `<span class="badge badge-new">${th('badge.new')}</span>` : isUpdated(t) ? `<span class="badge">${th('badge.up')}</span>` : '',
+    ].join('');
+    const q = [t.platform, t.vendor, ...t.models, t.headline, ...t.tags, catById[t.category].name].join(' ').toLowerCase();
+    return `<li class="row${t.status === 'ended' ? ' is-ended' : ''}" data-flags="${flagData(t)}" data-q="${esc(q)}" data-score="${t.status === 'ended' ? -1 : t.rank.toFixed(3)}" data-updated="${t.updated}">
+    <a href="${url('t/' + t.id + '/')}">
+      ${logo(t)}
+      <div class="row-main">
+        <div class="row-title">${hotBadge(t)}<strong>${esc(t.platform)}</strong>${t.models.length ? `<span class="row-models">${esc(t.models.slice(0, 4).join(' · '))}${t.models.length > 4 ? th('row.moreModels', { n: t.models.length - 4 }) : ''}</span>` : ''}${badges}</div>
+        <div class="row-head">${esc(t.headline)}</div>
+        <div class="row-meta">${meta}</div>
+      </div>
+      <time class="row-date" datetime="${checkedDate(t)}" title="${th('row.dates', { checked: checkedDate(t), updated: t.updated })}">${th('row.checked', { date: shortDate(checkedDate(t)) })}</time>
+    </a>
+  </li>`;
+  }
+
+  const toolbar = () => `<div class="toolbar" role="search">
+    <div class="searchbar"><input id="q" type="search" placeholder="${th('search.placeholder')}" autocomplete="off" aria-label="${th('search.label')}"></div>
+    <div class="chips" role="group" aria-label="${th('filter.label')}">
+      <button type="button" class="chip" data-f="official">${th('filter.official')}</button>
+      <button type="button" class="chip" data-f="wrapper">${th('filter.wrapper')}</button>
+      <button type="button" class="chip" data-f="daily">${th('filter.daily')}</button>
+      <button type="button" class="chip" data-f="nowm">${th('filter.nowm')}</button>
+      <button type="button" class="chip" data-f="nologin">${th('filter.nologin')}</button>
+      <button type="button" class="chip" data-f="commercial">${th('filter.commercial')}</button>
+      <button type="button" class="chip" data-f="promo">${th('filter.promo')}</button>
     </div>
+    <div class="sortbar">
+      <div class="seg" role="group" aria-label="${th('sort.label')}">
+        <button type="button" data-sort="hot" aria-pressed="true">${th('sort.hot')}</button>
+        <button type="button" data-sort="new" aria-pressed="false" title="${th('sort.newTitle')}">${th('sort.new')}</button>
+      </div>
+      <span class="hot-note">${th('hot.note', { sources: (hotData.sources || []).map(hotSource).join('·') })}${hotData.updated ? ` · ${th('hot.asOf', { date: hotData.updated })}` : ''}</span>
+    </div>
+  </div>
+  <p class="empty" id="empty" hidden>${th('sort.empty')}</p>`;
+
+  // 새 페이지들(scripts/pages/)과 함께 쓰는 도구
+  const ld = createLd({ config: site, abs, lang: L.html, ogImage });
+  const crumbs = (trail) => `<nav class="crumbs" aria-label="${th('nav.crumbs')}">${trail
+    .map(([n, p], i) => (i < trail.length - 1 ? `<a href="${url(p)}">${esc(n)}</a><span aria-hidden="true">/</span>` : `<span aria-current="page">${esc(n)}</span>`))
+    .join('')}</nav>`;
+
+  // 같은 페이지의 다른 언어. 404 는 한 벌뿐이라 각 언어의 홈으로 보낸다
+  const pageUrl = (p, l) => `${BASE}/${l.prefix}${p === '404.html' ? '' : p}`;
+  const alternates = (p) =>
+    langs.length < 2 || p === '404.html'
+      ? ''
+      : [...langs.map((l) => [l.hreflang, l]), ['x-default', defaultLang]].map(([code, l]) => `\n<link rel="alternate" hreflang="${code}" href="${abs(p, l)}">`).join('');
+  const langMenu = (p) =>
+    langs.length < 2
+      ? ''
+      : `<details class="lang-menu"><summary aria-label="${th('nav.language')}" title="${th('nav.language')}"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9S14.600 18.500 12 21c-2.600-2.500-3.900-5.500-3.900-9S9.400 5.500 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>${L.id.toUpperCase()}</span></summary><ul>${langs
+          .map((l) => `<li><a href="${pageUrl(p, l)}" lang="${l.html}" hreflang="${l.hreflang}"${l === L ? ' aria-current="true"' : ''}>${esc(l.name)}</a></li>`)
+          .join('')}</ul></details>`;
+
+  function layout({ title, desc, path: p, body, active = '', hero = '', modified, jsonLd, css }) {
+    lastmod[local(p)] = modified || lastUpdate;
+    const fullTitle = title ? `${title} · ${site.title}` : tt('site.fullTitle', { site: site.title });
+    const nav = [
+      ['', tt('nav.all')],
+      ...categories.map((c) => [`c/${c.id}/`, c.name]),
+    ];
+    return `<!doctype html>
+  <html lang="${L.html}">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>${esc(fullTitle)}</title>
+  <meta name="description" content="${esc(desc || site.tagline)}">
+  <link rel="canonical" href="${abs(p)}">${alternates(p)}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="${esc(site.title)}">
+  <meta property="og:title" content="${esc(fullTitle)}">
+  <meta property="og:description" content="${esc(desc || site.tagline)}">
+  <meta property="og:url" content="${abs(p)}">
+  <meta property="og:locale" content="${L.og}">
+  <meta property="og:image" content="${abs(ogImage)}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="${th('site.ogAlt', { site: esc(site.title) })}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${esc(fullTitle)}">
+  <meta name="twitter:description" content="${esc(desc || site.tagline)}">
+  <meta name="twitter:image" content="${abs(ogImage)}">
+  <script>try{var m=localStorage.getItem('theme');if(m==='light'||m==='dark')document.documentElement.dataset.theme=m}catch(e){}document.documentElement.classList.add('js')</script>
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="${url('favicon.svg')}" type="image/svg+xml">
+  <link rel="icon" href="${url('icon-512.png')}" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="${url('apple-touch-icon.png')}">
+  <link rel="alternate" type="application/rss+xml" title="${th('rss.daily', { site: esc(site.title) })}" href="${url('feed.xml')}">
+  <link rel="alternate" type="application/rss+xml" title="${th('rss.weekly', { site: esc(site.title) })}" href="${url('weekly.xml')}">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="${url('style.css')}">
+  ${css ? `<link rel="stylesheet" href="${url('pages.css')}">\n` : ''}${jsonLdTag(jsonLd)}
+  </head>
+  <body>
+  <header class="site-head">
+    <div class="wrap head-top">
+      <a class="brand" href="${url()}"><span class="brand-dot" aria-hidden="true"></span>${esc(site.title)}</a>
+      <nav class="head-links">
+        <a href="${url('pick/')}"${active === 'pick' ? ' aria-current="page"' : ''}>${th('nav.pick')}</a>
+        <a href="${url('models/')}"${active === 'models' ? ' aria-current="page"' : ''}>${th('nav.models')}</a>
+        <a href="${url('updates/')}"${active === 'updates' ? ' aria-current="page"' : ''}>${th('nav.updates')}</a>
+        <a href="${url('board/')}"${active === 'board' ? ' aria-current="page"' : ''}>${th('nav.board')}<span class="head-wide">${th('nav.boardWide')}</span></a>
+        ${langMenu(p)}
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="${th('nav.themeAria')}" title="${th('nav.theme')}">
+          <svg class="i-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </nav>
+    </div>
+    <nav class="wrap cat-nav" aria-label="${th('nav.categories')}">
+      ${nav.map(([h, n]) => `<a href="${url(h)}"${active === (h || 'home') ? ' aria-current="page"' : ''}>${esc(n)}</a>`).join('')}
+    </nav>
   </header>
-  ${t.models.length ? `<ul class="model-chips">${t.models.map((m) => modelChip(t, m)).join('')}</ul>` : ''}
-  <p class="headline">${esc(t.headline)}</p>
-  ${isPromoActive(t) ? `<div class="promo-box"><b>이벤트</b> ${esc(t.promo.text)}${promoUntil(t) ? ` <span class="muted">(${esc(promoUntil(t))})</span>` : ''}</div>` : ''}
-  ${endNoticeHtml(t, today, esc)}
-  <dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
-  <p><a class="cta" href="${safeHref(t.url)}" target="_blank" rel="noopener">${esc(t.platform)} 바로가기 ↗</a></p>
-  <h2>소개</h2>
-  <p>${esc(t.description)}</p>
-  ${t.howTo.length ? `<h2>사용 방법</h2><ol class="steps">${t.howTo.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>` : ''}
-  ${guideHtml(guides[t.id], { esc, url })}
-  ${alsoFree.length ? `<h2>같은 모델을 무료로 쓸 수 있는 다른 곳</h2><ol class="rows rows-compact">${sortTools(alsoFree).map((x) => row(x)).join('')}</ol>` : ''}
-  ${siblings.length ? `<h2>${esc(t.platform)}의 다른 무료 기능</h2><ol class="rows rows-compact">${siblings.map((x) => row(x)).join('')}</ol>` : ''}
-  ${t.sources.length ? `<h2>출처</h2><ul class="sources">${t.sources
-      .map((s) => `<li><span class="stype">${s.type === 'official' ? '공식' : s.type === 'community' ? '커뮤니티' : '뉴스'}</span><a href="${safeHref(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.title || s.url)}</a>${s.date ? `<span class="muted"> · ${esc(s.date)}</span>` : ''}</li>`)
-      .join('')}</ul>` : ''}
-  <p class="verify">${t.status !== 'ended' ? `${t.isHot ? '🔥 ' : ''}화제성: 최근 30일 커뮤니티 언급 약 ${(t.hot.dc + t.hot.hn + t.hot.intl).toLocaleString('ko-KR')}건 (디시 ${t.hot.dc.toLocaleString('ko-KR')} · HN ${t.hot.hn.toLocaleString('ko-KR')} · 해외 등 커뮤니티 ${t.hot.intl.toLocaleString('ko-KR')})<br>` : ''}마지막 확인 ${esc(checkedDate(t))} · 마지막 변경 ${esc(t.updated)} · 신뢰도 <span class="conf conf-${esc(t.confidence)}">${CONF_LABEL[t.confidence] || esc(t.confidence)}</span> · 등록 ${esc(t.added)}<br>무료 조건은 예고 없이 바뀝니다. 틀리거나 바뀐 정보는 아래 댓글로 알려주세요.</p>
-  <section class="comments"><h2>댓글 · 사용 후기</h2>${comments('tool:' + t.id)}</section>
-</article>`,
+  ${hero}
+  <main class="wrap">
+  ${body}
+  </main>
+  <footer class="wrap site-foot">
+    <p><a href="${url('articles/')}">${th('foot.articles')}</a> · <a href="${url('weekly/')}">${th('foot.weekly')}</a> · <a href="${url('ending/')}">${th('foot.ending')}</a></p>
+    <p>${esc(site.title)} · ${th('foot.updated', { date: lastUpdate })} · ${th('foot.disclaimer')}</p>${L.isSource ? '' : `
+    <p>${th('foot.translated')} <a href="${pageUrl(p, langs[0])}" lang="ko" hreflang="ko">${th('foot.original')}</a></p>`}
+    <p>${th('foot.trademarks')} · <a href="${url('feed.xml')}">RSS</a> · <a href="${url('data.json')}">JSON</a> · <a href="https://github.com/${config.repo}">GitHub</a></p>
+  </footer>
+  <script src="${url('app.js')}" defer></script>
+  </body>
+  </html>`;
+  }
+
+  function comments(term) {
+    const g = config.giscus;
+    if (!g.repoId || !g.categoryId) {
+      return `<p class="muted">${th('comments.pending', { link: `<a href="https://github.com/${config.repo}/discussions">${th('comments.pendingLink')}</a>` })}</p>`;
+    }
+    // giscus 스크립트는 app.js가 현재 테마(라이트/다크)에 맞춰 삽입
+    return `<div class="giscus-slot"
+    data-repo="${esc(config.repo)}" data-repo-id="${esc(g.repoId)}"
+    data-category="${esc(g.category)}" data-category-id="${esc(g.categoryId)}"
+    data-mapping="specific" data-term="${esc(term)}" data-strict="1"
+    data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
+    data-lang="${L.giscus}" data-loading="lazy"></div>`;
+  }
+
+  function changeItems(entry, limit = Infinity) {
+    const items = entry.items.slice(0, limit);
+    return `<ul class="changes">${items
+      .map((it) => {
+        const t = toolById[it.id];
+        const type = `<span class="ctype ctype-${esc(it.type)}">${label('type', it.type)}</span>`;
+        const text = t ? `<a href="${url('t/' + t.id + '/')}">${esc(it.text)}</a>` : esc(it.text);
+        return `<li>${type}${text}</li>`;
+      })
+      .join('')}${entry.items.length > limit ? `<li class="more"><a href="${url('updates/')}">${th('home.changesMore', { n: entry.items.length - limit })}</a></li>` : ''}</ul>`;
+  }
+
+  // ── 페이지 ─────────────────────────────────────────────────────
+  const pages = {};
+  const pageHelpers = { esc, url, abs, logo, crumbs, ld, config: site, L, tt, th };
+  const articles = articlePages({ tools, categories, sortTools, isPromoActive, lastUpdate, h: pageHelpers });
+  const weekly = weeklyPages({ changelog, tools, today, h: pageHelpers });
+  for (const [rel, p] of Object.entries({
+    ...articles.pages,
+    ...weekly.pages,
+    ...endingPage({ tools, categories, changelog, today, sortTools, eligible, h: pageHelpers }),
+  })) pages[rel] = layout(p);
+
+  // 홈: 카테고리마다 HOME_LIMIT개, 이벤트는 PROMO_LIMIT개만 펼친다. 나머지도 HTML에는 모두 들어 있다(검색·필터·SEO)
+  const HOME_LIMIT = 10; // style.css 의 .rows-limited 규칙과 같은 값
+  const PROMO_LIMIT = 3;
+  {
+    const promoList = (list) =>
+      `<ul class="promo-list">${list
+        .map((t) => `<li><a href="${url('t/' + t.id + '/')}">${logo(t, 18)}<b>${esc(t.platform)}</b><span>${esc(t.promo.text)}</span>${promoUntil(t) ? `<time>${esc(promoUntil(t))}</time>` : ''}</a></li>`)
+        .join('')}</ul>`;
+    const promos = sortTools(tools.filter(isPromoActive));
+    const latest = changelog[0];
+    const active = tools.filter((t) => t.status !== 'ended');
+    const sections = categories
+      .map((c) => {
+        const list = sortTools(tools.filter((t) => t.category === c.id));
+        if (!list.length) return '';
+        return `<section class="board" data-board>
+    <div class="board-head"><h2><a href="${url('c/' + c.id + '/')}">${esc(c.name)}</a></h2><span class="count">${list.length}</span><a class="board-more" href="${url('c/' + c.id + '/')}">${th('home.boardMore')}</a></div>
+    <ol class="rows${list.length > HOME_LIMIT ? ' rows-limited' : ''}" id="rows-${c.id}">${list.map((t) => row(t, { showCat: false })).join('')}</ol>
+    ${list.length > HOME_LIMIT ? `<button type="button" class="more-btn" aria-expanded="false" aria-controls="rows-${c.id}" data-less="${th('home.less')}" data-more="${th('home.more', { cat: esc(c.name), n: list.length - HOME_LIMIT })}">${th('home.more', { cat: esc(c.name), n: list.length - HOME_LIMIT })}</button>` : ''}
+  </section>`;
+      })
+      .join('');
+    // 히어로 배경: 화제성 순 단색 로고 마크(public/marks, data/marks.json)가 위·아래 두 줄로 흐름.
+    // 마크는 한 번만 <symbol>로 정의하고 <use>로 재사용. 한 줄의 절반(=한 바퀴)이 넓은 화면보다 길도록
+    // 반복해 채운 뒤 통째로 한 번 더 이어 붙여 -50% 이동으로 끊김 없이 순환한다.
+    const marks = readJSON('data/marks.json');
+    const markTools = [];
+    const seenMark = new Set();
+    for (const { id } of byScore) {
+      const t = toolById[id];
+      const m = marks[t.id] || marks[t.logo];
+      if (!m || seenMark.has(m) || !fs.existsSync(path.join(ROOT, 'public/marks', m + '.svg'))) continue;
+      seenMark.add(m);
+      markTools.push({ t, m });
+    }
+    const sprite = markTools
+      .map(({ m }) => {
+        const svg = fs.readFileSync(path.join(ROOT, 'public/marks', m + '.svg'), 'utf8');
+        const viewBox = svg.match(/viewBox="([^"]+)"/)?.[1] || '0 0 24 24';
+        const inner = svg.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '').replace(/<title>[\s\S]*?<\/title>/, '');
+        return `<symbol id="mk-${m}" viewBox="${viewBox}">${inner}</symbol>`;
+      })
+      .join('');
+    const ITEM_W = 84; // CSS .mq-item 폭(마크 30 + 좌우 여백 27×2)
+    const MIN_HALF = 2600; // 한 바퀴 최소 폭(px) — 초광폭 화면에서도 빈 곳이 보이지 않게
+    const rowsOf = [markTools.filter((_, i) => i % 2 === 0), markTools.filter((_, i) => i % 2 === 1)].filter((r) => r.length);
+    const item = ({ t, m }, hidden) =>
+      `<a class="mq-item" href="${url('t/' + t.id + '/')}" title="${esc(t.platform)}"${hidden ? ' tabindex="-1" aria-hidden="true"' : ''}><svg aria-hidden="true"><use href="#mk-${m}"/></svg>${hidden ? '' : `<span class="sr-only">${esc(t.platform)}</span>`}</a>`;
+    const rowHtml = (list, i) => {
+      let half = [...list];
+      while (half.length * ITEM_W < MIN_HALF) half = half.concat(list);
+      const seconds = Math.round((half.length * ITEM_W) / 38); // 약 38px/s
+      return `<div class="mq-row mq-row-${i}"><div class="mq-track" style="--dur:${seconds}s">${half.map((x, j) => item(x, j >= list.length)).join('')}${half.map((x) => item(x, true)).join('')}</div></div>`;
+    };
+    const hero = `<section class="hero">
+    <svg class="mq-sprite" aria-hidden="true">${sprite}</svg>
+    <div class="hero-bg">${rowsOf.map(rowHtml).join('')}</div>
+    <div class="hero-fg wrap">
+      <p class="hero-kicker">${th('site.kicker')}</p>
+      <h1>${esc(site.tagline)}</h1>
+      <p class="muted">${th('site.intro')}</p>
+      <p class="stats"><span>${th('stats.tools', { n: active.length })}</span><span>${th('stats.models', { n: new Set(baseTools.flatMap((t) => t.models.map(modelKey))).size })}</span><span>${th('stats.updated', { date: lastUpdate })}</span></p>
+    </div>
+  </section>`;
+    pages['index.html'] = layout({
+      path: '',
+      active: 'home',
+      jsonLd: ld.site(),
+      hero,
+      body: `
+  ${toolbar()}
+  ${pickPanel(tools, pageHelpers)}
+  ${promos.length ? `<section class="panel panel-promo" data-browse><h2>${th('home.promos')} <span class="count">${promos.length}</span></h2>${promoList(promos.slice(0, PROMO_LIMIT))}${promos.length > PROMO_LIMIT ? `<details class="promo-rest"><summary>${th('home.promosMore', { n: promos.length - PROMO_LIMIT })}</summary>${promoList(promos.slice(PROMO_LIMIT))}</details>` : ''}</section>` : ''}
+  ${latest ? `<section class="panel" data-browse><h2>${th('home.changes', { date: latest.date })} <a class="panel-more" href="${url('updates/')}">${th('home.changesAll')}</a></h2>${latest.summary ? `<p class="muted">${esc(latest.summary)}</p>` : ''}${changeItems(latest, 8)}</section>` : ''}
+  ${articles.made.length ? `<section class="panel" data-browse><h2>${th('home.articles')} <a class="panel-more" href="${url('articles/')}">${th('home.articlesAll')}</a></h2><ul class="model-chips" style="margin-top:0">${articles.made.map((a) => `<li><a href="${url(a.path)}">${esc(a.title)}</a></li>`).join('')}</ul></section>` : ''}
+  ${sections}`,
+    });
+  }
+
+  // 카테고리
+  for (const c of categories) {
+    const list = sortTools(tools.filter((t) => t.category === c.id));
+    const meta = categoryMeta(c, list, lastUpdate, L);
+    const path = `c/${c.id}/`;
+    const modified = maxDate(list.map(toolModified));
+    const trail = [[tt('nav.home'), ''], [c.name, path]];
+    const article = articles.made.find((a) => a.category === c.id);
+    pages[`c/${c.id}/index.html`] = layout({
+      title: meta.title,
+      desc: meta.desc,
+      path,
+      modified,
+      jsonLd: [ld.page('CollectionPage', { path, name: meta.heading, desc: meta.desc, modified }), ld.crumbs(trail), ld.list(meta.heading, list)],
+      active: `c/${c.id}/`,
+      body: `<section class="intro intro-sm">${crumbs(trail)}<h1>${esc(meta.heading)} <span class="count">${list.length}</span></h1><p class="muted">${esc(c.desc)}${article ? ` · <a href="${url(article.path)}">${th('cat.article', { title: esc(article.title) })}</a>` : ''}</p></section>
+  ${toolbar()}
+  <section class="board" data-board><ol class="rows">${list.map((t) => row(t, { showCat: false })).join('')}</ol></section>`,
+    });
+  }
+
+  // 글 상세
+  // 모델 → 무료 사용처 (같은 카테고리, 무료 불가 항목 제외)
+  const byModel = {};
+  const modelLabel = (m) => m.replace(/\s*[\(（].*?[\)）]/g, '').trim();
+  for (const t of tools) {
+    if (t.status === 'ended') continue;
+    original(t).models.forEach((m, i) => {
+      const { list } = (byModel[t.category + ':' + modelKey(m)] ||= { label: modelLabel(t.models[i]), koLabel: modelLabel(m), cat: t.category, list: [] });
+      if (!list.includes(t)) list.push(t);
+    });
+  }
+  const anchors = modelAnchors(byModel);
+  const modelChip = (t, m, i) => {
+    const a = t.status !== 'ended' && anchors[t.category + ':' + modelKey(original(t).models[i])];
+    return `<li>${a ? `<a href="${url('models/')}#${a}" title="${th('tool.compare')}">${esc(m)}</a>` : esc(m)}</li>`;
+  };
+
+  for (const t of tools) {
+    const c = catById[t.category];
+    const f = t.freeTier;
+    const facts = [
+      [th('tool.quota'), f.quota],
+      [th('tool.reset'), f.reset],
+      [th('tool.watermark'), f.watermark],
+      [th('tool.commercialUse'), f.commercialUse],
+      [th('tool.signup'), f.signup],
+      [th('tool.korea'), f.korea],
+      [th('tool.notes'), f.notes],
+    ].filter(([, v]) => v);
+    const siblings = tools.filter((x) => x.logo === t.logo && x.id !== t.id);
+    const alsoFree = [];
+    for (const m of original(t).models) {
+      for (const x of byModel[t.category + ':' + modelKey(m)]?.list || []) if (x.id !== t.id && !alsoFree.includes(x)) alsoFree.push(x);
+    }
+    const meta = toolMeta(t, c, L);
+    const path = `t/${t.id}/`;
+    const modified = toolModified(t);
+    const trail = [[tt('nav.home'), ''], [c.name, `c/${c.id}/`], [t.platform, path]];
+    pages[`t/${t.id}/index.html`] = layout({
+      title: meta.title,
+      desc: meta.desc,
+      path,
+      modified,
+      jsonLd: [
+        ld.page('WebPage', { path, name: meta.title, desc: meta.desc, modified, lastReviewed: checkedDate(t), about: { '@type': 'Thing', name: t.platform, url: t.url } }),
+        ld.crumbs(trail),
+      ],
+      active: `c/${t.category}/`,
+      body: `<article class="post">
+    ${crumbs(trail)}
+    <header class="post-head">
+      ${logo(t, 44)}
+      <div>
+        <h1>${hotBadge(t)}${esc(t.platform)}</h1>
+        <p class="muted">${esc(t.vendor || '')}${t.vendor ? ' · ' : ''}<span class="tag tag-line">${label('access', t.access)}</span>${t.status === 'ended' ? ` <span class="badge badge-end">${th('badge.ended')}</span>` : t.status === 'limited' ? ` <span class="badge">${th('badge.limited')}</span>` : ''} · <time datetime="${checkedDate(t)}" title="${th('row.dates', { checked: checkedDate(t), updated: t.updated })}">${th('row.checked', { date: shortDate(checkedDate(t)) })}</time></p>
+      </div>
+    </header>
+    ${t.models.length ? `<ul class="model-chips">${t.models.map((m, i) => modelChip(t, m, i)).join('')}</ul>` : ''}
+    <p class="headline">${esc(t.headline)}</p>
+    ${isPromoActive(t) ? `<div class="promo-box"><b>${th('tool.promo')}</b> ${esc(t.promo.text)}${promoUntil(t) ? ` <span class="muted">(${esc(promoUntil(t))})</span>` : ''}</div>` : ''}
+    ${endNoticeHtml(t, today, pageHelpers)}
+    <dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+    <p><a class="cta" href="${safeHref(t.url)}" target="_blank" rel="noopener">${th('tool.go', { name: esc(t.platform) })}</a></p>
+    <h2>${th('tool.about')}</h2>
+    <p>${esc(t.description)}</p>
+    ${t.howTo.length ? `<h2>${th('tool.howTo')}</h2><ol class="steps">${t.howTo.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>` : ''}
+    ${guideHtml(guides[t.id], pageHelpers)}
+    ${alsoFree.length ? `<h2>${th('tool.alsoFree')}</h2><ol class="rows rows-compact">${sortTools(alsoFree).map((x) => row(x)).join('')}</ol>` : ''}
+    ${siblings.length ? `<h2>${th('tool.siblings', { name: esc(t.platform) })}</h2><ol class="rows rows-compact">${siblings.map((x) => row(x)).join('')}</ol>` : ''}
+    ${t.sources.length ? `<h2>${th('tool.sources')}</h2><ul class="sources">${t.sources
+        .map((s) => `<li><span class="stype">${th(`tool.src.${['official', 'community'].includes(s.type) ? s.type : 'news'}`)}</span><a href="${safeHref(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.title || s.url)}</a>${s.date ? `<span class="muted"> · ${esc(s.date)}</span>` : ''}</li>`)
+        .join('')}</ul>` : ''}
+    <p class="verify">${t.status !== 'ended' ? `${t.isHot ? '🔥 ' : ''}${th('tool.hot', { total: t.hot.dc + t.hot.hn + t.hot.intl, dc: t.hot.dc, hn: t.hot.hn, intl: t.hot.intl })}<br>` : ''}${th('row.dates', { checked: esc(checkedDate(t)), updated: esc(t.updated) })} · ${th('tool.confidence')} <span class="conf conf-${esc(t.confidence)}">${label('conf', t.confidence)}</span> · ${th('tool.added', { date: esc(t.added) })}<br>${t.missing ? `${th('tool.partial')} ` : ''}${th('tool.report')}</p>
+    <section class="comments"><h2>${th('tool.comments')}</h2>${comments('tool:' + t.id)}</section>
+  </article>`,
+    });
+  }
+
+  // 모델별 비교표 · 하려는 일로 고르기
+  pages['models/index.html'] = layout({
+    title: tt('models.title'),
+    desc: tt('models.desc'),
+    path: 'models/',
+    active: 'models',
+    body: modelsPage({ tools, byModel, anchors, categories, sortTools, h: pageHelpers }),
   });
+  pages['pick/index.html'] = layout({
+    title: tt('pick.metaTitle'),
+    desc: tt('pick.metaDesc'),
+    path: 'pick/',
+    active: 'pick',
+    body: pickPage(sortTools(tools), categories, { ...pageHelpers, catById }),
+  });
+
+  // 업데이트 로그
+  pages['updates/index.html'] = layout({
+    title: tt('updates.title'),
+    desc: tt('updates.desc'),
+    path: 'updates/',
+    active: 'updates',
+    body: `<section class="intro intro-sm"><h1>${th('updates.title')}</h1><p class="muted">${th('updates.intro')} <a href="${url('weekly/')}">${th('foot.weekly')}</a> · <a href="${url('ending/')}">${th('foot.ending')}</a> · <a href="${url('feed.xml')}">${th('updates.rss')}</a></p></section>
+  ${changelog.map((e) => `<section class="log" id="d${e.date}"><h2><a href="#d${e.date}">${e.date}</a></h2>${e.summary ? `<p class="muted">${esc(e.summary)}</p>` : ''}${changeItems(e)}</section>`).join('')}`,
+  });
+
+  // 제보·질문 게시판
+  pages['board/index.html'] = layout({
+    title: tt('board.metaTitle'),
+    desc: tt('board.desc'),
+    path: 'board/',
+    active: 'board',
+    body: `<section class="intro intro-sm"><h1>${th('board.title')}</h1><p class="muted">${th('board.intro')}</p></section>
+  <section class="comments">${comments('board:general')}</section>
+  <p class="muted">${th('board.more', { link: `<a href="https://github.com/${config.repo}/discussions">${th('board.moreLink')}</a>` })}</p>`,
+  });
+
+  // 없는 주소는 어느 언어에서 왔든 이 한 장이 나온다 (GitHub Pages 는 최상위 404.html 만 쓴다)
+  if (L.isSource)
+    pages['404.html'] = layout({
+      title: tt('404.title'),
+      path: '404.html',
+      body: `<section class="intro"><h1>${th('404.heading')}</h1><p><a href="${url()}">${th('404.home')}</a></p>${langs
+        .filter((l) => l !== L)
+        .map((l) => `<p lang="${l.html}">${l.th('404.heading')} <a href="${pageUrl('', l)}">${l.th('404.home')}</a></p>`)
+        .join('')}</section>`,
+    });
+
+  // RSS
+  const feed = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>${esc(site.title)}</title><link>${abs()}</link><description>${esc(site.tagline)}</description><language>${L.html}</language>
+${changelog
+  .slice(0, 30)
+  .map(
+    (e) => `<item><title>${th('rss.item', { date: e.date })}${e.summary ? ' — ' + esc(e.summary) : ''}</title><link>${abs('updates/#d' + e.date)}</link><guid isPermaLink="false">update-${L.prefix}${e.date}</guid><pubDate>${new Date(e.date + 'T09:00:00+09:00').toUTCString()}</pubDate><description>${esc(
+      e.items.map((i) => `[${L.has(`type.${i.type}`) ? tt(`type.${i.type}`) : i.type}] ${i.text}`).join('\n')
+    )}</description></item>`
+  )
+  .join('\n')}
+</channel></rss>`;
+
+  const files = Object.fromEntries(Object.entries(pages).map(([rel, html]) => [L.prefix + rel, html]));
+  files[`${L.prefix}feed.xml`] = feed;
+  files[`${L.prefix}weekly.xml`] = weekly.feed;
+  // ko·missing 은 화면을 만들 때만 쓰는 값이라 뺀다
+  files[`${L.prefix}data.json`] = JSON.stringify({ updated: lastUpdate, categories, tools: sortTools(tools).map(({ ko, missing, ...t }) => t) }, null, 1);
+  return files;
 }
-
-// 모델별 비교표 · 하려는 일로 고르기
-pages['models/index.html'] = layout({
-  title: '모델별 무료 한도 비교',
-  desc: 'Nano Banana, Veo, Seedance 등 같은 모델을 무료로 쓸 수 있는 사이트와 무료 한도 비교표',
-  path: 'models/',
-  active: 'models',
-  body: modelsPage({ tools, byModel, anchors, categories, sortTools, esc, url, logo, shortDate }),
-});
-pages['pick/index.html'] = layout({
-  title: '하려는 일로 무료 AI 고르기',
-  desc: '워터마크 없는 영상, 로그인 없는 이미지, 상업 이용 가능한 음악 등 하려는 일에 맞는 무료 AI 찾기',
-  path: 'pick/',
-  active: 'pick',
-  body: pickPage(sortTools(tools), categories, { esc, url, logo, catById }),
-});
-
-// 업데이트 로그
-pages['updates/index.html'] = layout({
-  title: '업데이트 로그',
-  desc: '무료 AI 정보 변경 기록',
-  path: 'updates/',
-  active: 'updates',
-  body: `<section class="intro intro-sm"><h1>업데이트 로그</h1><p class="muted">매일 확인한 변경 사항입니다. <a href="${url('weekly/')}">주간 요약</a> · <a href="${url('ending/')}">무료 종료 안내</a> · <a href="${url('feed.xml')}">RSS로 구독</a></p></section>
-${changelog.map((e) => `<section class="log" id="d${e.date}"><h2><a href="#d${e.date}">${e.date}</a></h2>${e.summary ? `<p class="muted">${esc(e.summary)}</p>` : ''}${changeItems(e)}</section>`).join('')}`,
-});
-
-// 제보·질문 게시판
-pages['board/index.html'] = layout({
-  title: '제보·질문 게시판',
-  desc: '새로운 무료 AI 제보, 질문, 자유 이야기',
-  path: 'board/',
-  active: 'board',
-  body: `<section class="intro intro-sm"><h1>제보·질문</h1><p class="muted">새로 발견한 무료 AI, 바뀐 한도, 끝난 이벤트를 알려주세요. 다음 업데이트 때 확인해서 반영합니다. 각 서비스 글 하단에도 댓글을 달 수 있습니다.</p></section>
-<section class="comments">${comments('board:general')}</section>
-<p class="muted">더 긴 이야기는 <a href="https://github.com/${config.repo}/discussions">GitHub 토론 게시판</a>에서.</p>`,
-});
-
-pages['404.html'] = layout({
-  title: '페이지 없음',
-  path: '404.html',
-  body: `<section class="intro"><h1>페이지를 찾을 수 없습니다.</h1><p><a href="${url()}">홈으로</a></p></section>`,
-});
 
 // ── 출력 ───────────────────────────────────────────────────────
 fs.rmSync(DIST, { recursive: true, force: true });
@@ -578,33 +650,12 @@ const write = (rel, content) => {
   fs.mkdirSync(path.dirname(p), { recursive: true });
   fs.writeFileSync(p, content);
 };
-for (const [rel, html] of Object.entries(pages)) write(rel, html);
+const pages = Object.assign({}, ...langs.map(renderSite));
+for (const [rel, content] of Object.entries(pages)) write(rel, content);
 
 // 정적 파일
 fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true });
 for (const f of fs.readdirSync(path.join(ROOT, 'src'))) fs.copyFileSync(path.join(ROOT, 'src', f), path.join(DIST, f));
-
-// data.json
-write('data.json', JSON.stringify({ updated: lastUpdate, categories, tools: sortTools(tools) }, null, 1));
-
-// RSS
-write(
-  'feed.xml',
-  `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel>
-<title>${esc(config.title)}</title><link>${abs()}</link><description>${esc(config.tagline)}</description><language>ko</language>
-${changelog
-  .slice(0, 30)
-  .map(
-    (e) => `<item><title>${e.date} 업데이트${e.summary ? ' — ' + esc(e.summary) : ''}</title><link>${abs('updates/#d' + e.date)}</link><guid isPermaLink="false">update-${e.date}</guid><pubDate>${new Date(e.date + 'T09:00:00+09:00').toUTCString()}</pubDate><description>${esc(
-      e.items.map((i) => `[${TYPE_LABEL[i.type] || i.type}] ${i.text}`).join('\n')
-    )}</description></item>`
-  )
-  .join('\n')}
-</channel></rss>`
-);
-
-write('weekly.xml', weekly.feed);
 
 // sitemap / robots
 write(
@@ -612,16 +663,16 @@ write(
   `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${Object.keys(pages)
-  .filter((p) => p !== '404.html')
+  .filter((p) => p.endsWith('index.html'))
   .map((p) => p.replace(/index\.html$/, ''))
-  .map((p) => `<url><loc>${abs(p)}</loc><lastmod>${lastmod[p]}</lastmod></url>`)
+  .map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${lastmod[p]}</lastmod></url>`)
   .join('\n')}
 </urlset>`
 );
-write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${abs('sitemap.xml')}\n`);
+write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`);
 write('.nojekyll', '');
 
-console.log(`클릭 가이드: ${tools.filter((t) => guides[t.id]).length}/${tools.length}개`);
-const missingLogos = [...new Set(tools.filter((t) => !logoMap[t.logo]).map((t) => t.logo))];
-console.log(`빌드 완료: 서비스 ${tools.length}개, 페이지 ${Object.keys(pages).length}개 → dist/`);
+console.log(`클릭 가이드: ${baseTools.filter((t) => guides[t.id]).length}/${baseTools.length}개`);
+const missingLogos = [...new Set(baseTools.filter((t) => !logoMap[t.logo]).map((t) => t.logo))];
+console.log(`빌드 완료: 서비스 ${baseTools.length}개, 언어 ${langs.map((l) => l.id).join('·')}, 페이지 ${Object.keys(lastmod).length}개 → dist/`);
 if (missingLogos.length) console.log(`로고 없음(${missingLogos.length}): ${missingLogos.join(', ')}  → npm run logos`);

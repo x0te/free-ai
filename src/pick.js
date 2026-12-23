@@ -6,6 +6,9 @@
   const needs = [...document.querySelectorAll('[data-pick-need]')];
   const presets = [...document.querySelectorAll('.pick-presets a')];
   const out = $('pick-out');
+  // 문구 틀은 페이지에 있다. {n} 은 개수, {n|site|sites} 는 단수·복수 (scripts/lib/i18n.mjs 의 format 과 같은 규칙)
+  const plural = new Intl.PluralRules(document.documentElement.lang);
+  const fill = (text, v) => text.replace(/\{(\w+)(?:\|([^{}|]*)\|([^{}|]*))?\}/g, (_, k, one, other) => (one === undefined ? v[k] : plural.select(v[k]) === 'one' ? one : other));
   let make = '';
   let need = new Set();
 
@@ -44,10 +47,10 @@
     $('pick-yes').replaceChildren(...yes);
     $('pick-maybe').replaceChildren(...maybe);
     const picked = [cat?.textContent, ...needs.filter((b) => need.has(b.dataset.pickNeed)).map((b) => b.textContent)].filter(Boolean);
-    $('pick-title').textContent = `${picked.join(' · ')} — ${yes.length}곳`;
+    $('pick-title').textContent = fill(out.dataset.result, { picked: picked.join(' · '), n: yes.length });
     $('pick-empty').hidden = yes.length > 0;
     $('pick-unknown').hidden = !maybe.length;
-    $('pick-unknown').querySelector('summary').textContent = `확인되지 않은 곳 ${maybe.length}곳 보기`;
+    $('pick-unknown').querySelector('summary').textContent = fill(out.dataset.unknown, { n: maybe.length });
   }
 
   function change(push) {

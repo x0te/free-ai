@@ -1,15 +1,5 @@
 // 제목·설명·구조화 데이터(JSON-LD). 화면에 실제로 보이는 내용만 마크업한다.
 // 별점·가격(offers)·FAQ·HowTo 처럼 페이지에 없는 값은 넣지 않는다.
-const CAT_TITLE = {
-  image: '무료 AI 이미지 생성 사이트',
-  video: '무료 AI 영상 생성 사이트',
-  music: '무료 AI 음악·작곡 사이트',
-  voice: '무료 AI 음성·TTS 사이트',
-  chat: '무료 AI 챗봇',
-  code: '무료 AI 코딩 도구',
-  '3d': '무료 AI 3D·기타 도구',
-};
-
 // 글자 단위(이모지 안전)로 자르고, 잘렸으면 말줄임표
 export const clip = (s, n) => {
   const a = [...String(s ?? '').replace(/\s+/g, ' ').trim()];
@@ -28,52 +18,55 @@ export const countFlags = (list) => {
     noWatermark: open.filter((t) => !['chat', 'code'].includes(t.category) && t.flags.watermark === 'none').length,
   };
 };
-export const countText = (n) =>
-  [n.daily && `매일 충전·무제한 ${n.daily}곳`, n.noLogin && `로그인 불필요 ${n.noLogin}곳`, n.noWatermark && `워터마크 없음 ${n.noWatermark}곳`].filter(Boolean).join(', ');
+export const countText = (n, { t }) =>
+  [n.daily && t('count.daily', { n: n.daily }), n.noLogin && t('count.noLogin', { n: n.noLogin }), n.noWatermark && t('count.noWatermark', { n: n.noWatermark })].filter(Boolean).join(t('list.sep'));
 
-export function categoryMeta(c, list, lastUpdate) {
+export function categoryMeta(c, list, lastUpdate, L) {
+  const { t } = L;
   const n = countFlags(list);
-  const [y, m] = lastUpdate.split('-');
-  const name = CAT_TITLE[c.id] || `무료 AI ${c.name}`;
-  const detail = countText(n);
+  const name = L.has(`cat.title.${c.id}`) ? t(`cat.title.${c.id}`) : t('cat.title.other', { cat: c.name });
+  const detail = countText(n, L);
   return {
     heading: name,
-    title: `${name} ${n.total}곳 (${y}년 ${Number(m)}월)`,
-    desc: `${c.desc} 중 무료로 쓸 수 있는 ${n.total}곳의 한도와 조건을 정리했습니다.${detail ? ` ${detail}.` : ''} ${lastUpdate} 업데이트.`,
+    title: t('cat.title', { name, n: n.total, month: L.month(lastUpdate) }),
+    desc: [t('cat.desc', { desc: c.desc, n: n.total }), detail && `${detail}.`, t('cat.descDate', { date: lastUpdate })].filter(Boolean).join(' '),
   };
 }
 
-export function toolMeta(t, c) {
+export function toolMeta(tool, c, L) {
+  const { t } = L;
   // '3D·기타'에는 배경 제거·발표 자료 도구도 있어 카테고리 이름을 붙이지 않는다
-  const what = c.id === '3d' || t.platform.includes(c.name) ? t.platform : `${t.platform} ${c.name}`;
-  const label = t.status === 'ended' ? '무료 종료 안내' : '무료 사용법';
+  const what = c.id === '3d' || tool.platform.toLowerCase().includes(c.name.toLowerCase()) ? tool.platform : t('tool.what', { platform: tool.platform, cat: c.name });
+  const ended = tool.status === 'ended';
+  const label = t(ended ? 'tool.titleEnded' : 'tool.title', { what });
   const models = [];
-  for (const m of t.models) {
-    if (models.length === 2 || [...`${what} ${label}: ${[...models, m].join(', ')}`].length > 46) break;
+  for (const m of tool.models) {
+    if (models.length === 2 || [...`${label}: ${[...models, m].join(', ')}`].length > L.titleMax) break;
     models.push(m);
   }
-  const tail = t.status === 'ended' ? '' : ` 가입: ${t.freeTier.signup || '불명'}. 워터마크: ${t.freeTier.watermark || '불명'}.`;
+  const headline = tool.headline.replace(/[.。]$/, '');
+  const { signup = t('v.unknown'), watermark = t('v.unknown') } = tool.freeTier;
   return {
-    title: `${what} ${label}${models.length && t.status !== 'ended' ? `: ${models.join(', ')}` : ''}`,
-    desc: clip(`${t.headline.replace(/[.。]$/, '')}.${tail}`, 155),
+    title: `${label}${models.length && !ended ? `: ${models.join(', ')}` : ''}`,
+    desc: clip(ended ? t('tool.descEnded', { headline }) : t('tool.desc', { headline, signup, watermark }), 155),
   };
 }
 
 export const jsonLdTag = (graph) =>
   graph?.length ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>` : '';
 
-export function createLd({ config, abs }) {
+export function createLd({ config, abs, lang, ogImage }) {
   const org = { '@type': 'Organization', '@id': abs('#org'), name: config.title, url: abs(), logo: abs('icon-512.png') };
-  const site = { '@type': 'WebSite', '@id': abs('#site'), name: config.title, url: abs(), description: config.tagline, inLanguage: 'ko', publisher: { '@id': org['@id'] } };
+  const site = { '@type': 'WebSite', '@id': abs('#site'), name: config.title, url: abs(), description: config.tagline, inLanguage: lang, publisher: { '@id': org['@id'] } };
   return {
     site: () => [org, site],
     page: (type, { path, name, desc, modified, ...rest }) => ({
-      '@type': type, '@id': abs(path) + '#page', url: abs(path), name, description: desc, inLanguage: 'ko',
+      '@type': type, '@id': abs(path) + '#page', url: abs(path), name, description: desc, inLanguage: lang,
       isPartOf: { '@id': site['@id'] }, ...(modified ? { dateModified: modified } : {}), ...rest,
     }),
     article: ({ path, name, desc, published, modified }) => ({
-      '@type': 'Article', '@id': abs(path) + '#article', mainEntityOfPage: abs(path), headline: name, description: desc, inLanguage: 'ko',
-      image: abs('og.png'), datePublished: published, dateModified: modified,
+      '@type': 'Article', '@id': abs(path) + '#article', mainEntityOfPage: abs(path), headline: name, description: desc, inLanguage: lang,
+      image: abs(ogImage), datePublished: published, dateModified: modified,
       author: { '@type': 'Organization', name: config.title, url: abs() },
       publisher: { '@type': 'Organization', name: config.title, url: abs(), logo: { '@type': 'ImageObject', url: abs('icon-512.png') } },
     }),

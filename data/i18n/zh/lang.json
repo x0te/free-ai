@@ -1,0 +1,10 @@
+{
+  "name": "简体中文",
+  "publish": false,
+  "html": "zh-Hans",
+  "hreflang": "zh-Hans",
+  "og": "zh_CN",
+  "giscus": "zh-CN",
+  "locale": "zh-CN",
+  "titleMax": 46
+}

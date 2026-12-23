@@ -1,0 +1,10 @@
+{
+  "name": "日本語",
+  "publish": false,
+  "html": "ja",
+  "hreflang": "ja",
+  "og": "ja_JP",
+  "giscus": "ja",
+  "locale": "ja-JP",
+  "titleMax": 46
+}

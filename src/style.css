@@ -56,6 +56,8 @@ body {
   letter-spacing: -0.01em;
   padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
 }
+body:lang(ja) { font-family: "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", system-ui, sans-serif; letter-spacing: 0; }
+body:lang(zh) { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; letter-spacing: 0; }
 a { color: inherit; text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 img { max-width: 100%; }
@@ -73,6 +75,13 @@ h1, h2 { letter-spacing: -0.02em; line-height: 1.3; }
 .head-links { display: flex; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
 .theme-toggle { display: inline-grid; place-items: center; width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 99px; background: transparent; color: var(--muted); cursor: pointer; padding: 0; }
 .theme-toggle:hover { color: var(--fg); border-color: var(--faint); }
+.lang-menu { position: relative; }
+.lang-menu summary { display: inline-flex; align-items: center; gap: 4px; height: 30px; padding: 0 9px; border: 1px solid var(--line); border-radius: 99px; font-size: 12px; font-weight: 600; cursor: pointer; list-style: none; }
+.lang-menu summary::-webkit-details-marker { display: none; }
+.lang-menu summary:hover, .lang-menu[open] summary { color: var(--fg); border-color: var(--faint); }
+.lang-menu ul { position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; min-width: 132px; list-style: none; margin: 0; padding: 4px; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 6px 20px rgb(0 0 0 / 0.14); }
+.lang-menu li a { display: block; padding: 8px 10px; border-radius: 6px; font-size: 14px; white-space: nowrap; }
+.lang-menu li a:hover { background: var(--soft); text-decoration: none; color: var(--fg); }
 .i-sun { display: none; }
 .head-links a[aria-current] { color: var(--fg); font-weight: 600; }
 .cat-nav { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; padding-block: 4px 8px; }

@@ -31,15 +31,6 @@ export function loadGuides(root) {
   return out;
 }
 
-// 가이드가 끝나는 이유. 확인하지 못한 다음 단계가 있다는 것을 알린다
-const END = {
-  login: '로그인 이후 단계는 준비 중입니다.',
-  human: '다음 화면에서 사람 확인이 나와 여기까지만 담았습니다. 이후 단계는 준비 중입니다.',
-  install: '설치한 뒤 단계는 준비 중입니다.',
-  upload: '파일을 올린 뒤 단계는 준비 중입니다.',
-  terms: '약관에 동의한 뒤 단계는 준비 중입니다.',
-};
-
 const pct = ([x, y, w, h]) => `left:${x}%;top:${y}%;width:${w}%;height:${h}%`;
 
 // 번호는 테두리 왼쪽 바깥이 기본. 자리가 없으면 오른쪽, 그것도 없으면 왼쪽 위 모서리에 걸친다
@@ -48,18 +39,21 @@ const pinSide = ([x, , w], width) => {
   return x >= need ? '' : 100 - x - w >= need ? ' pin-right' : ' pin-corner';
 };
 
-function view(g, v, cls, { esc, url }) {
+function view(g, v, cls, { esc, url, th, L }) {
   let n = 0;
-  const end = END[g[v].end || g.end?.[v] || g.end];
+  // 가이드가 끝나는 이유. 확인하지 못한 다음 단계가 있다는 것을 알린다
+  const reason = `guide.end.${g[v].end || g.end?.[v] || g.end}`;
+  const end = L.has(reason) && th(reason);
+  const tr = L.tr(`guides/${g.src}`);
   const shots = g[v].shots.map((s) => {
-    const acts = s.acts.map((a) => ({ ...a, n: ++n }));
+    const acts = s.acts.map((a) => ({ ...a, text: tr('act', a.text), n: ++n }));
     return `<li><ol class="guide-acts">${acts.map((a) => `<li value="${a.n}"><b class="guide-n" aria-hidden="true">${a.n}</b><span>${esc(a.text)}</span></li>`).join('')}</ol>
 <div class="guide-shot"><img src="${url(`guides/${g.src}/${s.img}`)}" width="${g[v].width}" height="${g[v].height}" loading="lazy" decoding="async" alt="${esc(acts.map((a) => `${a.n}. ${a.text}`).join(' '))}">${acts
       .filter((a) => a.box)
       .map((a) => `<i class="guide-box${pinSide(a.box, g[v].width)}" style="${pct(a.box)}" aria-hidden="true"><b class="guide-n">${a.n}</b></i>`)
       .join('')}</div></li>`;
   });
-  return `<div class="guide-view ${cls}"><p class="muted">${v === 'd' ? 'PC' : '휴대폰'} 화면 · ${g[v].captured} 캡처</p>
+  return `<div class="guide-view ${cls}"><p class="muted">${th('guide.captured', { device: th(v === 'd' ? 'guide.pc' : 'guide.mobile'), date: g[v].captured })}</p>
 <ol class="guide-shots guide-shots-${v}">${shots.join('')}</ol>
 ${end ? `<p class="guide-end">${end}</p>` : ''}</div>`;
 }
@@ -68,7 +62,7 @@ export function guideHtml(g, h) {
   if (!g) return '';
   const views = g.d && g.m ? view(g, 'd', 'guide-wide', h) + view(g, 'm', 'guide-narrow', h) : view(g, g.d ? 'd' : 'm', '', h);
   return `<section class="guide"><link rel="stylesheet" href="${h.url('guide.css')}">
-<h2>화면 보고 따라 하기</h2>
-${views}
+<h2>${h.th('guide.title')}</h2>
+${h.L.isSource ? '' : `<p class="muted guide-note">${h.th('guide.koreanShots')}</p>\n`}${views}
 </section>`;
 }

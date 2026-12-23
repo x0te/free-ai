@@ -16,6 +16,17 @@ document.getElementById('theme-toggle')?.addEventListener('click', () => {
 });
 darkQuery.addEventListener('change', syncGiscus);
 
+// ── 언어 메뉴: 바깥을 누르거나 Esc 로 닫기 ──
+const langMenu = document.querySelector('.lang-menu');
+if (langMenu) {
+  document.addEventListener('click', (e) => { if (!langMenu.contains(e.target)) langMenu.open = false; });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !langMenu.open) return;
+    langMenu.open = false;
+    langMenu.querySelector('summary').focus();
+  });
+}
+
 // ── 댓글(giscus): 현재 테마로 로드 ──
 const slot = document.querySelector('.giscus-slot');
 if (slot) {
@@ -104,7 +115,7 @@ if (slot) {
       const list = document.getElementById(btn.getAttribute('aria-controls'));
       const open = list.classList.toggle('is-open');
       btn.setAttribute('aria-expanded', String(open));
-      btn.textContent = open ? '접기' : btn.dataset.more;
+      btn.textContent = open ? btn.dataset.less : btn.dataset.more;
       if (!open) btn.scrollIntoView({ block: 'center' });
     });
   }
