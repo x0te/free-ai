@@ -17,6 +17,7 @@
 - `public/logos/<logo>.<ext>` — 공식 아이콘 (`node scripts/fetch-logos.mjs` 로 수집)
 - `data/marks.json` → `public/marks/*.svg` — 홈 배너에 흐르는 단색 로고 마크 (`node scripts/fetch-marks.mjs`, @lobehub/icons 아이콘 이름). 새 플랫폼에 마크가 있으면 매핑 추가
 - `public/og.png`, `apple-touch-icon.png`, `icon-512.png` — 링크 미리보기 썸네일·앱 아이콘 (`node scripts/make-og.mjs`, 로컬 Chrome 필요)
+- `scripts/pages/` — 제목·설명·구조화 데이터(`seo.mjs`), 안내 글(`articles.mjs`), 주간 요약·`weekly.xml`(`weekly.mjs`), 무료 종료 안내(`ending.mjs`). 전부 `data/`에서 자동으로 만들어지므로 매일 업데이트에서 손댈 것은 없다. 글 틀에 특정 서비스의 수치를 직접 적지 않고, 화면에 없는 내용을 구조화 데이터에 넣지 않는다
 - `site.config.json` — 사이트 이름, 주소, giscus 댓글 설정
 
 ## 매일 업데이트 절차
@@ -46,6 +47,7 @@
    - 새 항목: `added`, `updated`, `lastVerified` = 오늘
    - 내용이 바뀐 항목: `updated` = 오늘, 바뀐 필드만 수정
    - 무료가 끝난 항목: 지우지 말고 `status: "ended"`, headline에 언제 끝났는지. 사이트에서 ended로 바꾼 날(`updated`)로부터 30일이 지나면 삭제 (실제 종료일 기준 아님 — 종료 소식도 한 달은 보여준다)
+   - 무료 자체가 끝나는 날짜가 공지된 항목(아직 무료): `endNotice` 를 적는다. 상세 페이지와 `/ending/` 에 나온다. 날짜가 지나면 실제로 끝났는지 확인해 `status: "ended"` 로 바꾸거나(변경 기록 type `ended`), 연장됐으면 날짜를 고치고, 철회됐으면 지운다
    - 만료된 이벤트(`promo.until` < 오늘)는 `promo` 필드를 지운다
    - id는 절대 바꾸지 않는다 (댓글이 id에 묶여 있음)
 4. **변경 기록**: `data/changelog.json` 맨 앞에 오늘 항목 추가. 바뀐 게 없어도 점검 기록은 남긴다.
@@ -94,6 +96,7 @@
   },
   "flags": { "reset": "daily|weekly|monthly|once|unlimited|unknown", "watermark": "none|invisible|visible|unknown", "login": true, "commercial": false },
   "promo": { "text": "무료 계정도 Nano Banana Pro 무제한", "until": "2026-10-05" },
+  "endNotice": { "date": "2026-10-31", "text": "10월 31일 이후 무료 플랜 폐지 공지" },
   "howTo": ["1단계", "2단계"],
   "tags": ["매일충전", "워터마크"],
   "confidence": "high | medium | low",
@@ -105,7 +108,7 @@
 }
 ```
 
-`flags`는 목록 필터(매일 충전, 워터마크 없음, 로그인 불필요, 상업 이용 가능)에 쓰인다. `freeTier` 문구를 바꾸면 `flags`도 맞춰 고친다. `promo`는 무료 계정에 적용되는 이벤트가 있을 때만.
+`flags`는 목록 필터(매일 충전, 워터마크 없음, 로그인 불필요, 상업 이용 가능)에 쓰인다. `freeTier` 문구를 바꾸면 `flags`도 맞춰 고친다. `promo`는 무료 계정에 적용되는 이벤트가 있을 때만. `endNotice`는 공식 공지나 출처로 날짜가 확인된 무료 종료 예정이 있을 때만(이벤트 마감은 `promo.until`).
 
 ## 클릭 가이드 (상세 페이지의 "화면 보고 따라 하기")
 

@@ -110,7 +110,7 @@ h1, h2 { letter-spacing: -0.02em; line-height: 1.3; }
 .promo-list time { color: var(--muted); font-size: 12px; }
 @media (max-width: 560px) { .promo-list a { grid-template-columns: 18px 1fr; } .promo-list span, .promo-list time { grid-column: 2; } }
 .changes { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; font-size: 14px; }
-.changes li { display: flex; gap: 8px; align-items: baseline; }
+.changes li { display: flex; gap: 8px; align-items: baseline; overflow-wrap: anywhere; }
 .changes .more { color: var(--muted); padding-left: 2px; }
 .ctype { flex: none; font-size: 11px; padding: 1px 6px; border-radius: 4px; background: var(--soft); color: var(--muted); font-weight: 600; }
 .ctype-new { background: var(--accent-soft); color: var(--accent); }
