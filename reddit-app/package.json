@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "vite build",
-    "dev": "devvit playtest",
+    "dev": "vite build && devvit playtest",
     "login": "devvit login",
     "check": "tsc --noEmit"
   },

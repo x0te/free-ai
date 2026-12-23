@@ -5,6 +5,17 @@
     "dir": "dist/server",
     "entry": "index.cjs"
   },
+  "menu": {
+    "items": [
+      {
+        "label": "새 글 읽기 시험",
+        "description": "다른 게시판 새 글 제목을 개발자 로그에 찍습니다",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/read-test"
+      }
+    ]
+  },
   "triggers": {
     "onAppInstall": "/internal/triggers/read-test",
     "onAppUpgrade": "/internal/triggers/read-test"
