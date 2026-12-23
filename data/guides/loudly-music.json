@@ -1,0 +1,25 @@
+{
+  "url": "https://www.loudly.com",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Generate Music" }
+      ],
+      "settle": 6000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Start Free Now|Log In" }
+      ]
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

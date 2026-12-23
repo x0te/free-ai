@@ -1,0 +1,11 @@
+{
+  "url": "https://vocalremover.org",
+  "end": "upload",
+  "shots": [
+    {
+      "acts": [
+        { "text": "Browse my files를 눌러 음원 파일을 고르세요.", "mark": "@Browse my files" }
+      ]
+    }
+  ]
+}

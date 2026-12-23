@@ -1,0 +1,72 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Get started - It's magic' 버튼을 누르세요.",
+      "box": [
+       51.1,
+       63.6,
+       24.3,
+       7.7
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, 이메일, Discord, GitHub 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       36.8,
+       32.1,
+       25.6,
+       54.7
+      ]
+     }
+    ],
+    "img": "d2.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Get started - It's magic' 버튼을 누르세요.",
+      "box": [
+       12.6,
+       92.4,
+       74.7,
+       7.3
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, 이메일, Discord, GitHub 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       13.1,
+       34.4,
+       73.8,
+       58.6
+      ]
+     }
+    ],
+    "img": "m2.webp"
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.minimax.io/audio",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign in|Sign In|Log in" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

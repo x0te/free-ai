@@ -1,0 +1,34 @@
+{
+  "url": "https://aihorde.net",
+  "end": "done",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Generate" }
+      ],
+      "settle": 7000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "text": "Just let me try를 누르세요.", "click": "text=Just let me try" }
+      ],
+      "settle": 4000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "text": "만들 그림을 영어로 적으세요.", "fill": "textarea", "value": "a cat sleeping by the window, watercolor" },
+        { "text": "Generate를 누르세요.", "click": "button:has-text('Generate')" }
+      ],
+      "settle": 25000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "text": "차례를 기다리면 오른쪽에 그림이 나옵니다." }
+      ]
+    }
+  ]
+}

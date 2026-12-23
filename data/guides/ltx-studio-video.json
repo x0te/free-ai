@@ -1,0 +1,16 @@
+{
+  "url": "https://ltx.studio",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Login" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

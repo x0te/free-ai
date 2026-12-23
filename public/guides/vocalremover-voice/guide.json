@@ -1,0 +1,44 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "Browse my files를 눌러 음원 파일을 고르세요.",
+      "box": [
+       46.1,
+       80.9,
+       14.5,
+       7.3
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "Browse my files를 눌러 음원 파일을 고르세요.",
+      "box": [
+       27.7,
+       86.7,
+       44.6,
+       7.8
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   }
+  ]
+ }
+}

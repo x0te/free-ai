@@ -1,0 +1,16 @@
+{
+  "url": "https://zoo.dev/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign up|sign up" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

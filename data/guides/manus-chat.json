@@ -1,0 +1,25 @@
+{
+  "url": "https://manus.im",
+  "settle": 11000,
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@가입" }
+      ]
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "text": "로그인을 누르세요.", "click": "text=/^로그인$/" }
+      ],
+      "settle": 7000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

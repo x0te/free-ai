@@ -1,0 +1,16 @@
+{
+  "url": "https://arena.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Sign up for free" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

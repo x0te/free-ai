@@ -1,0 +1,72 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'MusicGPT 무료 이용' 버튼을 누르세요.",
+      "box": [
+       83.6,
+       1.5,
+       14.2,
+       7.2
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, Apple, Discord, Facebook, 이메일 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       34.3,
+       29.6,
+       31.5,
+       47.2
+      ]
+     }
+    ],
+    "img": "d2.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'MusicGPT 무료 이용' 버튼을 누르세요.",
+      "box": [
+       38.8,
+       78,
+       43.7,
+       7.7
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, Apple, Discord, Facebook, 이메일 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       1.5,
+       28.1,
+       96.9,
+       50.6
+      ]
+     }
+    ],
+    "img": "m2.webp"
+   }
+  ]
+ }
+}

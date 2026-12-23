@@ -1,0 +1,57 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Generate Music' 버튼을 누르세요.",
+      "box": [
+       33,
+       64.6,
+       17.4,
+       9.1
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "'Start Free Now' 버튼을 누르세요.",
+      "box": [
+       0.9,
+       91.9,
+       16.2,
+       6.7
+      ]
+     }
+    ],
+    "img": "d2.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "Google, Facebook, 이메일 중 하나로 가입하거나 로그인하세요.",
+      "box": [
+       32.7,
+       20.1,
+       33.3,
+       30.9
+      ]
+     }
+    ],
+    "img": "d3.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": []
+ }
+}

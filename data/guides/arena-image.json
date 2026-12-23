@@ -1,0 +1,25 @@
+{
+  "url": "https://arena.ai/image",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "만들 그림을 적으세요.",
+          "fill": "textarea, [contenteditable=true], [role=textbox]",
+          "value": "창가에서 자는 고양이, 수채화"
+        },
+        {
+          "text": "화살표를 누르세요.",
+          "click": "button[type=submit], button[aria-label*='Send']"
+        }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

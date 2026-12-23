@@ -1,0 +1,17 @@
+{
+  "url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+  "end": "upload",
+  "shots": [
+    {
+      "acts": [
+        { "text": "움직이게 할 사진을 올리세요.", "mark": "text=클릭하여 업로드" }
+      ],
+      "settle": 1000
+    },
+    {
+      "acts": [
+        { "text": "Generate Video를 누르세요.", "mark": "button:has-text('Generate')" }
+      ]
+    }
+  ]
+}

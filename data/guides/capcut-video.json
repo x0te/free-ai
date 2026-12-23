@@ -1,0 +1,35 @@
+{
+  "url": "https://www.capcut.com/tools/seedance-2-5",
+  "end": {
+    "d": "login",
+    "m": "install"
+  },
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "text": "만들 영상을 적으세요.", "fill": "textarea", "value": "창가에서 자는 고양이가 천천히 눈을 뜬다" },
+        { "click": "@Generate" }
+      ],
+      "settle": 7000
+    },
+    {
+      "on": "d",
+      "acts": [
+        {
+          "text": "Google, 이메일, TikTok, Facebook, CapCut 앱 중 하나로 로그인하세요.",
+          "mark": [
+            "text=Continue with Google",
+            "text=Continue with CapCut Mobile"
+          ]
+        }
+      ]
+    },
+    {
+      "on": "m",
+      "acts": [
+        { "text": "휴대폰에서는 앱으로 씁니다. Get the CapCut app을 눌러 앱을 받으세요.", "mark": "a:has-text('Get the CapCut app'), button:has-text('Get the CapCut app')" }
+      ]
+    }
+  ]
+}

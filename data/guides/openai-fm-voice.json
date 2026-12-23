@@ -1,0 +1,13 @@
+{
+  "url": "https://www.openai.fm",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        { "text": "읽어 줄 글을 적으세요.", "fill": "last:textarea", "value": "Hello. Nice to meet you.", "clear": true },
+        { "text": "Play를 누르면 들을 수 있습니다.", "mark": "@Play" },
+        { "text": "Download를 누르면 파일로 받습니다.", "mark": "@Download" }
+      ]
+    }
+  ]
+}

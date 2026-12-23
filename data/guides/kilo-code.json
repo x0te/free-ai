@@ -1,0 +1,18 @@
+{
+  "url": "https://kilo.ai",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@Sign in" }
+      ]
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

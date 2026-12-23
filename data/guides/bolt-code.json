@@ -1,0 +1,25 @@
+{
+  "url": "https://bolt.new",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "text": "만들 앱을 적으세요.",
+          "fill": "textarea, [contenteditable=true], [role=textbox]",
+          "value": "할 일을 적고 지우는 간단한 앱"
+        },
+        {
+          "text": "보내기 버튼을 누르세요.",
+          "click": "button:has-text('Build now'), button[aria-label='Send message']"
+        }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

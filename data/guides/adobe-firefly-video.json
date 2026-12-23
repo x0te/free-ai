@@ -1,0 +1,24 @@
+{
+  "url": "https://firefly.adobe.com",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "text": "왼쪽 메뉴에서 비디오(Video)를 누르세요.", "click": "@비디오|Video" }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        { "click": "@로그인|Sign in" }
+      ],
+      "settle": 10000
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

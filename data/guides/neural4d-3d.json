@@ -1,0 +1,27 @@
+{
+  "url": "https://www.neural4d.com/",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        { "click": "@무료로 생성|무료 체험" }
+      ],
+      "settle": 7000
+    },
+    {
+      "on": "d",
+      "close": true,
+      "acts": [
+        { "click": "@무료로 시작하기" }
+      ],
+      "settle": 6000
+    },
+    {
+      "on": "d",
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://ttsmp3.com",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        { "text": "읽어 줄 글을 적으세요. 처음에는 영어 목소리가 골라져 있습니다.", "fill": "textarea", "value": "Hello. Nice to meet you." },
+        {
+          "text": "Read를 누르면 들을 수 있습니다.",
+          "mark": "#vorlesenbutton, input[value*='Read'], button:has-text('Read')"
+        },
+        {
+          "text": "Download as MP3를 누르면 파일로 받습니다.",
+          "mark": "#downloadenbutton, input[value*='Download'], button:has-text('Download as MP3')"
+        }
+      ]
+    }
+  ]
+}

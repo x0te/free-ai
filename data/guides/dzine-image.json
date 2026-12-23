@@ -1,0 +1,16 @@
+{
+  "url": "https://www.dzine.ai",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        { "click": "@Start for Free" }
+      ]
+    },
+    {
+      "acts": [
+        { "login": true }
+      ]
+    }
+  ]
+}
