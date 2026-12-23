@@ -1,0 +1,22 @@
+{
+  "headline@23e90cb4": "MiniMax Code para escritorio: 400 puntos por check-in diario (1000 los días 4 y 7), 4000 por semana → para programar, investigar, crear documentos e imágenes (gasto por tarea no publicado)",
+  "description@a4100fe7": "App de escritorio de MiniMax con un agente de IA (macOS y Windows; también CLI) que combina un modo de programación y otro de trabajo. Cada check-in diario en la app suma puntos, que se usan para programar, hacer investigación profunda o crear presentaciones, imágenes y videos, entre otras tareas. Para un uso continuado, la opción principal es suscribirse a M Plan (basado en Token Plan).",
+  "models@4d876a9f": "Modelos gestionados por MiniMax (alcance gratuito sin confirmar)",
+  "models@1eafa4af": "La gama completa, como H3, está en parte en niveles de pago",
+  "quota@7a221749": "Check-in: 400 puntos al día y 1000 los días 4 y 7 (4000 si lo haces toda la semana). Los puntos valen 30 días desde que se obtienen. No se publica la equivalencia entre puntos y uso ni el gasto por tarea",
+  "reset@8f1080c4": "Diaria (check-in)",
+  "watermark@d58fa73a": "No",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@06407c68": "Cuenta de MiniMax (instalar la app e iniciar sesión)",
+  "korea@7ef2957a": "Parece que sí (versión internacional, agent.minimax.io)",
+  "notes@7f7284cd": "La documentación oficial no indica qué modelos pueden elegir los usuarios gratuitos (remite a la app para precios y límites). Una noticia no oficial habla de una promo de puntos de check-in x2 del 28/9 al 7/10. También puedes conectar tu propia clave de API de MiniMax o modelos de terceros (BYOK).",
+  "howTo@40d4509b": "Instala la app de escritorio MiniMax Code desde agent.minimax.io e inicia sesión",
+  "howTo@f48335a8": "Acumula puntos haciendo check-in cada día en la app",
+  "howTo@da0503e1": "En el modo Coding, conecta la carpeta del proyecto y pide una tarea",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@660ceb47": "Check-in diario",
+  "tags@0250bcd8": "Agente de programación",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@688c71ad": "Precios y créditos de MiniMax Code",
+  "source@e8df87c9": "MiniMax Code (AI Wiki: puntos gratuitos por check-in y planes)"
+}

@@ -1,0 +1,23 @@
+{
+  "headline@0e512f1d": "Cuenta gratuita → créditos de prueba una vez al registrarte (unos 200, caducan en 3 días según informes) para unos pocos videos de 6 segundos. Parece que ya no hay créditos diarios",
+  "description@b7646e43": "Servicio de generación de video de MiniMax que, desde el 2026-07-31, ofrece MiniMax H3, un nuevo modelo que crea video y audio a la vez. Antes daba créditos gratis cada día, pero ahora la columna gratuita de la tabla de precios solo indica «créditos de prueba una vez», así que solo permite probar unos pocos videos tras registrarse. Los resultados gratuitos llevan marca de agua y el uso comercial empieza con la suscripción de pago.",
+  "quota@2e9f4ba9": "Créditos de prueba una vez al registrarse (columna gratuita de la tabla oficial: «One-time trial credits», cantidad no publicada). Según informes, unos 200 créditos que caducan a los 3 días → unos 4-8 videos de prueba (cifra no oficial)",
+  "reset@b4ea7276": "Una vez al registrarse (según informes, caducan en 3 días)",
+  "watermark@363e6088": "Marca de agua visible",
+  "commercialUse@c51295ff": "No (solo se pueden usar comercialmente los resultados descargados durante una suscripción de pago)",
+  "signup@b67a530a": "Correo o cuenta de Google",
+  "korea@59b4226e": "Sí (app en la App Store coreana)",
+  "notes@be54ddc8": "Según informes, los créditos diarios por iniciar sesión desaparecieron en verano de 2025. Algún comparador de precios (CostBench) aún habla de «créditos gratis diarios (3-5 al día)», pero reseñas de 2026-08 y 09 solo encontraron los créditos de prueba únicos en la tabla. Gratis: 768p, 6 segundos y la cola más lenta. MiniMax H3 aparece como modelo predeterminado, pero no se sabe si funciona con los créditos de prueba ni cuánto gasta. A veces dan créditos en eventos, como encuestas. 2026-12-23, portada oficial: vimos los textos «créditos gratis para nuevos usuarios» y «3000 créditos al descargar la app MiniMax Design» (sin comprobar si sirven en el sitio de video).",
+  "howTo@f31a2cf4": "Entra en hailuoai.video o instala la app Hailuo AI e inicia sesión (los créditos de prueba caducan en pocos días; úsalos enseguida)",
+  "howTo@e448ef32": "Video → elige texto o imagen a video, con duración corta y baja resolución",
+  "howTo@0f059b12": "Genera y descarga el archivo con marca de agua",
+  "tags@1f6871f8": "Bono de registro",
+  "tags@1f20153a": "Marca de agua",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@c18759b8": "Uso comercial no permitido",
+  "tags@cb3da7f9": "Con app",
+  "source@ec9c6453": "Hailuo AI Review: Pricing, Credits, and H3 Access - Kingy AI (columna gratuita: «One-time trial credits», reverificado el 2026-09-20)",
+  "source@5b590c4e": "Hailuo AI Free Credits Expired? - Atlas Cloud (200 créditos al registrarse, caducan en 3 días)",
+  "source@5e51fb18": "Hailuo AI Paid Plans - Age of LLMs (fin de los créditos diarios por iniciar sesión en verano de 2025)",
+  "source@e8577cc3": "Sitio oficial de Hailuo AI (MiniMax H3 LIVE NOW)"
+}

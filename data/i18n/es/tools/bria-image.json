@@ -1,0 +1,19 @@
+{
+  "headline@cdc51a5c": "Plan gratuito de 100 usos (una sola vez) → unas 100 imágenes con Fibo, sin registrar tarjeta",
+  "description@c56c068d": "Plataforma para desarrolladores de la israelí Bria con Fibo, un modelo de imagen entrenado solo con datos con licencia. Por API, SDK o MCP puedes generar y editar imágenes, y quitar fondos. El plan gratuito permite probar todas las funciones hasta 100 veces.",
+  "quota@a5c19b94": "100 generaciones gratis en total (llamadas a la API). 10 solicitudes por minuto",
+  "reset@150832e1": "Una vez al registrarse (no se menciona recarga mensual)",
+  "watermark@eb4512e8": "No se menciona ninguna marca visible. Incluye datos C2PA y marca de agua invisible",
+  "commercialUse@746ac7f4": "Sin confirmar (la tabla de precios no detalla las condiciones de uso comercial del plan gratuito)",
+  "signup@9fa2a19b": "Hace falta cuenta, sin tarjeta",
+  "korea@b8dfedec": "Sin confirmar (no se indica si está disponible en Corea)",
+  "notes@5094662a": "Los 100 usos suman todas las llamadas, como generar y editar imágenes. Funciona con cola, así que puede ser más lento que los planes de pago.",
+  "howTo@ba544f10": "Regístrate en bria.ai/pricing con Try for free",
+  "howTo@df5c1bb5": "Crea un token de API en Bria Console",
+  "howTo@cf698e94": "Pon el token en el ejemplo Quickstart de la documentación y llama a image/generate",
+  "tags@1cec932f": "Créditos al registrarte",
+  "tags@c70ebcad": "Sin tarjeta",
+  "source@80e0f6cb": "Precios de Bria",
+  "source@a8d354fa": "Documentación para desarrolladores de Bria",
+  "source@8683d820": "Límites de solicitudes de Bria"
+}

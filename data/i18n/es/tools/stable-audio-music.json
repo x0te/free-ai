@@ -1,0 +1,22 @@
+{
+  "platform@bbc8bf14": "Stable Audio (estudio web)",
+  "headline@0fad6b48": "Stable Audio web: 50 créditos gratis al mes → unas 12 mezclas completas (4 créditos) o unas 8 multipista (6 créditos), solo uso no comercial",
+  "description@f7a1363b": "Estudio web oficial de generación musical de Stability AI. Con un prompt puedes crear una mezcla terminada (FULL MIX) o usar el modo multipista, en el que un agente graba por separado cada instrumento, y después añadir pistas, regenerarlas o sustituir secciones. Mezclar, aplicar efectos, hacer bounce y exportar no gasta créditos. Destaca más en música de fondo e instrumentales que en canciones con voz.",
+  "models@3f6ba9fc": "Modelo de Stable Audio web (versión no publicada)",
+  "quota@7b067fe6": "50 créditos al mes. Según la documentación oficial, iniciar una sesión FULL MIX cuesta 4 créditos (→ unas 12 canciones) y MULTI-TRACK 6 (→ unas 8); añadir o regenerar una pista, sustituir una sección o extenderla, 4 cada vez. La tabla de precios habla de unas 12 full-mix u 8 multi-track al mes",
+  "reset@6da67078": "Mensual (se renueva el día 1; lo no usado no se acumula)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@e20d85fd": "No — gratis solo uso personal y no comercial (licencia comercial desde Solo, $12 al mes)",
+  "signup@27855c4c": "Correo o cuenta de red social",
+  "korea@6373b6a9": "Sí (servicio en inglés; no se indican restricciones por país)",
+  "notes@362f6a32": "Duración: automática, 0:30, 1:00, 1:30 o 3:00 (de pago, hasta 6 minutos; no se indica el máximo gratuito). Las generaciones fallidas no se descuentan. El plugin Stable Audio para DAW comparte los mismos créditos. Un documento de soporte habla de «50 créditos al registrarse», pero las FAQ de precios indican que el plan gratuito se renueva el día 1 de cada mes.",
+  "howTo@3c3eb3a3": "Regístrate gratis en stableaudio.com",
+  "howTo@c5081aa6": "Escribe un prompt → elige FULL MIX (4 créditos) o MULTI-TRACK (6 créditos) y la duración, y pulsa START",
+  "howTo@6286a1f8": "Regenera o sustituye solo las pistas que haga falta y exporta la mezcla (gratis)",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@4af0e691": "No comercial",
+  "tags@d711948d": "Instrumental",
+  "tags@69cbc043": "Multipista",
+  "source@24b6fc5e": "Guía de Stable Audio — What costs credits (FULL MIX 4 · MULTI-TRACK 6)"
+}

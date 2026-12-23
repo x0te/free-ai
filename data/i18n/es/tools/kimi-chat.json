@@ -1,0 +1,23 @@
+{
+  "headline@4f9ed3ff": "Kimi gratis: solo el chat normal (K2.6 según informes); el nuevo K3, los agentes y Deep Research gastan créditos de la membresía de pago (desde ¥49 al mes)",
+  "description@606b089a": "Chatbot de la empresa china Moonshot AI. Su modelo más reciente es Kimi K3, presentado en julio de 2026 (contexto de 1 millón de tokens, comprensión de imágenes y video), pero según la ayuda oficial K3, K3 Agent Swarm, Deep Research, PPT, la publicación de webs y Kimi Code gastan créditos de la membresía de pago. La cuenta gratuita sirve sobre todo para el chat normal; según la comunidad, responde el modelo K2.6 y se bloquean las solicitudes a la versión completa de K3.",
+  "models@2c1752dd": "Kimi K2.6 (chat gratuito, según la comunidad)",
+  "models@77df69e3": "Kimi K3 (membresía de pago)",
+  "quota@c2714dd2": "Chat normal gratis (cifras no publicadas; K2.6 según la comunidad). K3, los agentes, Deep Research, PPT y Kimi Code requieren créditos de membresía",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@acb4a24f": "No (salida de texto)",
+  "commercialUse@867a67cd": "Sin confirmar (hay que consultar los términos)",
+  "signup@7c1304d0": "kimi.ai: número de teléfono (admite +82) o cuenta de Google",
+  "korea@6dea3055": "Sí (kimi.ai tiene interfaz en coreano y admite acceso con +82. kimi.com es para China continental y usa +86 o WeChat)",
+  "notes@a74211a7": "Membresías: Andante ¥49 / Moderato ¥99 / Allegretto ¥199 / Allegro ¥699 (al mes); todas las funciones comparten una misma bolsa de créditos. Los chats de K3 con 1 millón de tokens son exclusivos de Allegro. Según informes, las solicitudes premium desde cuentas gratuitas se bloquean en vez de pasar a un modelo inferior (zentor, actualizado el 24/9). En septiembre de 2026, Anthropic planteó sospechas de que Moonshot había extraído sin permiso respuestas de Claude. Es un servicio de una empresa china: ten cuidado con la información sensible.",
+  "howTo@470593ea": "Desde Corea, entra en kimi.ai, no en kimi.com.",
+  "howTo@0649e53b": "Inicia sesión con una cuenta de Google o un número de teléfono +82.",
+  "howTo@f9c2e1ec": "Pregunta con el modelo de chat por defecto o sube un documento.",
+  "tags@531d1e95": "Documentos largos",
+  "tags@65bf675a": "Modelo abierto",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@1efa0404": "Límite no publicado",
+  "source@860f2acc": "Versión internacional de Kimi (oficial)",
+  "source@07d55f2c": "Planes de Kimi",
+  "source@49d16987": "Kimi Membership Plans - Kimi Help Center (K3, K3 Swarm, etc. gastan créditos de membresía)"
+}

@@ -1,0 +1,20 @@
+{
+  "platform@00adebfa": "Mistral Vibe (antes Le Chat)",
+  "headline@d2d3f9fe": "Mistral Vibe (antes Le Chat) → imágenes en el chat también con cuenta gratuita (límite no publicado; Pro permite hasta 40 veces más)",
+  "description@6aa4763e": "Vibe, el asistente de IA de la francesa Mistral AI (que dejó de llamarse Le Chat en mayo de 2026), crea imágenes dentro del chat. El plan gratuito incluye la función; la página oficial de planes solo dice que Pro, de pago, permite crear hasta 40 veces más imágenes. En la renovación de Le Chat de febrero de 2025 se anunció que usaba Flux Ultra, de Black Forest Labs.",
+  "models@310cead6": "FLUX Ultra (Black Forest Labs, según el anuncio de 2025)",
+  "quota@a020dbd2": "El plan gratuito incluye generación de imágenes. No se publica cuántas (la página oficial de planes solo indica que Pro da hasta 40 veces más que el gratuito)",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@c7a3548e": "Sí (según la ayuda oficial, las entradas y salidas de Vibe son del usuario y Mistral no reclama derechos sobre los resultados)",
+  "signup@bfa644f1": "Correo/Google/cuenta de Apple",
+  "korea@9614672b": "Sí",
+  "notes@ce9ee943": "Según informes, generar imágenes agota el uso gratuito antes que chatear. La documentación oficial no ha vuelto a indicar qué modelo de imagen se usa ahora (en febrero de 2025 se anunció Flux Ultra). Pro cuesta 14,99 dólares al mes (5,99 para estudiantes).",
+  "howTo@5e090faa": "Entra en chat.mistral.ai o instala la app Vibe (antes Le Chat) y regístrate",
+  "howTo@ab232e6c": "Pide en el chat la imagen que quieras o elige la generación de imágenes en las herramientas del cuadro de texto",
+  "howTo@80a1c360": "Descarga la imagen creada",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@d7998a8a": "Uso comercial permitido",
+  "tags@0ba676ae": "Chat",
+  "tags@dbd7d66c": "Europa"
+}

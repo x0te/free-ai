@@ -1,0 +1,20 @@
+{
+  "headline@78ba95fd": "Llama a Nemotron 3 Ultra y Kimi K3.1 Pro con endpoints gratuitos (unas 40 solicitudes por minuto, según informes)",
+  "description@fa7bd812": "Sitio para probar por API los modelos que NVIDIA ejecuta en sus servidores. Los marcados como «Free Endpoint» se usan con solo unirse al programa para desarrolladores. Son para desarrollo, pruebas e investigación; no se pueden usar en servicios en producción.",
+  "quota@6d7eb622": "Llamadas gratis a los modelos con la marca Free Endpoint. La página oficial no indica límites; usuarios del foro de desarrolladores hablan de 40 solicitudes por minuto",
+  "reset@087132d6": "Sin confirmar (según informes, límite de solicitudes por minuto)",
+  "watermark@f1a3a907": "No aplica",
+  "commercialUse@340bf788": "No (producción requiere licencia de pago; es para desarrollo, pruebas e investigación)",
+  "signup@6dbe091e": "Cuenta de desarrollador de NVIDIA",
+  "korea@a5b9ea3c": "El sitio se abre desde Corea (el registro no se ha comprobado)",
+  "notes@fc6ae75a": "No todos los modelos tienen endpoint gratuito y la lista cambia a menudo. Hay muchos informes de errores 429 al superar el límite.",
+  "howTo@31940a2b": "Regístrate en build.nvidia.com.",
+  "howTo@7790bc50": "Elige un modelo con la marca «Free Endpoint».",
+  "howTo@61c8ccdf": "Crea una clave con Generate API Key y llama a la dirección compatible con OpenAI.",
+  "tags@05d7919e": "Para desarrolladores",
+  "tags@5b29fcb2": "Pesos abiertos",
+  "tags@4af0e691": "No comercial",
+  "source@05b2cbd8": "Lista de modelos de NVIDIA Build (oficial)",
+  "source@a303c71e": "Programa para desarrolladores de NIM (oficial)",
+  "source@c5f5a62d": "Foro de desarrolladores de NVIDIA: Is NIM free?"
+}

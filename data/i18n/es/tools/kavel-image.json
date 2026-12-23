@@ -1,0 +1,22 @@
+{
+  "platform@ee7096ba": "Kavel (imagen)",
+  "headline@9c7ad828": "20 créditos al registrarte + 100 a la semana por check-in → unas 4 imágenes + 20 por semana",
+  "description@e19adfe5": "Función de imágenes de Kavel, sitio de generación de video e imágenes. Según la información oficial, la primera imagen se puede crear sin cuenta y, al iniciar sesión, recibes créditos de registro y de check-in. Las imágenes gratuitas llevan una pequeña marca en la esquina.",
+  "models@8f073060": "Nano Banana 2 Lite (edición de fotos)",
+  "quota@0ab1e35d": "20 créditos al registrarse (una vez; indican que dan para un máximo de 4 imágenes) + 100 a la semana por check-in",
+  "reset@f76dc332": "Semanal con check-in + una vez al registrarse",
+  "watermark@3e3cd6db": "Marca de agua visible (pequeña, en la esquina)",
+  "commercialUse@5e3d4db6": "No (lo creado con créditos gratuitos o de check-in es para uso personal)",
+  "signup@0a46d115": "Cuenta de Google / código por correo (indican que la primera imagen no requiere cuenta)",
+  "korea@a5b9ea3c": "El sitio se abre desde Corea (el registro no se ha comprobado)",
+  "notes@d918bb3b": "El número de imágenes se calcula con el dato oficial (20 créditos = hasta 4). Los créditos se comparten con el video. Es un servicio nuevo gestionado por una sola persona.",
+  "howTo@7212e3e8": "En kavel.ai, elige Image.",
+  "howTo@9c3df963": "Inicia sesión con Google o correo y recibe los créditos.",
+  "howTo@76fd6049": "Escribe un prompt, comprueba los créditos y genera.",
+  "tags@3b183dae": "Recarga semanal",
+  "tags@660ceb47": "Check-in diario",
+  "tags@1f20153a": "Marca de agua",
+  "tags@51e303d8": "Créditos compartidos",
+  "source@1099beeb": "Planes de Kavel (oficial)",
+  "source@75690e07": "Términos de uso de Kavel (oficial)"
+}

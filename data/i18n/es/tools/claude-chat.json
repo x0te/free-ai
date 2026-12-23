@@ -1,0 +1,21 @@
+{
+  "headline@13d354b8": "Claude gratis: Sonnet 5.5 como modelo por defecto y límite por sesiones de 5 horas",
+  "description@7f3fcf8d": "El asistente de IA de Anthropic, muy bueno para redactar, analizar y explicar código. El plan gratuito ofrece Claude Sonnet 5.5, presentado el 28 de septiembre de 2026 (antes, Sonnet 5 desde el 30 de junio), e incluye casi todas las funciones: búsqueda web, análisis de archivos, ejecución de código, artefactos y creación de archivos. No hay un número fijo de mensajes: el límite funciona por sesiones móviles de 5 horas.",
+  "quota@675b0979": "Número de mensajes no publicado. Límite por sesión móvil de 5 horas (unos 15-40 mensajes según mediciones de la comunidad; se agota antes con documentos largos o herramientas y baja cuando hay mucha demanda)",
+  "reset@6f75de8e": "Cada 5 horas (según informes, el plan gratuito no tiene límite semanal)",
+  "watermark@acb4a24f": "No (salida de texto)",
+  "commercialUse@9c311907": "Según los términos para consumidores de Anthropic, los derechos del resultado se ceden al usuario: se permite el uso comercial (si se cumple la política de uso)",
+  "signup@7b8bc124": "Correo o cuenta de Google (sin tarjeta)",
+  "korea@4c16e314": "Sí (disponible en coreano)",
+  "notes@98da7e5c": "Contexto de 200K, hasta 5 proyectos. Elegir modelos superiores (Opus 5.5), Claude Code y las funciones de investigación, entre otras, son exclusivos de los planes de pago.",
+  "howTo@3f5d66fd": "Entra en claude.ai o instala la app de Claude",
+  "howTo@7f920855": "Regístrate con tu correo o cuenta de Google (sin tarjeta)",
+  "howTo@f8df3520": "Pregunta directamente en un chat nuevo; puedes adjuntar archivos y buscar en la web",
+  "howTo@7c1b0b14": "Si aparece el aviso de límite, vuelve cuando pase el tiempo indicado (5 horas como máximo)",
+  "tags@ae42dd3d": "Modelo reciente",
+  "tags@7c400bb1": "Se reinicia cada 5 horas",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@12f2eadf": "Análisis de archivos",
+  "source@e5d0d339": "Hasta dónde llega Claude gratis - Juni Appa Blog"
+}

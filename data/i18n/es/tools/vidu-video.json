@@ -1,0 +1,21 @@
+{
+  "headline@a09494b3": "Cuenta gratuita → créditos de prueba al registrarte + créditos por entrar cada día (cantidad no publicada) para videos en 540p con Vidu Q4 (2 créditos por segundo, unos 10 por 5 segundos, con marca de agua)",
+  "description@d1a8d5fa": "Servicio de generación de video de la china Shengshu y la Universidad Tsinghua. Destaca por su función de referencias (coherencia de personajes) y su modelo principal es ahora Vidu Q4. En la tabla oficial, el plan gratuito no tiene créditos mensuales; solo se mencionan los de prueba al registrarse, los diarios por iniciar sesión y los de eventos. La generación Off-Peak, en horas de poca demanda, es una ventaja de pago desde Premium.",
+  "quota@283cadcc": "Créditos de prueba al registrarse + créditos por iniciar sesión cada día (FAQ oficial, cantidad no publicada). La columna gratuita solo dice «Log in to Get Bonus Credits». Vidu Q4 en 540p cuesta 2 créditos por segundo → 5 segundos, unos 10 créditos",
+  "reset@a79db9d1": "Diaria (bono por iniciar sesión, oficial) + una vez al registrarse",
+  "watermark@92e4bc8a": "Marca de agua visible (descargar sin ella es de pago)",
+  "commercialUse@e2579ab5": "No (el uso comercial es de los planes de pago)",
+  "signup@a4a36a78": "Cuenta de correo, Google o Apple",
+  "korea@58af76af": "Sí (servicio web global)",
+  "notes@f0fae55a": "Tabla oficial consultada el 2026-12-23. 10 referencias gratis al mes. Descargar sin marca de agua y el uso comercial son de pago. Off-Peak: 20 al día en Premium y 200 en Ultimate; no existe en el plan gratuito. Standard: 800 créditos por $10 al mes.",
+  "howTo@4c717f42": "Entra en vidu.com e inicia sesión (hazlo cada día para recibir créditos)",
+  "howTo@36a59582": "Elige texto, imagen o referencia a video y configura Q4, 540p y una duración corta",
+  "howTo@afec6c4d": "Genera con los créditos que te queden",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@1f20153a": "Marca de agua",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@c18759b8": "Uso comercial no permitido",
+  "source@cc4a7fe9": "Precios y FAQ de Vidu",
+  "source@6b8ec9ab": "Vidu Free Tier Details - yangmao.ai (habla de 80 créditos al mes + Off-Peak ilimitado)",
+  "source@7348c21c": "Sitio oficial de Vidu AI"
+}

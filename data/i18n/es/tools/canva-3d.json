@@ -1,0 +1,21 @@
+{
+  "headline@0b15f6f8": "Hasta 20 usos de IA al mes (se reinicia el día 1) → crea diseños, textos e imágenes; al agotarlos puedes seguir, con esperas",
+  "description@2b09ca64": "Conjunto de funciones de IA de la plataforma de diseño Canva. Con un prompt puedes crear presentaciones, imágenes para redes sociales y gráficos, redactar textos con Magic Write, generar imágenes o separar una imagen plana en capas con Magic Layers. La cuenta gratuita permite unos 20 usos al mes entre las herramientas de IA estándar (Standard) y premium (Premium).",
+  "models@449143a3": "Generación de imágenes de Canva",
+  "quota@c7e41648": "Hasta 20 usos al mes entre herramientas de IA estándar y premium (cifra estimada, varía según la complejidad de la tarea). Al superar el límite, las herramientas estándar y premium siguen disponibles, solo con una breve espera entre generaciones",
+  "reset@11a89cf3": "Mensual (día 1 a las 00:00 UTC = 9:00 en Corea)",
+  "watermark@34140f18": "Sin confirmar (Canva no menciona una marca de agua visible en lo que genera su propia IA)",
+  "commercialUse@893267e2": "En general, sí (si se cumplen la licencia de contenido y los términos de IA de Canva)",
+  "signup@6c3efefa": "Cuenta de Canva (correo, Google, etc.)",
+  "korea@4c16e314": "Sí (disponible en coreano)",
+  "notes@7d406f23": "Las herramientas Ultra AI (diseño conversacional de Canva AI 2.0, generación de clips de video con IA, etc.) y la IA premium de Affinity no están disponibles gratis. Quitar fondos, Magic Resize y otras funciones son exclusivas de Pro. El consumo se consulta en Configuración → Facturación → Uso de IA.",
+  "howTo@a3d23034": "Regístrate en canva.com y abre el cuadro de Canva AI en la página de inicio.",
+  "howTo@e1f89da8": "Pide lo que necesites en coreano, por ejemplo «crea una presentación» o «genera la imagen de un póster», o usa Magic Write.",
+  "howTo@dafe1c4f": "Retoca el resultado en el editor y descárgalo. Consulta los usos de IA restantes en Configuración → Facturación.",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@9484a47c": "Diseño",
+  "tags@6f2fdfea": "Presentaciones",
+  "source@a5d671d6": "Canva Pricing (oficial)"
+}

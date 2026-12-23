@@ -1,0 +1,22 @@
+{
+  "headline@2b32367e": "Manus gratis: 300 créditos diarios (se reinician a las 9:00 en Corea, tope de 1500 al mes) + 1000 al registrarte (según informes) → investigación y documentos con el agente Manus 2.0 Lite",
+  "description@2f2075be": "Agente de IA de uso general que realiza por sí mismo tareas como investigar en la web o crear documentos, diapositivas y sitios web. El plan gratuito incluye el modo Chat y Manus 2.0 Lite en el modo Agent, con 300 créditos nuevos cada día. Los créditos diarios no se acumulan y los usuarios gratuitos solo pueden gastar 1500 créditos diarios al mes.",
+  "models@caa24d43": "Modo Chat",
+  "models@df038ec2": "Manus 2.0 Lite (modo Agent, solo con los créditos diarios gratuitos)",
+  "quota@b5c3382f": "300 créditos al día (vuelven a 300 a medianoche UTC = 9:00 en Corea; no se acumulan). Los usuarios gratuitos pueden gastar como máximo 1500 créditos diarios al mes. Los créditos diarios solo sirven para Manus 2.0 Lite. Según informes, 1000 créditos al registrarse (los créditos gratuitos no caducan). 1 tarea simultánea, 2 automatizaciones programadas",
+  "reset@62eec841": "Diaria (tope mensual de 1500 créditos) + 1000 créditos una vez al registrarse (según informes)",
+  "watermark@d58fa73a": "No",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@47697f40": "Crear una cuenta de Manus",
+  "korea@9614672b": "Sí",
+  "notes@f599c6b4": "El consumo depende de la complejidad de la tarea; la propia empresa dice que la cantidad es «para preguntas sencillas». Hay quejas de usuarios de que los créditos se agotan antes desde que terminó, a finales de agosto, la promo gratuita del nuevo modelo. Orden de uso: evento > diarios > mensuales > comprados > gratuitos. Pro, desde $20 al mes.",
+  "howTo@2a08a592": "Regístrate en manus.im",
+  "howTo@1a5f1b4e": "En el modo Agent, pide una tarea con Manus 2.0 Lite (usa los créditos diarios)",
+  "howTo@7a8d76ec": "Cada día a las 9:00 (hora de Corea) se recargan 300 créditos (los diarios sobrantes se pierden)",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@1f6871f8": "Bono de registro",
+  "tags@475d33c7": "Agente",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@78ae8f72": "Rules for credits consumption (tope mensual de 1500 créditos diarios gratuitos)",
+  "source@60a2fc72": "Will my daily refresh credits accumulate or reset? (reinicio a medianoche UTC)"
+}

@@ -1,0 +1,22 @@
+{
+  "platform@e82aeafd": "Hugging Face Spaces (demos de TRELLIS.2 · Hunyuan3D-2.1)",
+  "vendor@9220f67f": "Microsoft / Tencent (alojado en Hugging Face)",
+  "headline@b470b0d1": "5 minutos de GPU al día con sesión iniciada (2 sin ella) → imagen a 3D gratis con TRELLIS.2",
+  "description@e76bbc4d": "TRELLIS.2, el modelo de imagen a 3D de 4B parámetros que Microsoft publicó como código abierto, se puede usar gratis en su demo oficial de Hugging Face. Crea assets con texturas PBR de hasta 1536³ y permite descargarlos en GLB; como el modelo tiene licencia MIT, hay bastante libertad para usar los resultados. Con la misma cuota de ZeroGPU también puedes usar el Space oficial de Hunyuan3D-2.1, de Tencent.",
+  "quota@dc16ca60": "Tiempo diario de GPU en ZeroGPU: 2 minutos sin iniciar sesión, 5 minutos con cuenta gratuita (compartido entre todos los Spaces de ZeroGPU). El tiempo por generación depende de la resolución y los ajustes; se estima que da para entre unas pocas y algo más de diez al día",
+  "reset@5aec4e95": "Diaria (24 horas después del primer uso de GPU)",
+  "watermark@d58fa73a": "No",
+  "commercialUse@5a684d00": "TRELLIS.2: sí, por su licencia MIT. Hunyuan3D-2.1 sigue la licencia comunitaria de Tencent, que excluye a Corea de su territorio de uso",
+  "signup@b06f697e": "No hace falta iniciar sesión (con una cuenta de Hugging Face aumenta la cuota)",
+  "korea@5480f10e": "Sí (para TRELLIS.2). La licencia de Hunyuan3D-2.1 excluye a Corea de su territorio de uso",
+  "notes@9b6000cc": "A 2026-09-29, los dos Spaces funcionan en ZeroGPU (RUNNING). Con mucha demanda hay cola, y cuanto menos cuota te quede, más atrás esperas. Los PNG con fondo transparente dan mejores resultados. La cuenta PRO tiene 40 minutos al día.",
+  "howTo@7993290d": "Entra en huggingface.co/spaces/microsoft/TRELLIS.2 (inicia sesión en Hugging Face si quieres más cuota).",
+  "howTo@2f89a158": "Sube una imagen con el fondo limpio (mejor si es transparente) y pulsa Generate.",
+  "howTo@fbe91d0e": "Revisa la vista previa 3D y expórtala en GLB. Si agotas la cuota, vuelve a las 24 horas.",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@15a0c464": "Código abierto",
+  "tags@dfda6373": "Imagen a 3D",
+  "tags@d7998a8a": "Uso comercial permitido",
+  "source@eb47462c": "Tencent Hunyuan 3D 2.1 License (cláusula Territory)"
+}

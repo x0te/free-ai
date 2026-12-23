@@ -1,0 +1,18 @@
+{
+  "headline@e6dd5115": "Ya no admite tareas nuevas (solo lectura); el servicio termina el 31 de diciembre de 2026",
+  "description@47a931cc": "Agente de programación asíncrono de Google. Ahora está en modo de solo lectura, únicamente para ver tareas pasadas, y se ha anunciado que el servicio terminará el 31 de diciembre de 2026. Consulta antes los registros que necesites.",
+  "quota@22140a19": "Terminado (no se pueden encargar tareas nuevas; antes, 15 al día gratis)",
+  "reset@cafdc61b": "Fin",
+  "watermark@5207bb2a": "No aplica (generación de código)",
+  "commercialUse@3832d435": "Sin confirmar (no hay prohibición expresa)",
+  "signup@f2774c7f": "Cuenta de Google + cuenta de GitHub vinculada",
+  "korea@9614672b": "Sí",
+  "notes@04f0663d": "Hasta el 31 de diciembre de 2026 se pueden ver las sesiones anteriores en solo lectura. El documento oficial de límites aún muestra el antiguo límite gratuito.",
+  "howTo@4978abbc": "Consulta tus tareas anteriores en jules.google.com antes del 31 de diciembre de 2026.",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@3f4e7e16": "Agente asíncrono",
+  "tags@1e6a7fb4": "Integración con GitHub",
+  "tags@ac645eec": "Automatiza PR",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@149fe57a": "Aviso de cierre de Jules (pantalla oficial)"
+}

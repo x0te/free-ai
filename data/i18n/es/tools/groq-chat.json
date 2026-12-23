@@ -1,0 +1,21 @@
+{
+  "headline@e4a6e1cf": "API y playground de Groq gratis: gpt-oss-120b y Qwen3.8 27B, 1000 solicitudes al día y velocidad altísima de 500-1000 tokens por segundo",
+  "description@1cd194df": "Nube que ejecuta modelos de pesos abiertos a gran velocidad con sus propios chips LPU. El Playground de la consola para desarrolladores se usa como un chat, y se obtiene una clave de API sin tarjeta. Su enorme rapidez lo hace muy útil para automatizar traducciones y resúmenes.",
+  "models@84eefb1e": "Whisper Large v3 / v3 Turbo (reconocimiento de voz)",
+  "models@f21469f9": "Orpheus TTS (inglés y árabe)",
+  "quota@246084c7": "gpt-oss-120b, gpt-oss-20b y Qwen3.8 27B: 30 solicitudes por minuto y 1000 al día, 8K tokens por minuto y 200K al día / Whisper: 20 solicitudes por minuto y 2000 al día / Orpheus TTS: 100 solicitudes al día",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@f1a3a907": "No aplica",
+  "commercialUse@e9a309f4": "Según la licencia del modelo y los términos de Groq",
+  "signup@2dd2cfd8": "Cuenta de GroqCloud (correo, Google o GitHub), sin tarjeta",
+  "korea@9614672b": "Sí",
+  "notes@b17f0ff8": "El límite se aplica por organización, con posibles excepciones según la cuenta. No es una app de chat para consumidores, sino una consola para desarrolladores. Los modelos en vista previa, como MiniMax M2.7, son para evaluación.",
+  "howTo@c3c43314": "Regístrate en console.groq.com",
+  "howTo@269cb736": "Elige un modelo (gpt-oss-120b, etc.) en Playground y chatea",
+  "howTo@9129cd83": "Si la necesitas, crea una clave gratuita en API Keys",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@9b67a5be": "Ultrarrápido",
+  "tags@c70ebcad": "Sin tarjeta",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@ff86dbd8": "awesome-free-models (Groq: gratis, sin tarjeta)"
+}

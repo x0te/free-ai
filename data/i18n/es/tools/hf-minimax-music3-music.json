@@ -1,0 +1,19 @@
+{
+  "headline@d012b4c0": "MiniMax Music 3 (Hugging Face): modelo abierto, demo gratuita de canciones con voz de hasta 5 minutos",
+  "description@802eb31b": "Demo oficial de MiniMax-Music3, el modelo de composición que la china MiniMax publicó con pesos abiertos el 13 de agosto de 2026. A partir de una letra y una descripción musical crea canciones completas de hasta 5 minutos (estéreo a 32 kHz), ya compuestas, arregladas y mezcladas. Tuvo tanta repercusión que la comunidad creó decenas de Spaces derivados nada más publicarse.",
+  "quota@700eb390": "Cuota de ZeroGPU en Hugging Face: 2 minutos de GPU al día sin iniciar sesión, 5 con cuenta gratuita (unas pocas canciones al día, según la duración)",
+  "reset@501bd4c9": "Diaria (se reinicia 24 horas después del primer uso de GPU)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@59c1d92f": "Sí, con condiciones — MiniMax-Music3 Community License: indicar «MiniMax-Music3» en productos comerciales, permiso aparte si se facturan más de 20 millones de dólares al año y avisar de que es contenido generado con IA",
+  "signup@6e868ec8": "No hace falta iniciar sesión (con sesión, la cuota es mayor)",
+  "korea@682514db": "Sí (calidad con letras en coreano sin comprobar)",
+  "notes@1ab2d926": "Los ejemplos están sobre todo en inglés y chino. En la web de MiniMax Audio (minimax.io/audio/music) también se puede usar Music-3.0 con 10.000 créditos gratis al mes (unas 33 canciones, compartidos con TTS; ver ficha aparte). La MiniMax Music API para desarrolladores figura como descatalogada. En local requiere unos 24 GB de VRAM (con offloading, también tarjetas de 8 GB).",
+  "howTo@ece49d20": "Entra en huggingface.co/spaces/MiniMaxAI/MiniMax-Music3",
+  "howTo@fafde92c": "Escribe la letra y la descripción del estilo (género, tempo, voz)",
+  "howTo@d6e2bf72": "Genera y escucha o descarga el resultado en WAV",
+  "tags@15a0c464": "Código abierto",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@5c8cae84": "Canciones con voz",
+  "tags@88400991": "Nuevo",
+  "tags@90913dad": "Uso comercial con condiciones"
+}

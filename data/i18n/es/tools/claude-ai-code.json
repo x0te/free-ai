@@ -1,0 +1,19 @@
+{
+  "platform@7fde4167": "Claude (plan gratuito)",
+  "headline@dd9f3fbb": "Gratis → programa conversando con Sonnet 5.5 dentro de un límite de 5 horas y crea y comparte mini apps web con Artifacts (Claude Code es de pago)",
+  "description@4bea0ef4": "En el plan gratuito de Claude puedes escribir y depurar código conversando, y ejecutar junto al chat las apps web, juegos y gráficos creados con Artifacts. Los artefactos se publican con un enlace y puedes hacer remix de los de otras personas; con la ejecución de código también se crean y editan archivos. Eso sí, Claude Code, el agente de programación para terminal, es exclusivo de los planes de pago desde Pro.",
+  "quota@5f8d5ef3": "Límite de uso por periodos de 5 horas (el número de mensajes varía según la longitud y los adjuntos; cifra oficial no publicada)",
+  "reset@d5cf53a7": "Cada 5 horas (ventana móvil)",
+  "watermark@5207bb2a": "No aplica (generación de código)",
+  "commercialUse@3832d435": "Sin confirmar (no hay prohibición expresa)",
+  "signup@b67a530a": "Correo o cuenta de Google",
+  "korea@9614672b": "Sí",
+  "notes@d7868a50": "Gratis solo Sonnet y Haiku (Opus es de pago). Sin Claude Code ni Claude Cowork. Las conversaciones se usan por defecto para entrenamiento; se puede desactivar en los ajustes",
+  "howTo@1bcef54b": "Entra en claude.ai y regístrate con tu correo o cuenta de Google",
+  "howTo@f6671e79": "Describe la app o herramienta que quieres y se crea un Artifact con el código y la vista en ejecución",
+  "howTo@f0a6b6a7": "Modifícalo conversando y comparte el enlace con Publish",
+  "tags@f2d32a79": "Recarga cada 5 horas",
+  "tags@9b3edba9": "Mini apps",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@f722286b": "Requiere iniciar sesión"
+}

@@ -1,0 +1,20 @@
+{
+  "headline@12ce605a": "20 generaciones gratis al día → hasta unos 600 modelos 3D al mes con Hunyuan 3D 3.x",
+  "description@5d94d526": "Plataforma global para usar en una web en inglés Hunyuan 3D, el modelo de generación 3D de Tencent. A partir de texto, imágenes o bocetos (hasta 8 vistas) crea assets 3D con texturas PBR y los exporta en OBJ o GLB. En 2026 creció hasta convertirse en «HY 3D Studio», que abarca retopología, UV, texturizado, rigging y animación. Se considera que tiene el límite gratuito más generoso entre los mejores modelos 3D alojados.",
+  "quota@c089b0de": "Hasta 20 generaciones gratis al día por usuario particular (según el anuncio oficial de Tencent; una reseña de septiembre de 2026 indica lo mismo)",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@afd78629": "Sin confirmar (hay que revisar los términos del servicio web; Tencent lo promociona como «assets de calidad comercial»)",
+  "signup@c3931364": "Registro con correo",
+  "korea@b9fb7f61": "Sin confirmar (no se ha comprobado si la web es accesible. Como referencia, la licencia del modelo abierto Hunyuan3D 2.1 excluye a Corea de su territorio de uso)",
+  "notes@597eeb97": "Está concentrando sus funciones en 3D Studio. 3D Smart Topology y Sketch to 3D desaparecen del laboratorio y pasan a los menús de generación de formas, retopología y texturas de 3D Studio. El límite de 20 al día solo se ve con la sesión iniciada, así que esta vez no pudimos volver a comprobarlo. Salida en OBJ y GLB. La API para empresas va aparte.",
+  "howTo@77aace89": "Regístrate con tu correo o inicia sesión en hy3d.tencent.ai.",
+  "howTo@0473db4d": "En 3D Studio, introduce un texto o una imagen y crea el modelo.",
+  "howTo@f85bc6f7": "Si hace falta, retoca la topología y las texturas, y descárgalo en GLB u OBJ.",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@32b7aa70": "Texto a 3D",
+  "tags@dfda6373": "Imagen a 3D",
+  "tags@7f1bc61f": "Límite generoso",
+  "source@8af57ac7": "Aviso de integración de funciones de HY 3D Global (pantalla oficial)"
+}

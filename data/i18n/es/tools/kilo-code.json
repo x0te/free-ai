@@ -1,0 +1,23 @@
+{
+  "headline@aefc913f": "Kilo Code gratis: Auto Free (kilo-auto/free) conecta solo con modelos gratuitos, sin tarjeta, en VS Code, JetBrains y CLI (con los límites de velocidad del proveedor)",
+  "description@6f8783b9": "Agente de programación con IA de código abierto (extensiones para VS Code y JetBrains, CLI) que ofrece modelos gratuitos desde su propia pasarela. Auto Free, la opción gratuita por defecto, reparte las solicitudes entre los modelos gratuitos disponibles en cada momento; si buscas «free» en el selector, puedes elegir uno concreto. Los modelos de pago requieren recargar créditos.",
+  "models@08edec41": "Auto Free (kilo-auto/free, enrutado automático a modelos gratuitos)",
+  "models@9bec3ec4": "Modelos marcados como (free) en el selector",
+  "models@60b75e51": "Acceso a endpoints gratuitos de NVIDIA (familia Nemotron)",
+  "models@5ff53a1b": "Step 5 Preview (gratis cerca de 1 semana desde el 9/10, según la prensa)",
+  "quota@ef756fcb": "Auto Free y los modelos marcados (free) cuestan 0. No hay cifras oficiales de uso y puede aplicarse el límite de velocidad del proveedor (unas 200 solicitudes por hora según un recuento de terceros). Para no pagar nada hay que poner modelos gratuitos en los tres ajustes: chat del agente, autocompletado y tareas en segundo plano (en el autocompletado, introduciendo tu propia clave gratuita de Mistral Codestral)",
+  "reset@56d9c7c8": "Sin confirmar (funciona con límites de velocidad)",
+  "watermark@d58fa73a": "No",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@4002bd39": "Cuenta de Kilo (correo, Google, GitHub, Apple, etc.), sin tarjeta (para los modelos gratuitos)",
+  "korea@9614672b": "Sí",
+  "notes@a0602bbd": "Aviso oficial: Auto Free puede enviar tus prompts y resultados a proveedores que los conservan o los usan para mejorar su servicio; evita datos personales o confidenciales. Los endpoints de NVIDIA son de prueba y registran el uso. La lista de modelos gratuitos cambia a menudo. El antiguo «bono de $20 con la primera recarga» ya no aparece en la documentación.",
+  "howTo@5999ab96": "Instala la extensión Kilo Code en VS Code o JetBrains (o Kilo CLI)",
+  "howTo@71d0bcf5": "Inicia sesión con tu cuenta de Kilo",
+  "howTo@708b99e3": "Elige Auto Free como modelo, o busca «free» y elige un modelo gratuito",
+  "tags@c70ebcad": "Sin tarjeta",
+  "tags@15a0c464": "Código abierto",
+  "tags@0250bcd8": "Agente de programación",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@6c112007": "Setting up - Kilo Docs (cómo iniciar sesión)"
+}

@@ -1,0 +1,22 @@
+{
+  "platform@a3a4259f": "Magnific (antes Freepik)",
+  "headline@7770f8b2": "Magnific (antes Freepik) gratis: hasta unas 20 imágenes al día con su propio modelo (Nano Banana, Seedream, etc. son de pago)",
+  "description@1afbab47": "En abril de 2026 Freepik cambió su marca a Magnific y reunió en un solo lugar recursos de stock y herramientas de IA para imagen, video y audio. Los planes de pago dan más de 30 modelos, como Nano Banana, Seedream, Flux y GPT Image; la cuenta gratuita solo puede usar cada día, en pequeña cantidad, el modelo propio (in-house) «Auto». Encaja con proyectos personales que combinan stock y generación con IA.",
+  "models@6a8f03a7": "Modelo de imagen propio de Magnific (Auto)",
+  "models@a0013edb": "Mystic, etc.",
+  "quota@97b8082e": "Hasta unas 20 imágenes de IA al día con el modelo propio + 10 descargas de stock gratuito al día",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@12ba1fbe": "Sin confirmar (hay que citar la fuente al usar stock)",
+  "commercialUse@8ecce5e0": "No — solo uso personal y no comercial, con atribución",
+  "signup@7184cedc": "Cuenta gratuita (correo/Google, etc.), sin tarjeta",
+  "korea@9614672b": "Sí",
+  "notes@8505e77e": "Solo de pago: todos los modelos premium, como Nano Banana Pro/2, Seedream, Flux, GPT Image y Kling. El plan gratuito no tiene saldo de créditos de IA de libre uso ni permite comprar más. A 2026-09-30, la página oficial de planes (magnific.com/pricing) no muestra tarjeta de plan gratuito (Premium, desde $20). Sin embargo, la ayuda oficial «How can I use the AI tools as a free user?» y varias reseñas indican 20 imágenes al día con el modelo propio en cuentas gratuitas. freepik.com redirige a magnific.com.",
+  "howTo@742fa570": "Entra en magnific.com y crea una cuenta gratuita",
+  "howTo@a72adb50": "En AI Image Generator, deja el modelo en Auto (gratis) y escribe un prompt",
+  "howTo@f3f810a4": "Genera y descarga dentro del límite diario (unas 20 imágenes)",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@8b07f234": "Solo uso no comercial",
+  "tags@0b70bbed": "Solo modelo propio",
+  "source@0af20847": "Free AI Image Generator | Magnific (FAQ: cuota diaria del plan gratuito)"
+}

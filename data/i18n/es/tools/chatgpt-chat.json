@@ -1,0 +1,23 @@
+{
+  "headline@c0d8c6df": "ChatGPT gratis: chat de texto ilimitado con GPT-5.6 Luna + botón Think, a cambio de anuncios bajo las respuestas (también en Corea)",
+  "description@213d9c50": "El chatbot de IA de uso general más extendido. El 6 de agosto de 2026 el modelo por defecto de los usuarios gratuitos y Go pasó a ser GPT-5.6 Luna y desapareció el límite de mensajes en los chats de texto normales; para preguntas difíciles, el botón «Think» hace que razone durante más tiempo. GPT-6 Luna, presentado el 22 de septiembre, también está disponible para usuarios gratuitos en la app de escritorio. Las herramientas, como la subida de archivos, la generación de imágenes y la voz, siguen teniendo límites aparte.",
+  "models@17ddb247": "GPT-6 Luna (app de escritorio)",
+  "quota@3a0f62e8": "Chat de texto ilimitado (con medidas contra el abuso) y más razonamiento con el botón Think. La subida de archivos, la generación de imágenes, la voz, el análisis de datos y otras herramientas tienen límites aparte (en imágenes, unas 2-3 al día según la comunidad)",
+  "reset@9cf71104": "Texto ilimitado / las herramientas usan una ventana móvil (sin detalles claros)",
+  "watermark@acb4a24f": "No (salida de texto)",
+  "commercialUse@7d5687ac": "Según los términos de OpenAI, los derechos del resultado son del usuario, así que se permite el uso comercial (si se cumplen los términos y las políticas)",
+  "signup@0283a3d6": "Se puede usar de forma limitada sin iniciar sesión; el texto ilimitado y Luna son para cuentas gratuitas con sesión iniciada (correo/Google/Apple/Microsoft)",
+  "korea@4c16e314": "Sí (disponible en coreano)",
+  "notes@c78129dc": "Desde el 19 de junio de 2026, también en Corea se muestran tarjetas de anuncios «Sponsored» bajo las respuestas a los adultos con sesión iniciada de los planes gratuito y Go. GPT-5.6 Sol y el control del nivel de razonamiento son de pago, desde Plus. Con cuenta gratuita, GPT-6 Luna solo está en la app de escritorio.",
+  "howTo@ae2787e0": "Entra en chatgpt.com o instala la app para móvil o escritorio",
+  "howTo@48829194": "Inicia sesión con una cuenta gratuita (necesario para el chat de texto ilimitado)",
+  "howTo@57d75afa": "Para preguntas difíciles, activa el botón «Think» del cuadro de texto y pregunta",
+  "howTo@5b84767c": "Para probar GPT-6 Luna, elige el modelo en la app de escritorio de ChatGPT",
+  "tags@e5f6eb94": "Texto ilimitado",
+  "tags@f7081dc8": "Con anuncios",
+  "tags@2acd491f": "Mejor con sesión iniciada",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@a0dc6c24": "Modo de razonamiento",
+  "source@31ce0947": "OpenAI lleva a Corea los anuncios en ChatGPT… para los planes gratuito y Go - Asia Economy",
+  "source@fffef16b": "Alcance del ChatGPT gratuito ilimitado y condiciones de los anuncios - Juni Appa Blog"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@7073b0ab": "Gratis → 50 créditos al mes (Claude Sonnet 4.5 y modelos de pesos abiertos como Qwen3 Coder Next), sin tarjeta",
+  "description@5dab331f": "IDE con IA de AWS basado en especificaciones (spec-driven): primero crea los documentos de requisitos, diseño y lista de tareas, y después el agente implementa paso a paso. Ofrece IDE y Kiro CLI, y el plan gratuito incluye Claude Sonnet 4.5. Encaja mejor cuando quieres desarrollar con estructura en lugar de improvisar con vibe coding.",
+  "quota@790e7d66": "50 créditos al mes (se descuentan en fracciones de 0,01). Multiplicadores por modelo: Claude Sonnet 4.5, 1,3; Auto, 1; GLM-5, 0,5; DeepSeek 3.2 y MiniMax M2.5, 0,25; MiniMax M2.1, 0,15; Qwen3 Coder Next, 0,05, así que con los modelos de pesos abiertos duran mucho más. Se aplican además límites de velocidad (rate limit) y una cuota semanal",
+  "reset@b0185b49": "Mensual (al empezar el mes de facturación, no se acumula)",
+  "watermark@5207bb2a": "No aplica (generación de código)",
+  "commercialUse@3832d435": "Sin confirmar (no hay prohibición expresa)",
+  "signup@3b439cac": "Google, GitHub o AWS Builder ID (sin tarjeta)",
+  "korea@2a428b3f": "Sí (según informes)",
+  "notes@19d10512": "El bono de 500 créditos por registro (14 días) se eliminó el 2026-05-08 y se cambió por «20 dólares en créditos al pasar por primera vez a un plan de pago (con tarjeta)»; solo se conserva lo no usado de quienes se registraron antes. Gratis no hay modelos premium (Claude Opus y Sonnet 5, GPT-5.6, etc.) ni Kiro Web. Las solicitudes gratuitas se procesan en regiones de EE. UU. Según informes basados en la documentación oficial de facturación, desde el 2026-11-01 hay una prueba con 500 créditos al pasar por primera vez de gratis a un plan de pago (requiere pasar a pago y tarjeta).",
+  "howTo@72edb5e7": "Descarga el IDE en kiro.dev (o instala Kiro CLI)",
+  "howTo@e32d85cb": "Inicia sesión con Google, GitHub o AWS Builder ID",
+  "howTo@9bf10ef1": "En el modo Spec, describe la función que quieres y ve aprobando los requisitos y tareas generados",
+  "tags@bcd8aeb4": "Basado en especificaciones",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@c70ebcad": "Sin tarjeta",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@a8d604d3": "Models - Kiro Docs (modelos disponibles y multiplicadores por plan)"
+}

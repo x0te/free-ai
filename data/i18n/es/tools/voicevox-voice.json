@@ -1,0 +1,21 @@
+{
+  "headline@85056008": "VOICEVOX: programa gratuito de TTS y canto en japonés para PC — generación ilimitada y uso comercial citando «VOICEVOX:nombre del personaje»",
+  "description@6aebffad": "Software gratuito de código abierto para síntesis de voz, famoso por los videos explicativos de «Zundamon» en YouTube y Niconico en Japón. Se instala en el PC y funciona sin conexión, así que no hay límite de generación; permite retocar la entonación al detalle y crear canciones con las funciones de tarareo y canto (Song). También están publicados el motor para usarlo desde otras apps (con Docker) y la biblioteca principal.",
+  "models@d8dea366": "VOICEVOX 0.25.2 (voces de personajes como ずんだもん y 四国めたん)",
+  "quota@8653c23c": "Ilimitado (instalación local)",
+  "reset@98a1bf67": "Ilimitado",
+  "watermark@d9295b9e": "No (pero es obligatorio citar los créditos)",
+  "commercialUse@35a057df": "Sí (con condiciones): los particulares pueden hacer uso comercial y no comercial citando «VOICEVOX:nombre del personaje». Las normas varían según el personaje: algunos exigen consulta previa si participa una empresa y otros (No.7, etc.) se limitan al uso no comercial",
+  "signup@596d88e9": "Sin iniciar sesión",
+  "korea@c805b890": "Sí (pero solo para texto en japonés; no hay voces en coreano)",
+  "notes@2a240f5a": "Compatible con Windows / macOS / Linux, Version 0.25.2. También ofrece las voces «VOICEVOX Nemo», sin personaje.",
+  "howTo@0e57cdd6": "Descarga en voicevox.hiroshiba.jp el instalador para tu sistema",
+  "howTo@4787418f": "Elige un personaje → escribe el texto en japonés y ajusta entonación y velocidad",
+  "howTo@0f81c80d": "Exporta en WAV → al usarlo, cita «VOICEVOX:nombre del personaje»",
+  "tags@98a1bf67": "Ilimitado",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@15a0c464": "Código abierto",
+  "tags@aa5ef29c": "App instalable",
+  "tags@0cef5a96": "Comercial con atribución",
+  "source@5695a2b2": "窓の杜 — artículo sobre VOICEVOX 音声ライブラリ利用規約 (términos de la biblioteca de voces)"
+}

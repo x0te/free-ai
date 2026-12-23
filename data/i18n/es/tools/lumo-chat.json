@@ -1,0 +1,21 @@
+{
+  "headline@5e11af50": "Proton Lumo: pregunta al momento sin iniciar sesión (limitado); con cuenta gratuita, más preguntas, historial de 7 días, algunas imágenes y 1 proyecto",
+  "description@a8884ef5": "Asistente de IA centrado en la privacidad, creado por la suiza Proton. Puedes preguntar en lumo.proton.me sin cuenta y, si inicias sesión con una cuenta gratuita de Proton, tienes más preguntas e historial de chats. Las conversaciones con sesión iniciada se guardan con cifrado de acceso cero.",
+  "models@86916d00": "Combinación de modelos de código abierto (nombres no publicados)",
+  "models@f37c5142": "Modelo Max (limitado en la versión gratuita)",
+  "quota@4c84b4a8": "Invitado (sin sesión): número limitado de preguntas, sin guardar historial. Cuenta gratuita: límites de mensajes, modelo Max e imágenes (cifras no publicadas), historial de 7 días, 1 proyecto, búsqueda web y subida de archivos pequeños",
+  "reset@f0e8745b": "Sin confirmar (según terceros, el límite es semanal)",
+  "watermark@d58fa73a": "No",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@29f5e752": "No hace falta iniciar sesión (con una cuenta gratuita de Proton aumenta el límite y se guarda el historial)",
+  "korea@1807af22": "Sí (el coreano no figura en la lista oficial de idiomas)",
+  "notes@193d90ff": "La página oficial no indica cifras de mensajes. Lumo Plus, a $9.99 al mes ($119.88 al año), ofrece chats y proyectos ilimitados.",
+  "howTo@8ac26d19": "Entra en lumo.proton.me y pregunta directamente (sin iniciar sesión)",
+  "howTo@c1d8d42f": "Para usarlo más, inicia sesión con una cuenta gratuita de Proton",
+  "howTo@9c250391": "Si lo necesitas, activa la búsqueda web antes de preguntar",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@c70ebcad": "Sin tarjeta",
+  "tags@60ca1b27": "Protección de datos",
+  "source@623595a1": "Getting started with Lumo (uso limitado sin cuenta, historial de 7 días con cuenta gratuita)",
+  "source@f7918bff": "Experiencia con Lumo AI by Proton (los invitados tienen un límite semanal de preguntas)"
+}

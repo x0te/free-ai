@@ -1,0 +1,21 @@
+{
+  "headline@7000a90b": "ACE-Step 1.5 (Hugging Face): gratis incluso sin iniciar sesión, canciones de hasta 10 minutos y licencia MIT",
+  "description@1702f954": "Demo oficial gratuita de ACE-Step 1.5, un modelo abierto de generación de música. A partir de la letra y etiquetas de estilo crea canciones con voz en más de 50 idiomas, y es tan rápido que permite probar varias dentro de la cuota de GPU. En abril se añadió el modelo XL (4B), más grande, y la interfaz web oficial (acemusic.ai) también se anuncia como gratuita.",
+  "quota@f5e036f7": "Cuota de ZeroGPU en Hugging Face: 2 minutos de GPU al día sin iniciar sesión, 5 con cuenta gratuita (el modelo es rápido y da para varias canciones; el número depende de la duración y los ajustes)",
+  "reset@501bd4c9": "Diaria (se reinicia 24 horas después del primer uso de GPU)",
+  "watermark@caeb2d9b": "No (modelo de código abierto; no se menciona marca de agua)",
+  "commercialUse@d89980f0": "Sí — licencia MIT (se recomienda comprobar la originalidad del resultado e indicar que se usó IA)",
+  "signup@6e868ec8": "No hace falta iniciar sesión (con sesión, la cuota es mayor)",
+  "korea@9614672b": "Sí",
+  "notes@8911378e": "Duración de 10 segundos a 10 minutos. Con mucha demanda hay cola. En local se recomiendan entre 4 GB de VRAM (cuantizado) y 12 GB o más. El README presenta la interfaz web acemusic.ai como «100 % gratis».",
+  "howTo@533fd931": "Entra en huggingface.co/spaces/ACE-Music/Ace-Step-v1.5 (con sesión en Hugging Face, la cuota es mayor)",
+  "howTo@6c83d6e6": "Escribe las etiquetas de estilo (género, instrumentos, ambiente), la letra y la duración",
+  "howTo@e970c09a": "Pulsa Generate Music y escucha o guarda el audio",
+  "tags@15a0c464": "Código abierto",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@d7998a8a": "Uso comercial permitido",
+  "tags@5c8cae84": "Canciones con voz",
+  "tags@840ed9fa": "Recarga diaria",
+  "source@f5419926": "ACE-Step v1.5 Space (oficial)",
+  "source@5cb68197": "Spaces ZeroGPU - Hugging Face Docs (cuotas de usuario)"
+}

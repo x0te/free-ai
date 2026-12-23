@@ -1,0 +1,21 @@
+{
+  "platform@9df45036": "Gemini Notebook (antes NotebookLM)",
+  "headline@fb716175": "Cuenta gratuita → tus materiales en pódcast: 3 resúmenes de audio con IA al día + 3 de video al día (admite coreano)",
+  "description@aa28ca84": "Subes PDF, páginas web, videos de YouTube u otros materiales y crea un «resumen de audio» tipo pódcast en el que conversan dos presentadores de IA. El 16 de julio de 2026 pasó de llamarse NotebookLM a Gemini Notebook, y desde septiembre usa Gemini 3.8 Flash TTS. Puedes elegir formatos como análisis a fondo, resumen, crítica o debate, y se genera en coreano.",
+  "quota@8b5ff397": "3 resúmenes de audio al día, 3 de video al día, 50 chats al día, 100 cuadernos, 50 fuentes por cuaderno y 10 Deep Research al mes. El video cinematográfico no está incluido gratis",
+  "reset@f32e8ca3": "Diaria (según informes, 24 horas desde el primer uso)",
+  "watermark@b8b9bb6b": "El audio lleva marca de agua invisible, como SynthID. A los residentes en Corea se les aplica automáticamente una marca visible en las imágenes y videos generados",
+  "commercialUse@1ef289c1": "Sin confirmar (herramienta para estudio e investigación personales)",
+  "signup@116943e5": "Cuenta de Google",
+  "korea@6516a3f7": "Sí (resúmenes de audio y video en coreano)",
+  "notes@24c56a3d": "Los enlaces antiguos de notebooklm.google.com redirigen a notebook.google.com. Los planes de pago amplían el límite (Plus, 6/día; Pro, 20/día). En Corea, India y Vietnam se aplica automáticamente una marca de agua visible, que solo Pro/Ultra pueden desactivar.",
+  "howTo@21e8843c": "Entra en notebook.google.com e inicia sesión con tu cuenta de Google",
+  "howTo@4f2d4502": "Crea un cuaderno nuevo → añade fuentes: PDF, enlaces, YouTube, etc.",
+  "howTo@1bd66fa4": "En el panel Studio, elige el resumen de audio con IA (o de video), indica coreano y el formato en la personalización, y genera",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@6e8d8b9b": "Pódcast",
+  "source@54687aee": "Upgrade Gemini Notebook - Gemini Notebook Help (tabla de límites de uso)",
+  "source@5741ff6b": "Novedades de los resúmenes de video y audio con IA de NotebookLM (blog de Google Corea)"
+}

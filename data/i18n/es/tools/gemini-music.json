@@ -1,0 +1,22 @@
+{
+  "platform@1e50b1e8": "App Gemini",
+  "headline@44dce9f6": "App Gemini: canciones con voz de hasta 3 minutos gratis con Lyria 3.5 (unas 5 al día según informes; límite oficial no publicado)",
+  "description@19258de8": "En el chat de Gemini, describe el ambiente, el género y la letra, o sube una foto o un video, y Lyria, el modelo musical de Google DeepMind, crea una canción con voz. Empezó en febrero con Lyria 3 (canciones de 30 segundos) y, con la actualización a Lyria 3.5 el 4 de septiembre de 2026, ya hace canciones completas de hasta 3 minutos. Admite letras en coreano y permite descargar y compartir el resultado.",
+  "quota@acebbbca": "Disponible con cuenta gratuita, pero sin cifra oficial. Según usuarios, unas 5 canciones al día (de 3 minutos); al superar el límite aparece un aviso y hay que esperar o mejorar el plan (algún informe coreano habla de 10 al día)",
+  "reset@e5466f25": "Sin confirmar (según informes, el límite es diario)",
+  "watermark@1839cea7": "Solo SynthID (invisible)",
+  "commercialUse@2dd352f0": "No se han publicado condiciones oficiales de uso comercial; revisa los términos antes de monetizar",
+  "signup@4937dbf9": "Cuenta de Google (a partir de 18 años)",
+  "korea@7b7f908e": "Sí (admite letras en coreano, según el anuncio oficial de Google Corea)",
+  "notes@ba717805": "Puedes elegir duración estándar (unos 2-3 minutos) o corta (cerca de 1 minuto), con voz o instrumental, y componer a partir de imágenes o videos. Bloquea las peticiones de voces de artistas concretos y letras con derechos de autor. AI Plus/Pro/Ultra amplían el límite. La API de Lyria 3.5 para desarrolladores cuesta $0.08 por canción y no tiene nivel gratuito.",
+  "howTo@9d734f64": "Inicia sesión con tu cuenta de Google en gemini.google.com o en la app Gemini",
+  "howTo@0044f805": "En el menú de herramientas (+), elige crear música o pide una canción con el ambiente que quieras",
+  "howTo@0101137b": "Elige la duración y si lleva voz, y escucha, descarga o comparte la canción",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@5c8cae84": "Canciones con voz",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@08b1b5b7": "Canciones de 3 minutos",
+  "source@56699db6": "Generador de música y canciones con IA de Gemini - Lyria 3.5",
+  "source@1740f860": "Una nueva forma de expresarte: ahora puedes crear música con Gemini"
+}

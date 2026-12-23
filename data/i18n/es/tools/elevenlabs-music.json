@@ -1,0 +1,19 @@
+{
+  "headline@b3dc98b1": "ElevenLabs Music gratis: 10.000 créditos al mes ≈ unos 11 minutos de música (3-5 canciones), solo uso personal",
+  "description@4aaf995e": "Modelo de composición de ElevenLabs, famosa por su IA de voz, entrenado con datos bajo licencia de discográficas y editoriales. Con un prompt crea canciones con voz o instrumentales, editables por secciones; desde el 11 de septiembre de 2026 el modelo predeterminado es Music v2.5. Los créditos gratuitos se comparten con TTS, efectos de sonido y otras funciones.",
+  "quota@f08f9410": "10.000 créditos al mes (bolsa compartida por todas las funciones) → si solo haces música, unos 11 minutos, 3-5 canciones",
+  "reset@6154acb5": "Mensual",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@053c01e1": "No — gratis solo uso personal y no comercial; la licencia comercial empieza en Starter ($6 al mes)",
+  "signup@b67a530a": "Correo o cuenta de Google",
+  "korea@020fda6e": "Sí (aunque el coreano no figura en la lista de idiomas del modelo de música)",
+  "notes@722f3fac": "Canciones de 3 segundos a 5 minutos. Si también gastas créditos en TTS y efectos, tendrás menos música. Está prohibido usar nombres de artistas o canciones concretas.",
+  "howTo@0c48b76d": "Regístrate en elevenlabs.io y elige Music en el menú izquierdo",
+  "howTo@9eb673d2": "Escribe el género, el ambiente y la letra, e indica la duración",
+  "howTo@2a65e32d": "Genera, modifica por secciones y descarga (uso personal)",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@5c8cae84": "Canciones con voz",
+  "tags@b3684aee": "Entrenado con licencias",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@c18759b8": "Uso comercial no permitido"
+}

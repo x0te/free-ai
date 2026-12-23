@@ -1,0 +1,23 @@
+{
+  "headline@b4c15d93": "Emergent gratis: 10 créditos al mes para probar a crear apps web y móviles (según reseñas, una app sencilla gasta 50 créditos o más)",
+  "description@e545411b": "Creador de apps con agentes que construye apps web y móviles a partir de un prompt. El plan gratuito incluye todas las funciones principales y la integración con LLM, pero con solo 10 créditos al mes sirve más bien para cambios pequeños y pruebas. Alojar proyectos privados y comprar créditos extra requiere un plan de pago.",
+  "models@34553dc8": "Uso automático de modelos superiores (oficial: «Instant access to the most advanced models»)",
+  "quota@f86a5a8d": "10 créditos al mes. Según reseñas, un inicio de sesión gasta 25-40 créditos, integrar Stripe 35-60 y una app sencilla 50-100 o más. El plan gratuito no permite comprar créditos extra",
+  "reset@6154acb5": "Mensual",
+  "watermark@d58fa73a": "No",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@bbe59bd5": "Crear una cuenta de Emergent, sin tarjeta (según informes)",
+  "korea@aaa54200": "Parece que sí",
+  "notes@582ced03": "Alojar proyectos privados requiere Standard ($20 al mes, 100 créditos) o superior. Según terceros, mantener un despliegue cuesta 50 créditos al mes. El consumo es alto, así que es difícil terminar una app gratis.",
+  "howTo@1daaf915": "Regístrate en emergent.sh",
+  "howTo@1b61aaac": "Describe en un prompt la app que quieres",
+  "howTo@55bf6e53": "Pide cambios pequeños vigilando los créditos que te quedan",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@93c03f6f": "Creador de apps",
+  "tags@cc0bedc6": "Vibe coding",
+  "tags@c70ebcad": "Sin tarjeta",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@bca8fb9f": "Límite bajo",
+  "source@8a10cdc7": "Emergent Free Plan 2026 (CostBench: sin tarjeta, reseñas sobre el consumo de créditos)",
+  "source@1e9fc212": "Emergent AI review (Preuve; los créditos gratuitos se reinician cada mes)"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@27de3efa": "Genspark gratis: 100 créditos al día (50 % de descuento para miembros gratuitos) para más de 14 modelos, como Veo, Kling y Seedance — pero la recarga diaria se detiene al agotar el «límite gratuito de por vida» de la cuenta",
+  "description@f63d1c5e": "Genspark es un espacio de trabajo con superagentes de IA. En su agente AI Video puedes elegir entre más de 14 modelos, como Veo 3.1, Seedance 2.x, Kling V3, MiniMax H3 y PixVerse V6, o dejar que MOA elija por ti. La página oficial indica que los miembros gratuitos reciben 100 créditos al día con un 50 % de descuento. Tiene muchos usuarios coreanos y página en coreano.",
+  "quota@dd06f72a": "100 créditos al día para miembros gratuitos (oficial: «at a 50% discount»). La cuenta gratuita tiene un límite de créditos de por vida (lifetime): al agotarlo, la recarga diaria se detiene (total no publicado). No se publica el precio por modelo de video; solo indican que salen «varios» según el modelo",
+  "reset@44dec397": "Diaria (se detiene al llegar al límite de por vida de la cuenta)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@ab1a2032": "Según los términos de cada modelo (FAQ oficial)",
+  "signup@41dc7c90": "Cuenta de Google, Microsoft, Apple o correo",
+  "korea@4c16e314": "Sí (disponible en coreano)",
+  "notes@6669c43a": "Guía oficial de créditos: «Free accounts have a lifetime allowance of free credits. Once your account has used its lifetime allowance, the daily free refill stops». Los créditos se comparten con otras funciones, como diapositivas y Deep Research. El video es lo más caro: con los modelos de gama alta (Veo 3.1, Seedance 2.5), 100 créditos pueden no llegar ni para 1. La página aún menciona Sora, pero se supone que no funciona, porque su API terminó el 2026-09-24.",
+  "howTo@4c4f3a1e": "Regístrate en genspark.ai",
+  "howTo@e22b2de7": "Elige AI Video (agente) y un modelo concreto, o la selección automática MOA",
+  "howTo@d8a0c2c5": "Escribe un prompt → comprueba los créditos que se muestran antes de generar",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@adf47889": "Varios modelos",
+  "tags@78e87a77": "Disponible en coreano"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@4000881a": "Voz con IA ilimitada en el plan gratuito — más de 80 idiomas (incluido el coreano) y más de 400 voces, hasta 10 minutos por vez",
+  "description@3cef201a": "Editor de video en el navegador de Microsoft que permite usar sin límite el texto a voz (locución con IA) también en el plan gratuito. Puedes elegir entre varias voces coreanas basadas en la tecnología de voz de Azure, y es práctico para añadir la narración mientras editas. El plan gratuito también exporta en 1080p sin marca de agua.",
+  "models@5e523809": "Microsoft Neural TTS (basado en Azure)",
+  "quota@e5c4d0ba": "Texto a voz con IA gratis e ilimitado (hasta 10 minutos por audio, con límite de caracteres según el idioma)",
+  "reset@98a1bf67": "Ilimitado",
+  "watermark@a60e9d20": "No (el plan gratuito exporta en 1080p sin marca de agua)",
+  "commercialUse@1d036819": "Sin confirmar (consulta los términos de Clipchamp)",
+  "signup@8fe9672f": "Cuenta de Microsoft (personal/de empresa)",
+  "korea@5aaec8fb": "Sí (tiene voces en coreano)",
+  "notes@3ab89b6c": "También viene como app incluida en Windows 11. Para obtener solo la voz, usa la exportación de audio. Se pueden ajustar la velocidad y el tono.",
+  "howTo@b942c15f": "Entra en app.clipchamp.com (o abre la app Clipchamp de Windows) e inicia sesión con tu cuenta de Microsoft",
+  "howTo@bcc6696a": "Crea un video nuevo → «녹음 및 만들기» (Grabar y crear), a la izquierda → «텍스트 음성 변환» (Texto a voz)",
+  "howTo@7055ce1d": "Elige el idioma coreano y una voz → escribe el texto → añádelo a la línea de tiempo y exporta",
+  "tags@98a1bf67": "Ilimitado",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@8103e666": "Sin marca de agua"
+}

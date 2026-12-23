@@ -1,0 +1,22 @@
+{
+  "platform@c1b43e07": "Treblo (antes Sonauto)",
+  "headline@36fdbc47": "Treblo (antes Sonauto): canciones gratis e ilimitadas con el nuevo Melodia v3 + descarga en MP3, WAV y FLAC, sin restricciones de uso comercial",
+  "description@4654125d": "Servicio de música con IA que crea canciones completas con voz a partir de una letra o una descripción; el 3 de junio pasó de llamarse Sonauto a Treblo. En la web y la app puedes crear canciones sin límite con el modelo más reciente, sin créditos ni tope diario, y la descarga también es gratis. En agosto fue noticia porque se supo que «Rubberz», una canción que entró en el Billboard Hot 100, se había creado con Treblo.",
+  "quota@c7751bc9": "Ilimitado (sin límite diario ni créditos, con el nuevo Melodia v3). Según informes, el inpainting, la extensión de canciones y la extracción de stems también son gratis",
+  "reset@98a1bf67": "Ilimitado",
+  "watermark@ea726db6": "Sin marca de agua audible (según informes); a cambio, ha publicado un clasificador de código abierto para detectar canciones hechas con Treblo",
+  "commercialUse@67c93573": "Sí — las FAQ oficiales indican que, también en el nivel gratuito, no se limita el uso de las canciones y los derechos son del usuario (la letra y demás material que introduzcas deben ser tuyos)",
+  "signup@0c2c35fe": "Google, Discord, Apple o correo",
+  "korea@cd5d8f9f": "Parece que sí (no hay avisos de restricción regional)",
+  "notes@b9c1e6ef": "Descarga en OGG, MP3, WAV, FLAC y M4A. Apps para iOS y Android. Lo único de pago es Melodia API para desarrolladores (desde $11 al mes). La canción empieza a sonar en unos 15 segundos. La antigua dirección sonauto.ai lleva a treblo.com.",
+  "howTo@dd2ad59e": "Entra en treblo.com y regístrate con Google, correo u otra opción",
+  "howTo@36069b8d": "Escribe la letra o el ambiente y género que quieras y pulsa Make my song",
+  "howTo@14a143e4": "Descarga la canción en MP3, WAV, FLAC u otro formato",
+  "tags@98a1bf67": "Ilimitado",
+  "tags@c01ff744": "Totalmente gratis",
+  "tags@5c8cae84": "Canciones con voz",
+  "tags@d7998a8a": "Uso comercial permitido",
+  "tags@da94025f": "Cambio de nombre",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@92c31817": "Treblo — «Truly free. Unlimited songs with our latest model.» (portada y FAQ oficiales)"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@4ed4ca98": "Grok Imagine: según la información oficial, gratis solo hay chat y voz; imágenes y video, desde Plus, de pago (en septiembre hubo informes de 1 video al día)",
+  "description@d2ea2369": "Función de generación de imágenes y video de xAI. A principios de 2026 permitía decenas de videos gratis al día, pero el 19 de marzo se bloqueó. El 21 de agosto volvió en parte, con 1 video al día, aunque desde el 5 de septiembre algunas cuentas bajaron otra vez a 0; varía según la cuenta.",
+  "quota@d88ced0b": "Las FAQ oficiales solo mencionan chat y voz en el nivel gratuito, y la tabla de precios incluye Imagine desde Plus. En septiembre de 2026 hubo informes de 1 video al día de 6 segundos en 480p, o 0, en cuentas gratuitas",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@9587fcf0": "Cuenta de X o de Grok (xAI)",
+  "korea@0254411c": "Sí (grok.com, app de X)",
+  "notes@62dddb38": "El 2026-12-23, al pedirlo sin iniciar sesión solo apareció la invitación a registrarse. No hemos podido comprobar si ahora funciona con una cuenta gratuita registrada.",
+  "howTo@ae451443": "Inicia sesión en grok.com o en Grok dentro de la app de X",
+  "howTo@9410daf9": "En el menú Imagine, añade un prompt o una imagen y genera en modo Video",
+  "howTo@dd311a0c": "Si aparece el aviso de pago, esa cuenta tiene bloqueado el video gratuito",
+  "tags@3bcf7252": "Inestable",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@aaba9de0": "Limitado",
+  "tags@f69edf4b": "Baja resolución",
+  "source@8e1aa2c5": "Planes de Grok"
+}

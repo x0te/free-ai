@@ -1,0 +1,23 @@
+{
+  "platform@998ebdc6": "Vmake (Meitu)",
+  "headline@a8798800": "Vmake (Meitu): 20 créditos al día con cuenta gratuita (caducan ese mismo día) → agente de anuncios UGC y algunos modelos de video, 1080p con marca de agua (gasto por video no publicado)",
+  "description@b98efba9": "Herramienta de video con IA para comercio electrónico y redes sociales de la china Meitu. Da 20 créditos al día a las cuentas gratuitas, que sirven para los anuncios de estilo UGC de Vmake Labs Agent y algunos modelos de video. El resultado se exporta en 1080p, pero con marca de agua, y el uso comercial empieza en los planes de pago.",
+  "models@2e2f878c": "Vmake Labs Agent (anuncios de video UGC)",
+  "models@71f435ee": "Gratis, solo algunos modelos de video (Seedance 2.0, Sora 2 y Veo 3.1, desde Plus)",
+  "quota@6cee37cf": "20 créditos al día (tabla oficial: «Get 20 credits daily · Valid for 1 day»). Sirven para crear videos UGC con Vmake Labs Agent. Modelos de video gratuitos: «Limited Models» (Seedance 2.0, Sora 2 y Veo 3.1, desde Plus). No se publica el gasto por video",
+  "reset@0c3e0356": "Diaria (caducan el mismo día)",
+  "watermark@c7b9188e": "Marca de agua visible (oficial: exportación gratuita de video en 1080p con marca de agua)",
+  "commercialUse@369c0099": "No (tabla oficial: uso comercial desde Plus)",
+  "signup@31db3bd8": "Registro de cuenta",
+  "korea@d27e7347": "Sin confirmar",
+  "notes@856740b7": "Gratis, las herramientas adicionales están limitadas: 1 miniatura con IA al día, 3 conversiones de video/audio a texto, etc. Mejorar la calidad, quitar marcas de agua y eliminar el fondo del video son de pago. Plus, de pago, da 1000 créditos al mes. Algunas guías externas sitúan el máximo de la exportación gratuita en 720p, así que la resolución no coincide entre fuentes (tabla oficial revisada de nuevo el 14/11: siguen los 20 créditos diarios que caducan el mismo día).",
+  "howTo@29793f81": "Regístrate en vmake.ai (20 créditos al día)",
+  "howTo@38a5b9d5": "En Vmake Labs Agent, añade la imagen del producto y el estilo de anuncio que quieres",
+  "howTo@e4353ae2": "Genera con los créditos del día y descarga (caducan al día siguiente)",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@1f20153a": "Marca de agua",
+  "tags@c18759b8": "Uso comercial no permitido",
+  "tags@475d33c7": "Agente",
+  "tags@1efa0404": "Límite no publicado",
+  "tags@f722286b": "Requiere iniciar sesión"
+}

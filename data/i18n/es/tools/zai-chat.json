@@ -1,0 +1,20 @@
+{
+  "vendor@d0f52682": "Z.ai (antes Zhipu AI)",
+  "headline@54f7bbcf": "Z.ai gratis: chat con GLM-5.3-Flash sin iniciar sesión; modelo abierto chino fuerte en programación y agentes",
+  "description@240f93ad": "Servicio de chatbot y agentes con los modelos GLM de la china Z.ai (antes Zhipu AI). En chat.z.ai puedes conversar sin iniciar sesión con GLM-5.3-Flash, multimodal, y ofrece modelos recientes como GLM-5.3, presentado el 14 de agosto de 2026. Destaca en programación, creación de páginas web y tareas largas de agente; en la API, GLM-4.7-Flash es gratis.",
+  "quota@f7d7e731": "Chat web gratis (GLM-5.3-Flash sin iniciar sesión, límite concreto no publicado)",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@acb4a24f": "No (salida de texto)",
+  "commercialUse@cc1e47c8": "Sin confirmar (hay que consultar los términos del servicio; los modelos en sí tienen en su mayoría licencia MIT)",
+  "signup@d1aee1b5": "No hace falta iniciar sesión (con cuenta se guarda el historial)",
+  "korea@9614672b": "Sí",
+  "notes@976cfc8e": "Z.ai entró en enero de 2025 en la lista de control de exportaciones (Entity List) del Departamento de Comercio de EE. UU. Es un servicio de una empresa china: ten cuidado con la información sensible. Los desarrolladores pueden usar gratis GLM-4.7-Flash en la API.",
+  "howTo@dcf29874": "Entra en chat.z.ai (puedes chatear al momento sin iniciar sesión)",
+  "howTo@0b583da1": "Elige GLM-5.3 / GLM-5.3-Flash en el menú de modelos",
+  "howTo@4bcec4c6": "Escribe tu petición: conversación, código o creación de una página web",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@65bf675a": "Modelo abierto",
+  "tags@7c8c0aa5": "Programación",
+  "tags@ab3558e4": "API gratuita",
+  "source@d9893f8e": "Modelos GLM: diferencias entre versiones de Z.ai y 4 formas de usarlos - Juni Appa Blog"
+}

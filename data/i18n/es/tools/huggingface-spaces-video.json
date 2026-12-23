@@ -1,0 +1,23 @@
+{
+  "vendor@382a5b7f": "Hugging Face (demos de la comunidad y de los creadores)",
+  "headline@3f2a6890": "Hugging Face Spaces gratis: 5 minutos de ZeroGPU al día con cuenta gratuita → unos 4 videos de 5 segundos en 480p con Wan 2.2 14B Fast (1-2 con MiniMax H3)",
+  "description@09937364": "Forma de ejecutar modelos de video abiertos en demos con las GPU gratuitas de Hugging Face (ZeroGPU). Desde el navegador puedes usar gratis el popular Space de imagen a video Wan 2.2 14B Fast; el Space oficial de MiniMax H3, modelo de pesos abiertos publicado en julio de 2026 que genera el sonido a la vez y está entre los primeros de las clasificaciones de video; y el Space de LTX-2.3, de Lightricks. El límite es el tiempo de GPU diario según el tipo de cuenta.",
+  "models@ed104daa": "MiniMax H3 (pesos abiertos)",
+  "models@c0cdab64": "Wan 2.2 imagen a video (Space acelerado con FP8 y AoTI)",
+  "models@78f3477d": "Spaces de la comunidad con Wan 2.2 I2V",
+  "quota@a23c8d01": "Tiempo diario de GPU en ZeroGPU: 2 minutos sin iniciar sesión, 5 minutos con cuenta gratuita (PRO, 40). Wan 2.2 14B Fast: 5 segundos (81 fotogramas) en 480p a 6 pasos gastan unos 70 segundos de GPU → unos 4 videos al día con cuenta gratuita (unos 6 con los 3,5 segundos predeterminados). MiniMax H3: reserva al menos 60 segundos por uso → 1-2 al día",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@477c44f3": "No (salida original de modelos abiertos)",
+  "commercialUse@5f0597c5": "Según la licencia del modelo (Wan 2.2, Apache 2.0; MiniMax H3, su propia licencia comunitaria; LTX-2, licencia de Lightricks)",
+  "signup@ddf97c7c": "Sin iniciar sesión (2 minutos) / cuenta gratuita de Hugging Face (5 minutos). Algunos Spaces piden iniciar sesión en HF (OAuth)",
+  "korea@9614672b": "Sí",
+  "notes@4aedcf4c": "Con saturación hay cola, y los Spaces se apagan o cambian a menudo. Las cantidades son estimaciones según la fórmula de tiempo de GPU del código del Space. La resolución suele ser de 480p a 720p.",
+  "howTo@643a0e1c": "Crea una cuenta gratuita en huggingface.co e inicia sesión (el límite de GPU pasa de 2 minutos→5 minutos)",
+  "howTo@7c59a098": "En Spaces, busca «wan2-2-fp8da-aoti-faster» (Wan 2.2) o «MiniMaxAI/MiniMax-H3-Turbo-Lora»",
+  "howTo@9a4facf2": "Añade una imagen y un prompt y pulsa Generate; si superas el límite, se reinicia al día siguiente",
+  "tags@15a0c464": "Código abierto",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@8103e666": "Sin marca de agua",
+  "tags@791d258c": "Sesión opcional",
+  "source@81fac83e": "Space: MiniMax H3 Turbo LoRA (oficial de MiniMaxAI)"
+}

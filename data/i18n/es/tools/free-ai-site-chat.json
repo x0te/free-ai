@@ -1,0 +1,19 @@
+{
+  "headline@009103e8": "6000 tokens al día sin iniciar sesión, 30.000 con cuenta gratuita → unas 15-60 respuestas con Qwen4 35B",
+  "description@d5d394dd": "Función de chat de un sitio que reúne varias IA. Qwen4 35B, que gestionan ellos mismos, se puede usar sin registrarse con los tokens gratuitos que se recargan cada día. Los modelos externos, como GPT, Claude y Gemini, figuran como modelos que requieren tokens de pago.",
+  "quota@f16292d3": "6000 tokens al día sin iniciar sesión, 30.000 con cuenta de correo verificado. Cada respuesta gasta unos 500-2000 tokens (página oficial de precios)",
+  "reset@3424af0e": "Diaria (0:00 UTC = 9:00 en Corea, no se acumulan)",
+  "watermark@6d654a85": "No (texto)",
+  "commercialUse@a0d036d0": "Sí (página oficial de herramientas: «Commercial use OK»)",
+  "signup@9bdf7554": "No hace falta iniciar sesión (6000 tokens al día). Con cuenta de correo verificado, 30.000 al día",
+  "korea@2ebb4fd3": "Sí (oficial: disponible en todo el mundo)",
+  "notes@e918b508": "Los tokens diarios se comparten entre chat, imagen, música y voz. El video es solo para cuentas de pago. Las cantidades son un cálculo; la página de tokens indica unos 100 por mensaje corto, así que en la práctica pueden salir más. El 2026-12-23 comprobamos que responde sin iniciar sesión.",
+  "howTo@e5156ec9": "Abre free.ai/chat (sin registro)",
+  "howTo@27e5499e": "Deja el modelo en Qwen4 35B y pregunta",
+  "howTo@8ffcd934": "Para usarlo más, regístrate y verifica tu correo: 30.000 tokens al día",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@c70ebcad": "Sin tarjeta",
+  "source@954b228e": "Free.ai: información sobre los tokens",
+  "source@622bd0f3": "Precios de Free.ai"
+}

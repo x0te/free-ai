@@ -1,0 +1,21 @@
+{
+  "headline@e091e810": "LTX Studio gratis: 800 créditos una vez al registrarte → imágenes con Z-Image + prueba de video con LTX-2.5 (licencia personal, marca de agua)",
+  "description@8711346a": "Estudio de producción de video con IA de Lightricks que reúne imágenes, storyboards y video. El plan gratuito da 800 créditos una sola vez al registrarse y permite usar el modelo de imagen Z-Image y los modelos de video propios LTX-2.5 y 2.3. Los externos, como Nano Banana, FLUX.2 Pro, ChatGPT Images, Veo y Kling, son de pago.",
+  "models@9e8a2405": "Z-Image (modelo de imagen del plan gratuito)",
+  "models@25aca8dc": "LTX-2.5 · LTX-2.3 (video)",
+  "quota@8055c47e": "800 créditos una vez al registrarse (tabla oficial: «Free $0 Forever — 800 credits (one time)»). Modelos del plan gratuito: Z-Image para imagen, LTX-2.5 y LTX-2.3 para video. El gasto por imagen no se publica (se ve en el saldo de la parte superior de la app) y los créditos se comparten con el video",
+  "reset@6cb80b53": "Una vez al registrarse",
+  "watermark@30274e47": "Parece que lleva marca de agua visible («No watermarking» figura en los planes de pago)",
+  "commercialUse@8d0cde7d": "No (gratis, licencia de uso personal: no vale para negocios, marketing ni trabajos remunerados)",
+  "signup@73b84559": "Crear una cuenta (sin tarjeta, «No billing»)",
+  "korea@894d9917": "Sí (KR figura en la lista de países del plan gratuito en la página oficial de precios)",
+  "notes@9dea30cb": "Nano Banana 2 y Pro, FLUX.2 Pro, ChatGPT Images 2.0, Veo 3.1, Kling y Seedance son exclusivos de los planes de pago. El plan gratuito solo se ofrece en ciertos países (en los demás aparece solo «Start now»). Incluye herramientas de producción como storyboard, control de cámara, Flows (automatización por nodos) y audio a video.",
+  "howTo@439a19d7": "Regístrate en ltx.io/studio con «Start for free» (800 créditos).",
+  "howTo@ba811f01": "En la generación de imágenes, escribe un prompt con el modelo Z-Image y genera.",
+  "howTo@48ce6ed5": "Los mismos créditos sirven para videos con LTX-2.5; si te interesan las imágenes, no gastes mucho en video.",
+  "tags@becc78b7": "Una vez al registrarse",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@1f20153a": "Marca de agua",
+  "tags@4af0e691": "No comercial",
+  "tags@9dedc36c": "También video"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@84c4db1b": "Qwen Chat gratis: la serie Qwen3.8, la más reciente de Alibaba, con generación y edición de imágenes en el mismo sitio",
+  "description@587f209e": "Servicio oficial de chat para usar gratis los modelos Qwen de Alibaba. Puedes elegir entre varias generaciones, incluido el buque insignia Qwen3.8-Max, presentado el 3 de agosto de 2026, y también son gratis la generación y edición de imágenes y la entrada multimodal. Admite 201 idiomas, incluido el coreano.",
+  "models@7a45f208": "Serie Qwen3.7",
+  "quota@9eb27a86": "Gratis (límite concreto no publicado)",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@acb4a24f": "No (salida de texto)",
+  "commercialUse@867a67cd": "Sin confirmar (hay que consultar los términos)",
+  "signup@03b1e354": "Iniciar sesión con correo/cuenta de Google",
+  "korea@54c3795d": "Sí (en la web; hay informes de restricción regional en la app móvil)",
+  "notes@1a327bf5": "Según la prensa, la mejora Qwen3.8-Max-0902 es exclusiva de la API; comprueba la versión exacta del chat en el menú de modelos. Es un servicio de una empresa china: ten cuidado con la información sensible.",
+  "howTo@b2efd589": "Entra en chat.qwen.ai e inicia sesión con tu correo o cuenta de Google",
+  "howTo@bb063a53": "Elige el modelo Qwen más reciente en el selector superior",
+  "howTo@9666915b": "Chatea o elige la opción de generar/editar imágenes y escribe tu petición",
+  "tags@9caae35a": "Gratis",
+  "tags@4edc5269": "Elección de modelo",
+  "tags@7eb2e059": "Generación de imágenes",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@bd170bd4": "Qwen - Namuwiki",
+  "source@253fa57b": "Qwen3.8-Max: características, precio y mejora 0902 - Juni Appa Blog"
+}

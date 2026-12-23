@@ -1,0 +1,20 @@
+{
+  "headline@4c626c86": "API gratuita con 10.000 neuronas al día → unos 360.000 tokens de salida con gpt-oss-20b",
+  "description@5dd8b354": "Servicio para desarrolladores que permite llamar por API a modelos de pesos abiertos en los servidores de Cloudflare. El plan gratuito incluye 10.000 neuronas (unidad de uso) al día; si las superas, no se cobra: las solicitudes fallan. Los modelos pesados, como Kimi K2.6, GLM-5.2 o superior y la familia DeepSeek V4, requieren un método de pago.",
+  "quota@160753a5": "10.000 neuronas al día (entre todos los modelos). gpt-oss-20b gasta 27.273 neuronas por cada millón de tokens de salida, así que, contando solo la salida, da para unos 360.000 tokens al día",
+  "reset@85b89d8b": "Diaria (0:00 UTC = 9:00 en Corea)",
+  "watermark@f1a3a907": "No aplica",
+  "commercialUse@98718113": "Sin confirmar (hay que revisar la licencia de cada modelo)",
+  "signup@75179225": "Cuenta de Cloudflare",
+  "korea@a5b9ea3c": "El sitio se abre desde Corea (el registro no se ha comprobado)",
+  "notes@d2b2c43c": "No es una app de chat, sino una API. Comparte el límite de neuronas con los modelos de imagen y voz. Algunos modelos están bloqueados en el plan gratuito con un error 403.",
+  "howTo@c4cd5279": "Regístrate en Cloudflare y abre Workers AI en el panel.",
+  "howTo@b8e2b362": "Crea un token de API y elige un modelo disponible en el plan gratuito.",
+  "howTo@a04d8d3a": "Llama al modelo con la API REST y consulta el consumo de neuronas en el panel.",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@05d7919e": "Para desarrolladores",
+  "tags@5b29fcb2": "Pesos abiertos",
+  "source@78b1bfe7": "Precios de Workers AI (oficial)",
+  "source@497124a5": "Aviso: algunos modelos de Workers AI pasan a ser de pago (oficial)",
+  "source@e351d143": "Lista free-llm-api-resources (Cloudflare Workers AI)"
+}

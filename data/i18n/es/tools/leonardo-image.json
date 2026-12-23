@@ -1,0 +1,19 @@
+{
+  "headline@74fd6725": "Lucid, Phoenix y más → 150 tokens al día con la cuenta gratuita de Leonardo.Ai",
+  "description@aa7ab86d": "Plataforma de generación de imágenes adquirida por Canva. Permite elegir entre modelos propios (Lucid Origin, Phoenix, etc.) y externos, y tiene muchas herramientas: referencias de personaje y estilo, entrenamiento de modelos, ampliación y eliminación de fondos. Es popular para assets de juegos e ilustración.",
+  "models@11d71a0d": "Modelos externos, como Nano Banana",
+  "quota@cfdacade": "150 tokens rápidos al día (el gasto depende del modelo, la resolución y el número de imágenes, así que no hay una cantidad fija)",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@e984043e": "Los usuarios gratuitos también reciben una licencia comercial no exclusiva. Eso sí, Leonardo tiene derechos de uso sobre las imágenes y estas son públicas",
+  "signup@4c0ca447": "Correo, Google, Apple, etc.",
+  "korea@9614672b": "Sí",
+  "notes@8afd7da5": "El plan gratuito no tiene acumulación de tokens, recargas ni generación relajada (lenta e ilimitada). Los modelos externos, como Nano Banana, GPT-Image y Seedream, gastan más tokens. Las imágenes gratuitas se publican en la comunidad.",
+  "howTo@c20f36a9": "Regístrate en leonardo.ai y abre la app",
+  "howTo@e435964c": "En Image Generation, elige el modelo (p. ej., Lucid Origin), el número de imágenes y la resolución (fíjate en los tokens que gasta)",
+  "howTo@88f8b248": "Escribe un prompt, genera y, si hace falta, amplía o edita",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@d7998a8a": "Uso comercial permitido",
+  "tags@ef1fda17": "Galería pública"
+}

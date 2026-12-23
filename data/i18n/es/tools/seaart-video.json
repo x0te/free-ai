@@ -1,0 +1,21 @@
+{
+  "headline@deec0fb5": "SeaArt gratis: 130 de energía al día — no da para videos de nivel Wan 3.0 (300 cada uno), pero con el «video estándar» económico (30) salen hasta unos 4 al día (con marca de agua)",
+  "description@4c41c3a3": "SeaArt es una comunidad creativa con imágenes, video y chat con personajes; en su menú de video destaca Seedance 2.5, MiniMax H3, Kling y otros, además de modelos propios. La cuenta gratuita recibe energía (créditos) cada día, pero según las reseñas un video en alta resolución consume lo mismo que decenas de imágenes básicas. No hemos podido confirmar oficialmente a qué modelos de video accede la cuenta gratuita.",
+  "models@91336962": "Modelo de video estándar de SeaArt (económico, nombre no publicado)",
+  "models@97c94b89": "Wan 3.0 (300 de energía cada uno: supera el límite gratuito)",
+  "models@6e6f3d8b": "Seedance 2.5, MiniMax H3 y Kling 3.0 (en la práctica, inviables con el límite gratuito)",
+  "quota@a2258ab0": "130 de energía al día (oficial). Con los 30 créditos del «video estándar» de la tabla oficial, hasta unos 4 al día; con la equivalencia oficial de los planes (1 video de Wan 3.0 = 300 de energía), 0 gratis. Si falta energía, se descuenta de los créditos que tengas",
+  "reset@4333a2f6": "Diaria (la energía solo vale para ese día)",
+  "watermark@9d0c4a29": "Marca de agua visible (descargar videos sin ella es una ventaja del SVIP de pago)",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@50ca1f61": "Cuenta de SeaArt (correo, Google, etc.)",
+  "korea@9614672b": "Sí",
+  "notes@5f0f60f0": "FAQ oficial: 130 de energía gratis ≈ unas 21 imágenes. El video en alta calidad y el de fotograma inicial/final son ventajas de pago. El gasto por modelo solo se ve en la pantalla de generación (no hay lista pública). Reseñas externas hablan de 260-1300 de energía por video. El «Seedance 2.5 ilimitado» de la tienda (hasta el 4/10) es un pase de compra, ajeno a la cuenta gratuita.",
+  "howTo@e52995b5": "Regístrate en seaart.ai",
+  "howTo@927a4a67": "En Make Videos, elige un modelo (comprueba la energía que consume)",
+  "howTo@ea7b1a34": "Genera dentro de tu energía diaria",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@68718210": "Comunidad",
+  "source@1e162dd2": "SeaArt Mall (planes y energía)"
+}

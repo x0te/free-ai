@@ -1,0 +1,21 @@
+{
+  "platform@9df45036": "Gemini Notebook (antes NotebookLM)",
+  "headline@88227f2a": "Gemini Notebook (antes NotebookLM) gratis: 50 chats y 3 resúmenes de audio al día, 10 Deep Research al mes",
+  "description@094d8f5c": "Cuaderno de investigación con IA: subes tus PDF, documentos de Google, enlaces o videos de YouTube y responde con citas basándose solo en ese material. El 16 de julio de 2026 cambió su nombre de NotebookLM a «Gemini Notebook» (notebooklm.google.com → notebook.google.com). Permite crear gratis resúmenes de audio tipo pódcast, resúmenes en video, mapas mentales, informes, tarjetas de estudio, infografías y diapositivas.",
+  "quota@7309dbaa": "100 cuadernos, 50 fuentes por cuaderno, 50 chats al día, 3 resúmenes de audio al día, 3 resúmenes en video al día, 10 informes al día, 10 usos de tarjetas de estudio al día y 10 Deep Research al mes; infografías y diapositivas, de forma limitada",
+  "reset@f927cf3f": "Diaria (Deep Research, mensual)",
+  "watermark@acb4a24f": "No (salida de texto)",
+  "commercialUse@cb3be371": "Según sus términos, Google no reclama la propiedad del contenido generado; los derechos de autor del material que subas debes comprobarlos aparte",
+  "signup@116943e5": "Cuenta de Google",
+  "korea@a31d9a9d": "Sí (resúmenes de audio en coreano)",
+  "notes@34b2b0ed": "Dentro del cuaderno responde solo a partir de las fuentes que subas. Si abres el cuaderno desde la app de Gemini, puede mezclar búsquedas web. Los planes de pago (AI Plus/Pro/Ultra) tienen al menos el doble de límite.",
+  "howTo@21e8843c": "Entra en notebook.google.com e inicia sesión con tu cuenta de Google",
+  "howTo@4f2d4502": "Crea un cuaderno nuevo → añade fuentes: PDF, enlaces, YouTube, etc.",
+  "howTo@d779204d": "Pregunta en el chat o genera resúmenes de audio o video e informes en Studio",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@bdd66869": "Basado en fuentes",
+  "tags@b8333e10": "Resumen de audio",
+  "tags@da94025f": "Cambio de nombre",
+  "tags@78e87a77": "Disponible en coreano",
+  "source@25a7b605": "Cómo usar Gemini Notebook - Juni Appa Blog"
+}

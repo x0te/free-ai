@@ -1,0 +1,21 @@
+{
+  "headline@c24d9ac7": "EaseMate gratis: 5 imágenes al día con el modelo básico + 30 créditos una vez al registrarte (los modelos premium, como Nano Banana Pro, gastan créditos)",
+  "description@a4a61903": "Generación de imágenes de un servicio que reúne IA de chat, imagen y video en un mismo sitio. El plan gratuito Basic permite 5 imágenes al día con el modelo básico, y aparte da 30 créditos al registrarse y créditos por check-in. Modelos como Nano Banana Pro, GPT Image 2.5 y Seedream gastan créditos.",
+  "models@d49d4629": "Modelo de imagen básico (nombre no publicado)",
+  "models@a1e92f64": "Nano Banana Pro · GPT Image 2.5 · Seedream 5.0, etc. (requieren créditos)",
+  "quota@c6e4db14": "Basic (gratis): 5 imágenes + 2 videos al día (tabla de precios oficial, modelos básicos). 30 créditos una vez al registrarse y más con el check-in diario. Un paquete de 500 créditos = hasta 50 imágenes (unos 10 por imagen) → 30 créditos dan para unas 3 imágenes con modelos premium (estimación)",
+  "reset@5506f5b6": "Diaria (los créditos de registro, una sola vez)",
+  "watermark@8ede14ff": "Sin confirmar (las FAQ oficiales dicen que lo generado no lleva marca de agua, pero no está claro si incluye el plan gratuito)",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@49c3f33c": "Cuenta de correo/Google",
+  "korea@9614672b": "Sí",
+  "notes@58fdca56": "En la tabla comparativa, los modelos de imagen gratuitos figuran solo como «Limited», sin nombres. Según terceros, también se puede generar 1 imagen gratis sin ser miembro. El chat incluye 200K tokens gratis al día.",
+  "howTo@50fe5eeb": "Regístrate en easemate.ai (recibes 30 créditos).",
+  "howTo@bfb58df1": "En AI Image Generator, con el modelo básico tienes hasta 5 imágenes gratis al día.",
+  "howTo@9d251aa3": "Los modelos premium gastan créditos; comprueba cuántos antes de elegirlos.",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@becc78b7": "Una vez al registrarse",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@adf47889": "Varios modelos",
+  "source@e40d75c8": "EaseMate AI (Creati.ai — 1 generación gratis sin ser miembro, 30 créditos al registrarse, 500 créditos = hasta 50 imágenes)"
+}

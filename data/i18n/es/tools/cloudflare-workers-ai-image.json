@@ -1,0 +1,19 @@
+{
+  "platform@9d4a93a7": "Cloudflare Workers AI (imagen)",
+  "headline@47404388": "API gratuita con 10.000 neuronas al día → unas 170 imágenes de 1024×1024 con FLUX.1 Schnell (calculado a 4 pasos)",
+  "description@40601833": "Cómo crear imágenes con la API de IA para desarrolladores de Cloudflare. Cada día hay 10.000 neuronas gratis y, con el ligero FLUX.1 Schnell, dan para muchas imágenes. Lucid Origin gasta muchas más neuronas por imagen, así que solo salen unas pocas al día.",
+  "quota@fc3df8a4": "10.000 neuronas al día. FLUX.1 Schnell gasta 4,8 neuronas por mosaico de 512×512 + 9,6 por paso → 1024×1024 a 4 pasos, unas 58 neuronas",
+  "reset@85b89d8b": "Diaria (0:00 UTC = 9:00 en Corea)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@98718113": "Sin confirmar (hay que revisar la licencia de cada modelo)",
+  "signup@75179225": "Cuenta de Cloudflare",
+  "korea@a5b9ea3c": "El sitio se abre desde Corea (el registro no se ha comprobado)",
+  "notes@8279543c": "Se usa por API, no desde una web. Comparte el límite de neuronas con los modelos de texto. El número de imágenes está calculado con los precios oficiales.",
+  "howTo@5294a34c": "Regístrate en Cloudflare y abre Workers AI.",
+  "howTo@921f2c93": "Crea un token de API.",
+  "howTo@c58e0673": "Envía un prompt al modelo flux-1-schnell y recibe la imagen.",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@05d7919e": "Para desarrolladores",
+  "tags@65bf675a": "Modelo abierto",
+  "source@78b1bfe7": "Precios de Workers AI (oficial)"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@ec0e2f18": "Qwen-Image → crea y edita imágenes gratis en Qwen Chat, sin suscripción",
+  "description@9255367f": "En Qwen Chat, el chatbot de Alibaba, elige «Image Generation» para crear y editar imágenes. Qwen-Image destaca por insertar con precisión en la imagen frases largas y texto en chino o inglés. Qwen Chat no tiene planes de suscripción.",
+  "models@56ec9b32": "Familia Qwen-Image",
+  "quota@5fa49d1f": "Gratis (sin planes de suscripción). No se publica un límite diario oficial",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@ed8dd938": "Sin confirmar (según los términos de Qwen Chat)",
+  "signup@e4809fb3": "Correo, Google, etc.",
+  "korea@9614672b": "Sí",
+  "notes@d2c74388": "No se indica qué versión de Qwen-Image usa Qwen Chat. El último modelo de pesos abiertos, Qwen-Image 2.1, se publicó el 20 de septiembre de 2026. Con mucha demanda puede haber esperas o límites de velocidad.",
+  "howTo@2e267fda": "Entra en chat.qwen.ai e inicia sesión",
+  "howTo@1b96031b": "Elige «Image Generation» en los modos del cuadro de texto",
+  "howTo@41277c37": "Escribe un prompt o sube una imagen para editarla",
+  "tags@9caae35a": "Gratis",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@18670403": "Texto en imágenes",
+  "source@dc751bdb": "Qwen-Image: Crafting with Native Text Rendering (elegir «Image Generation» en Qwen Chat)"
+}
