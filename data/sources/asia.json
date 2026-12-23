@@ -301,7 +301,6 @@
   {"name":"MediaNama","country":"IN","lang":"en","method":"search-only","home":"https://www.medianama.com/","query":["free AI","free AI credits"],"checked":"2026-12-23","note":"robots.txt 가 피드를 금지"},
   {"name":"GeeksforGeeks","country":"IN","lang":"en","method":"search-only","home":"https://www.geeksforgeeks.org/","query":["free AI","free AI credits"],"checked":"2026-12-23","note":"피드가 비어 있음"},
   {"name":"Hasgeek","country":"IN","lang":"en","method":"search-only","home":"https://hasgeek.com/","query":["free AI","free AI credits"],"checked":"2026-12-23","note":"개발자 행사 커뮤니티"},
-  {"name":"Hashnode #ai","country":"IN","lang":"en","method":"search-only","home":"https://hashnode.com/n/ai","query":["free AI","free AI credits"],"checked":"2026-12-23","note":"개발자 블로그. 피드 없음"},
   {"name":"Dealsmagnet","country":"IN","lang":"en","method":"search-only","home":"https://www.dealsmagnet.com/","query":["free AI","free AI credits"],"checked":"2026-12-23","note":"혜택 정보"},
   {"name":"r/india","country":"IN","lang":"en","method":"reddit-api","sub":"india","home":"https://www.reddit.com/r/india/","query":["free AI","free AI credits"],"checked":"2026-12-23","note":"Reddit 은 직접 열지 않았고 외부 목록·검색에서 이름만 확인"},
   {"name":"r/indiandevs","country":"IN","lang":"en","method":"reddit-api","sub":"indiandevs","home":"https://www.reddit.com/r/indiandevs/","query":["free AI","free AI credits"],"checked":"2026-12-23","note":"Reddit 은 직접 열지 않았고 외부 목록·검색에서 이름만 확인"},
