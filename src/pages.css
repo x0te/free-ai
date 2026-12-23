@@ -1,0 +1,24 @@
+/* 안내 글·주간 요약·무료 종료 안내 (scripts/pages/). 해당 페이지에서만 불러온다 */
+.article h1 { font-size: clamp(22px, 4vw, 28px); margin: 0 0 8px; }
+.crumbs { flex-wrap: wrap; }
+.article h2 .count { color: var(--faint); font-weight: 500; }
+.article p:not(.verify) { max-width: 68ch; }
+.pick { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; margin-block: 12px; }
+.pick h3 { display: flex; align-items: center; gap: 10px; font-size: 16px; margin: 0 0 8px; }
+.pick p { margin: 0 0 8px; font-size: 14px; }
+.pick p:last-child { margin: 10px 0 0; font-size: 13px; }
+.pick .steps { font-size: 14px; }
+.pick-list { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+.pick-list li { display: flex; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.pick-list li > div { min-width: 0; overflow-wrap: anywhere; }
+.pick-list .logo { width: 20px; height: 20px; border-radius: 5px; margin-top: 1px; }
+.pick-list small { display: block; margin-top: 3px; font-size: 12.5px; color: var(--muted); }
+.pick-list a, .article .changes a, .intro a { text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 3px; }
+.crumbs a { text-decoration: none; }
+.link-list { list-style: none; margin: 12px 0 0; padding: 0; }
+.link-list li { border-bottom: 1px solid var(--line); }
+.link-list li > * { display: block; padding: 12px 2px; }
+.link-list a:hover { background: var(--soft); text-decoration: none; }
+.link-list span { display: block; font-size: 14px; color: var(--muted); }
+.panel h3 { font-size: 13px; margin: 14px 0 6px; }
+.near { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; font-size: 14px; color: var(--muted); }

@@ -11,6 +11,7 @@
 - `data/tools/*.json` — 서비스 데이터 (스키마와 매일 업데이트 절차는 [CLAUDE.md](CLAUDE.md))
 - `data/changelog.json` — 업데이트 로그
 - `scripts/build.mjs` — 정적 사이트 빌드 (의존성 없음)
+- `scripts/pages/` — 안내 글, 주간 요약·RSS, 무료 종료 안내, 구조화 데이터 (모두 `data/`에서 생성)
 - `scripts/fetch-logos.mjs` — 공식 아이콘 수집
 - `scripts/hot.mjs` — 커뮤니티 언급량(디시·HN·해외 커뮤니티 피드)으로 화제성 🔥 계산
 - `scripts/check-sources.mjs` — 공식 출처를 열어 무료 조건 변화 기록 (`source-check.yml` 이 매일 `source-check` 브랜치에 올림)
