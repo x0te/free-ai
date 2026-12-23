@@ -108,7 +108,7 @@
       "commercialUse": "OpenAI 약관 따름",
       "signup": "카카오톡 + ChatGPT 계정 연결 (만 14세 이상)",
       "korea": "가능",
-      "notes": "이미지 한도 소진 시 '이미지 생성 한도를 모두 사용했어요' 안내 후 다음 날 초기화. 유료 전환은 OpenAI 요금제(Go/Plus/Pro)로 연결."
+      "notes": "이미지 한도 소진 시 '이미지 생성 한도를 모두 사용했어요' 안내 후 다음 날 초기화. 유료 전환은 OpenAI 요금제(Go/Plus/Pro)로 연결. Plus 2개월 무료 이벤트 조건: ChatGPT 유료 플랜 첫 이용 또는 유료 종료 후 90일 경과, 자동결제 없음, 1인 1회, 모바일로 참여."
     },
     "howTo": [
       "카카오톡 채팅 탭에서 'ChatGPT' 진입 후 ChatGPT 계정 연결",
@@ -125,7 +125,7 @@
     "status": "active",
     "lastVerified": "2026-12-22",
     "promo": {
-      "text": "만 19~34세 · ChatGPT 유료 플랜 첫 이용(또는 유료 종료 후 90일 경과) 대상 ChatGPT Plus 2개월 무료 — 결제수단 등록 불필요, 자동결제 없음, 1인 1회, 모바일로 참여",
+      "text": "만 19~34세 ChatGPT Plus 2개월 무료 (결제수단 등록 불필요)",
       "until": "혜택 소진 시까지 (조기 종료 가능)"
     },
     "sources": [
@@ -169,7 +169,7 @@
       "Claude Sonnet 5.5",
       "Claude Haiku 4.5"
     ],
-    "headline": "Claude 무료: 9월 28일 출시된 Sonnet 5.5가 곧바로 무료 기본 모델, 5시간 세션 단위 한도",
+    "headline": "Claude 무료: Sonnet 5.5가 기본 모델, 5시간 세션 단위 한도",
     "description": "Anthropic의 AI 어시스턴트로 글쓰기·분석·코딩 설명에 강합니다. 2026년 9월 28일 공개된 Claude Sonnet 5.5가 무료 플랜 모델로 제공되며(이전에는 6월 30일부터 Sonnet 5), 웹 검색·파일 분석·코드 실행·아티팩트·파일 생성 같은 기능 대부분이 무료에서도 열려 있습니다. 메시지 수가 고정돼 있지 않고 5시간 롤링 세션 한도로 관리됩니다.",
     "freeTier": {
       "quota": "고정 메시지 수 비공개. 5시간 롤링 세션 한도(커뮤니티 측정 약 15~40메시지, 긴 문서·도구 사용 시 더 빨리 소진, 수요 많을 때 감소)",
@@ -311,7 +311,7 @@
     "models": [
       "Gemini 3.5 Flash-Lite"
     ],
-    "headline": "Gemini 무료: 2026-10-09부터 모델이 3.5 Flash-Lite 하나로 제한 (Flash·Pro 선택 불가), 한도는 5시간마다 충전",
+    "headline": "Gemini 무료: 3.5 Flash-Lite만 사용 (Flash·Pro 선택 불가), 한도는 5시간마다 충전",
     "description": "Google의 AI 챗봇입니다. 보도에 따르면 2026년 10월 9일부터 개인 무료 계정은 Gemini 3.5 Flash-Lite만 쓸 수 있고 Flash와 Pro는 모델 선택에서 빠졌습니다(AI Plus는 Pro만 빠지고, AI Pro는 Deep Think가 추가). 추론 수준(낮음·중간·높음)은 고를 수 있지만 높일수록 한도를 더 씁니다. Canvas·Gems·이미지 생성(Nano Banana)·오디오 개요 등 기능의 무료 제공 범위는 공식 도움말에서 확인하세요.",
     "freeTier": {
       "quota": "고정 메시지 수 없음. 연산량 기반 '표준 한도'. 10/9부터 무료는 Flash-Lite만 사용 가능(이전에는 Flash·Pro를 일정량 사용). 추론 수준을 높일수록 한도를 더 소모",
@@ -458,7 +458,7 @@
       "Gemini 3.6 Flash",
       "Gemini 3.5 Flash-Lite"
     ],
-    "headline": "Google AI Studio: 9월 2일 정식 출시된 Gemini 3.8 Flash까지 무료, 100만 토큰 컨텍스트",
+    "headline": "Google AI Studio: Gemini 3.8 Flash까지 무료, 100만 토큰 컨텍스트",
     "description": "Google의 개발자용 웹 도구로, Gemini 모델을 채팅 형태로 직접 시험하고 앱까지 만들 수 있습니다. 공식 가격표상 'AI Studio 사용은 모든 제공 지역에서 무료'이며, 2026년 9월 2일 정식 출시된 Gemini 3.8 Flash(가장 똑똑한 Flash, 100만 토큰 컨텍스트)와 8월 13일 출시된 3.7 Flash, 3.6 Flash, 3.5 Flash-Lite 모두 API 무료 등급이 있습니다. Gemini 앱(무료 32K)보다 훨씬 긴 컨텍스트와 온도·시스템 프롬프트 등 세부 설정을 쓸 수 있는 것이 장점입니다.",
     "freeTier": {
       "quota": "AI Studio 사용 무료. Gemini 3.8 Flash·3.7 Flash·3.6 Flash·3.5 Flash-Lite는 API 무료 등급 있음(분당·일일 요청 한도는 계정별로 AI Studio에서 확인). Gemini 3.1 Pro Preview는 API 무료 등급 없음",
@@ -933,7 +933,7 @@
       "GPT-5 계열 (Smart 모드)",
       "Think Deeper"
     ],
-    "headline": "Microsoft Copilot 무료: 대화·Bing 검색·이미지 생성은 무료 유지, Deep Research·AI 팟캐스트는 8월 18일 무료 종료",
+    "headline": "Microsoft Copilot 무료: 대화·Bing 검색·이미지 생성 (Deep Research·AI 팟캐스트는 무료 제외)",
     "description": "Microsoft의 무료 AI 비서로 웹, Windows, Edge, 모바일에서 쓸 수 있습니다. GPT-5 기반 Smart 모드가 질문 난이도에 따라 빠른 답변과 깊은 추론(Think Deeper)을 오가며, Bing 웹 검색(출처 링크)·이미지 생성·음성 대화를 무료로 지원합니다. 2026년 8월 18일 소비자용 Copilot과 Microsoft 365 Copilot 앱이 하나로 통합되면서 무료 Deep Research·AI 팟캐스트·그룹 채팅·Copilot Labs·Mico 캐릭터가 종료됐고, 심층 리서치 후속 기능(Researcher)은 유료 Microsoft 365 Premium 전용이 됐습니다.",
     "freeTier": {
       "quota": "공식 수치 비공개('표준 사용량', 혼잡 시 제한). 대화·웹 답변·이미지 생성·음성은 무료. 유료(Microsoft 365 Personal/Family/Premium)는 혼잡 시 우선 처리와 Researcher 등 추가",
