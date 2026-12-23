@@ -1,0 +1,21 @@
+{
+  "headline@2030222e": "6 000 tokens par jour sans connexion → environ 6 images ; 30 000 avec un compte gratuit → environ 30 (1 000 tokens par image)",
+  "description@219ee423": "Site réunissant plusieurs IA, qui héberge des modèles ouverts et relie des modèles externes. Des tokens rechargés chaque jour servent aux images, au chat, à la musique et à la voix. Les modèles hébergés par le site fonctionnent avec les tokens gratuits du jour ; les modèles avancés peuvent coûter davantage ou être payants.",
+  "quota@026ee38a": "6 000 tokens par jour sans connexion (environ 6 images), 30 000 par jour avec un compte à l’e-mail vérifié (environ 30). 1 000 tokens par image",
+  "reset@3424af0e": "Chaque jour (0 h UTC = 9 h, heure de Corée, sans report)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@a0d036d0": "Autorisé (page officielle de l’outil : « Commercial use OK »)",
+  "signup@9bdf7554": "Sans connexion (6 000 tokens par jour). 30 000 par jour avec un compte à l’e-mail vérifié",
+  "korea@2ebb4fd3": "Oui (officiel : disponible dans le monde entier)",
+  "notes@5b88e9bc": "Tokens quotidiens partagés entre chat, images, musique et voix. Génération vidéo réservée aux comptes payants. Coût en tokens de chaque modèle affiché avant la création. Nombre d’images calculé en consacrant tout le quota du jour aux images. Génération sans connexion vérifiée le 2026-12-23.",
+  "howTo@4899b297": "Ouvrez free.ai/image (possible sans inscription)",
+  "howTo@1d59efbd": "Choisissez un modèle et un format, puis décrivez l’image voulue",
+  "howTo@0e57b449": "Vérifiez les tokens affichés, puis cliquez sur Generate Image",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@8103e666": "sans filigrane",
+  "tags@c70ebcad": "sans carte bancaire",
+  "source@4f7d2e22": "Générateur d’images Free.ai",
+  "source@954b228e": "Présentation des tokens Free.ai",
+  "source@622bd0f3": "Tarifs Free.ai"
+}

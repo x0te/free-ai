@@ -1,0 +1,19 @@
+{
+  "headline@cdc51a5c": "Offre gratuite de 100 appels (une seule fois) → environ 100 images Fibo, sans carte bancaire",
+  "description@c56c068d": "Plateforme pour développeurs donnant accès à Fibo, modèle d’image de l’entreprise israélienne Bria entraîné uniquement sur des données sous licence. Génération, retouche et suppression d’arrière-plan s’appellent par API, SDK ou MCP. L’offre gratuite permet d’essayer toutes les fonctions jusqu’à 100 fois.",
+  "quota@a5c19b94": "100 générations gratuites au total (appels API). 10 requêtes par minute",
+  "reset@150832e1": "Une fois à l’inscription (aucune recharge mensuelle mentionnée)",
+  "watermark@eb4512e8": "Aucune marque visible mentionnée. Données C2PA et filigrane invisible inclus",
+  "commercialUse@746ac7f4": "Inconnu (la grille ne précise pas les conditions d’usage commercial de l’offre gratuite)",
+  "signup@9fa2a19b": "Compte requis, sans carte bancaire",
+  "korea@b8dfedec": "Inconnu (aucune indication sur la disponibilité en Corée)",
+  "notes@5094662a": "Les 100 appels couvrent toutes les opérations, génération et retouche comprises. Fonctionnement en file d’attente, parfois plus lent qu’en payant.",
+  "howTo@ba544f10": "Inscrivez-vous sur bria.ai/pricing avec Try for free",
+  "howTo@df5c1bb5": "Créez un token API dans Bria Console",
+  "howTo@cf698e94": "Placez le token dans l’exemple Quickstart de la documentation et appelez image/generate",
+  "tags@1cec932f": "crédits à l’inscription",
+  "tags@c70ebcad": "sans carte bancaire",
+  "source@80e0f6cb": "Tarifs Bria",
+  "source@a8d354fa": "Documentation développeurs Bria",
+  "source@8683d820": "Limites de requêtes Bria"
+}

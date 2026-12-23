@@ -1,0 +1,20 @@
+{
+  "headline@71375eac": "API gratuite, 50 requêtes et 200 000 tokens par jour → Gemma 4 31B, etc. (sans carte bancaire)",
+  "description@4bd32eea": "API gérée par LOD Technologies, à Vancouver (Canada), qui donne accès à plusieurs modèles avec une seule clé. Les modèles de texte marqués gratuits s’utilisent chaque jour sans carte bancaire.",
+  "quota@7af3a36b": "50 requêtes et 200 000 tokens par jour au total pour les modèles de texte gratuits (par équipe)",
+  "reset@99a3db5b": "Chaque jour (00:00 UTC = 9 h, heure de Corée)",
+  "watermark@f1a3a907": "Sans objet",
+  "commercialUse@d27e7347": "Inconnu",
+  "signup@11152770": "Compte CLōD (sans carte bancaire)",
+  "korea@d27e7347": "Inconnu",
+  "notes@ef1dc16e": "Jusqu’à 8 000 tokens en entrée et 2 000 en sortie par requête gratuite ; au-delà, la requête est facturée. Au 2026-12-23, seuls 3 modèles de texte sont marqués gratuits dans la liste. Les modèles gratuits peuvent changer.",
+  "howTo@d3eaea97": "Créez un compte gratuit sur clod.io.",
+  "howTo@baaea581": "Créez une clé API dans le tableau de bord.",
+  "howTo@cae926d5": "Sur app.clod.io/models, choisissez un modèle marqué Free et appelez-le via api.clod.io/v1.",
+  "tags@05d7919e": "pour développeurs",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@c70ebcad": "sans carte bancaire",
+  "source@2a0df6f2": "Documentation CLōD Free usage (officiel)",
+  "source@7842a4fe": "Présentation de l’API gratuite CLōD (officiel)",
+  "source@80a4e420": "GitHub : awesome-free-llm-apis (liste d’API LLM gratuites)"
+}

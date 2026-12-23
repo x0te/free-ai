@@ -1,0 +1,18 @@
+{
+  "headline@94825fd6": "IA spécialisée en thaï, gratuite sur le web et par API → Typhoon 2.5 200 appels par minute, lecture de documents (OCR) 20 par minute",
+  "description@ad192134": "Modèles thaï-anglais publiés par le groupe thaïlandais SCB. Le playground web permet de converser, de lire le texte d’images et de PDF et de transcrire la voix. La documentation officielle présente l’API comme « publiée à des fins de recherche et gratuite ».",
+  "quota@e7ac343b": "API gratuite. Typhoon 2.5 et 2.1 : 5 appels par seconde, 200 par minute ; OCR : 2 par seconde, 20 par minute ; reconnaissance vocale : 100 par minute",
+  "reset@6e64e33e": "Inconnu (seules les limites par seconde et par minute sont publiées)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@867a67cd": "Inconnu (conditions à vérifier)",
+  "signup@116943e5": "Compte Google",
+  "korea@585f0eb5": "Inconnu (le site s’ouvre depuis la Corée, suite après connexion non vérifiée)",
+  "notes@5ef9f5d1": "Les données d’utilisation servent à améliorer les modèles, selon l’éditeur : évitez d’y saisir des informations sensibles. Qualité en coréen non vérifiée.",
+  "howTo@c064ea29": "Connectez-vous à playground.opentyphoon.ai avec un compte Google.",
+  "howTo@f3f99090": "Choisissez Text, OCR ou ASR, puis ajoutez un texte, un document ou une voix.",
+  "howTo@f85f5c7d": "Pour l’API, obtenez une clé et appelez-la au format compatible OpenAI.",
+  "tags@7386f4b7": "thaï",
+  "tags@f722286b": "connexion requise",
+  "source@309b4915": "Limites d’utilisation de l’API Typhoon (officiel)",
+  "source@086f96cd": "FAQ Typhoon : gratuité (officiel)"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@b90965f2": "6 000 tokens par jour sans connexion → environ 1 morceau ; 30 000 avec un compte gratuit → environ 6 (environ 5 000 tokens par morceau)",
+  "description@a6a04156": "Outil qui crée de la musique à partir d’une description de l’ambiance et des instruments. On peut ajouter des paroles, ne créer que l’accompagnement et fixer le tempo. Les tokens gratuits rechargés chaque jour sont partagés avec les images et le chat.",
+  "quota@d27749be": "6 000 tokens par jour sans connexion (environ 1 morceau), 30 000 par jour avec un compte à l’e-mail vérifié (environ 6). À partir d’environ 5 000 tokens par morceau",
+  "reset@3424af0e": "Chaque jour (0 h UTC = 9 h, heure de Corée, sans report)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@a0d036d0": "Autorisé (page officielle de l’outil : « Commercial use OK »)",
+  "signup@9bdf7554": "Sans connexion (6 000 tokens par jour). 30 000 par jour avec un compte à l’e-mail vérifié",
+  "korea@2ebb4fd3": "Oui (officiel : disponible dans le monde entier)",
+  "notes@7a624173": "Tokens quotidiens partagés entre chat, images, musique et voix. Génération vidéo réservée aux comptes payants. Les morceaux longs de 3 à 10 minutes exigent une inscription et coûtent environ 9 000 à 23 000 tokens. La page tarifaire indique aussi environ 2 000 tokens par morceau : vérifiez le coût affiché avant de créer. Nous n’avons pas créé de morceau, seulement vérifié le coût affiché sur l’écran officiel.",
+  "howTo@02b5fdb7": "Ouvrez free.ai/music (possible sans inscription)",
+  "howTo@cff4ad61": "Décrivez genre, instruments et ambiance, puis choisissez la durée",
+  "howTo@e7c3ac21": "Vérifiez les tokens affichés, générez, puis téléchargez en WAV",
+  "tags@840ed9fa": "recharge quotidienne",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@8103e666": "sans filigrane",
+  "tags@c70ebcad": "sans carte bancaire",
+  "source@1d8c9ed3": "Générateur de musique Free.ai",
+  "source@954b228e": "Présentation des tokens Free.ai",
+  "source@622bd0f3": "Tarifs Free.ai"
+}

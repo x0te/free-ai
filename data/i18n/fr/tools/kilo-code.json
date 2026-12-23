@@ -5,7 +5,7 @@
   "models@9bec3ec4": "Modèles marqués (free) dans le sélecteur",
   "models@60b75e51": "Passage possible par les points d’accès gratuits NVIDIA (famille Nemotron)",
   "models@5ff53a1b": "Step 5 Preview (gratuit environ 1 semaine à partir du 9/10 selon la presse)",
-  "quota@ef756fcb": "Auto Free et les modèles marqués (free) coûtent 0. Aucun chiffre officiel d’utilisation ; le débit des fournisseurs peut limiter (environ 200 requêtes par heure selon un décompte tiers). Pour un usage entièrement gratuit, il faut régler un modèle gratuit aux trois endroits : chat de l’agent, complétion et tâches de fond (pour la complétion, en saisissant une clé gratuite Mistral Codestral)",
+  "quota@ef756fcb": "Auto Free et les modèles marqués (free) sont sans frais. Aucun chiffre officiel d’utilisation ; le débit des fournisseurs peut limiter (environ 200 requêtes par heure selon un décompte tiers). Pour un usage entièrement gratuit, il faut régler un modèle gratuit aux trois endroits : chat de l’agent, complétion et tâches de fond (pour la complétion, en saisissant une clé gratuite Mistral Codestral)",
   "reset@56d9c7c8": "Inconnu (limite de débit)",
   "watermark@d58fa73a": "Aucun",
   "commercialUse@d27e7347": "Inconnu",

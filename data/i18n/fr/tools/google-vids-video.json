@@ -1,18 +1,20 @@
 {
-  "headline@5dcf3991": "Compte Google → 3 vidéos IA de 15 secondes au maximum par mois avec Gemini Omni 1.2 Flash (selon la presse)",
-  "description@36a4340c": "L’éditeur vidéo de Google dans le navigateur. Selon la presse, depuis l’arrivée de Gemini Omni 1.2 Flash le 5 novembre 2026, un simple compte Google permet de créer gratuitement jusqu’à 3 vidéos IA de 15 secondes au maximum par mois (contre 6 clips par mois annoncés en septembre avec Omni 1.1 Flash). Son atout : le lien direct avec les outils d’édition, comme le réglage de la durée et la prolongation des scènes.",
-  "quota@cc0ab76f": "3 par mois, 15 secondes au maximum chacune (selon la presse, après la refonte Omni 1.2 Flash du 5/11. Auparavant 6 par mois, clips et avatars confondus ; une page d’aide indique 60 secondes par mois : chiffres contradictoires)",
+  "headline@e42448df": "Compte Google → 4 vidéos IA Omni 2.1 Flash par mois, 25 au maximum jusqu’au 31 janvier 2027",
+  "description@6a5c50de": "L’éditeur vidéo de Google dans le navigateur. Avec un simple compte Google personnel, on peut créer gratuitement jusqu’à 4 vidéos IA par mois, et jusqu’à 25 dans le cadre d’une offre valable jusqu’au 31 janvier 2027. Son atout : le lien direct avec les outils d’édition, comme le réglage de la durée et la prolongation des scènes.",
+  "quota@1a8b8666": "4 par mois. 25 au maximum jusqu’au 31 janvier 2027 grâce à une offre (blog officiel de Google, 16/12. L’aide indique 60 secondes par mois : mentions différentes)",
   "reset@633522a8": "Chaque mois (le 1er à 0 h PT, sans report)",
   "watermark@2f25eae5": "SynthID (invisible) inclus",
   "commercialUse@d79d0664": "Non précisé (conditions de Google applicables)",
   "signup@22f05e16": "Compte Google (compte personnel accepté)",
   "korea@60aaad1c": "Oui (tous les pays où Workspace est proposé, avatars IA disponibles en coréen)",
-  "notes@c7095bd7": "Génération uniquement sur le web en version ordinateur (mobile : lecture seule). Limites issues de sources secondaires, à vérifier dans l’aide de Google Vids (page officielle inaccessible depuis notre environnement). Environ 30 secondes par génération.",
+  "notes@4c283727": "Génération uniquement sur le web en version ordinateur (mobile : lecture seule). Durée maximale de 15 secondes par vidéo selon la presse en novembre ; on ignore si elle a changé avec Omni 2.1 Flash.",
   "howTo@781a02e3": "Dans un navigateur sur PC, allez sur vids.new et connectez-vous avec un compte Google personnel",
   "howTo@7015f0de": "Choisissez « Create AI videos »",
-  "howTo@21dd06ad": "Saisissez un prompt, fixez la durée et générez — la limite de 6 par mois est partagée avec les avatars",
+  "howTo@e1304968": "Saisissez un prompt, fixez la durée du clip et générez.",
   "tags@5dbb598f": "recharge mensuelle",
   "tags@f722286b": "connexion requise",
   "tags@88400991": "nouveau",
-  "tags@6240b02a": "ordinateur uniquement"
+  "tags@6240b02a": "ordinateur uniquement",
+  "source@ac4ad290": "Pepper.pl : 25 vidéos Google Vids gratuites",
+  "promo@53fe7c79": "Jusqu’à 25 vidéos IA gratuites même avec un compte Google personnel (4 par mois d’ordinaire)"
 }

@@ -1,7 +1,7 @@
 {
-  "headline@fb1f0e3b": "Web gratuit : 8 000 crédits par mois (environ 7 minutes au maximum) + clonage de voix / API S3 Pro pour développeurs à 0 ₩ avec s3-pro-free (limite d’usage raisonnable)",
+  "headline@fb1f0e3b": "Web gratuit : 8 000 crédits par mois (environ 7 minutes au maximum) + clonage de voix / API S3 Pro gratuite pour développeurs avec s3-pro-free (limite d’usage raisonnable)",
   "description@58ea3723": "Plateforme de TTS et de clonage de voix à partir d’un échantillon de 15 secondes, avec d’innombrables voix publiques partagées par la communauté. Les développeurs peuvent utiliser gratuitement S3 Pro, le dernier modèle recommandé, en l’appelant sous le nom s3-pro-free dans une limite d’usage raisonnable. Coréen pris en charge.",
-  "quota@5efe8ca6": "Web : 8 000 crédits par mois (environ 7 minutes au maximum), 500 caractères au maximum par génération, 3 emplacements de voix publiques, clonage de voix inclus. API : « s3-pro-free » à 0 ₩ (limite d’usage raisonnable, pour tests, prototypes et développement)",
+  "quota@5efe8ca6": "Web : 8 000 crédits par mois (environ 7 minutes au maximum), 500 caractères au maximum par génération, 3 emplacements de voix publiques, clonage de voix inclus. API : « s3-pro-free » gratuit (limite d’usage raisonnable, pour tests, prototypes et développement)",
   "reset@15ca06ab": "Web : chaque mois / API : aucune date de fin annoncée",
   "watermark@d27e7347": "Inconnu",
   "commercialUse@bad1dd1e": "Offre web gratuite à usage personnel et non commercial (FAQ). API gratuite : les entreprises de plus de 1 million de dollars de chiffre d’affaires annuel doivent d’abord contacter Fish Audio",

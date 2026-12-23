@@ -1,5 +1,5 @@
 {
-  "headline@de778682": "Un simple compte Google → Gemini 3.8 Flash TTS gratuit — plus de 130 langues (coréen compris), dialogues à 2 voix, 0 ₩ (seule limite : le nombre de requêtes)",
+  "headline@de778682": "Un simple compte Google → Gemini 3.8 Flash TTS gratuit — plus de 130 langues (coréen compris), dialogues à 2 voix, sans frais (seule limite : le nombre de requêtes)",
   "description@fb729920": "Le playground de génération vocale (Generate speech) de Google AI Studio donne accès gratuitement aux derniers modèles TTS Gemini. Gemini 3.8 Flash TTS, sorti le 23 septembre 2026, accepte des indications de jeu réplique par réplique et des sons comme rires ou soupirs, et génère en une fois un dialogue à 2 voix au maximum. Une clé API du niveau gratuit permet aussi de l’appeler dans du code.",
   "quota@d43e68c3": "Niveau gratuit : entrée et sortie « gratuites » pour Gemini 3.8 Flash TTS / 3.8 Flash-Lite TTS / 3.1 Flash TTS Preview. Limites de requêtes par minute et par jour affichées seulement dans la console AI Studio, par projet (pas de tableau public) — la communauté signale une limite TTS gratuite très basse (ex. : erreur « limit: 3 » avec 3.1 Flash TTS)",
   "reset@ffbd2e17": "Chaque jour (limite de requêtes quotidiennes) + limite par minute",

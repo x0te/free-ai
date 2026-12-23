@@ -1,0 +1,22 @@
+{
+  "vendor@cf8749ac": "Metagov (à but non lucratif) · Swiss AI Initiative",
+  "headline@d4d56318": "Chat sans connexion avec Apertus 8B, modèle ouvert suisse ; Apertus 1.5 70B (raisonnement) avec inscription gratuite (nombre limite non communiqué)",
+  "description@8c7cefea": "Chat à but non lucratif pour essayer Apertus, modèle de langage ouvert créé en Suisse par l’EPFL, l’ETH Zurich et le CSCS. Le modèle 8B s’utilise sans connexion, le modèle de raisonnement 70B avec un compte gratuit. Poids et données d’entraînement étant publiés, on peut aussi le télécharger et le faire tourner soi-même.",
+  "quota@1f385cce": "Gratuit. 8B sans connexion, 70B avec un compte gratuit. Aucun chiffre publié sur le nombre limite",
+  "reset@6b431acc": "Inconnu (limite non communiquée)",
+  "watermark@f1a3a907": "Sans objet",
+  "commercialUse@6aded4e4": "Inconnu (selon les conditions, les résultats appartiennent à l’utilisateur, mais le service est présenté comme conçu pour la recherche et l’éducation)",
+  "signup@f064d139": "8B sans connexion, 70B avec un compte gratuit",
+  "korea@d27e7347": "Inconnu",
+  "notes@d40eb97d": "18 ans et plus. La présentation officielle annonce la version 1.5 8B même sans connexion, mais l’écran affichait « Apertus 1 8B » le 2026-12-23. Petit modèle : même des calculs simples peuvent être faux.",
+  "howTo@5a5f6f67": "Ouvrez publicai.co/chat.",
+  "howTo@0f86ba63": "Posez une question : Apertus 1.5 8B répond.",
+  "howTo@c9237445": "Pour le modèle 70B, créez un compte gratuit sur chat.publicai.co et activez Thinking Mode.",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@5b29fcb2": "poids ouverts",
+  "tags@23cc5490": "Suisse",
+  "tags@322ffb8b": "à but non lucratif",
+  "source@4a4c6a75": "Public AI : sortie d’Apertus 1.5 (officiel)",
+  "source@36b68aaa": "Conditions d’utilisation de Public AI (officiel)",
+  "source@d17e97b3": "Liip : 6 façons d’essayer Apertus 1.5"
+}
