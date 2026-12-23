@@ -80,61 +80,47 @@
     "logo": "bing",
     "logoDomain": "bing.com",
     "models": [
-      "MAI-Image-2.5-Flash",
-      "MAI-Image-2e"
+      "MAI-Image-2.6-Flash"
     ],
-    "headline": "MAI-Image-2.5-Flash → Bing Image Creator에서 하루 15회 빠른 생성 + 이후 일반 속도 무제한",
-    "description": "마이크로소프트의 무료 이미지 생성기. 지금은 자체 모델 MAI-Image-2.5-Flash(조명, 풍경, 사실감)와 MAI-Image-2e(빠르고 스타일화된 이미지)를 쓰며, 한 번에 4장을 만든다. 빠른 생성을 다 쓴 뒤에도 느린 대기열로 계속 만들 수 있어 사실상 무제한이다.",
+    "headline": "MAI-Image-2.6-Flash → 로그인 없이 하루 5장, 로그인하면 하루 15회 빠른 생성 + 이후 표준 속도",
+    "description": "마이크로소프트의 무료 이미지 생성기. 자체 모델 MAI-Image-2.6-Flash를 자동으로 쓰며 로그인하지 않아도 바로 만들 수 있다. 로그인하면 하루 15회까지 빠르게 생성하고, 그 뒤에는 느린 표준 속도로 이어서 만든다.",
     "freeTier": {
-      "quota": "하루 15회 빠른 생성(부스트, 1회에 4장) + 이후 표준 속도 생성은 무제한",
-      "reset": "매일 (빠른 생성 15회)",
-      "watermark": "기본 가시 워터마크 없음, 설정에서 '가시 워터마크 포함' 선택 가능",
+      "quota": "비로그인 하루 최대 5장. 로그인하면 빠른 생성 하루 15회, 이후 표준 속도로 자동 전환 (Microsoft 재량으로 제한될 수 있음)",
+      "reset": "매일",
+      "watermark": "비로그인은 'Made with AI' 가시 워터마크. 로그인하면 설정에서 끌 수 있음",
       "commercialUse": "Image Creator 약관은 개인·비상업 용도가 원칙이라는 보고 (확인 필요)",
-      "signup": "Microsoft 개인 계정(MSA). 회사·학교 계정 불가",
+      "signup": "로그인 불필요 (이미지 업로드·편집은 Microsoft 개인 계정 필요, 회사·학교 계정 불가)",
       "korea": "가능 (한국어 도움말 제공)",
-      "notes": "Microsoft Rewards 포인트로 빠른 생성을 늘릴 수 있다. 이미지 편집에는 MAI-Image-2.5-Flash만 쓰인다. 일부 지역에서는 서비스가 제공되지 않는다. 오래된 글에 나오는 DALL-E 3·GPT-4o 정보는 지금과 다를 수 있다."
+      "notes": "2026-12-23 비로그인으로 이미지 4장이 생성되는 것을 직접 확인. 모델은 고를 수 없음. 생성 이미지는 최대 90일 보관. Rewards 포인트로 빠른 생성을 늘릴 수 있음."
     },
     "howTo": [
-      "bing.com/images/create에 Microsoft 계정으로 로그인",
-      "모델(MAI-Image-2.5-Flash 또는 MAI-Image-2e)을 고르고 프롬프트 입력",
-      "4장 중 원하는 결과를 다운로드하거나 편집"
+      "bing.com/images/create에서 프롬프트를 입력하고 Generate 클릭 (로그인 불필요)",
+      "더 만들거나 이미지를 올려 편집하려면 Microsoft 개인 계정으로 로그인",
+      "원하는 결과를 다운로드"
     ],
     "tags": [
+      "로그인불필요",
       "매일충전",
-      "사실상무제한",
-      "로그인필요",
       "한국어지원"
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-12-11",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "Bing Image Creator 도움말 (부스트·모델·워터마크 설정)",
+        "title": "Bing Image Creator 도움말",
         "url": "https://www.bing.com/images/create/help",
         "type": "official",
-        "date": "2026-09"
-      },
-      {
-        "title": "Introducing MAI-Image-2",
-        "url": "https://microsoft.ai/news/introducing-mai-image-2/",
-        "type": "official",
-        "date": "2026-03"
-      },
-      {
-        "title": "Bing AI Image Generator in 2026: Free Limits, Boosts",
-        "url": "https://morphed.app/blog/bing-ai-image-generator",
-        "type": "community",
-        "date": "2026-04-12"
+        "date": "2026-12"
       }
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "daily",
-      "watermark": "none",
-      "login": true,
+      "watermark": "visible",
+      "login": false,
       "commercial": false
     }
   },
@@ -305,23 +291,22 @@
     "logo": "dreamina",
     "logoDomain": "dreamina.capcut.com",
     "models": [
+      "Seedream 5.5",
       "Seedream 5.0 Pro",
-      "Seedream 5.0 Lite",
-      "Seedream 4.7",
-      "Seedream 4.5",
+      "GPT Image 2.6",
       "GPT Image 2.5",
-      "Nano Banana Pro"
+      "Nano Banana 3"
     ],
-    "headline": "Seedream 5.0 → Dreamina 무료 일일 크레딧 (공식 안내는 하루 120, 계정마다 줄었다는 보고와 안 들어온다는 제보 있음)",
+    "headline": "Dreamina 무료: 가입 시 최대 152크레딧 + 매일 무료 크레딧(계정마다 다름) → Seedream 등 이미지",
     "description": "틱톡·캡컷 운영사 바이트댄스의 크리에이티브 플랫폼. 자사 Seedream 이미지 모델(5.0 Pro는 2026년 7월 공개)을 가장 먼저 쓸 수 있는 곳이고, GPT Image 2.5와 Nano Banana Pro 같은 외부 모델도 들어와 있다. 에이전트, 캔버스, 이미지 세트, 캐릭터 디자인 스킬을 지원한다.",
     "freeTier": {
-      "quota": "무료 플랜은 유지된다(공식 요금제 FAQ: 무료는 보유 크레딧만큼 사용). 매일 무료 크레딧이 지급되고, Dreamina 공식 가이드 글(9월)은 '8월 기준 하루 120크레딧'이라고 안내한다. 다만 지급량이 계정마다 다르고 줄고 있다는 보고가 이어진다(한국 커뮤니티: 구독자 일일 무료분 120→80→64, 2025년에는 하루 225). 무료 크레딧이 들어오지 않는다는 제보도 있지만 공식 확인은 없다. 이미지 1장당 소모량은 공개되지 않았다(일본 리뷰 9/25 기준 '이미지는 하루 수십 장').",
-      "reset": "매일 (당일 안 쓴 분량은 사라진다고 알려짐, 지급량은 계정마다 다름)",
+      "quota": "가입 시 최대 152크레딧 + 매일 무료 크레딧 + 과제 완료 시 모델 5회 사용 (공식 첫 화면). 매일 지급량은 '2026년 8월 기준 120, 지금 수치는 계정에서 확인'이 공식 안내. 유료 요금표 환산으로 GPT Image 2.5는 장당 약 6크레딧(1,575크레딧 = 262장)",
+      "reset": "매일 (+가입 시 1회)",
       "watermark": "가시 워터마크 있음 (Dreamina 로고, 유료 플랜 혜택에 '워터마크 제거'가 있음)",
       "commercialUse": "불명 (무료 결과물은 상업 이용이 제한된다는 제3자 보고)",
       "signup": "CapCut, TikTok, Google 계정 등",
       "korea": "가능 (한국 사용자 실사용·원화 결제 보고 다수)",
-      "notes": "중국판 즉梦(Jimeng)은 공지 없이 하루 무료 적분을 8월 초 66~100에서 9월 11일 무렵 10~30으로 크게 줄였다(小红书·微博 보고를 什么值得买이 정리). 같은 바이트댄스의 豆包도 무료 영상 생성을 줄였다. 글로벌판도 같은 흐름일 수 있으니 생성 전에 남은 크레딧부터 확인할 것. 모델마다 소모가 다르고 Seedream 5.0 Pro와 4K 출력은 더 많이 쓴다. 9/23~10/9에 하는 Basic 첫 달 90% 할인(월 1.5달러)은 유료 결제 행사이고 무료 이벤트가 아니다."
+      "notes": "2026-12-23 공식 페이지 확인. 무료 지급량과 쓸 수 있는 모델은 지역·계정마다 다르다고 공식 FAQ에 적혀 있다. 한국 커뮤니티에는 매일 지급량이 120→80→64로 줄었다는 보고가 있다. Seedream 5.0 Pro와 고해상도는 더 많이 쓴다."
     },
     "howTo": [
       "dreamina.capcut.com에 CapCut 또는 Google 계정으로 로그인",
@@ -334,21 +319,27 @@
       "Seedream",
       "4K"
     ],
-    "confidence": "low",
+    "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-19",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "Dreamina Free AI Video Generator: Credits and Paid Plans",
-        "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generator-usable-clips-guide-2026",
+        "title": "Dreamina 홈 (무료 크레딧 안내)",
+        "url": "https://dreamina.capcut.com/ai-tool/home",
         "type": "official",
-        "date": "2026-09"
+        "date": "2026-12"
       },
       {
-        "title": "Dreamina Pricing: Plans, Credits & Costs",
+        "title": "Dreamina 요금표",
         "url": "https://dreamina.capcut.com/pricing/dreamina-price",
         "type": "official",
-        "date": "2026-09"
+        "date": "2026-12"
+      },
+      {
+        "title": "Dreamina 무료 안내 (10/24)",
+        "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generator-usable-clips-guide-2026",
+        "type": "official",
+        "date": "2026-12"
       },
       {
         "title": "드리미나 일일크레딧 얼마씩 줘? 사람마다 다른가본데.. (디시 Ai 창작 갤러리)",
@@ -369,12 +360,6 @@
         "date": "2026-09"
       },
       {
-        "title": "Dreamina AI tool (모델 목록: Seedream 5.0 Pro/Lite 등)",
-        "url": "https://dreamina.capcut.com/ai-tool/home",
-        "type": "official",
-        "date": "2026-09"
-      },
-      {
         "title": "Seedream 5 (free access: Doubao, Jimeng)",
         "url": "https://felloai.com/seedream-5/",
         "type": "community",
@@ -383,7 +368,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "daily",
       "watermark": "visible",
@@ -400,19 +385,19 @@
     "logo": "gemini",
     "logoDomain": "gemini.google.com",
     "models": [
-      "Nano Banana 2",
-      "Nano Banana 2 Lite"
+      "Nano Banana 3",
+      "이전 Nano Banana 모델 (만 18세 미만)"
     ],
-    "headline": "Nano Banana 2 → Gemini 앱에서 무료 (이미지 일일 할당량, 수치 비공개 · 1K 다운로드 · 반짝이 워터마크)",
-    "description": "구글 Gemini 챗봇에서 대화하듯 이미지를 만들고 편집한다. Nano Banana 2(Gemini 3.1 Flash Image)는 글자 표현, 캐릭터 일관성, 여러 장 합성, 부분 편집에 강하다. 사진을 올리고 '머리 스타일 바꿔줘'처럼 말로 고치는 작업이 가장 쉬운 곳이다.",
+    "headline": "Nano Banana 3 → Gemini 앱에서 무료 (로그인 필요, 만 18세 이상 · 한도 수치 비공개 · 1K 다운로드)",
+    "description": "구글 Gemini 챗봇에서 대화하듯 이미지를 만들고 편집한다. 공식 기능 표에서 Nano Banana 3 이미지 생성은 요금제가 없는 계정에도 열려 있다. 사진을 올리고 \"머리 스타일 바꿔줘\"처럼 말로 고치는 작업이 가장 쉬운 곳이다.",
     "freeTier": {
-      "quota": "Nano Banana 2 이미지에는 별도의 '일일 할당량'이 있지만 수치는 공개되지 않았다(공식 도움말: 'daily quota of Nano Banana 2 images'). 3월 공식 표 기준으로는 무료 하루 최대 20장이었다. 2026년 5월 20일부터 일반 대화는 연산량 기반 한도(5시간마다 충전, 주간 상한)로 바뀌었지만, 이미지 생성·편집 한도는 이와 별개로 매일 초기화된다는 설명이 있다. 9월 30일 한국 커뮤니티에 무료 이미지 한도가 줄었다는 글이 올라왔다.",
-      "reset": "매일 (이미지 일일 할당량) / 일반 대화 한도는 5시간마다 충전 + 주간 상한",
+      "quota": "공식 수치 비공개. 연산량 기준 한도를 다른 기능과 함께 쓰며 5시간마다 충전되고 주간 상한이 있다 (무료는 '표준 한도'). 프롬프트 한 번에 최대 4장",
+      "reset": "5시간마다 충전 + 주간 상한",
       "watermark": "가시 워터마크(오른쪽 아래 Gemini 반짝이 아이콘) + SynthID(비가시). 구글은 무료·AI Pro 사용자 이미지에 가시 워터마크를 유지한다고 발표했다(Ultra와 AI Studio는 제외).",
       "commercialUse": "Google 약관·금지 사용 정책 안에서 사용 가능(명시적 상업 제한 없음)",
-      "signup": "Google 계정 (생성은 만 13세 이상, 편집은 만 18세 이상)",
+      "signup": "Google 계정 필수 (생성은 만 13세 이상, 편집과 Nano Banana 3는 만 18세 이상)",
       "korea": "가능 (한국어 지원)",
-      "notes": "무료는 1K 해상도로만 다운로드할 수 있다(유료는 2K). Nano Banana Pro로 다시 그리기(Redo with Pro)는 유료 플랜 전용이고, 일일 할당량을 다 쓰면 Redo도 못 한다. 모델을 Flash-Lite로 두면 Nano Banana 2 Lite가, Flash/Pro로 두면 Nano Banana 2가 쓰인다. 수요가 몰리면 무료 사용자의 고연산 기능이 제한될 수 있다. 2026-10-09부터 무료 계정은 대화 모델이 Flash-Lite로 고정되어 이미지도 Nano Banana 2 Lite가 쓰일 가능성이 큼(미확인)."
+      "notes": "2026-12-23 공식 도움말 확인. 비로그인 상태에서는 이미지를 만들 수 없음(직접 확인). 무료는 1K 다운로드, 유료는 2K. GIF 만들기는 유료 플랜 전용. 이미지는 일반 대화보다 한도를 많이 쓴다."
     },
     "howTo": [
       "gemini.google.com 또는 Gemini 앱에 Google 계정으로 로그인",
@@ -429,13 +414,19 @@
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-20",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "Nano Banana Pro: Gemini 3 Pro Image model from Google DeepMind",
-        "url": "https://blog.google/technology/ai/nano-banana-pro/",
+        "title": "Gemini 이미지 도움말",
+        "url": "https://support.google.com/gemini/answer/14286560?hl=en",
         "type": "official",
-        "date": "2025-11"
+        "date": "2026-12"
+      },
+      {
+        "title": "Gemini 한도·기능 표",
+        "url": "https://support.google.com/gemini/answer/16275805?hl=en",
+        "type": "official",
+        "date": "2026-12"
       },
       {
         "title": "Does Gemini Have a Limit? Usage Limits Explained (2026) - Fello AI",
@@ -450,33 +441,15 @@
         "date": "2026-09"
       },
       {
-        "title": "Generate & edit images with Gemini Apps - Gemini Apps Help",
-        "url": "https://support.google.com/gemini/answer/14286560?hl=en",
-        "type": "official",
-        "date": "2026-09"
-      },
-      {
-        "title": "Gemini Apps limits & upgrades for Google AI subscribers",
-        "url": "https://support.google.com/gemini/answer/16275805?hl=en",
-        "type": "official",
-        "date": "2026-05"
-      },
-      {
         "title": "Gemini's new usage limits are live",
         "url": "https://9to5google.com/2026/05/21/gemini-usage-limits-live-user-reactions/",
         "type": "news",
         "date": "2026-05-21"
-      },
-      {
-        "title": "Nano Banana Pricing (free access)",
-        "url": "https://felloai.com/nano-banana-pricing/",
-        "type": "community",
-        "date": "2026-09"
       }
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-10-15",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "daily",
       "watermark": "visible",
@@ -847,18 +820,19 @@
     "logo": "kling",
     "logoDomain": "klingai.com",
     "models": [
+      "Kling Image 4.0",
       "Kling Image 3.0"
     ],
-    "headline": "Kling Image 3.0 → 무료 계정 일일 크레딧 지급 여부 보도 상충 (기존 안내: 영상과 공유 66크레딧/일)",
+    "headline": "Kling 이미지: 공식 요금표상 무료(Basic)는 월 크레딧 없음, 매일 크레딧은 구독자 혜택 — 무료 생성은 기대하기 어려움",
     "description": "중국 콰이쇼우의 영상·이미지 생성 플랫폼. 영상 모델로 유명하지만 Kling Image 3.0으로 영화 같은 사실적 이미지, 레퍼런스 기반 인물 일관성, 스토리보드 생성도 지원한다. 만든 이미지를 곧바로 영상으로 이어서 만들 수 있다.",
     "freeTier": {
-      "quota": "매일 66크레딧 (영상·이미지 공용, 누적 안 됨). 이미지는 영상보다 크레딧을 훨씬 적게 쓴다 (정확한 이미지 단가는 미확인)",
-      "reset": "매일 (24시간마다, 이월 없음)",
+      "quota": "공식 표기: Basic 월 크레딧 없음, 매일 크레딧은 구독자 대상. 예전 안내였던 매일 66크레딧은 공식 요금표에서 확인되지 않음",
+      "reset": "불명",
       "watermark": "가시 워터마크 있음 (Kling 로고)",
       "commercialUse": "불가 (무료 플랜은 개인 용도만)",
       "signup": "이메일, Google 등",
       "korea": "가능 (글로벌판)",
-      "notes": "※ 2026-11 기준 일부 최신 보도(Kling 요금 안내 8/3, 11/4)는 무료(Basic) 계정에 매일 크레딧이 없고 구독자만 매일 지급·무료는 월 체험 크레딧(수량 비공개)이라고 해 보고가 상충한다. 가입 후 크레딧 화면에서 실제 지급량 확인 필요. 무료 계정은 대기열이 느리고 출력 제한이 있다(영상 720p, 5초 등). 상업용으로 쓰려면 Standard(월 약 10달러) 이상이 필요하다."
+      "notes": "2026-12-23 확인: 공식 블로그 플랜 표의 Basic(무료)은 월 크레딧 없음·비상업이고, 공식 요금표는 매일 무료 크레딧을 구독자 혜택(Daily Free Credits for Subscribers)으로 적는다. 외부 글은 아직 매일 66크레딧으로 소개하는 곳이 많아, 로그인 뒤 크레딧 화면에서 실제 지급량을 확인해야 한다."
     },
     "howTo": [
       "kling.ai(구 klingai.com/global)에 가입",
@@ -866,7 +840,6 @@
       "프롬프트나 레퍼런스를 넣고 생성 (크레딧 소모량 확인)"
     ],
     "tags": [
-      "매일충전",
       "로그인필요",
       "워터마크",
       "비상업",
@@ -874,19 +847,25 @@
     ],
     "confidence": "low",
     "status": "limited",
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Kling 멤버십 요금표",
+        "url": "https://kling.ai/app/membership/membership-plan",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Kling 크레딧 안내 (플랜 표)",
+        "url": "https://kling.ai/blog/kling-video-3-0-credit-cost-guide",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Kling AI 무료 플랜 보도 상충 (Basic 일일 크레딧 없음 vs 66/일)",
         "url": "https://www.aiarty.com/ai-video-generator/kling-ai-pricing.htm",
         "type": "news",
         "date": "2026-11"
-      },
-      {
-        "title": "Kling AI: Membership Plans, Benefits & Account Options",
-        "url": "https://kling.ai/app/membership/membership-plan",
-        "type": "official",
-        "date": "2026-09"
       },
       {
         "title": "Kling AI Free Plan: Credits, Limits & What You Get (2026)",
@@ -909,9 +888,9 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-11-08",
+    "updated": "2026-12-23",
     "flags": {
-      "reset": "daily",
+      "reset": "unknown",
       "watermark": "visible",
       "login": true,
       "commercial": false
@@ -1020,7 +999,7 @@
       "reset": "불명 (용량 기반)",
       "watermark": "불명 (콘텐츠 자격증명 메타데이터 포함 가능성)",
       "commercialUse": "불명 (Microsoft 약관 따름)",
-      "signup": "Microsoft 계정 (일부 기능은 로그인 없이도 가능)",
+      "signup": "Microsoft 계정 로그인 필요",
       "korea": "가능 (한국어 지원)",
       "notes": "Copilot 안에서 어떤 이미지 모델이 쓰이는지는 화면에 명확히 나오지 않을 수 있다. 빠른 생성 횟수를 분명히 알고 싶다면 Bing Image Creator가 한도가 더 투명하다."
     },
@@ -1036,8 +1015,14 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-12-20",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Copilot 개인용 요금제",
+        "url": "https://www.microsoft.com/en-us/copilot/pricing/individuals",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Launching seven new MAI models (MAI-Image-2.5)",
         "url": "https://microsoft.ai/news/building-a-hillclimbing-machine-launching-seven-new-mai-models/",
@@ -1142,40 +1127,51 @@
     "logo": "pixai",
     "logoDomain": "pixai.art",
     "models": [
-      "Tsubaki.3 (이벤트 카드로 무료 생성)",
-      "PixAI 애니메 모델·커뮤니티 LoRA (크레딧)"
+      "Tsubaki 3.5, Tsubaki.3",
+      "커뮤니티 모델·LoRA"
     ],
-    "headline": "PixAI 무료: 매일 출석 크레딧으로 애니풍 이미지",
-    "description": "애니메이션·일러스트 특화 이미지 생성 플랫폼. 매일 출석으로 크레딧을 받아 자체 모델과 커뮤니티 LoRA를 쓸 수 있다. 9월 17일 신모델 Tsubaki.3를 공개했다.",
+    "headline": "PixAI 무료: 가입 시 10,000크레딧(공식) + 매일 크레딧으로 애니풍 이미지",
+    "description": "애니메이션·일러스트 특화 이미지 생성 플랫폼. 가입하면 10,000크레딧을 주고, 매일 받는 크레딧으로 자체 모델 Tsubaki와 커뮤니티 모델·LoRA를 쓸 수 있다.",
     "freeTier": {
-      "quota": "매일 출석 크레딧 (커뮤니티 보고: 출석 1만 크레딧 + 매일 추가 크레딧)",
-      "reset": "매일",
+      "quota": "가입 시 10,000크레딧 (공식 첫 화면) + 매일 크레딧 (양은 공식 페이지에 없음, 커뮤니티 보고 약 1만)",
+      "reset": "매일 (+가입 시 1회)",
       "watermark": "불명",
       "commercialUse": "불명",
       "signup": "이메일·Google 계정",
       "korea": "가능",
-      "notes": "Tsubaki.3는 이벤트 '모델 생성 카드'로 무료 사용. 멤버십은 출석 보상 증가. 4주년 출석 이벤트는 10/20 종료."
+      "notes": "4주년 이벤트와 Tsubaki.3 무료 카드 배너는 종료됨(공식 페이지 EVENT ENDED). 멤버십은 매일 크레딧 20~200% 추가, 영상 생성·터보 모드는 멤버십 혜택. 장당 소모량은 생성 화면에서 확인."
     },
     "howTo": [
-      "pixai.art 가입",
-      "상단 4주년 배너(Check-in for Credits or Tsubaki.3 Cards)에서 매일 체크인",
-      "받은 크레딧·카드로 생성"
+      "pixai.art 가입 (10,000크레딧 지급)",
+      "매일 접속해 일일 크레딧 받기",
+      "모델을 고르고 차감 크레딧을 확인한 뒤 생성"
     ],
     "tags": [
       "매일충전",
       "애니풍",
-      "이벤트",
       "로그인필요"
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-22",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "PixAI 4th Anniversary Event",
+        "title": "PixAI",
+        "url": "https://pixai.art/en",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "PixAI 멤버십",
+        "url": "https://pixai.art/membership/plans",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "4주년 이벤트 (종료)",
         "url": "https://pixai.art/en/event/4th-anniversary",
         "type": "official",
-        "date": "2026-09-17"
+        "date": "2026-12"
       },
       {
         "title": "Pixai 4주년 맞아 Tsubaki.3·글로벌 창작 프로젝트 공개 (디시 헝그리앱)",
@@ -1197,7 +1193,7 @@
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-10-21",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "daily",
       "watermark": "unknown",
@@ -1278,26 +1274,26 @@
     "logo": "pollinations",
     "logoDomain": "pollinations.ai",
     "models": [
-      "Flux.1 Schnell",
       "Z-Image Turbo",
+      "FLUX.1 Schnell",
       "FLUX.2 Klein 4B",
-      "Flux 1.1 Pro",
-      "Flux.1 Kontext Pro",
-      "GPT Image 2",
-      "GPT Image 1.5",
-      "GPT Image 1 mini",
-      "MAI-Image 2.6 / 2.6 Flash"
+      "FLUX.2 Flex",
+      "FLUX 1.1 Pro",
+      "FLUX.1 Kontext Pro",
+      "MOSS Image",
+      "MAI Image 2.7 / 2.7 Flash / 2.6",
+      "Grok Imagine 2 (Quest access)"
     ],
-    "headline": "Pollinations: 퀘스트로 받는 무료 'Quest Pollen'으로 Flux·Z-Image·GPT Image 2 등 (Nano Banana·Seedream은 유료 Pollen 전용)",
+    "headline": "Pollinations: 퀘스트로 받는 무료 크레딧으로 FLUX·Z-Image·MAI Image 2.7 등 (Nano Banana·Seedream 등은 유료 전용)",
     "description": "오픈소스로 운영되는 멀티모달 생성 API·웹 플레이그라운드다. 예전엔 키 없이 무제한 호출이 가능했지만 지금은 Pollen 크레딧제($1≈1 Pollen)로 바뀌었다. 퀘스트·티어로 받는 무료 Pollen으로 유료 전용이 아닌 모델을 쓸 수 있어 개발자·봇 제작용으로 인기가 많다.",
     "freeTier": {
-      "quota": "가입한 뒤 Quests 대시보드의 퀘스트(계정 활동·커뮤니티 기여·앱 제출 등)를 완료하면 Quest Pollen을 받는다. 정기 무료 지급은 없고 보상량은 퀘스트마다 다르다. Quest Pollen은 '유료 전용'이 아닌 모델에만 쓸 수 있다. 장당 가격(1 Pollen ≈ $1): Flux.1 Schnell 0.002, Z-Image Turbo 0.004, FLUX.2 Klein 4B 0.005, Flux 1.1 Pro·Kontext Pro 0.03",
+      "quota": "퀘스트를 완료하면 무료 크레딧(Quest)을 받는다. 정기 무료 지급은 확인되지 않음. 유료 전용이 아닌 모델에만 쓸 수 있고 장당 가격은 MOSS Image·FLUX.1 Schnell 0.002, Z-Image Turbo 0.004, FLUX.2 Klein 4B 0.005, FLUX 1.1 Pro·Kontext Pro 0.03 Pollen",
       "reset": "불명 (퀘스트 보상형, 정기 지급 아님)",
       "watermark": "불명",
       "commercialUse": "불명",
       "signup": "enter.pollinations.ai 가입 (API 키)",
       "korea": "가능",
-      "notes": "모델 목록 API(2026-09-30) 기준 유료 Pollen 전용: Nano Banana(전 버전)·Seedream 4.x/5.0·Qwen-Image/2.1/3·FLUX.2 Pro/Max/Flex·Ideogram v4·GPT Image 2.5·Grok Imagine·Wan 2.7 Image·Krea 2 등. Amazon Nova Canvas는 9/30에 퇴역하고, MAI Image 2.5 Flash는 10/1부터 2.6 Flash로 대체된다. 앱과 연결되지 않은 구형 공개 키 방식은 IP당 시간당 1 Pollen 한도(신규 사용 비권장)."
+      "notes": "모델과 가격은 2026-12-23 공식 모델 API 기준. 진행 중인 퀘스트와 보상량은 로그인해야 보여 확인하지 못함."
     },
     "howTo": [
       "enter.pollinations.ai 가입",
@@ -1314,10 +1310,16 @@
     "status": "active",
     "sources": [
       {
-        "title": "Pollinations Pollen FAQ",
-        "url": "https://github.com/pollinations/pollinations/blob/main/enter.pollinations.ai/POLLEN_FAQ.md",
+        "title": "Pollinations 도움말",
+        "url": "https://enter.pollinations.ai/help",
         "type": "official",
-        "date": "2026-09"
+        "date": "2026-12"
+      },
+      {
+        "title": "Pollinations 이미지 모델 API",
+        "url": "https://gen.pollinations.ai/image/models",
+        "type": "official",
+        "date": "2026-12"
       },
       {
         "title": "Pollinations News & FAQ (모델 변경 공지)",
@@ -1329,17 +1331,12 @@
         "title": "pollinations/pollinations (GitHub)",
         "url": "https://github.com/pollinations/pollinations",
         "type": "official"
-      },
-      {
-        "title": "Pollinations Image Models API",
-        "url": "https://gen.pollinations.ai/image/models",
-        "type": "official"
       }
     ],
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-23",
     "category": "image",
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "unknown",
       "watermark": "unknown",
@@ -2039,7 +2036,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-11-27",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
         "title": "Leonardo.Ai Pricing (FREE: 150 Fast Tokens daily)",
@@ -2526,6 +2523,12 @@
     "status": "active",
     "sources": [
       {
+        "title": "SeaArt 가이드",
+        "url": "https://docs.seaart.ai/guide-1",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
         "title": "SeaArt Mall (요금/혜택 페이지)",
         "url": "https://www.seaart.ai/mall",
         "type": "official",
@@ -2536,11 +2539,6 @@
         "url": "https://flowith.io/blog/seaart-pricing-2026-free-vs-standard-vs-pro/",
         "type": "community",
         "date": "2026"
-      },
-      {
-        "title": "SeaArt Guide — 1-SeaArt AI Basic Page (Stamina)",
-        "url": "https://docs.seaart.ai/guide-1/1-seaart-ai-basic-page",
-        "type": "official"
       },
       {
         "title": "SeaArt AI",
@@ -2568,54 +2566,52 @@
     "logo": "vheer",
     "logoDomain": "vheer.com",
     "models": [
-      "Vheer Quality (Flux Dev 기반)",
-      "Flux Kontext Dev (편집)"
+      "Vheer Quality"
     ],
-    "headline": "Vheer 무료: 가입 없이 Flux 기반 무료 모델 무제한·워터마크 없음 + 무료 계정 월 50크레딧",
-    "description": "가입 없이 브라우저에서 바로 쓰는 이미지·영상 생성 사이트로, Flux Dev 기반 무료 모델은 횟수 제한 없이 워터마크 없이 받을 수 있다. Nano Banana 2/Pro, GPT-Image-2, Seedream 같은 프리미엄 모델도 올라와 있지만 크레딧이 필요하다.",
+    "headline": "Vheer 무료: 로그인 없이 Vheer Quality로 이미지 생성·다운로드, 워터마크 없음",
+    "description": "가입 없이 브라우저에서 바로 쓰는 이미지 생성·편집 사이트입니다. 유료 플랜과 크레딧이 사라지고 '100% 무료'로 바뀌었으며, 모델은 자체 Vheer Quality 하나로 정리됐습니다.",
     "freeTier": {
-      "quota": "무료 모델(Vheer Quality=Flux Dev, Flux Kontext Dev) 무제한·가입 불필요 + 무료 계정 월 50크레딧",
-      "reset": "무제한 (크레딧은 매월)",
-      "watermark": "없음 (공식: No watermark)",
-      "commercialUse": "불가 — 무료 플랜 개인 용도",
-      "signup": "로그인 불필요 (크레딧·기록은 로그인)",
+      "quota": "무료 (횟수 한도는 공식 페이지에 없음)",
+      "reset": "불명 (한도 표기 없음)",
+      "watermark": "없음 (공식 안내)",
+      "commercialUse": "가능으로 안내 (공식 FAQ: 'can be used for commercial purposes, depending on the licensing options')",
+      "signup": "로그인 불필요 (기록 저장은 로그인)",
       "korea": "가능",
-      "notes": "유료/크레딧 전용: Nano Banana 2/Pro, GPT-Image-2, Seedream V4, Flux Klein, MiniMax Image 01, Veo 3.1·Sora 2 등 영상 모델. 월 50크레딧을 프리미엄 모델에 쓸 수 있는지는 불명확(요금표는 '모든 프리미엄 모델'을 Premium $9.99 이상에만 표기)."
+      "notes": "2026-12-23 비로그인으로 1K 이미지 1장을 직접 생성해 확인. 화면에 광고가 있음."
     },
     "howTo": [
-      "vheer.com/app/text-to-image 접속",
-      "모델 선택에서 'Free' 표시 모델(Vheer Quality) 선택",
-      "프롬프트 입력 후 무제한 생성·다운로드"
+      "vheer.com/ai-text-to-image 접속",
+      "프롬프트를 입력하고 Generate 클릭 (최대 약 2분)",
+      "결과를 바로 다운로드 (비로그인 결과는 저장되지 않음)"
     ],
     "tags": [
-      "무제한",
       "로그인불필요",
-      "워터마크없음",
-      "비상업전용"
+      "워터마크없음"
     ],
     "confidence": "medium",
     "status": "active",
     "sources": [
       {
+        "title": "Vheer 텍스트→이미지",
+        "url": "https://vheer.com/ai-text-to-image",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
         "title": "Vheer - Free AI Image & Video Generator",
         "url": "https://vheer.com/",
         "type": "official"
-      },
-      {
-        "title": "Vheer Pricing",
-        "url": "https://vheer.com/pricing",
-        "type": "official"
       }
     ],
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-23",
     "category": "image",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-23",
     "flags": {
-      "reset": "unlimited",
+      "reset": "unknown",
       "watermark": "none",
       "login": false,
-      "commercial": false
+      "commercial": true
     }
   },
   {
@@ -3113,13 +3109,13 @@
     "status": "active",
     "added": "2026-10-15",
     "updated": "2026-10-15",
-    "lastVerified": "2026-12-08",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "Runway Pricing (Free: 125 one-time credits, 'A selection of generative creative models', Gen-4 Image 1080p 8 credits/image)",
+        "title": "Runway 요금표",
         "url": "https://runway.com/pricing",
         "type": "official",
-        "date": "2026-10"
+        "date": "2026-12"
       },
       {
         "title": "Runway Free Plan 2026: It Makes Images, Not Video (Marc Andrews, Nano Banana Pro 2K 20크레딧 테스트)",
@@ -3322,18 +3318,18 @@
     "logo": "craiyon",
     "logoDomain": "craiyon.com",
     "models": [
-      "Craiyon v5"
+      "Craiyon"
     ],
-    "headline": "Craiyon: 카드 없이 무료 생성(로그인 불필요 보고, 한도 비공개) — 워터마크·광고·대기열, 상업 이용은 출처 표기 조건",
-    "description": "2022년 'DALL·E mini'로 유명해진 오래된 무료 이미지 생성 사이트로, 현재 자체 모델 v5를 씁니다. 가입 없이 바로 쓸 수 있다는 리뷰가 많지만, 무료 이미지에는 워터마크가 붙고 광고와 대기 시간이 있습니다. 품질은 최신 모델보다 떨어지는 편이라 가볍게 시험해 보는 용도입니다.",
+    "headline": "Craiyon: 계정 없이 무료 이미지 생성 (수량 제한 있음, 워터마크, 출처 표기하면 상업 이용 가능)",
+    "description": "2021년 'DALL·E mini'로 시작한 무료 이미지 생성 사이트입니다. 계정 없이 바로 쓸 수 있지만 무료 이미지에는 워터마크가 붙고 결과가 공개되며, 혼잡할 때는 기다려야 합니다. 고품질 모델은 유료 전용이라 가볍게 시험해 보는 용도입니다.",
     "freeTier": {
-      "quota": "무료 생성 가능하나 무제한은 아님 (2026-04 비교 글: 'available without a credit card, but it's not unlimited'). 정확한 한도는 공식 미확인 — 예전 리뷰는 '무제한' 또는 '고급 생성 하루 2회 + Lite 무제한'으로 엇갈림",
+      "quota": "제한된 수량의 무료 이미지 (공식 표기, 수치 비공개). 내 사진 편집·업스케일·SVG·영상은 크레딧 필요",
       "reset": "불명 (광고 지원·대기열 방식)",
-      "watermark": "가시 워터마크 있음 (보고)",
-      "commercialUse": "가능 (보고: 무료는 Craiyon.com 출처 표기 필요, 유료는 불필요)",
-      "signup": "로그인 불필요 (리뷰 보고, 공식 미확인)",
+      "watermark": "가시 워터마크 있음 (공식)",
+      "commercialUse": "가능 (공식: 무료는 craiyon.com 출처 표기 요청)",
+      "signup": "로그인 불필요 (공식: no account needed)",
       "korea": "불명",
-      "notes": "무료는 광고·워터마크·대기 시간이 있는 방식(2026-04 비교 글). 무료 생성물은 공개 갤러리에 노출되는 것으로 보고됨. 유료 Supporter 월 약 $5~6부터 워터마크·출처 표기 제거. v6 개발 중으로 보고. 공식 사이트가 봇 차단(Cloudflare)으로 직접 확인되지 않음."
+      "notes": "2026-12-23 공식 페이지 확인. 무료 이미지는 공개됨."
     },
     "flags": {
       "reset": "unknown",
@@ -3351,22 +3347,17 @@
       "워터마크",
       "광고"
     ],
-    "confidence": "low",
+    "confidence": "high",
     "status": "active",
     "added": "2026-10-15",
-    "updated": "2026-10-15",
-    "lastVerified": "2026-12-09",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "getimg.ai vs Craiyon: Quality, Features & Pricing Comparison (2026-04 — 무료는 광고·워터마크·대기, 상업 이용은 출처 표기, v5)",
-        "url": "https://getimg.ai/blog/getimg-ai-vs-craiyon-ai-image-tool-comparison",
-        "type": "community",
-        "date": "2026-04-07"
-      },
-      {
-        "title": "Craiyon Review: Is the Free AI Image Generator Still Worth Using? (Fritz AI — 계정·결제 정보 없이 생성 가능)",
-        "url": "https://fritz.ai/craiyon-review/",
-        "type": "news"
+        "title": "Craiyon",
+        "url": "https://www.craiyon.com/en",
+        "type": "official",
+        "date": "2026-12"
       }
     ]
   },
@@ -3380,41 +3371,47 @@
     "logo": "agnes",
     "logoDomain": "agnes-ai.com",
     "models": [
-      "Agnes-Image-2.x-Flash"
+      "Agnes Image 2.5 Flash",
+      "Agnes Image 2.1 Flash"
     ],
-    "headline": "Agnes AI 무료 API: 이미지 모델 Agnes-Image-Flash를 카드 없이 무제한 호출 (보도 기준, 웹 UI 없음)",
+    "headline": "Agnes AI 무료 API: 이미지 모델 Agnes Image 2.5 Flash 무료 호출 (공식 Free API, 한도 비공개)",
     "description": "Agnes AI의 무료 API에 포함된 이미지 생성 모델(Agnes-Image-2.x-Flash)입니다. 4K 출력은 일부 계정에 점진 적용 중이라고 보도됐습니다. 코드로 호출하는 API 방식이라 개발자용입니다.",
     "freeTier": {
-      "quota": "Agnes-Image Flash 이미지 생성 API 무료, 상한 미공개",
-      "reset": "무제한 (기간 한정 여부 미공개, 속도 제한만 있음)",
+      "quota": "공식 Free API로 제공 (한도 수치는 공개 페이지에 없음)",
+      "reset": "불명 (한도 비공개)",
       "watermark": "불명",
       "commercialUse": "불명 (약관 확인 필요)",
       "signup": "이메일 등으로 가입 후 API 키 발급, 카드 불필요(보도 기준)",
       "korea": "불명 (접속 제한 보도 없음)",
-      "notes": "2026-06-01 발표로 텍스트·이미지·영상 API를 '무기한 무료' 개방했다는 보도 기반이며, 공식 약관·콘솔은 직접 열람하지 못함(WebFetch 차단). 출처마다 엔드포인트·모델명·요청 한도(분당 20~30회)가 엇갈려 확인 필요. 프로모션 기간 중 무료이며 이후 유료화될 수 있다는 지적도 있음. 개발자용 API라 일반 채팅 UI는 없음."
+      "notes": "2026-12-23 공식 첫 화면에서 텍스트·이미지·영상 모델을 묶은 Free API 메뉴를 확인. 한도와 약관은 로그인해야 보여 확인하지 못함. 개발자용 API라 일반 채팅 UI는 없음."
     },
     "flags": {
-      "reset": "unlimited",
+      "reset": "unknown",
       "watermark": "unknown",
       "login": true,
       "commercial": null
     },
     "howTo": [
       "platform.agnes-ai.com 가입 후 API 키 발급",
-      "OpenAI 호환 엔드포인트(base URL은 콘솔 표시값 확인)에 키를 넣어 호출 — Cline·Trae 등 클라이언트에 연결 가능"
+      "콘솔에 표시된 무료 모델과 한도를 확인하고 API로 호출"
     ],
     "tags": [
       "API",
-      "무제한",
       "카드불필요",
       "로그인필요"
     ],
     "confidence": "low",
     "status": "active",
     "added": "2026-11-14",
-    "updated": "2026-11-14",
-    "lastVerified": "2026-12-09",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Agnes AI",
+        "url": "https://agnes-ai.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Show HN: Agnes AI – Free multimodal API (text, image, video), OpenAI-compatible",
         "url": "https://hn.svelte.dev/item/48657403",

@@ -144,19 +144,20 @@
     "logo": "dreamina",
     "logoDomain": "dreamina.capcut.com",
     "models": [
-      "Seedance 2.0",
-      "Seedance 2.0 Lite"
+      "Seedance 2.6 / 2.6 Flash",
+      "Seedance 2.5",
+      "Seedance 2.0 Fast"
     ],
-    "headline": "무료 계정 영상은 사실상 막힘: 일일 무료 크레딧이 줄거나 안 들어오고, 크레딧이 있어도 Seedance 생성 시 구독 결제창이 뜬다는 보고 (2026-08~09)",
-    "description": "바이트댄스(CapCut)의 AI 이미지·영상 생성 사이트로, Seedance 2.0·2.5 영상 모델을 공식으로 제공한다. 공식 안내 페이지는 아직 '매일 무료 크레딧(8월 기준 120)으로 Seedance 체험 가능'이라고 적고 있다. 하지만 2026년 8월 이후 무료 계정에서 크레딧이 남아 있어도 영상 생성 버튼을 누르면 구독 결제창이 뜬다는 보고가 있고, 일일 크레딧이 줄거나 들어오지 않는다는 제보도 이어진다. 무료로 Seedance를 쓰려는 목적이라면 기대하지 않는 편이 낫다.",
+    "headline": "Dreamina 영상: 가입 최대 152크레딧 + 매일 크레딧이 있지만, 무료 계정은 Seedance 생성 때 결제창이 뜬다는 보고 (계정별 확인)",
+    "description": "바이트댄스(CapCut)의 AI 이미지·영상 생성 사이트로 Seedance 영상 모델을 공식 제공한다. 공식 첫 화면은 가입 시 최대 152크레딧과 매일 무료 크레딧을 안내하고, 무료 안내 글은 무료로 쓸 수 있는 영상 모델을 계정에서 확인하라고 적는다. 2026년 8월에는 크레딧이 남아도 영상 생성 때 구독 결제창이 떴다는 보고가 있어, 로그인해서 직접 확인해 보는 수밖에 없다.",
     "freeTier": {
-      "quota": "공식 안내는 매일 무료 크레딧 약 120(2026-08 기준)이지만 실제 지급량은 계정마다 다르고 줄어드는 추세. 유료 Basic 구독자도 일일 보너스가 120 → 80 → 63으로 줄었다는 보고(2026-08). 무료 계정은 Seedance 2.0(119크레딧)·Seedance 2.0 Lite 5초(40크레딧)처럼 잔액으로 충분한 설정도 생성 시 구독 결제창이 떴다는 보고(2026-08-23). 사용자 제보로는 2026-09 무료 크레딧이 사라진 것으로 보임",
-      "reset": "불명 (공식 안내는 매일 지급·당일 소멸, 실제로는 계정별로 축소·미지급 보고)",
+      "quota": "가입 시 최대 152크레딧 + 매일 무료 크레딧 (공식, 2026년 8월 기준 하루 120·지금 수치는 계정에서 확인). 유료 요금표 환산으로 Seedance 2.0 Fast는 1개 약 35크레딧(1,575크레딧 = 45개). 무료 계정이 영상을 만들 수 있는지는 보고가 엇갈림",
+      "reset": "매일 (+가입 시 1회, 지급량은 계정마다 다름)",
       "watermark": "가시 워터마크 있음 (유료 플랜 혜택에 'Dreamina 워터마크 제거'가 들어 있음) + 비가시 워터마크",
       "commercialUse": "불명",
       "signup": "CapCut·TikTok·Google 계정 등",
       "korea": "불명 (일부 지역은 참조 이미지 업로드가 막혔다는 보고)",
-      "notes": "공식 요금표(2026-09): Basic 월 $15(첫 달 90% 할인 이벤트 2026-09-23~10-09, 유료 전용), 1,575크레딧으로 10초 영상 19개. 중국판 즉몽(即梦)은 무료 일일 크레딧이 8월 초 66~100 → 8/8 무렵 30~50 → 9/10~11 무렵 10~30으로 공지 없이 줄었고, 무료 영상은 대기열이 10시간 이상이라는 보고. 즉몽 약관(2026-08-03 개정)은 일일 증정 크레딧이 고정 권리가 아니라 수시로 조정될 수 있다고 명시. Seedance 2.5(2026-07-31)는 글로벌판에서도 Dreamina에 먼저 적용됐지만 사실상 유료. 실존 인물 얼굴 업로드·저작권 IP 생성 차단."
+      "notes": "2026-12-23 공식 페이지 확인: 무료 이용은 전체 모델을 뜻하지 않으며, 워터마크 제거는 유료. Seedance 2.6 무제한은 유료 플랜 혜택. 실제 인물 얼굴 업로드·저작권 캐릭터 생성은 제한된다는 보고."
     },
     "howTo": [
       "dreamina.capcut.com 접속 후 CapCut/Google 계정으로 로그인",
@@ -171,8 +172,26 @@
     ],
     "confidence": "medium",
     "status": "limited",
-    "lastVerified": "2026-11-20",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Dreamina 홈 (무료 크레딧 안내)",
+        "url": "https://dreamina.capcut.com/ai-tool/home",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Dreamina 요금표",
+        "url": "https://dreamina.capcut.com/pricing/dreamina-price",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Dreamina 무료 안내 (10/24)",
+        "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generator-usable-clips-guide-2026",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Dreamina Reviews - Trustpilot (2026-08-23 'False Advertising': 무료 120크레딧으로 Seedance 생성 시 결제창)",
         "url": "https://www.trustpilot.com/review/dreamina.com",
@@ -192,41 +211,17 @@
         "date": "2026-08"
       },
       {
-        "title": "Dreamina Free AI Video Generator: Credits and Paid Plans (공식, 8월 기준 일일 120크레딧 안내)",
-        "url": "https://dreamina.capcut.com/ai-video/free-ai-video-generator-usable-clips-guide-2026",
-        "type": "official",
-        "date": "2026-09"
-      },
-      {
-        "title": "Dreamina Pricing: Plans, Credits & Costs (공식)",
-        "url": "https://dreamina.capcut.com/pricing/dreamina-price",
-        "type": "official",
-        "date": "2026-09"
-      },
-      {
-        "title": "Dreamina (Seedance) Pricing (2026) - PriceMyAI",
-        "url": "https://pricemyai.com/pricing/dreamina/",
-        "type": "news",
-        "date": "2026-06-11"
-      },
-      {
         "title": "Seedance 2.0 Free Credits: 2026 Guide - GlobalGPT",
         "url": "https://www.glbgpt.com/hub/seedance-2-0-free-credits-2026-guide/",
         "type": "news",
         "date": "2026-08"
-      },
-      {
-        "title": "Seedance 2.0 - Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Seedance_2.0",
-        "type": "news",
-        "date": "2026-09"
       }
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-23",
     "flags": {
-      "reset": "unknown",
+      "reset": "daily",
       "watermark": "visible",
       "login": true,
       "commercial": null
@@ -417,16 +412,16 @@
     "models": [
       "Grok Imagine"
     ],
-    "headline": "무료 계정 → 계정에 따라 480p 6초 영상 하루 1개 또는 0개 (2026년 9월 기준 불안정)",
+    "headline": "Grok Imagine: 공식 안내상 무료 범위는 채팅·음성뿐, 이미지·영상은 유료 Plus부터 (9월에는 하루 1개 됐다는 보고도 있음)",
     "description": "xAI의 이미지·영상 생성 기능. 2026년 초에는 무료로 하루 수십 개까지 가능했지만 3월 19일 무료 생성이 막혔다. 8월 21일 하루 영상 1개 수준으로 무료가 부분 재개됐으나, 9월 5일 이후 일부 계정은 다시 0개로 줄어드는 등 계정마다 다르다.",
     "freeTier": {
-      "quota": "보고: 하루 영상 1개(최대 6초, 480p) + 이미지 몇 장 — 단, 일부 무료 계정은 영상 0개",
-      "reset": "매일 (보고)",
+      "quota": "공식 FAQ의 무료 등급은 채팅·음성만 언급하고, 요금표는 Imagine을 Plus부터 표기. 2026년 9월에는 무료 계정에서 480p 6초 하루 1개 또는 0개라는 보고가 있었음",
+      "reset": "불명",
       "watermark": "불명",
       "commercialUse": "불명",
       "signup": "X 또는 Grok(xAI) 계정",
       "korea": "가능 (grok.com, X 앱)",
-      "notes": "xAI 공식 요금 비교표는 무료 플랜의 영상을 '제외'로 표기. 제한이 로그인 대신 IP 기준으로 적용된다는 보고가 있어 다중 계정도 효과 없음. 안정적으로 쓰려면 X Premium/SuperGrok 필요."
+      "notes": "2026-12-23 비로그인으로 요청하면 가입 안내만 표시됨. 가입한 무료 계정에서 지금 되는지는 확인하지 못함."
     },
     "howTo": [
       "grok.com 또는 X 앱의 Grok에 로그인",
@@ -441,8 +436,20 @@
     ],
     "confidence": "low",
     "status": "limited",
-    "lastVerified": "2026-11-27",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Grok FAQ",
+        "url": "https://docs.grok.com/grok/faq",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Grok 요금제",
+        "url": "https://grok.com/plans",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Grok Imagine Free Tier Is Back for Some Accounts, Not Others - RoboRhythms",
         "url": "https://www.roborhythms.com/is-grok-imagine-free/",
@@ -458,9 +465,9 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-23",
     "flags": {
-      "reset": "daily",
+      "reset": "unknown",
       "watermark": "unknown",
       "login": true,
       "commercial": null
@@ -487,7 +494,7 @@
       "commercialUse": "불가 (유료 구독 중 다운로드한 결과물만 상업 이용 가능)",
       "signup": "이메일 또는 Google 계정",
       "korea": "가능 (한국 앱스토어 앱 등록)",
-      "notes": "일일 로그인 크레딧은 2025년 여름 폐지 보고. 일부 가격 비교 사이트(CostBench)는 아직 '매일 무료 크레딧(하루 3~5개)'로 적지만, 2026-08~09 리뷰는 요금표에서 1회 체험 크레딧만 확인. 무료는 768p·6초, 가장 느린 대기열. MiniMax H3가 기본 모델로 노출되지만 체험 크레딧으로 쓸 수 있는지·소모량은 불명. 설문 참여 등 이벤트로 크레딧을 주기도 함."
+      "notes": "일일 로그인 크레딧은 2025년 여름 폐지 보고. 일부 가격 비교 사이트(CostBench)는 아직 '매일 무료 크레딧(하루 3~5개)'로 적지만, 2026-08~09 리뷰는 요금표에서 1회 체험 크레딧만 확인. 무료는 768p·6초, 가장 느린 대기열. MiniMax H3가 기본 모델로 노출되지만 체험 크레딧으로 쓸 수 있는지·소모량은 불명. 설문 참여 등 이벤트로 크레딧을 주기도 함. 2026-12-23 공식 첫 화면: '신규 가입자 무료 크레딧 지급', 'MiniMax Design 앱 다운로드 시 3,000크레딧' 문구 확인(영상 사이트에서 쓸 수 있는지는 미확인)."
     },
     "howTo": [
       "hailuoai.video 접속 또는 Hailuo AI 앱 설치 후 로그인 (가입 체험 크레딧은 며칠 안에 소멸하니 바로 사용)",
@@ -540,11 +547,6 @@
         "url": "https://aitoolpick.org/blog/hailuo-pricing-2026/",
         "type": "news",
         "date": "2026-07-08"
-      },
-      {
-        "title": "Hailuo AI - App Store (한국)",
-        "url": "https://apps.apple.com/kr/app/hailuo-ai-ai-video-generator/id6741675037",
-        "type": "official"
       }
     ],
     "access": "official",
@@ -711,27 +713,26 @@
     "logo": "kling",
     "logoDomain": "kling.ai",
     "models": [
-      "Kling 3.0",
-      "Kling 2.6"
+      "Kling 4.0",
+      "Kling 3.0"
     ],
-    "headline": "Kling 무료 계정 일일 66크레딧 지급이 중단됐다는 보도 상충 — 지급량 확인 필요 (기존 안내: Kling 3.0 720p 5초 하루 약 2개)",
-    "description": "중국 콰이서우의 영상 생성 서비스로 움직임 표현과 이미지→영상 품질로 인기가 높다. 무료 계정도 최신 Kling 3.0을 쓸 수 있고, 매일 크레딧이 새로 지급된다. 다만 무료 사용자는 대기열 우선순위가 낮아 혼잡 시간에는 생성 자체가 막히는 일이 잦다.",
+    "headline": "Kling 영상: 공식 요금표상 무료(Basic)는 월 크레딧 없음, 매일 크레딧은 구독자 혜택 — 무료 생성은 기대하기 어려움",
+    "description": "중국 콰이서우의 영상 생성 서비스로 움직임 표현과 이미지→영상 품질로 인기가 높다. 예전에는 무료 계정에 매일 66크레딧을 줬지만, 지금 공식 요금표는 매일 크레딧을 구독자 혜택으로 적는다. 가입 후 크레딧이 보이면 그 안에서만 시험해 볼 수 있다.",
     "freeTier": {
-      "quota": "매일 66크레딧. Kling 3.0 5초 기준 720p 무음 30 / 720p 오디오 45 / 1080p 무음 40크레딧(보고) → 720p 무음 하루 2개. 구형 모델 표준 모드 5초는 약 10~20크레딧",
-      "reset": "매일 (로그인 시 지급, 24시간 뒤 소멸, 이월 없음)",
+      "quota": "공식 표기: Basic 월 크레딧 없음, 매일 크레딧은 구독자 대상. 예전 안내였던 매일 66크레딧(3.0 720p 5초 약 2개)은 공식 요금표에서 확인되지 않음",
+      "reset": "불명",
       "watermark": "가시 워터마크 있음",
       "commercialUse": "불가 (무료 결과물 상업 이용 금지)",
       "signup": "이메일 또는 Google 계정",
       "korea": "가능",
-      "notes": "※ 2026-11 기준 일부 최신 보도(Kling 요금 안내 8/3, 11/4)는 무료(Basic) 계정에 매일 크레딧이 없고 구독자만 매일 지급·무료는 월 체험 크레딧(수량 비공개)이라고 해 보고가 상충한다. 가입 후 크레딧 화면에서 실제 지급량 확인 필요. 무료는 저우선 대기열·동시 1개 작업, 피크 시간엔 'queue busy'로 생성 불가 빈번. 해상도는 720p 위주(설정에 따라 1080p는 크레딧 추가 소모)."
+      "notes": "2026-12-23 확인: 공식 블로그 플랜 표의 Basic(무료)은 월 크레딧 없음·비상업이고, 공식 요금표는 매일 무료 크레딧을 구독자 혜택(Daily Free Credits for Subscribers)으로 적는다. 외부 글은 아직 매일 66크레딧으로 소개하는 곳이 많아, 로그인 뒤 크레딧 화면에서 실제 지급량을 확인해야 한다."
     },
     "howTo": [
-      "kling.ai 접속 후 이메일/Google 계정 로그인 (매일 접속해 66크레딧 수령)",
-      "Video 생성 → 모델 Kling 3.0, 720p, 5초, 오디오 끄기 선택",
-      "프롬프트 또는 이미지 입력 후 생성 — 한국 낮 시간대가 비교적 한산"
+      "kling.ai에 로그인해 크레딧 화면에서 실제 지급량 확인",
+      "크레딧이 있으면 720p·5초·오디오 끔으로 차감량을 확인하고 생성",
+      "크레딧이 0이면 무료 생성은 불가"
     ],
     "tags": [
-      "매일충전",
       "워터마크",
       "로그인필요",
       "상업이용불가",
@@ -739,8 +740,20 @@
     ],
     "confidence": "low",
     "status": "limited",
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Kling 멤버십 요금표",
+        "url": "https://kling.ai/app/membership/membership-plan",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Kling 크레딧 안내 (플랜 표)",
+        "url": "https://kling.ai/blog/kling-video-3-0-credit-cost-guide",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Kling AI 무료 플랜 보도 상충 (Basic 일일 크레딧 없음 vs 66/일)",
         "url": "https://www.aiarty.com/ai-video-generator/kling-ai-pricing.htm",
@@ -751,12 +764,6 @@
         "title": "KlingAI Daily Free Credits – Claim Yours",
         "url": "https://kling.ai/explore/kling_ai_daily_free_credits",
         "type": "official"
-      },
-      {
-        "title": "Kling VIDEO 3.0 Credit Cost: Pricing & Credits Guide - Kling AI Blog",
-        "url": "https://kling.ai/blog/kling-video-3-0-credit-cost-guide",
-        "type": "official",
-        "date": "2026-07-28"
       },
       {
         "title": "Kling AI Pricing 2026: Real Cost Per Video + Is Kling 3.0 Free? - Shhots",
@@ -773,9 +780,9 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-11-08",
+    "updated": "2026-12-23",
     "flags": {
-      "reset": "daily",
+      "reset": "unknown",
       "watermark": "visible",
       "login": true,
       "commercial": false
@@ -867,7 +874,7 @@
       "commercialUse": "불명",
       "signup": "이메일 또는 Google 계정",
       "korea": "가능 (글로벌 웹·앱)",
-      "notes": "무료는 최대 540p, 동시 생성 2개. 일부 리뷰는 가입 90 + 매일 60크레딧으로 보고(유료 Standard가 매일 60이라 혼동 가능성). PixVerse에서 Seedance 2.5·MiniMax H3 같은 타사 모델도 제공하지만, 무료 크레딧으로 쓸 수 있는지와 소모량은 불명."
+      "notes": "2026-12-23 공식 요금표 확인: 무료 Basic은 최대 540p, 매일 크레딧은 한국 시간 오전 9시(UTC 0시) 갱신·이월 없음, 전체 이미지 모델과 워터마크 제거는 유료. V6 초당 5크레딧 단가는 외부 글 기준."
     },
     "howTo": [
       "app.pixverse.ai 접속 또는 PixVerse 앱 설치 후 로그인",
@@ -881,10 +888,16 @@
       "저해상도",
       "템플릿"
     ],
-    "confidence": "low",
+    "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "PixVerse 요금표",
+        "url": "https://app.pixverse.ai/subscribe",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Is PixVerse AI Free? Free Credits & Daily Limits 2026 - Atlas Cloud (V6 360p 초당 5크레딧)",
         "url": "https://www.atlascloud.ai/blog/tips/pixverse-ai-free",
@@ -906,7 +919,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "daily",
       "watermark": "visible",
@@ -949,13 +962,13 @@
     ],
     "confidence": "low",
     "status": "limited",
-    "lastVerified": "2026-12-08",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "Runway Pricing",
+        "title": "Runway 요금표",
         "url": "https://runway.com/pricing",
         "type": "official",
-        "date": "2026-09"
+        "date": "2026-12"
       },
       {
         "title": "Runway Free Plan - CostBench",
@@ -995,24 +1008,25 @@
     "logo": "vidu",
     "logoDomain": "vidu.com",
     "models": [
+      "Vidu Q4",
       "Vidu Q3",
       "Vidu Q2"
     ],
-    "headline": "무료 계정 → 가입 체험 크레딧 + 매일 로그인 보너스(양 비공개)로 짧은 영상 몇 개 (워터마크). 10/6 요금제 개편 예정",
-    "description": "중국 성수기술(Shengshu)과 칭화대가 만든 영상 생성 서비스. 레퍼런스(캐릭터 일관성) 기능과 오디오 포함 최대 16초 생성(Q3)이 특징이다. 공식 요금표의 무료 플랜에는 월 크레딧이 없고, 가입 체험 크레딧과 매일 로그인 보너스 크레딧만 안내된다. 예전에 알려진 'Off-Peak 무제한'은 지금 요금표에서 최상위 유료 플랜 혜택으로만 적혀 있다.",
+    "headline": "무료 계정 → 가입 체험 크레딧 + 매일 로그인 크레딧(양 비공개)으로 Vidu Q4 540p 영상 (초당 2크레딧, 5초 약 10크레딧, 워터마크)",
+    "description": "중국 성수기술(Shengshu)과 칭화대가 만든 영상 생성 서비스. 레퍼런스(캐릭터 일관성) 기능이 강점이고 지금 대표 모델은 Vidu Q4다. 공식 요금표의 무료 플랜에는 월 크레딧이 없고, 가입 체험 크레딧과 매일 로그인 크레딧, 이벤트 크레딧만 안내된다. 대기 시간대를 이용하는 Off-Peak 생성은 Premium 이상 유료 혜택이다.",
     "freeTier": {
-      "quota": "가입 시 체험 크레딧 + 매일 로그인 보너스 크레딧 (공식 FAQ, 양 비공개). 요금표 무료 칸에는 월 크레딧 없이 'Log in to Get Bonus Credits'만 표기. 서드파티 자료는 '월 40~80크레딧 + Off-Peak 무제한'으로 적어 공식과 다름. 참고: 유료 Standard 800크레딧 = 영상 최대 200개(1개 최소 약 4크레딧)",
+      "quota": "가입 시 체험 크레딧 + 매일 로그인 크레딧 (공식 FAQ, 양 비공개). 요금표 무료 칸에는 'Log in to Get Bonus Credits'만 표기. 단가는 Vidu Q4 540p 초당 2크레딧 → 5초 약 10크레딧",
       "reset": "매일 (로그인 보너스, 공식) + 가입 시 1회",
       "watermark": "가시 워터마크 있음 (워터마크 없는 다운로드는 유료)",
       "commercialUse": "불가 (상업 이용은 유료 플랜)",
       "signup": "이메일·Google·Apple 계정",
       "korea": "가능 (글로벌 웹 서비스)",
-      "notes": "공식 요금표에는 'Off-Peak 모드(하루 최대 200개 제출)'가 Ultimate($79/월) 혜택으로 적혀 있어 무료 계정의 Off-Peak 무제한은 확인되지 않음. 무료 레퍼런스 월 10개. 요금표에 '10월 6일 요금제 개편 예정' 공지."
+      "notes": "2026-12-23 공식 요금표 확인. 무료 레퍼런스 월 10개. 워터마크 없는 다운로드·상업 이용은 유료. Off-Peak는 Premium 하루 20개, Ultimate 하루 200개로 무료에는 없음. Standard는 월 $10에 800크레딧."
     },
     "howTo": [
-      "vidu.com 접속 후 로그인 (매일 로그인해 보너스 크레딧 받기)",
-      "텍스트/이미지/레퍼런스→영상 중 선택, 짧은 길이·낮은 화질로 설정",
-      "남은 크레딧 안에서 생성 (10/6 요금제 개편 뒤 조건 재확인)"
+      "vidu.com 접속 후 로그인 (매일 로그인해 크레딧 받기)",
+      "텍스트/이미지/레퍼런스→영상 중 선택하고 Q4·540p·짧은 길이로 설정",
+      "남은 크레딧 안에서 생성"
     ],
     "tags": [
       "매일충전",
@@ -1020,15 +1034,15 @@
       "로그인필요",
       "상업이용불가"
     ],
-    "confidence": "low",
+    "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-03",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "Vidu Pricing Plans (공식 요금표·FAQ)",
+        "title": "Vidu 요금표·FAQ",
         "url": "https://www.vidu.com/pricing",
         "type": "official",
-        "date": "2026-09"
+        "date": "2026-12"
       },
       {
         "title": "Vidu Free Tier Details - yangmao.ai (월 80크레딧 + Off-Peak 무제한 보고)",
@@ -1050,7 +1064,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-23",
     "flags": {
       "reset": "daily",
       "watermark": "visible",
@@ -1215,37 +1229,29 @@
     "models": [
       "Sora 2 (Azure OpenAI)"
     ],
-    "headline": "Bing Video Creator: 표준 속도 생성은 무료, 빠른 생성은 Microsoft Rewards 포인트 필요(가끔 무료 크레딧 지급) — Sora 2 종료 여파로 실제 작동은 미확인",
-    "description": "Bing Video Creator는 2025년 6월 Sora로 무료 영상 생성을 열었고 2026년 3월 Sora 2로 업그레이드됐습니다. 하지만 OpenAI는 Sora 앱을 2026년 4월 26일, Sora 2 API를 9월 24일에 종료했고, 2026-09-29 확인 시 Bing의 영상 생성 경로(ai-video-generator)가 이미지 생성기로 리다이렉트됐습니다. 공식 종료 공지는 찾지 못했습니다.",
+    "headline": "Bing Video Creator: 영상 생성 화면이 사라짐 (2026-12-23 확인, 공식 종료 공지는 찾지 못함)",
+    "description": "2025년 6월 Sora로 무료 영상 생성을 열고 2026년 3월 Sora 2로 바뀐 서비스입니다. 2026-12-23에 직접 열어 보니 영상 생성 주소가 모두 이미지 생성기로 넘어가고, 메뉴와 도움말에도 영상 항목이 없습니다. Azure의 Sora 2도 2026-10-15 은퇴 일정이었습니다.",
     "freeTier": {
-      "quota": "Microsoft 공식 페이지(2026-11-22 검색 스니펫) 기준: 표준(Standard) 생성은 무료, 빠른(Fast) 생성은 보통 Microsoft Rewards 포인트 필요하며 가끔 빠른 생성 크레딧을 무료로 줌. 동시 대기 3개까지. 과거(출시 초기) 보도는 빠른 모드 10회 무료·Rewards 100포인트/회였으나 현재 공식 문구엔 10회 표기가 없음",
-      "reset": "무제한 (표준 속도) / 빠른 모드는 계정당 10회 + Rewards 포인트로 추가",
+      "quota": "없음 (영상 생성 화면이 사라짐)",
+      "reset": "불명",
       "watermark": "불명 (C2PA 콘텐츠 자격 증명 메타데이터 포함)",
       "commercialUse": "불명 (약관상 '오락 목적' 서비스, Microsoft에 생성물 사용권 부여)",
       "signup": "Microsoft 계정",
       "korea": "가능 (중국·러시아 제외 전 세계 출시)",
-      "notes": "OpenAI의 Sora 앱·API는 종료(API 2026-09-24)됐지만 Bing은 Azure OpenAI의 Sora 2를 쓴다. 2026-09-30 기준 bing.com/images/create 페이지 설정에 Sora 영상 모델(8초, Standard/Fast)이 그대로 노출됨. Microsoft Foundry 모델 은퇴 일정상 sora-2(2025-12-08)는 2026-10-15 은퇴, 대체 모델 없음 → 10월 중순 이후 중단 가능성 큼. 실제 생성 성공 여부는 직접 확인 못 함. 표준 속도는 1개에 수 시간 걸릴 수 있음."
+      "notes": "로그인한 화면은 확인하지 못했습니다. 다시 열리면 되돌립니다."
     },
     "howTo": [
-      "bing.com/images/create 접속 후 Microsoft 계정으로 로그인",
-      "생성 유형에서 Video(동영상)를 고르고 프롬프트 입력",
-      "속도 Standard(무료) 또는 Fast(Rewards 포인트)를 고른 뒤 생성, 완료 알림이 오면 다운로드"
+      "지금은 이미지 생성만 됩니다 — Bing Image Creator 항목을 참고하세요"
     ],
     "tags": [
       "종료",
       "Sora",
       "Microsoft"
     ],
-    "confidence": "low",
-    "status": "active",
-    "lastVerified": "2026-12-22",
+    "confidence": "medium",
+    "status": "ended",
+    "lastVerified": "2026-12-23",
     "sources": [
-      {
-        "title": "Bing Video Creator (Microsoft 공식 소개 페이지)",
-        "url": "https://www.microsoft.com/bing/features/bing-video-creator",
-        "type": "official",
-        "date": "2026-11"
-      },
       {
         "title": "Bing Image Creator / Video Creator 생성 페이지",
         "url": "https://www.bing.com/images/create/ai-video-generator",
@@ -1281,18 +1287,12 @@
         "url": "https://www.windowscentral.com/gaming/openai-shutting-down-ai-video-app-sora-bing-video-generation-at-risk",
         "type": "news",
         "date": "2026-03-24"
-      },
-      {
-        "title": "Sora 2 API shutdown on September 24 (Apiyi)",
-        "url": "https://help.apiyi.com/en/sora-2-api-shutdown-alternatives-2026-en.html",
-        "type": "news",
-        "date": "2026"
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-11-22",
+    "updated": "2026-12-23",
     "flags": {
-      "reset": "unlimited",
+      "reset": "unknown",
       "watermark": "unknown",
       "login": true,
       "commercial": null
@@ -1397,9 +1397,9 @@
       "로그인필요",
       "기본모델"
     ],
-    "confidence": "low",
+    "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-19",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
         "title": "EaseMate Pricing (Basic $0: 30 free credits on sign-up, 5 images + 2 videos per day)",
@@ -1535,7 +1535,7 @@
     ],
     "confidence": "low",
     "status": "limited",
-    "lastVerified": "2026-11-27",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
         "title": "Leonardo.Ai Pricing (FREE: 150 Fast Tokens daily, 외부 모델 토큰 규정)",
@@ -1848,66 +1848,53 @@
     "logo": "vheer",
     "logoDomain": "vheer.com",
     "models": [
-      "Vheer 이미지→영상 무료 모델 (768p, 모델명 비공개)"
+      "Vheer Quality (긴 변 768px)"
     ],
-    "headline": "Vheer 무료: 로그인 없이 이미지→영상 768p(5·10초), 워터마크 없음 — 텍스트→영상과 Veo·Seedance·Hailuo 등 프리미엄 모델은 유료 구독 전용",
-    "description": "Vheer는 '무제한·가입 불필요·워터마크 없음'을 내세우는 무료 이미지/영상 생성 사이트로, 커뮤니티에서 무료 image-to-video 사이트로 자주 언급됩니다. 기본 무료 도구는 로그인 없이 쓸 수 있고, 가입하면 무료 플랜으로 월 50크레딧을 받아 Veo3 Fast·SeeDance V1 Pro Fast·Hailuo 2.3 Fast 같은 외부 모델을 써볼 수 있습니다.",
+    "headline": "Vheer 무료: 로그인하면 이미지→영상 5초·10초, 워터마크 없음 (하루 한도 있음, 수치는 로그인 뒤 표시)",
+    "description": "사진 한 장과 움직임 설명으로 짧은 영상을 만드는 사이트입니다. 유료 플랜이 사라지고 '100% 무료'로 바뀌었지만, 영상은 로그인해야 만들 수 있고 하루 한도가 생겼습니다. 텍스트→영상과 외부 프리미엄 모델 메뉴는 없어졌습니다.",
     "freeTier": {
-      "quota": "이미지→영상 무료 도구: 768p, 5초 또는 10초, 횟수 제한 표기 없음(공식은 '무제한' 표방). 무료 플랜 월 50크레딧은 '기본 이미지 생성'용. 텍스트→영상과 프리미엄 영상 모델(Veo 3.1 Fast, Seedance 1.5 Pro, Hailuo 2.3, LTX 2.3 등)은 유료 구독 필요",
-      "reset": "무제한 (무료 이미지→영상) / 매월 (50크레딧)",
-      "watermark": "없음 (공식 요금표 Free 플랜 'No watermark')",
-      "commercialUse": "불가 (무료 플랜은 'Personal use', 상업 이용은 Premium 이상)",
-      "signup": "로그인 불필요 (기록 저장은 로그인 필요)",
+      "quota": "이미지→영상 5초 또는 10초, 하루 한도 있음 (수치는 로그인 뒤 화면에 표시)",
+      "reset": "매일",
+      "watermark": "없음 (공식: Watermark-free Output)",
+      "commercialUse": "가능으로 안내 (공식 페이지: 'can be used in any professional scenario')",
+      "signup": "가입·로그인 필요",
       "korea": "가능",
-      "notes": "공식 텍스트→영상 FAQ: 'this tool is not available for free use… you need an active subscription'. 1080p는 유료 전용. 무료 플랜은 광고 표시. Sora 2는 OpenAI API 종료로 작동하지 않을 가능성이 큼."
+      "notes": "2026-12-23 공식 페이지 확인. 긴 변 768픽셀. 요금 페이지와 텍스트→영상 주소는 다른 화면으로 넘어감. 화면에 광고가 있음."
     },
     "howTo": [
-      "vheer.com/ai-image-to-video 접속 (로그인 불필요)",
-      "이미지를 올리고 자동 생성된 프롬프트를 필요하면 수정",
-      "길이 5초 또는 10초를 고르고 생성, 768p로 다운로드"
+      "vheer.com에서 가입·로그인",
+      "Image to Video에 사진을 올리고 움직임을 설명",
+      "5초 또는 10초를 골라 생성하고 History에서 다운로드"
     ],
     "tags": [
-      "로그인불필요",
-      "무제한",
-      "워터마크없음",
-      "매월충전"
+      "매일충전",
+      "로그인필요",
+      "워터마크없음"
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "title": "Vheer Text to Video FAQ",
-        "url": "https://vheer.com/text-to-video",
-        "type": "official",
-        "date": "2026-09"
-      },
-      {
-        "title": "Vheer Image to Video",
+        "title": "Vheer 이미지→영상",
         "url": "https://vheer.com/ai-image-to-video",
         "type": "official",
-        "date": "2026-09"
+        "date": "2026-12"
       },
       {
         "title": "Vheer - Free AI Image & Video Generator (Unlimited, No Signup)",
         "url": "https://vheer.com/",
         "type": "official",
         "date": "2026-09"
-      },
-      {
-        "title": "Vheer Pricing (Free: 50 credits per month, All free tools, No watermark)",
-        "url": "https://vheer.com/pricing",
-        "type": "official",
-        "date": "2026-09"
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-23",
     "flags": {
-      "reset": "unlimited",
+      "reset": "daily",
       "watermark": "none",
-      "login": false,
-      "commercial": false
+      "login": true,
+      "commercial": true
     }
   },
   {
@@ -2746,16 +2733,16 @@
       "AI Music Video Generator (무료 480p)",
       "페이스 스왑·립싱크·영상 번역 등 템플릿 도구"
     ],
-    "headline": "Magic Hour: 무료 계정 → LTX-2.3 480p UGC 광고 영상(최대 3초) 하루 1개 + 매일 무료 크레딧(양 비공개)",
-    "description": "얼굴 바꾸기, 립싱크, 이미지→영상, 영상 번역 같은 템플릿형 AI 영상 도구를 모아 둔 서비스입니다. 공식 변경 기록에 따르면 무료 사용자도 이미지와 대본으로 LTX 2.3 UGC 광고 영상을 하루 1개(480p, 최대 3초) 만들 수 있습니다. 그 밖의 도구는 매일 주는 무료 크레딧으로 쓰지만 지급량은 공개되지 않았습니다.",
+    "headline": "Magic Hour 무료: 가입 시 300크레딧 + 매일 받기 100크레딧(총 횟수 상한 있음), 립싱크·영상 도구 480p",
+    "description": "얼굴 바꾸기, 립싱크, 이미지→영상, 영상 번역 같은 템플릿형 AI 영상 도구를 모아 둔 서비스입니다. 가입하면 300크레딧을 주고, 매일 받기로 100크레딧씩 더 받을 수 있지만 계정마다 받을 수 있는 총 횟수가 정해져 있습니다. 무료 결과는 주로 480p입니다.",
     "freeTier": {
-      "quota": "공식 변경 기록(2026-08-14): 무료 사용자는 AI UGC 광고 영상 하루 1개 (이미지+대본, LTX 2.3, 480p, 최대 3초). 그 밖에 매일 무료 크레딧 지급(양 비공개), 음악 영상 생성기는 무료 플랜에서 480p로 크레딧 차감 사용 가능(2026-09-21). 720p 이상은 유료",
-      "reset": "매일 (크레딧 양 비공개)",
+      "quota": "가입 시 300크레딧 + 매일 받기 1회 100크레딧 (공식 FAQ, 계정별 총 횟수 상한 있음). 8월 공식 변경 기록에는 AI UGC 광고 영상(LTX 2.3, 480p, 최대 3초) 하루 1개 무료도 안내됨",
+      "reset": "가입 시 1회 + 매일 받기 (횟수 상한)",
       "watermark": "가시 워터마크 있을 수 있음 (공식 FAQ: 무료 영상·오디오 결과물에 워터마크가 들어갈 수 있음, 이미지는 없음)",
       "commercialUse": "불가로 보임 (공식 요금표가 상업 이용 권리를 유료 플랜 혜택으로 안내)",
       "signup": "계정 가입 (일부 도구는 가입 없이 사용 가능 — 공식 'No signup required')",
       "korea": "불명 (요금제 페이지는 원화로 표시)",
-      "notes": "크레딧은 이월되며 소멸 기한 없음. 유료 Creator는 연 144,000크레딧(연 결제 시 월 ₩17,104)부터. MCP로 AI 에이전트와 연결 가능. 공식 도움말 스니펫(2026-11 확인): 무료 계정은 Create 페이지에서 하루 1회 100크레딧 수령, 총 7회까지로 안내(해석 불명확, 제3자는 상시 지급으로 보도). 가입 시 400크레딧 보고."
+      "notes": "2026-12-23 공식 요금 페이지 확인. 크레딧은 만료되지 않음. 립싱크·영상 확장·자막은 무료 480p, 영상·오디오에는 워터마크가 들어갈 수 있음. 일부 도구는 가입 없이도 체험 가능."
     },
     "flags": {
       "reset": "daily",
@@ -2775,23 +2762,23 @@
       "한도비공개",
       "로그인필요"
     ],
-    "confidence": "low",
+    "confidence": "medium",
     "status": "limited",
     "added": "2026-10-15",
-    "updated": "2026-11-11",
-    "lastVerified": "2026-12-07",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Magic Hour 요금·FAQ",
+        "url": "https://magichour.ai/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Magic Hour Changelog — Create Free AI UGC Ads with LTX 2.3 (Free users can generate one UGC ad per day)",
         "url": "https://magichour.ai/changelog",
         "type": "official",
         "date": "2026-08-14"
-      },
-      {
-        "title": "Magic Hour Pricing FAQ (No credit card required, Free daily credits, free video outputs may include a watermark)",
-        "url": "https://magichour.ai/pricing",
-        "type": "official",
-        "date": "2026-10"
       },
       {
         "title": "Magic Hour Help — Understanding credits / daily limits",
@@ -2872,41 +2859,46 @@
     "logo": "agnes",
     "logoDomain": "agnes-ai.com",
     "models": [
-      "Agnes-Video-2.0"
+      "Agnes Video 2.5 Flash"
     ],
-    "headline": "Agnes AI 무료 API: 영상 모델 Agnes-Video-2.0 (720P/1080P, 음성 동기 생성) 카드 없이 무료 호출 (보도 기준, 분당 2회 제한)",
+    "headline": "Agnes AI 무료 API: 영상 모델 Agnes Video 2.5 Flash 무료 호출 (공식 Free API, 한도 비공개)",
     "description": "Agnes AI의 무료 API에 포함된 영상 생성 모델입니다. 720P·1080P 선택과 소리 동기 생성을 지원한다고 소개됩니다. 영상은 분당 2회 정도로 가장 제한이 큰 편이라는 보도가 있으며, 개발자용 API입니다.",
     "freeTier": {
-      "quota": "Agnes-Video-2.0 영상 생성 API 무료, 영상은 분당 약 2회 (보도)",
-      "reset": "무제한 (기간 한정 여부 미공개, 속도 제한만 있음)",
+      "quota": "공식 Free API로 제공 (한도 수치는 공개 페이지에 없음, 이전 모델은 분당 약 2회로 보도)",
+      "reset": "불명 (한도 비공개)",
       "watermark": "불명",
       "commercialUse": "불명 (약관 확인 필요)",
       "signup": "이메일 등으로 가입 후 API 키 발급, 카드 불필요(보도 기준)",
       "korea": "불명 (접속 제한 보도 없음)",
-      "notes": "2026-06-01 발표로 텍스트·이미지·영상 API를 '무기한 무료' 개방했다는 보도 기반이며, 공식 약관·콘솔은 직접 열람하지 못함(WebFetch 차단). 출처마다 엔드포인트·모델명·요청 한도(분당 20~30회)가 엇갈려 확인 필요. 프로모션 기간 중 무료이며 이후 유료화될 수 있다는 지적도 있음. 개발자용 API라 일반 채팅 UI는 없음."
+      "notes": "2026-12-23 공식 첫 화면에서 텍스트·이미지·영상 모델을 묶은 Free API 메뉴를 확인. 한도와 약관은 로그인해야 보여 확인하지 못함. 개발자용 API라 일반 채팅 UI는 없음."
     },
     "flags": {
-      "reset": "unlimited",
+      "reset": "unknown",
       "watermark": "unknown",
       "login": true,
       "commercial": null
     },
     "howTo": [
       "platform.agnes-ai.com 가입 후 API 키 발급",
-      "OpenAI 호환 엔드포인트(base URL은 콘솔 표시값 확인)에 키를 넣어 호출 — Cline·Trae 등 클라이언트에 연결 가능"
+      "콘솔에 표시된 무료 모델과 한도를 확인하고 API로 호출"
     ],
     "tags": [
       "API",
-      "무제한",
       "카드불필요",
       "로그인필요"
     ],
     "confidence": "low",
     "status": "active",
     "added": "2026-11-14",
-    "updated": "2026-11-14",
-    "lastVerified": "2026-12-09",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
     "sources": [
+      {
+        "title": "Agnes AI",
+        "url": "https://agnes-ai.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Show HN: Agnes AI – Free multimodal API (text, image, video), OpenAI-compatible",
         "url": "https://hn.svelte.dev/item/48657403",
