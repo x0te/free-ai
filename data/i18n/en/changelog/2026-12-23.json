@@ -82,5 +82,16 @@
   "item@db4ac6f1": "Free.ai (chat) — corrected to about 60 replies without logging in and about 300 with a free account, based on about 100 tokens per message",
   "item@2062236b": "Free.ai (music) — without logging in, ACE-Step songs of up to 1 minute; added MiniMax-Music3",
   "item@094bd119": "Free.ai (voice) — confirmed 4 Korean voices",
-  "item@62bb4433": "CLōD — added that official pages disagree on whether requests over the limit are charged, and that free images and videos are listed"
+  "item@62bb4433": "CLōD — added that official pages disagree on whether requests over the limit are charged, and that free images and videos are listed",
+  "item@0b955422": "trellis2.com — Free use is only the embedded Hugging Face demo → image to 3D (within its GPU quota); the site's own generation is paid",
+  "item@7a51583e": "LiveBridge (라이브브릿지) — Free for 24 hours from first login + 20 minutes per ad → translated subtitles for video audio (Android)",
+  "item@9c64ce0e": "Ghost Mannequin Tool — 3 images, once at sign-up → turn clothing photos into mannequin-free product shots (no watermark)",
+  "item@405f951e": "H3Img — 3 credits, once at sign-up → up to 3 MiniMax H3 Image pictures at 2K (use within 30 days)",
+  "item@7ce4d292": "Stivio — 10 credits, once at sign-up → one 5-second video from a photo (watermark across the middle)",
+  "item@e18945c0": "Saypix — 1 edit without login + 5 credits once on Google sign-up → about 6 photo edits with Nano Banana 2.1",
+  "item@fc68382e": "Zapmatte — First 10 seconds without login + about 20 seconds once on Google sign-up → remove green or blue screens from video",
+  "item@75948bb7": "Voiceslab — Free 3,000 characters a month + 1 clone of your own voice → download as MP3 (no card needed)",
+  "item@bd93a4f9": "Adun — 4 messages, once at sign-up → a short study session with an AI tutor (no card needed)",
+  "item@3e12650f": "T-Shirt Design AI — 2 credits, once at sign-up → 1 T-shirt design + 1 print-ready PNG (no card needed)",
+  "item@e444901c": "Portrait to Skin — Free without login → make a Minecraft Java skin PNG from a portrait photo"
 }

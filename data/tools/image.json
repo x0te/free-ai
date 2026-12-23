@@ -3807,5 +3807,317 @@
     "added": "2026-12-23",
     "updated": "2026-12-23",
     "lastVerified": "2026-12-23"
+  },
+  {
+    "id": "ghost-mannequin-tool-image",
+    "category": "image",
+    "platform": "Ghost Mannequin Tool",
+    "vendor": "Ghost Mannequin Tool",
+    "access": "wrapper",
+    "url": "https://www.ghostmannequintool.com/",
+    "logo": "ghostmannequintool",
+    "logoDomain": "ghostmannequintool.com",
+    "models": [
+      "모델명 비공개"
+    ],
+    "headline": "가입 시 1회 이미지 3장 → 옷 사진을 마네킹 없는 상품 사진으로 (워터마크 없음)",
+    "description": "옷걸이나 마네킹에 걸린 옷, 바닥에 펼친 옷 사진을 쇼핑몰용 상품 사진으로 바꿔 주는 도구입니다. 마네킹을 지운 입체 사진과 위에서 내려다본 펼침 사진을 만듭니다. 무료는 새 계정의 첫 3장뿐이고 그 뒤로는 유료입니다.",
+    "freeTier": {
+      "quota": "새 계정당 첫 이미지 3장 (한 번뿐)",
+      "reset": "가입 시 1회",
+      "watermark": "없음 (공식: 워터마크 없이 원본 크기로 받기)",
+      "commercialUse": "가능 (약관: 결과물을 상업적으로 쓸 수 있음)",
+      "signup": "이메일(인증 필요) 또는 Google 계정, 카드 불필요",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "다시 만들 때마다 한 장씩 줄어든다. 체험분의 만료일은 계정 화면에 나온다. 이후 10장 $2.99부터. 약관에 운영 주체 이름이 없음."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "none",
+      "login": true,
+      "commercial": true
+    },
+    "howTo": [
+      "ghostmannequintool.com에서 이메일이나 Google 계정으로 가입합니다.",
+      "옷 한 벌이 다 나온 사진을 올리고 Ghost Mannequin이나 Flat Lay를 고릅니다.",
+      "옷의 무늬와 색이 원본과 같은지 확인하고 내려받습니다."
+    ],
+    "tags": [
+      "가입시1회",
+      "상품사진",
+      "카드불필요",
+      "워터마크없음"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Ghost Mannequin Tool 요금제",
+        "url": "https://www.ghostmannequintool.com/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Ghost Mannequin Tool 이용약관",
+        "url": "https://www.ghostmannequintool.com/terms-of-service",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "h3img-image",
+    "category": "image",
+    "platform": "H3Img",
+    "vendor": "H3Img (개인 운영, MiniMax와 무관)",
+    "access": "wrapper",
+    "url": "https://h3img.com/",
+    "logo": "h3img",
+    "logoDomain": "h3img.com",
+    "models": [
+      "MiniMax H3 Image"
+    ],
+    "headline": "가입 시 1회 3크레딧 → MiniMax H3 Image 2K 이미지 최대 3장 (30일 안에 사용)",
+    "description": "MiniMax H3 Image 모델로 이미지를 만들고 사진을 고치는 웹사이트입니다. MiniMax의 공식 서비스가 아니라 개인이 모델을 가져다 운영하는 곳입니다. 무료는 이메일 인증 뒤 한 번 받는 3크레딧뿐이고 영상은 만들 수 없습니다.",
+    "freeTier": {
+      "quota": "이메일 인증 시 3크레딧 (한 번뿐). 2K 이미지 1크레딧, 4K 이미지 3크레딧, 참고 이미지 2장마다 1크레딧 추가",
+      "reset": "가입 시 1회 (30일 뒤 소멸)",
+      "watermark": "불명",
+      "commercialUse": "불명 (약관: 모델 라이선스와 이용 지역을 직접 확인하라고 안내)",
+      "signup": "Google 또는 이메일 계정 (이메일 인증 필요), 만 18세 이상",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "영상은 10크레딧부터라 무료로는 만들 수 없다. 약관에 운영자가 개인사업자라고만 적혀 있고 이름은 없다. 이후 30크레딧 $4.99부터."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "h3img.com에서 가입하고 이메일을 인증합니다.",
+      "Text to image나 Edit a photo를 고르고 2K로 둡니다.",
+      "표시된 크레딧을 확인하고 만듭니다."
+    ],
+    "tags": [
+      "가입시1회",
+      "사진편집",
+      "2K",
+      "비공식"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "H3Img 요금제",
+        "url": "https://h3img.com/pricing/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "H3Img 이용약관",
+        "url": "https://h3img.com/terms-of-service/",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "saypix-image",
+    "category": "image",
+    "platform": "Saypix",
+    "vendor": "Saypix (개인 운영)",
+    "access": "wrapper",
+    "url": "https://saypix.io/",
+    "logo": "saypix",
+    "logoDomain": "saypix.io",
+    "models": [
+      "Nano Banana 2.1",
+      "GPT Image 2.6"
+    ],
+    "headline": "로그인 없이 1회 + Google 가입 시 1회 5크레딧 → Nano Banana 2.1 사진 편집 약 6번",
+    "description": "바꿀 내용을 글로 적으면 사진을 고쳐 주는 편집기입니다. 배경 바꾸기, 물건 지우기, 오래된 사진 복원에 씁니다. Google과 OpenAI의 모델을 중계하는 사이트이고 두 회사와 관련이 없습니다. 무료는 한 번만 받는 체험분입니다.",
+    "freeTier": {
+      "quota": "로그인 없이 기기당 1회 편집. Google로 가입하면 대부분 5크레딧 (한 번뿐). Nano Banana 2.1은 1크레딧, GPT Image 2.6은 2크레딧",
+      "reset": "가입 시 1회 (비로그인 1회 별도)",
+      "watermark": "없음 (공식: 모든 다운로드에 워터마크 없음)",
+      "commercialUse": "가능 (약관: 상업 목적 허용)",
+      "signup": "첫 편집은 로그인 불필요, 이후 Google 계정",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "이메일 링크로 만든 계정은 무료 크레딧이 없고, 같은 기기나 IP에서 이미 받았으면 주지 않는다. 무료 편집은 1분 이상 걸린다. 편집 결과 페이지는 주소를 아는 사람이 볼 수 있다. 이후 40크레딧 $4.99부터."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "none",
+      "login": false,
+      "commercial": true
+    },
+    "howTo": [
+      "saypix.io를 열고 사진을 올립니다.",
+      "바꿀 내용과 그대로 둘 부분을 글로 적고 Edit image를 누릅니다.",
+      "더 고치려면 Google 계정으로 로그인해 무료 크레딧을 받습니다."
+    ],
+    "tags": [
+      "로그인불필요",
+      "가입시1회",
+      "사진편집",
+      "워터마크없음"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Saypix 요금제",
+        "url": "https://saypix.io/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Saypix 이용약관",
+        "url": "https://saypix.io/terms",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Saypix 소개",
+        "url": "https://saypix.io/about",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "tshirtdesignai-image",
+    "category": "image",
+    "platform": "T-Shirt Design AI",
+    "vendor": "TshirtDesignAI (개인 운영)",
+    "access": "wrapper",
+    "url": "https://tshirtdesignai.com/",
+    "logo": "tshirtdesignai",
+    "logoDomain": "tshirtdesignai.com",
+    "models": [
+      "모델명 비공개 (외부 모델 중계)"
+    ],
+    "headline": "가입 시 1회 2크레딧 → 티셔츠 도안 1개 + 인쇄용 PNG 1개 (카드 불필요)",
+    "description": "글이나 참고 이미지로 티셔츠 그림을 만들고 옷에 얹은 모습을 보여 주는 사이트입니다. 외부 업체의 모델을 중계해서 씁니다. 무료는 첫 로그인 때 받는 2크레딧, 도안 1개와 인쇄용 파일 1개 분량이 전부입니다.",
+    "freeTier": {
+      "quota": "첫 로그인 시 2크레딧 (한 번뿐). 도안 만들기 1크레딧, 인쇄용 파일 받기 1크레딧",
+      "reset": "가입 시 1회",
+      "watermark": "없음 (공식: 미리보기 다운로드에 워터마크 없음)",
+      "commercialUse": "불명 (홈페이지는 유료 플랜의 상업 이용만 안내하고, 약관은 플랜 한도 안에서 허용한다고 적음)",
+      "signup": "Google 계정, 카드 불필요",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "인쇄용 파일은 투명 배경 4500×5400 PNG(300DPI). 도안 하나에 60~90초쯤 걸린다고 안내한다. 약관에 개인사업자라고만 적혀 있고 운영자 이름은 없다. 이후 월 $19부터."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "none",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "tshirtdesignai.com에서 Google 계정으로 로그인합니다.",
+      "도안을 글로 적고 화풍과 옷 색을 고릅니다.",
+      "마음에 들면 남은 1크레딧으로 인쇄용 PNG를 받습니다."
+    ],
+    "tags": [
+      "가입시1회",
+      "티셔츠",
+      "인쇄용",
+      "카드불필요"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "T-Shirt Design AI (요금·FAQ)",
+        "url": "https://tshirtdesignai.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "T-Shirt Design AI 이용약관",
+        "url": "https://tshirtdesignai.com/terms",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "portrait-to-skin-image",
+    "category": "image",
+    "platform": "Portrait to Skin",
+    "vendor": "Portrait to Skin (Mojang·Microsoft와 무관)",
+    "access": "official",
+    "url": "https://portraittoskin.com/",
+    "logo": "portraittoskin",
+    "logoDomain": "portraittoskin.com",
+    "models": [
+      "얼굴 인식 (생성 모델 아님)"
+    ],
+    "headline": "로그인 없이 무료 → 얼굴 사진으로 마인크래프트 자바 스킨 PNG 만들기",
+    "description": "얼굴 사진에서 머리와 옷 색을 뽑아 마인크래프트 자바 에디션 스킨 초안을 만들어 주는 편집기입니다. 그림을 새로 그리는 생성형 AI가 아니라 기기 안에서 얼굴을 인식해 틀에 색을 입히는 방식입니다. 초안은 픽셀 단위로 고치고 3D로 돌려 볼 수 있습니다.",
+    "freeTier": {
+      "quota": "무료, 가입 없음. 횟수 제한 안내 없음",
+      "reset": "불명 (횟수 제한 안내 없음)",
+      "watermark": "불명",
+      "commercialUse": "불명 (마인크래프트 이용 지침을 따르라고 안내)",
+      "signup": "로그인 불필요",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "64×64 PNG로 저장. 사진은 JPG·PNG·WebP 10MB까지이고 서버로 보내지 않는다고 안내한다. 사진에 없는 옷과 뒷모습은 틀로 채워지므로 직접 고쳐야 한다. 약관에 운영 주체 이름이 없음."
+    },
+    "flags": {
+      "reset": "unknown",
+      "watermark": "unknown",
+      "login": false,
+      "commercial": null
+    },
+    "howTo": [
+      "portraittoskin.com에서 정면 얼굴 사진을 고르거나 샘플 사진의 Try it을 누릅니다.",
+      "머리, 옷, 색을 고치고 3D로 돌려 봅니다.",
+      "PNG로 저장해 마인크래프트 자바 에디션에 넣습니다."
+    ],
+    "tags": [
+      "로그인불필요",
+      "마인크래프트",
+      "얼굴인식"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Portrait to Skin",
+        "url": "https://portraittoskin.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Portrait to Skin 개인정보 안내",
+        "url": "https://portraittoskin.com/privacy/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Portrait to Skin 약관",
+        "url": "https://portraittoskin.com/terms/",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]

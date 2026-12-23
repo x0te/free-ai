@@ -1,0 +1,21 @@
+{
+  "url": "https://www.ghostmannequintool.com/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "click": "@Sign In"
+        }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        {
+          "login": true
+        }
+      ]
+    }
+  ]
+}

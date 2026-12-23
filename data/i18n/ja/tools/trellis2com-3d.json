@@ -1,0 +1,22 @@
+{
+  "vendor@53360614": "trellis2.com（Microsoftとは無関係）",
+  "headline@dfdbec09": "無料は埋め込みのHugging Faceデモのみ → 画像から3D（GPU割り当ての範囲）、サイト独自の生成は有料",
+  "description@b3ecce61": "1枚の画像を3Dモデルに変えるウェブサイトです。Microsoftが公開したTRELLIS.2を使っていますが、Microsoftの公式サービスではありません。無料で生成できるのはページに埋め込まれたHugging Faceの公開デモだけで、サイトが直接動かす生成には有料クレジットが必要です。サンプルGLBのダウンロードとブラウザでのGLBプレビューは無料です。",
+  "quota@45e58563": "サイト独自の無料生成はなし。埋め込みのHugging FaceデモはZeroGPUの割り当てに従う（Hugging Faceの案内：未ログインは1日2分、無料アカウントは5分）",
+  "reset@de1b6d70": "毎日（Hugging Faceの割り当て基準）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@bfb023e7": "不明（サイトの規約では、モデルのライセンス条件の範囲で本人の所有と案内）",
+  "signup@090afd07": "デモはログイン不要",
+  "korea@7d6e2ec8": "不明（サイトは韓国から開ける）",
+  "notes@a465e761": "独自の生成はホームページの表示で1回30クレジットから、最安のパックは$4.9（120クレジット）。デモは混雑すると待つか、上限に達することがある。同じデモをHugging Faceで直接開くこともできる。規約に運営者名の記載がない。",
+  "howTo@ac13b9cc": "trellis2.comを開き、Try Free Demoを押します。",
+  "howTo@0a0ff41a": "Load Free Community DemoでHugging Faceのデモを読み込み、画像をアップロードします。",
+  "howTo@a2641d50": "結果をGLBで保存します。Upload Your Photoは有料の生成なので、間違えないようにします。",
+  "tags@dfda6373": "画像→3D",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@38a17e9f": "Hugging Faceデモ",
+  "tags@209d4edc": "独自生成は有料",
+  "source@0e9af43c": "trellis2.com 料金プラン",
+  "source@34955256": "trellis2.com 紹介",
+  "source@ff337666": "Hugging Face ZeroGPUの割り当て案内"
+}

@@ -1,0 +1,100 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Try Free Demo' 버튼을 누르세요.",
+      "box": [
+       34.1,
+       60.7,
+       14.1,
+       6.1
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "'Load Free Community Demo' 버튼을 누르세요.",
+      "box": [
+       68.8,
+       86.7,
+       25.6,
+       6.1
+      ]
+     }
+    ],
+    "img": "d2.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "불러온 Hugging Face 데모에 이미지를 올리세요. 사이트의 'Upload Your Photo'는 유료 생성입니다.",
+      "box": [
+       38,
+       27.3,
+       58.5,
+       72.4
+      ]
+     }
+    ],
+    "img": "d3.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Try Free Demo' 버튼을 누르세요.",
+      "box": [
+       2.9,
+       67.3,
+       43.4,
+       6.6
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "'Load Free Community Demo' 버튼을 누르세요.",
+      "box": [
+       8.2,
+       46.7,
+       83.6,
+       6.6
+      ]
+     }
+    ],
+    "img": "m2.webp"
+   },
+   {
+    "acts": [
+     {
+      "text": "불러온 Hugging Face 데모에 이미지를 올리세요. 사이트의 'Upload Your Photo'는 유료 생성입니다.",
+      "box": [
+       3.1,
+       0.3,
+       93.8,
+       72.4
+      ]
+     }
+    ],
+    "img": "m3.webp"
+   }
+  ]
+ }
+}

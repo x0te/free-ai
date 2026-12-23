@@ -82,5 +82,16 @@
   "item@db4ac6f1": "Free.ai 聊天 — 按每条消息约 100 token 计算，更正为无需登录约 60 次，免费账号约 300 次",
   "item@2062236b": "Free.ai 音乐 — 无需登录时最长可做 ACE-Step 1 分钟歌曲，新增 MiniMax-Music3",
   "item@094bd119": "Free.ai 语音 — 确认有 4 种韩语声音",
-  "item@62bb4433": "CLōD — 补充说明：对超出上限的请求如何计费，官方页面之间说法不同；并新增图像、视频免费的说明"
+  "item@62bb4433": "CLōD — 补充说明：对超出上限的请求如何计费，官方页面之间说法不同；并新增图像、视频免费的说明",
+  "item@0b955422": "trellis2.com — 免费的只有内嵌的 Hugging Face 演示 → 图片转 3D（以 GPU 配额为限），网站自身的生成需付费",
+  "item@7a51583e": "LiveBridge（라이브브릿지） — 首次登录后免费 24 小时 + 每看 1 个广告 20 分钟 → 把视频语音变成翻译字幕（Android）",
+  "item@9c64ce0e": "Ghost Mannequin Tool — 注册时一次性 3 张图片 → 把衣服照片变成没有假人的商品图（无水印）",
+  "item@405f951e": "H3Img — 注册时一次性 3 积分 → 用 MiniMax H3 Image 生成 2K 图片最多 3 张（30 天内使用）",
+  "item@7ce4d292": "Stivio — 注册时一次性 10 积分 → 用照片生成 1 个 5 秒视频（画面中央有水印）",
+  "item@e18945c0": "Saypix — 未登录 1 次 + Google 注册时一次性 5 积分 → 用 Nano Banana 2.1 编辑照片约 6 次",
+  "item@fc68382e": "Zapmatte — 未登录可处理前 10 秒 + Google 注册时一次性约 20 秒 → 去除视频的绿幕、蓝幕背景",
+  "item@75948bb7": "Voiceslab — 每月免费 3,000 字符 + 克隆自己的声音 1 个 → 下载 MP3（无需绑卡）",
+  "item@bd93a4f9": "Adun — 注册时一次性 4 条消息 → 与 AI 导师进行简短学习（无需绑卡）",
+  "item@3e12650f": "T-Shirt Design AI — 注册时一次性 2 积分 → T 恤图案 1 个 + 印刷用 PNG 1 个（无需绑卡）",
+  "item@e444901c": "Portrait to Skin — 无需登录免费使用 → 用人像照片制作 Minecraft Java 版皮肤 PNG"
 }

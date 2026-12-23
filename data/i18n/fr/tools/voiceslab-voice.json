@@ -1,0 +1,20 @@
+{
+  "headline@9ff0073e": "3 000 caractères gratuits par mois + 1 clone de votre voix → téléchargement en MP3 (sans carte bancaire)",
+  "description@ac76ae6e": "Un site qui lit un texte à voix haute et clone une voix à partir d’un enregistrement de 10 à 60 secondes. Ses conditions indiquent qu’il peut recourir à des prestataires externes comme fish.audio ; ce n’est pas le service officiel de ce prestataire. Il annonce 24 langues, dont le coréen.",
+  "models@9a9b2f62": "Modèle non communiqué (via fish.audio)",
+  "quota@88f0f68b": "3 000 caractères par mois et 1 clone de voix. Sans connexion, 3 écoutes d’essai de 500 caractères",
+  "reset@e9cac7b3": "Chaque mois (selon la page des tarifs)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@61087794": "Autorisé (conditions : l’audio généré peut être utilisé commercialement)",
+  "signup@512c2551": "Création d’un compte (sans carte bancaire). Écoute d’essai sans connexion",
+  "korea@7d6e2ec8": "Inconnu (le site s’ouvre depuis la Corée)",
+  "notes@2bb85da1": "La page des tarifs indique 3 000 caractères par mois, mais la FAQ de la page d’accueil ne précise pas « par mois ». La durée de conservation des fichiers varie aussi selon les pages : 72 heures ou 7 jours. API et MCP payants. Les conditions ne nomment pas l’exploitant. Ne clonez que votre voix ou celle d’une personne qui a donné son accord.",
+  "howTo@0c49efcb": "Sur voiceslab.io, vérifiez la qualité avec l’écoute d’essai sans connexion.",
+  "howTo@3860a7b5": "Après l’inscription, choisissez une voix ou enregistrez la vôtre pendant 10 à 60 secondes.",
+  "howTo@e3c3a9a5": "Saisissez le texte, lancez la génération et téléchargez aussitôt le MP3.",
+  "tags@5dbb598f": "recharge mensuelle",
+  "tags@693c48ac": "clonage de voix",
+  "tags@c70ebcad": "sans carte bancaire",
+  "source@ad80ecc7": "Tarifs Voiceslab",
+  "source@4ebbd23e": "Conditions d’utilisation de Voiceslab"
+}

@@ -1,0 +1,21 @@
+{
+  "vendor@1bfdaba0": "Portrait to Skin（Mojang・Microsoftとは無関係）",
+  "headline@35d29235": "ログインなしで無料 → 顔写真からMinecraft Java版のスキンPNGを作成",
+  "description@b8840b08": "顔写真から髪と服の色を取り出し、Minecraft Java Editionのスキンの下書きを作るエディターです。新しく絵を描く生成AIではなく、端末内で顔を認識してテンプレートに色を付ける方式です。下書きはピクセル単位で直し、3Dで回して見られます。",
+  "models@c56a9fe9": "顔認識（生成モデルではない）",
+  "quota@757d6db5": "無料、登録なし。回数制限の案内なし",
+  "reset@25b78afe": "不明（回数制限の案内なし）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@718c6618": "不明（Minecraftの利用ガイドラインに従うよう案内）",
+  "signup@596d88e9": "ログイン不要",
+  "korea@7d6e2ec8": "不明（サイトは韓国から開ける）",
+  "notes@61aa81d7": "64×64 PNGで保存。写真はJPG・PNG・WebPの10MBまでで、サーバーには送らないと案内。写真にない服や後ろ姿はテンプレートで埋められるため、自分で直す必要がある。規約に運営者名の記載がない。",
+  "howTo@a83b5763": "portraittoskin.comで正面の顔写真を選ぶか、サンプル写真のTry itを押します。",
+  "howTo@3a5bf958": "髪、服、色を直し、3Dで回して確認します。",
+  "howTo@48f62afd": "PNGで保存し、Minecraft Java Editionに入れます。",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@1082a04f": "Minecraft",
+  "tags@1376cbf4": "顔認識",
+  "source@bb19ef72": "Portrait to Skin プライバシー案内",
+  "source@77c3609c": "Portrait to Skin 利用規約"
+}

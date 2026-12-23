@@ -1,0 +1,22 @@
+{
+  "vendor@53360614": "trellis2.com (not affiliated with Microsoft)",
+  "headline@dfdbec09": "Free use is only the embedded Hugging Face demo → image to 3D (within its GPU quota); the site's own generation is paid",
+  "description@b3ecce61": "A website that turns a single image into a 3D model. It uses TRELLIS.2, released by Microsoft, but it is not an official Microsoft service. The only free generation is the public Hugging Face demo embedded in the page; generation run by the site itself needs paid credits. Downloading the sample GLB and previewing GLB files in the browser are free.",
+  "quota@45e58563": "No free generation from the site itself. The embedded Hugging Face demo follows the ZeroGPU quota (per Hugging Face: 2 minutes a day without login, 5 minutes with a free account)",
+  "reset@de1b6d70": "Daily (based on the Hugging Face quota)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@bfb023e7": "Unknown (the site's terms say you own the output, subject to the model license)",
+  "signup@090afd07": "No login needed for the demo",
+  "korea@7d6e2ec8": "Unknown (the site opens from Korea)",
+  "notes@a465e761": "The site's own generation starts at 30 credits per run according to its home page, and the cheapest pack is $4.9 (120 credits). The demo may queue or hit its limit when busy. You can also open the same demo directly on Hugging Face. The terms do not name an operator.",
+  "howTo@ac13b9cc": "Open trellis2.com and click Try Free Demo.",
+  "howTo@0a0ff41a": "Click Load Free Community Demo to load the Hugging Face demo, then upload an image.",
+  "howTo@a2641d50": "Download the result as GLB. Upload Your Photo is the paid generator, so take care not to mix them up.",
+  "tags@dfda6373": "image to 3D",
+  "tags@18d8b9e7": "no login",
+  "tags@38a17e9f": "Hugging Face demo",
+  "tags@209d4edc": "own generation is paid",
+  "source@0e9af43c": "trellis2.com pricing",
+  "source@34955256": "About trellis2.com",
+  "source@ff337666": "Hugging Face ZeroGPU quota guide"
+}

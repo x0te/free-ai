@@ -1,0 +1,20 @@
+{
+  "headline@9ff0073e": "Free 3,000 characters a month + 1 clone of your own voice → download as MP3 (no card needed)",
+  "description@ac76ae6e": "A site that reads text aloud and clones a voice from a 10–60 second recording. Its terms say it may use outside providers such as fish.audio, and it is not an official service of that provider. It says it supports 24 languages, including Korean.",
+  "models@9a9b2f62": "Model not disclosed (uses fish.audio)",
+  "quota@88f0f68b": "3,000 characters a month and 1 voice clone. Without login, 3 previews of up to 500 characters",
+  "reset@e9cac7b3": "Monthly (according to the pricing page)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@61087794": "Allowed (terms: you may commercialize the audio you generate)",
+  "signup@512c2551": "Account sign-up (no card needed). No login for previews",
+  "korea@7d6e2ec8": "Unknown (the site opens from Korea)",
+  "notes@2bb85da1": "The pricing page says 3,000 characters a month, but the home page FAQ does not say \"per month\". File storage is also given as 72 hours on one page and 7 days on another. API and MCP are paid. The terms do not name an operator. Clone only your own voice or one you have permission to use.",
+  "howTo@0c49efcb": "At voiceslab.io, check the sound quality with the no-login preview.",
+  "howTo@3860a7b5": "After signing up, choose a voice or record your own for 10–60 seconds.",
+  "howTo@e3c3a9a5": "Enter your text, generate, and download the MP3 right away.",
+  "tags@5dbb598f": "monthly refill",
+  "tags@693c48ac": "voice cloning",
+  "tags@c70ebcad": "no card needed",
+  "source@ad80ecc7": "Voiceslab pricing",
+  "source@4ebbd23e": "Voiceslab terms of service"
+}

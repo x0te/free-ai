@@ -1,0 +1,21 @@
+{
+  "vendor@1bfdaba0": "Portrait to Skin（与 Mojang、Microsoft 无关）",
+  "headline@35d29235": "无需登录免费使用 → 用人像照片制作 Minecraft Java 版皮肤 PNG",
+  "description@b8840b08": "从人像照片中提取头发和衣服颜色，生成 Minecraft Java 版皮肤草稿的编辑器。它不是绘制新图的生成式 AI，而是在设备上识别人脸并给模板上色。草稿可以逐像素修改，并以 3D 旋转查看。",
+  "models@c56a9fe9": "人脸识别（不是生成模型）",
+  "quota@757d6db5": "免费，无需注册。未说明次数限制",
+  "reset@25b78afe": "不明（未说明次数限制）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@718c6618": "不明（网站提示遵守 Minecraft 使用准则）",
+  "signup@596d88e9": "无需登录",
+  "korea@7d6e2ec8": "不明（网站在韩国可以打开）",
+  "notes@61aa81d7": "保存为 64×64 PNG。照片支持 JPG、PNG、WebP，最大 10MB，网站称不会上传到服务器。照片中没有的衣服和背面由模板填充，需要自己修改。条款中没有运营方名称。",
+  "howTo@a83b5763": "在 portraittoskin.com 选择正面人像照片，或点击示例照片上的 Try it。",
+  "howTo@3a5bf958": "调整头发、衣服和颜色，并以 3D 旋转查看。",
+  "howTo@48f62afd": "保存为 PNG，放入 Minecraft Java 版。",
+  "tags@18d8b9e7": "无需登录",
+  "tags@1082a04f": "Minecraft",
+  "tags@1376cbf4": "人脸识别",
+  "source@bb19ef72": "Portrait to Skin 隐私说明",
+  "source@77c3609c": "Portrait to Skin 使用条款"
+}

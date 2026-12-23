@@ -1,0 +1,13 @@
+{
+  "url": "https://play.google.com/store/apps/details?id=local.livebridge.free",
+  "end": "install",
+  "shots": [
+    {
+      "acts": [
+        {
+          "mark": "@설치|Install"
+        }
+      ]
+    }
+  ]
+}

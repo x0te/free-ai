@@ -1,0 +1,13 @@
+{
+  "url": "https://zapmatte.com/",
+  "end": "upload",
+  "shots": [
+    {
+      "acts": [
+        {
+          "mark": "@Upload a green screen video"
+        }
+      ]
+    }
+  ]
+}

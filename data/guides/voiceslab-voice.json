@@ -1,0 +1,21 @@
+{
+  "url": "https://voiceslab.io/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "click": "@Create Your Voice"
+        }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        {
+          "login": true
+        }
+      ]
+    }
+  ]
+}

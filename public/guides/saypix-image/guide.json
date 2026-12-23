@@ -1,0 +1,44 @@
+{
+ "d": {
+  "captured": "2026-12-23",
+  "width": 1200,
+  "height": 750,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Upload a photo' 버튼을 누르세요.",
+      "box": [
+       14.4,
+       44.5,
+       11.8,
+       4.9
+      ]
+     }
+    ],
+    "img": "d1.webp"
+   }
+  ]
+ },
+ "m": {
+  "captured": "2026-12-23",
+  "width": 390,
+  "height": 700,
+  "shots": [
+   {
+    "acts": [
+     {
+      "text": "'Upload a photo' 버튼을 누르세요.",
+      "box": [
+       31.8,
+       44.3,
+       36.4,
+       5.3
+      ]
+     }
+    ],
+    "img": "m1.webp"
+   }
+  ]
+ }
+}

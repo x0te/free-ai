@@ -1,0 +1,21 @@
+{
+  "vendor@1bfdaba0": "Portrait to Skin (sin relación con Mojang ni Microsoft)",
+  "headline@35d29235": "Gratis sin iniciar sesión → crea un skin PNG de Minecraft Java a partir de un retrato",
+  "description@b8840b08": "Un editor que toma de un retrato los colores del pelo y la ropa y crea un borrador de skin para Minecraft Java Edition. No es una IA generativa que dibuje imágenes nuevas: detecta la cara en tu dispositivo y colorea una plantilla. El borrador se puede retocar píxel a píxel y girar en 3D.",
+  "models@c56a9fe9": "Detección facial (no es un modelo generativo)",
+  "quota@757d6db5": "Gratis, sin registro. No se indica límite de uso",
+  "reset@25b78afe": "Sin confirmar (no se indica límite de uso)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@718c6618": "Sin confirmar (el sitio remite a las normas de uso de Minecraft)",
+  "signup@596d88e9": "Sin iniciar sesión",
+  "korea@7d6e2ec8": "Sin confirmar (el sitio se abre desde Corea)",
+  "notes@61aa81d7": "Guarda un PNG de 64×64. Admite fotos JPG, PNG o WebP de hasta 10 MB y el sitio dice que no se envían a un servidor. La ropa y la espalda que no salen en la foto se rellenan con una plantilla, así que tendrás que corregirlas. Los términos no indican el nombre del operador.",
+  "howTo@a83b5763": "En portraittoskin.com, elige un retrato de frente o pulsa Try it en la foto de muestra.",
+  "howTo@3a5bf958": "Retoca el pelo, la ropa y los colores, y gira el modelo en 3D.",
+  "howTo@48f62afd": "Guarda el PNG y añádelo a Minecraft Java Edition.",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@1082a04f": "Minecraft",
+  "tags@1376cbf4": "Detección facial",
+  "source@bb19ef72": "Privacidad de Portrait to Skin",
+  "source@77c3609c": "Términos de uso de Portrait to Skin"
+}

@@ -82,5 +82,16 @@
   "item@db4ac6f1": "Free.ai, chat — corrigé sur la base d’environ 100 tokens par message : environ 60 fois sans connexion, 300 avec un compte gratuit",
   "item@2062236b": "Free.ai, musique — sans connexion, morceaux ACE-Step de 1 minute au maximum ; MiniMax-Music3 ajouté",
   "item@094bd119": "Free.ai, voix — 4 voix coréennes vérifiées",
-  "item@62bb4433": "CLōD — ajout : les pages officielles se contredisent sur la facturation des requêtes hors limite, et mentionnent des images et vidéos gratuites"
+  "item@62bb4433": "CLōD — ajout : les pages officielles se contredisent sur la facturation des requêtes hors limite, et mentionnent des images et vidéos gratuites",
+  "item@0b955422": "trellis2.com — Gratuit : uniquement la démo Hugging Face intégrée → image en 3D (selon le quota GPU) ; la génération propre au site est payante",
+  "item@7a51583e": "LiveBridge (라이브브릿지) — 24 heures gratuites dès la première connexion + 20 minutes par publicité → sous-titres traduits pour le son des vidéos (Android)",
+  "item@9c64ce0e": "Ghost Mannequin Tool — 3 images, une seule fois à l’inscription → photos de vêtements transformées en photos produit sans mannequin (sans filigrane)",
+  "item@405f951e": "H3Img — 3 crédits, une seule fois à l’inscription → jusqu’à 3 images 2K avec MiniMax H3 Image (à utiliser sous 30 jours)",
+  "item@7ce4d292": "Stivio — 10 crédits, une seule fois à l’inscription → 1 vidéo de 5 secondes à partir d’une photo (filigrane au centre)",
+  "item@e18945c0": "Saypix — 1 retouche sans connexion + 5 crédits une seule fois à l’inscription Google → environ 6 retouches photo avec Nano Banana 2.1",
+  "item@fc68382e": "Zapmatte — 10 premières secondes sans connexion + environ 20 secondes une seule fois à l’inscription Google → suppression des fonds verts et bleus en vidéo",
+  "item@75948bb7": "Voiceslab — 3 000 caractères gratuits par mois + 1 clone de votre voix → téléchargement en MP3 (sans carte bancaire)",
+  "item@bd93a4f9": "Adun — 4 messages, une seule fois à l’inscription → courte séance avec un tuteur IA (sans carte bancaire)",
+  "item@3e12650f": "T-Shirt Design AI — 2 crédits, une seule fois à l’inscription → 1 motif de T-shirt + 1 PNG prêt à imprimer (sans carte bancaire)",
+  "item@e444901c": "Portrait to Skin — Gratuit sans connexion → créer un skin PNG pour Minecraft Java à partir d’un portrait"
 }

@@ -1,0 +1,23 @@
+{
+  "vendor@eac44d2c": "Adun (desarrollador particular)",
+  "headline@0422c787": "4 mensajes, una sola vez al registrarte → una sesión corta con un tutor de IA (sin tarjeta)",
+  "description@2d3200c7": "Un tutor de IA que prepara un plan de estudio según tu objetivo y nivel y te ayuda a resolver ejercicios. Lo gratuito son solo 4 mensajes por cuenta. Para seguir hay que comprar acceso y conectar además una cuenta de IA, como ChatGPT.",
+  "models@ebbf3458": "Modelo no revelado (usa OpenRouter)",
+  "quota@038fe8b9": "4 mensajes por cuenta (sumando todas las conversaciones, una sola vez)",
+  "reset@6cb80b53": "Una vez al registrarse",
+  "watermark@f1a3a907": "No aplica",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@dd891621": "Registro de cuenta (sin tarjeta ni cuenta de IA)",
+  "korea@7d6e2ec8": "Sin confirmar (el sitio se abre desde Corea)",
+  "notes@aaa62a2f": "Los mensajes gratuitos se envían a OpenRouter y sus socios para generar las respuestas, y se guarda hasta 30 días una copia que el operador puede leer. La interfaz está en inglés y ruso. El acceso cuesta desde $9 por 7 días y el uso de la IA se paga aparte.",
+  "howTo@2f6ade6c": "En adun.dev, pulsa Try it for free y regístrate.",
+  "howTo@e5ec5520": "Escribe en un solo mensaje lo que quieres aprender y tu nivel actual.",
+  "howTo@4b12ebcc": "Se detiene al gastar los 4. No se cobra automáticamente.",
+  "tags@becc78b7": "Una vez al registrarse",
+  "tags@4429fec4": "Estudio",
+  "tags@e42dfa92": "Tutor",
+  "tags@c70ebcad": "Sin tarjeta",
+  "source@9cc52f92": "Términos de uso de Adun (mensajes gratis)",
+  "source@c4a76801": "Precios de Adun",
+  "source@e628d0fa": "Acerca de Adun"
+}

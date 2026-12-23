@@ -1,0 +1,22 @@
+{
+  "vendor@92303e5e": "Saypix (run by an individual)",
+  "headline@41af41ff": "1 edit without login + 5 credits once on Google sign-up → about 6 photo edits with Nano Banana 2.1",
+  "description@ffcbc9dc": "An editor that changes a photo from a written instruction. Use it to swap backgrounds, remove objects or restore old photos. The site relays models from Google and OpenAI and is not affiliated with either. The free part is a one-time trial.",
+  "quota@2fffbd9f": "1 edit per device without login. Most new Google sign-ups get 5 credits (one time only). Nano Banana 2.1 costs 1 credit, GPT Image 2.6 costs 2 credits",
+  "reset@5667cae7": "Once at sign-up (plus 1 edit without login)",
+  "watermark@f32e0f62": "None (official: no watermark on any download)",
+  "commercialUse@e68625a9": "Allowed (terms: commercial use permitted)",
+  "signup@65c2163b": "No login for the first edit, then a Google account",
+  "korea@7d6e2ec8": "Unknown (the site opens from Korea)",
+  "notes@4ada9be5": "Accounts created with an email link get no free credits, nor do devices or IPs that already received them. Free edits take at least a minute. Anyone with the link can view an edit's result page. After that, from $4.99 for 40 credits.",
+  "howTo@f76cf359": "Open saypix.io and upload a photo.",
+  "howTo@c89255fc": "Write what to change and what to keep, then click Edit image.",
+  "howTo@09beca41": "To keep editing, log in with a Google account to get the free credits.",
+  "tags@18d8b9e7": "no login",
+  "tags@becc78b7": "once at sign-up",
+  "tags@2ee38691": "photo editing",
+  "tags@8103e666": "no watermark",
+  "source@3549006f": "Saypix pricing",
+  "source@9904f8d8": "Saypix terms of service",
+  "source@0924f766": "About Saypix"
+}

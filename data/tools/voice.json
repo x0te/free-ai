@@ -1899,5 +1899,125 @@
     "added": "2026-12-23",
     "updated": "2026-12-23",
     "lastVerified": "2026-12-23"
+  },
+  {
+    "id": "livebridge-voice",
+    "category": "voice",
+    "platform": "라이브브릿지 (LiveBridge)",
+    "vendor": "라이브브릿지",
+    "access": "official",
+    "url": "https://play.google.com/store/apps/details?id=local.livebridge.free",
+    "logo": "livebridge",
+    "logoDomain": "play.google.com",
+    "models": [
+      "모델명 비공개 (음성 인식·번역)"
+    ],
+    "headline": "첫 로그인 24시간 무료 + 광고 1편마다 20분 → 영상 음성을 번역 자막으로 (Android)",
+    "description": "휴대폰에서 재생 중인 영상의 음성을 AI로 알아듣고 번역 자막을 화면 위에 띄우는 Android 앱입니다. 음성이나 영상을 새로 만드는 도구는 아닙니다. 원문을 함께 볼 수 있고 화면 속 글자 번역도 됩니다.",
+    "freeTier": {
+      "quota": "Google 계정당 1회, 첫 로그인부터 연속 24시간 무료. 그 뒤에는 광고 1편을 볼 때마다 20분 추가",
+      "reset": "첫 24시간은 1회, 이후 광고를 볼 때마다 20분",
+      "watermark": "해당 없음",
+      "commercialUse": "불명",
+      "signup": "Google 계정 (만 14세 이상)",
+      "korea": "가능 (한국어 앱)",
+      "notes": "Android 11 이상, 인터넷 필요. 재생음 캡처를 막은 앱과 보호된 콘텐츠는 안 된다. 받은 시간은 앱과 화면 공유를 모두 끝내면 초기화된다. 고른 방식에 따라 재생 음성이나 받아쓴 글이 운영 서버로 전송된다. 개인정보처리방침이 자체 도메인이 아닌 서버 주소에 있고 운영자 이름은 확인하지 못했다. 스토어 설명 기준이며 설치해 보지는 않았다."
+    },
+    "flags": {
+      "reset": "unknown",
+      "watermark": "na",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "Google Play에서 설치하고 Google 계정으로 로그인합니다.",
+      "방송 언어와 자막 언어를 고르고 안내에 따라 권한과 화면 공유를 허용합니다.",
+      "영상 앱에서 소리를 켜고 재생합니다. 시간이 끝나면 광고를 보고 20분을 더합니다."
+    ],
+    "tags": [
+      "번역자막",
+      "음성인식",
+      "Android",
+      "광고"
+    ],
+    "confidence": "low",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "라이브브릿지 Google Play",
+        "url": "https://play.google.com/store/apps/details?id=local.livebridge.free",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "voiceslab-voice",
+    "category": "voice",
+    "platform": "Voiceslab",
+    "vendor": "Voiceslab",
+    "access": "wrapper",
+    "url": "https://voiceslab.io/",
+    "logo": "voiceslab",
+    "logoDomain": "voiceslab.io",
+    "models": [
+      "모델명 비공개 (fish.audio 이용)"
+    ],
+    "headline": "무료 월 3,000자 + 내 목소리 복제 1개 → MP3로 받기 (카드 불필요)",
+    "description": "글을 음성으로 읽어 주고 10~60초 녹음으로 목소리를 복제하는 사이트입니다. 약관에 fish.audio 같은 외부 업체를 이용할 수 있다고 적혀 있고, 그 업체의 공식 서비스는 아닙니다. 한국어를 포함한 24개 언어를 지원한다고 안내합니다.",
+    "freeTier": {
+      "quota": "월 3,000자, 목소리 복제 1개. 로그인 없이는 500자 미리듣기 3회",
+      "reset": "매월 (요금 페이지 기준)",
+      "watermark": "불명",
+      "commercialUse": "가능 (약관: 만든 음성을 상업적으로 쓸 수 있음)",
+      "signup": "계정 가입 (카드 불필요). 미리듣기는 로그인 불필요",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "요금 페이지는 월 3,000자라고 적었지만 홈페이지 FAQ에는 매월이라는 말이 없다. 파일 보관 기간도 페이지에 따라 72시간과 7일로 다르다. API와 MCP는 유료. 약관에 운영 주체 이름이 없음. 본인이나 허락받은 사람의 목소리만 복제해야 한다."
+    },
+    "flags": {
+      "reset": "monthly",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": true
+    },
+    "howTo": [
+      "voiceslab.io에서 로그인 없이 미리듣기로 음질을 확인합니다.",
+      "가입한 뒤 목소리를 고르거나 내 목소리를 10~60초 녹음합니다.",
+      "글을 넣어 만들고 MP3를 바로 받아 둡니다."
+    ],
+    "tags": [
+      "매월충전",
+      "TTS",
+      "목소리복제",
+      "카드불필요"
+    ],
+    "confidence": "low",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Voiceslab 요금제",
+        "url": "https://voiceslab.io/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Voiceslab (FAQ)",
+        "url": "https://voiceslab.io/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Voiceslab 이용약관",
+        "url": "https://voiceslab.io/terms-of-service",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]

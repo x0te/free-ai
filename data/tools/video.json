@@ -3230,5 +3230,134 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "id": "stivio-video",
+    "category": "video",
+    "platform": "Stivio",
+    "vendor": "Stivio (개인 운영)",
+    "access": "wrapper",
+    "url": "https://stivio.ai/",
+    "logo": "stivio",
+    "logoDomain": "stivio.ai",
+    "models": [
+      "Kling O3",
+      "Kling 2.6",
+      "Wan 2.6",
+      "MiniMax H3"
+    ],
+    "headline": "가입 시 1회 10크레딧 → 사진으로 5초 영상 1개 (화면 가운데 워터마크)",
+    "description": "사진 한 장과 움직임 설명으로 짧은 영상을 만드는 사이트입니다. Kling, Wan, MiniMax 같은 다른 회사의 모델을 중계하며 각 모델 회사의 공식 서비스가 아닙니다. 무료는 첫 로그인 때 받는 10크레딧, 5초 영상 1개 분량이 전부입니다.",
+    "freeTier": {
+      "quota": "첫 로그인 시 10크레딧 (한 번뿐). 5초 영상이 10크레딧부터",
+      "reset": "가입 시 1회",
+      "watermark": "가시 워터마크 있음 (화면 가운데 stivio.ai)",
+      "commercialUse": "불명 (홈페이지는 유료 플랜의 상업 이용만 안내하고, 약관은 플랜 한도 안에서 허용한다고 적음)",
+      "signup": "Google 또는 Apple 계정, 카드 불필요",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "Seedance 2.5는 15크레딧, Seedance 2.0은 25크레딧부터라 무료 크레딧으로는 모자란다. JPG·PNG·WebP 10MB까지. 이후 160크레딧 $19부터."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "visible",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "stivio.ai에서 Google이나 Apple 계정으로 로그인합니다.",
+      "사진을 올리고 움직임을 영어로 적습니다.",
+      "5초, 10크레딧 모델인지 확인하고 만든 뒤 MP4로 받습니다."
+    ],
+    "tags": [
+      "가입시1회",
+      "이미지→영상",
+      "워터마크",
+      "멀티모델"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Stivio (요금·FAQ)",
+        "url": "https://stivio.ai/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Stivio 이용약관",
+        "url": "https://stivio.ai/terms",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "zapmatte-video",
+    "category": "video",
+    "platform": "Zapmatte",
+    "vendor": "Zapmatte (개인 운영)",
+    "access": "official",
+    "url": "https://zapmatte.com/",
+    "logo": "zapmatte",
+    "logoDomain": "zapmatte.com",
+    "models": [
+      "모델명 비공개 (AI 매팅)"
+    ],
+    "headline": "로그인 없이 첫 10초 + Google 가입 시 1회 약 20초 → 영상의 초록·파란 배경 제거",
+    "description": "초록색이나 파란색 천 앞에서 찍은 영상에서 배경을 지워 주는 도구입니다. 영상을 새로 만드는 생성형 AI가 아니라, AI로 사람의 윤곽을 따서 투명 배경 파일을 돌려줍니다. 무료는 한 번만 쓰는 체험분입니다.",
+    "freeTier": {
+      "quota": "로그인 없이 기기당 영상 1개의 첫 10초. Google로 가입하면 대부분 20초 추가 (한 번뿐)",
+      "reset": "가입 시 1회 (비로그인 10초 별도)",
+      "watermark": "없음 (공식: 무료도 워터마크 없음)",
+      "commercialUse": "가능 (약관: 상업 목적 허용)",
+      "signup": "첫 10초는 로그인 불필요, 이후 Google 계정",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "영상은 3분, 4K까지. 초록·파란 배경 없이 찍은 영상은 처리하지 못한다. ProRes 4444, 투명 WebM, 알파 매트 MP4로 받는다. 같은 기기나 IP에서 이미 받았으면 가입 추가분이 없다. 파일은 30일 뒤 삭제. 이후 60초 $4.99부터."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "none",
+      "login": false,
+      "commercial": true
+    },
+    "howTo": [
+      "zapmatte.com을 열고 초록이나 파란 배경에서 찍은 영상을 올립니다.",
+      "투명 배경으로 둘지, 색이나 사진을 넣을지 고릅니다.",
+      "Remove green screen을 누르고 편집 프로그램에 맞는 파일을 받습니다."
+    ],
+    "tags": [
+      "로그인불필요",
+      "배경제거",
+      "영상편집",
+      "워터마크없음"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "Zapmatte 요금제",
+        "url": "https://zapmatte.com/pricing",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Zapmatte (FAQ)",
+        "url": "https://zapmatte.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Zapmatte 이용약관",
+        "url": "https://zapmatte.com/terms",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]

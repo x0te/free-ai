@@ -1,0 +1,22 @@
+{
+  "vendor@53360614": "trellis2.com (sans lien avec Microsoft)",
+  "headline@dfdbec09": "Gratuit : uniquement la démo Hugging Face intégrée → image en 3D (selon le quota GPU) ; la génération propre au site est payante",
+  "description@b3ecce61": "Un site qui transforme une image en modèle 3D. Il utilise TRELLIS.2, publié par Microsoft, mais ce n’est pas un service officiel de Microsoft. La seule génération gratuite est la démo publique Hugging Face intégrée à la page ; celle que le site exécute lui-même demande des crédits payants. Le téléchargement du GLB d’exemple et l’aperçu GLB dans le navigateur sont gratuits.",
+  "quota@45e58563": "Aucune génération gratuite propre au site. La démo Hugging Face intégrée suit le quota ZeroGPU (selon Hugging Face : 2 minutes par jour sans connexion, 5 minutes avec un compte gratuit)",
+  "reset@de1b6d70": "Chaque jour (selon le quota Hugging Face)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@bfb023e7": "Inconnu (selon les conditions du site, le résultat vous appartient sous réserve de la licence du modèle)",
+  "signup@090afd07": "Démo sans connexion",
+  "korea@7d6e2ec8": "Inconnu (le site s’ouvre depuis la Corée)",
+  "notes@a465e761": "La génération propre au site commence à 30 crédits par essai selon la page d’accueil, et le pack le moins cher coûte $4.9 (120 crédits). En cas d’affluence, la démo impose une attente ou atteint sa limite. La même démo peut être ouverte directement sur Hugging Face. Les conditions ne nomment pas l’exploitant.",
+  "howTo@ac13b9cc": "Ouvrez trellis2.com et cliquez sur Try Free Demo.",
+  "howTo@0a0ff41a": "Chargez la démo Hugging Face avec Load Free Community Demo, puis importez une image.",
+  "howTo@a2641d50": "Téléchargez le résultat en GLB. Upload Your Photo correspond à la génération payante : ne les confondez pas.",
+  "tags@dfda6373": "image→3D",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@38a17e9f": "démo Hugging Face",
+  "tags@209d4edc": "génération propre payante",
+  "source@0e9af43c": "Tarifs trellis2.com",
+  "source@34955256": "À propos de trellis2.com",
+  "source@ff337666": "Quotas ZeroGPU de Hugging Face"
+}

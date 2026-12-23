@@ -1762,5 +1762,16 @@
       "CLōD",
       "clod.io"
     ]
-  }
+  },
+  "trellis2com": { "ko": [], "en": ["trellis2.com"] },
+  "livebridge": { "ko": ["라이브브릿지"], "en": [] },
+  "ghostmannequintool": { "ko": [], "en": ["Ghost Mannequin Tool"] },
+  "h3img": { "ko": [], "en": ["H3Img"] },
+  "stivio": { "ko": [], "en": ["Stivio"] },
+  "saypix": { "ko": [], "en": ["Saypix"] },
+  "zapmatte": { "ko": [], "en": ["Zapmatte"] },
+  "voiceslab": { "ko": [], "en": ["Voiceslab"] },
+  "adun": { "ko": [], "en": ["adun.dev", "Adun AI"] },
+  "tshirtdesignai": { "ko": [], "en": ["T-Shirt Design AI", "tshirtdesignai"] },
+  "portraittoskin": { "ko": [], "en": ["Portrait to Skin"] }
 }

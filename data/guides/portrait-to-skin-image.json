@@ -1,0 +1,23 @@
+{
+  "url": "https://portraittoskin.com/",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        {
+          "click": "#try-photo",
+          "text": "샘플 사진의 'Try it'을 누르세요. 내 사진은 'Choose a photo'로 올립니다."
+        }
+      ],
+      "settle": 9000
+    },
+    {
+      "acts": [
+        {
+          "mark": "#download",
+          "text": "머리와 옷을 고친 뒤 PNG 받기 버튼을 누르세요."
+        }
+      ]
+    }
+  ]
+}
