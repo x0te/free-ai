@@ -1,0 +1,21 @@
+{
+  "headline@4a224aec": "Ideogram：2026-11-26 之后新注册的账号没有免费积分（仅此前注册的用户和有创作者徽章的账号保留每周 30 积分）",
+  "description@e367cdbd": "以准确绘制图中文字（文字排版）闻名的服务。最新的 Ideogram 4.0 改进了透明背景、风格控制和编辑稳定性。适合海报、徽标和缩略图文案。",
+  "quota@46b6b7fa": "新注册（2026-11-26 03:30 UTC 之后，没有创作者徽章）免费积分为 0。此前注册并一直获得免费积分的账号保留每周 30 积分（依据对官方文档的报道）。通过 Google、Apple 关联也不会发放",
+  "reset@a07c1033": "每周",
+  "watermark@ce54ca63": "无/不明",
+  "commercialUse@85d4503b": "Ideogram 不主张生成内容的所有权（遵守条款即可使用）",
+  "signup@24f2badf": "新注册者不能免费生成（仅限原有账号）",
+  "korea@9614672b": "可用",
+  "notes@8bd68d5d": "自 2026-11-26 起取消新账号的免费积分 — 在官方文档中确认（依据搜索摘要）。原有免费账号和有创作者徽章的账号保留。本站标为 ended 之日（2026-12-09）起 30 天后将删除该条目。",
+  "howTo@9a64b1a7": "在 ideogram.ai 用 Google 或 Apple 账号注册（用 Microsoft 或邮箱注册没有免费积分）",
+  "howTo@891c8327": "在提示词中用引号写出要放入的文字，并选择模型（4.0/Auto）",
+  "howTo@0e9ca6ac": "下载生成结果",
+  "tags@3b183dae": "每周刷新",
+  "tags@f722286b": "需要登录",
+  "tags@18670403": "文字渲染",
+  "tags@ef1fda17": "公开图库",
+  "source@e452a7f2": "Ideogram Docs - Signup and registration（2026-11-26 起新账号没有免费积分）",
+  "source@93d4d40b": "Ideogram Docs - Free plan 30 credits/week（仅限 Google、Apple 注册，2026-10-15 核实版本）",
+  "source@2ef529dd": "Ideogram Docs（全部文档）"
+}

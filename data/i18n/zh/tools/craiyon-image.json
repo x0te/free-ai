@@ -1,0 +1,18 @@
+{
+  "platform@dfbe835e": "Craiyon（原 DALL·E mini）",
+  "headline@53bd3deb": "Craiyon：无需账号免费生成图像（数量有限，有水印，注明出处可商用）",
+  "description@44c5b704": "2021 年以“DALL·E mini”起步的免费图像生成网站。没有账号也能直接使用，但免费图像带水印且结果公开，繁忙时需要等待。高质量模型为付费专用，适合随手试用。",
+  "quota@00774510": "数量有限的免费图像（官方标注，数值未公开）。编辑自己的照片、放大、SVG、视频需要积分",
+  "reset@0b613c21": "不明（靠广告支持、排队方式）",
+  "watermark@6f11adbd": "有可见水印（官方）",
+  "commercialUse@73fcb9e3": "可以（官方：免费版要求注明出处 craiyon.com）",
+  "signup@d59d780a": "无需登录（官方：no account needed）",
+  "korea@d27e7347": "不明",
+  "notes@611ec2c4": "2026-12-23 核实官方页面。免费图像会公开。",
+  "howTo@43b7b47e": "打开 craiyon.com（无需注册）。",
+  "howTo@938aa6c7": "输入提示词，选择风格后生成。",
+  "howTo@63f0178c": "从结果中下载喜欢的图像（含水印）。",
+  "tags@18d8b9e7": "无需登录",
+  "tags@1f20153a": "有水印",
+  "tags@eb189282": "广告"
+}

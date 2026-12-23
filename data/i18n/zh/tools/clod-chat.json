@@ -1,0 +1,20 @@
+{
+  "headline@71375eac": "免费 API 每天 50 次请求、20 万 token → Gemma 4 31B 等（无需绑卡）",
+  "description@4bd32eea": "加拿大温哥华的 LOD Technologies 运营的 API，用一个密钥即可调用多种模型。标有免费的文本模型无需绑卡，每天都可使用。",
+  "quota@7af3a36b": "免费文本模型合计每天 50 次请求、200,000 token（按团队计）",
+  "reset@99a3db5b": "每日（00:00 UTC = 韩国时间上午 9 点）",
+  "watermark@f1a3a907": "不适用",
+  "commercialUse@d27e7347": "不明",
+  "signup@11152770": "CLōD 账号（无需绑卡）",
+  "korea@d27e7347": "不明",
+  "notes@ef1dc16e": "每次免费请求最多输入 8,000 token、输出 2,000 token，超出则按付费计算。2026-12-23 模型列表中标有免费的只有 3 个文本模型。免费模型可能变动。",
+  "howTo@d3eaea97": "在 clod.io 注册免费账号。",
+  "howTo@baaea581": "在控制台创建 API 密钥。",
+  "howTo@cae926d5": "在 app.clod.io/models 选择标有 Free 的模型名称，通过 api.clod.io/v1 调用。",
+  "tags@05d7919e": "面向开发者",
+  "tags@840ed9fa": "每日刷新",
+  "tags@c70ebcad": "无需绑卡",
+  "source@2a0df6f2": "CLōD Free usage 文档（官方）",
+  "source@7842a4fe": "CLōD 免费 API 说明（官方）",
+  "source@80a4e420": "GitHub: awesome-free-llm-apis（免费 LLM API 列表）"
+}

@@ -1,0 +1,22 @@
+{
+  "headline@4bd4ea4b": "Poe 免费：每天 300 点，GPT-5 nano 级低价机器人可用数十次，Claude Haiku 级 2~3 次",
+  "description@b511e809": "Quora 运营的多模型聊天机器人合集网站，一个账号即可选用多家公司的 LLM 和图像机器人。所有机器人都扣除“计算点数”，所以免费账号的诀窍是以便宜的模型为主。2026 年 3 月底免费点数减到十分之一，不如以前宽裕。",
+  "models@8e5d5e91": "Gemini Flash 系列",
+  "models@dbb02af6": "Claude Haiku 4.5（每天约 2~3 次）",
+  "quota@f87e69e8": "每天 300 计算点数（自 2026-03-30 起由 3,000 降至 300）。每条消息大致为 GPT-5 nano 约 6pt、Gemini Flash 约 9pt、Claude Haiku 4.5 约 80~120pt（据报告）→ 低价机器人约 30~50 次",
+  "reset@808c98be": "每日（不能结转或累积，最多持有 300pt）",
+  "watermark@07628c0d": "不适用（文字）/ 图像机器人遵循提供商政策",
+  "commercialUse@71c6e5f5": "不明（遵循各模型提供商的条款）",
+  "signup@a4a36a78": "邮箱、Google、Apple 账号",
+  "korea@9614672b": "可用",
+  "notes@466cc494": "高价推理模型一次就会用掉一天的大部分点数，Manus 之类的智能体机器人 300pt 不够用。付费专用（据报告）：GPT-5.5、Claude Opus 4.7 等高级模型和部分独家机器人。各机器人的点数单价随时变动。",
+  "howTo@fd872fc2": "打开 poe.com，用邮箱/Google 注册",
+  "howTo@196ab091": "在左侧的机器人列表中选择点数单价低的机器人（nano、Flash、Haiku 等）",
+  "howTo@fe71a8e5": "在“设置 > 点数余额”中查看当天剩余点数",
+  "tags@840ed9fa": "每日刷新",
+  "tags@adf47889": "多模型",
+  "tags@f722286b": "需要登录",
+  "tags@b848fcd6": "点数制",
+  "source@76439096": "Poe FAQ（免费点数每日重置）",
+  "source@da676cf8": "Poe AI Compute Points Explained（2026-04 更新）"
+}

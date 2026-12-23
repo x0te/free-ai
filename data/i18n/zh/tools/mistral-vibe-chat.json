@@ -1,0 +1,20 @@
+{
+  "platform@00adebfa": "Mistral Vibe（原 Le Chat）",
+  "headline@69cab3b2": "Mistral Vibe（原 Le Chat）免费版：对话、网页搜索、图像生成 + 每月 $10 API 积分",
+  "description@0b9c5ef9": "法国 Mistral AI 的聊天机器人 Le Chat 于 2026 年 5 月底更名为“Vibe”，改版为拥有工作（Work）、编程（Code）、聊天（Chat）模式的综合智能体。免费方案也能使用网页和手机对话、网页搜索、图像生成、100 多个连接器和有限的编程会话，每月还提供价值 $10 的 API 积分。由于是欧洲企业，在隐私保护方面也受到一些用户青睐。",
+  "quota@b76f73c0": "消息和网页搜索有限（具体数值未公开），可生成图像，编程会话有限，每月 $10 API 积分",
+  "reset@ab040ed6": "不明（API 积分为每月）",
+  "watermark@acb4a24f": "无（文字输出）",
+  "commercialUse@01bc0525": "可以 — 按官方帮助文档，Vibe 的输入和输出内容归用户所有，Mistral 不主张输出内容的版权",
+  "signup@bfa644f1": "邮箱/Google/Apple 账号",
+  "korea@9614672b": "可用",
+  "notes@06ba6f80": "Pro（每月 $14.99，学生 $5.99）提供更多消息、搜索、图像和全天编程。原有对话、设置和订阅已自动迁移到 Vibe。",
+  "howTo@b4c60f2e": "打开 chat.mistral.ai，或安装 Vibe（原 Le Chat）应用",
+  "howTo@0205a5e6": "注册账号后在 Chat 模式中对话",
+  "howTo@256b5c2b": "在输入框的工具中选择网页搜索或图像生成",
+  "tags@da94025f": "更名",
+  "tags@7eb2e059": "图像生成",
+  "tags@15cf8267": "API 积分",
+  "tags@f722286b": "需要登录",
+  "tags@dbd7d66c": "欧洲"
+}

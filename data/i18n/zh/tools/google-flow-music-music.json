@@ -1,0 +1,18 @@
+{
+  "headline@7ffff05d": "Google Flow Music：Lyria 3.5 免费 + 每日积分自动补充，可下载 MP3、WAV",
+  "description@e7eb1e37": "Google 把 2026 年 2 月收购的 ProducerAI（原 Riffusion）在 Google Labs 中改版，于 4 月推出的 AI 音乐工作室。可用对话方式作曲、只修改某一段，还能分离音轨和生成音乐视频；自 7 月 29 日起免费使用 Lyria 3.5。以前的 MusicFX、MusicFX DJ 网址以及 riffusion.com、producer.ai 都会跳转到这里。",
+  "quota@8208cc2d": "每日免费积分自动补充（确切数量官方未公开）。据报告注册送 500 积分。按付费方案换算每首约 5 积分，用户报告每天约 20 首",
+  "reset@f725bd29": "每日（Daily top-up）",
+  "watermark@1839cea7": "仅 SynthID（隐形）",
+  "commercialUse@6bcf8dda": "不明确 — 官方帮助文档写明付费（Starter、Plus、Member 或 Google AI Plus/Pro/Ultra）方案有商用权，免费账号则未写明。Google 不主张生成内容的所有权",
+  "signup@a465f3d1": "Google 账号（年满 18 岁，居住在支持地区）",
+  "korea@50247937": "看起来可用（提供韩语帮助文档，官方支持国家列表未核实）",
+  "notes@0b4f6eeb": "免费版也能使用 Lyria 模型、Producer、项目、MP3/WAV/M4A 下载等核心功能，可同时生成 2 首。下载分轨和额外购买积分需付费（Starter 每月 $6 起）。每首最长约 3 分钟。在 Turntable 为样本投票可额外获得积分。",
+  "howTo@22ed1ea0": "打开 flowmusic.app，用 Google 账号注册（免费，无需绑卡）",
+  "howTo@e1510f2c": "在聊天框描述想要的类型、氛围、歌词并生成",
+  "howTo@e1c6fc0c": "通过对话修改段落，满意后下载为 MP3/WAV",
+  "tags@840ed9fa": "每日刷新",
+  "tags@5c8cae84": "人声歌曲",
+  "tags@a1fb7b11": "可下载",
+  "tags@f722286b": "需要登录"
+}

@@ -1,0 +1,20 @@
+{
+  "headline@e03c1b7b": "Meta AI（Muse Image）→ 免费（据报告每天约 25 张，2026 年 5 月在韩国上线）",
+  "description@08383f2d": "在 Meta 的 AI 聊天机器人 Meta AI（meta.ai、Meta AI 应用、Instagram、WhatsApp）中制作图像和编辑照片。2026 年 7 月，Meta 超级智能实验室（MSL）的首个图像模型“Muse Image”发布，并可直接用于 Instagram 快拍等。Meta AI 于 2026 年 5 月在韩国正式上线。",
+  "quota@da59204d": "官方数值未公开（“日常使用免费”）。达到上限时会提示升级到 Meta One 或等待刷新。独立测试报告为每天约 25 张",
+  "reset@15ae8a11": "每日（官方帮助文档称“每日免费使用额度”，据报告为滚动计算）",
+  "watermark@84585820": "据报告有可见水印“Imagined with Meta AI”+ 隐形标识（Content Seal）",
+  "commercialUse@eab25276": "不明（遵循 Meta 条款）",
+  "signup@1ac0a44e": "Meta 账号（Facebook、Instagram 等）",
+  "korea@b99ec113": "可用（2026-05-13 在韩国上线，含图像生成）。但新模型 Muse Image 会先在部分国家启用",
+  "notes@1f0f5eab": "2026 年 9 月 15 日，付费订阅 Meta One 在全球上线（Core 每月 7.99 美元，Premium 每月 19.99 美元）。Meta 表示“Meta AI 日常使用仍然免费”，订阅后图像和视频生成额度会增加。不能选择模型。有标记 Instagram 公开照片并融入图像的功能（可在设置中拒绝）。",
+  "howTo@19a22d17": "用 Meta 账号登录 meta.ai 或 Meta AI 应用（也可在 Instagram、WhatsApp 的 Meta AI 聊天中使用）",
+  "howTo@e2777ae7": "输入“Imagine ……”或“帮我做一张……的图片”",
+  "howTo@b4f4769a": "编辑结果、做成动画，或分享到快拍",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@1f20153a": "有水印",
+  "tags@78e87a77": "支持韩语",
+  "source@adbe82a9": "Meta AI 登陆韩国……基于自研模型“Muse Spark”",
+  "source@348a3607": "Meta 发布图像生成 AI 模型“Muse Image” - 电子新闻"
+}

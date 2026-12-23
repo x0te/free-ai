@@ -1,0 +1,19 @@
+{
+  "headline@4783a30b": "NightCafe 免费：基础 SD 不限量 + 每天 5~8 Relax 积分可用 Z-Image、Flux Schnell 等（Nano Banana、Seedream、GPT Image 为 PRO 专用）",
+  "description@0a18f6e0": "历史较久的 AI 艺术社区，每日挑战和投票氛围活跃。基础 Stable Diffusion 生成免费且不限量，每天领取的积分还能少量使用 Flux 2、Nano Banana、Seedream、GPT Image、Ideogram 3.0 等最新模型。",
+  "models@38b24e0b": "Stable Diffusion 1.5、DreamShaper v8（0 积分，不限量）",
+  "quota@582689d4": "基础（base）SD 1.5、DreamShaper v8 生成不限量（0 积分）。此外登录或使用应用每天获得 5 Relax 积分，参与每日挑战或投票 +3，连续登录 5 天时 10。Z-Image Turbo、Flux Schnell、Flux 2 Klein 4B 每张约 0.5 积分，因此每天 5~8 积分约可做 10~16 张",
+  "reset@3bb05d86": "每日（积分不过期，可累积）",
+  "watermark@24868fab": "不明（据报告免费版带 NightCafe 品牌标识）",
+  "commercialUse@d27e7347": "不明",
+  "signup@49c3f33c": "邮箱/Google 账号",
+  "korea@9614672b": "可用",
+  "notes@6315f940": "免费积分是 Relax 积分，优先级较低（通常等待几秒到 1 分钟）。按官方模型指南，Nano Banana 2 Lite（约 3.5）、Seedream 4.0（约 3.5）、GPT Image 2/2.5 Low（约 1）、Qwen Image 2512、Muse Image 需要 PRO 订阅，Nano Banana Pro（约 11）、GPT Image 2 High（约 22）为 Fast 积分（付费）专用。“base 生成”仅指没有起始图片、ControlNet 等附加选项的基础生成。",
+  "howTo@fd1e95e2": "注册 creator.nightcafe.studio",
+  "howTo@ad4135e9": "每天登录领取免费（Relax）积分，参与每日挑战投票可获额外积分",
+  "howTo@3554aa4e": "SD 1.5、DreamShaper 不限量，Z-Image Turbo、Flux Schnell 等用积分生成",
+  "tags@840ed9fa": "每日刷新",
+  "tags@5e1e6df4": "不限量（基础模型）",
+  "tags@f722286b": "需要登录",
+  "tags@68718210": "社区"
+}

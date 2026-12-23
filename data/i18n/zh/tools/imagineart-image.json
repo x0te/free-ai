@@ -1,0 +1,17 @@
+{
+  "headline@c8665df7": "ImagineArt 免费：每天 100 积分 → Flux Dev（每张 5 积分）每天约 20 张（不能用 Pro 和高级模型）",
+  "description@45a6a0b2": "集图像、视频、音乐生成于一体的综合创意平台。免费账号每天获得 100 积分，可用自研轻量模型和 Flux Dev 制作图像。Nano Banana、Seedream 等高级模型和视频生成需付费。",
+  "quota@edb63dbf": "所有未订阅账号每天 100 积分。只能使用标准模型，按官方帮助文档 Flux Dev 每张 5 积分，因此每天约 20 张",
+  "reset@5bec75c3": "每日（不结转）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@565bc941": "有条件 — 免费用户注明来源 Imagine.Art 即可商用，无限制商用需付费",
+  "signup@49c3f33c": "邮箱/Google 账号",
+  "korea@9614672b": "可用",
+  "notes@45d2a45b": "官方帮助文档：标有“Pro”的模型不能用免费每日积分。免费版可同时生成 4 张图像。Nano Banana（24~98 积分）、Seedream、GPT Image、Midjourney 等高级模型和视频生成需付费。网站横幅的“50% 折扣 & 顶级模型不限量生成”是付费订阅促销。",
+  "howTo@3074df43": "注册 imagine.art",
+  "howTo@77a9b19f": "在 Image 生成中选择 ImagineArt 1.0 Lite 或 Flux Dev",
+  "howTo@ed3e95a5": "在每天 100 积分内生成",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@0cef5a96": "注明出处可商用"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@2127e080": "免费账号 → 每月 2 万积分 ≈ Sonic TTS 约 27 分钟 + 语音识别约 1 小时 51 分钟",
+  "description@a5208bc7": "可在网页 Playground 和 API 中体验以超低延迟语音合成闻名的 Cartesia 的 Sonic 模型。支持 50 多种语言，也提供韩语专用语音。尤其受语音智能体开发者欢迎。",
+  "quota@af9b242a": "每月 20,000 积分 → Sonic-3.6 TTS 约 27 分钟或 Ink-2 语音识别约 1 小时 51 分钟。TTS 并发请求 2 个 + 语音智能体预付额度每月 $1",
+  "reset@6154acb5": "每月",
+  "watermark@d27e7347": "不明",
+  "commercialUse@4f5d7769": "不可以 — 商用许可从 Pro（$5/月）起",
+  "signup@49c3f33c": "邮箱/Google 账号",
+  "korea@4c16e314": "可用（支持韩语）",
+  "notes@ae3f7b67": "免费版不含声音克隆 — 按官方价目表，即时声音克隆从 Pro 起，专业克隆从 Startup 起。以开发者为主的服务。",
+  "howTo@41280e65": "在 play.cartesia.ai 免费注册",
+  "howTo@85eab45a": "在 Playground 中把语言设为韩语并选择语音",
+  "howTo@7decefa9": "输入文字 → 生成后下载（或用 API 密钥调用）",
+  "tags@5dbb598f": "每月刷新",
+  "tags@78e87a77": "支持韩语",
+  "tags@f722286b": "需要登录",
+  "tags@4af0e691": "非商用"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@ec0e2f18": "Qwen-Image → 在 Qwen Chat 中无需订阅免费生成和编辑",
+  "description@9255367f": "在阿里巴巴的聊天机器人 Qwen Chat 中选择“Image Generation”来制作和编辑图像。Qwen-Image 擅长把长句子以及中文、英文文字准确放进图像。Qwen Chat 没有付费订阅等级。",
+  "models@56ec9b32": "Qwen-Image 系列",
+  "quota@5fa49d1f": "免费（没有订阅等级）。官方每日额度未公开",
+  "reset@d27e7347": "不明",
+  "watermark@d27e7347": "不明",
+  "commercialUse@ed8dd938": "不明（遵循 Qwen Chat 条款）",
+  "signup@e4809fb3": "邮箱、Google 等",
+  "korea@9614672b": "可用",
+  "notes@d2c74388": "没有写明 Qwen Chat 使用哪个版本的 Qwen-Image。最新开放权重模型 Qwen-Image 2.1 于 2026 年 9 月 20 日发布。繁忙时可能需要等待或被限速。",
+  "howTo@2e267fda": "打开 chat.qwen.ai 并登录",
+  "howTo@1b96031b": "在输入框的模式中选择“Image Generation”（图像生成）",
+  "howTo@41277c37": "输入提示词，或上传图片提出编辑要求",
+  "tags@9caae35a": "免费",
+  "tags@f722286b": "需要登录",
+  "tags@18670403": "文字渲染",
+  "source@dc751bdb": "Qwen-Image: Crafting with Native Text Rendering（在 Qwen Chat 中选择“Image Generation”）"
+}

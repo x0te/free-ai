@@ -1,0 +1,21 @@
+{
+  "vendor@4ebbe7cc": "Haidra（非营利，社区运营）",
+  "headline@754689d1": "AI Horde：靠志愿者 GPU 运行的完全免费图像生成 — 无需登录、不限量（需排队）",
+  "description@90f4e9e4": "由世界各地志愿者出借自己的 GPU 来运行的非营利开源生成网络。无需注册即可匿名使用 SDXL、Flux Schnell 等 170 多个公开模型制作图像；创建账号并累积“Kudos”后，排队顺序会提前。可在 aihorde.net 网页或 ArtBot 等前端使用。",
+  "models@142af64d": "SDXL 系列社区模型（AlbedoBase XL、Juggernaut XL 等）",
+  "models@1c3e1e3d": "SD 1.5 系列",
+  "quota@65568062": "免费、不限量（没有积分）。匿名用户优先级最低，繁忙时需等待数分钟以上",
+  "reset@98a1bf67": "不限量",
+  "watermark@d58fa73a": "无",
+  "commercialUse@5f66966c": "遵循模型许可",
+  "signup@40a33964": "无需登录（创建账号后可用 Kudos 提高优先级）",
+  "korea@9614672b": "可用",
+  "notes@c1213828": "9/30 核实时约有 20 台图像工作节点、约 400 个等待请求 — 速度随节点数量变化很大。没有 Nano Banana 等最新商用模型。也支持文本（LLM）生成。其中混有 NSFW 模型，请检查过滤设置。",
+  "howTo@94945e26": "打开 aihorde.net 并点击 Generate（或使用 ArtBot 等前端）",
+  "howTo@de34dac5": "选择模型后输入提示词 — 匿名可直接提交",
+  "howTo@cf11fec9": "排到后下载结果",
+  "tags@18d8b9e7": "无需登录",
+  "tags@98a1bf67": "不限量",
+  "tags@15a0c464": "开源",
+  "tags@c01ff744": "完全免费"
+}

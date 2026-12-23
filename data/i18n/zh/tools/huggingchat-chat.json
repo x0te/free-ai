@@ -1,0 +1,18 @@
+{
+  "headline@ead16a4c": "HuggingChat 免费积分结束：免费账号不再有每月积分，需购买积分或订阅 PRO（已查官方文档）",
+  "description@3c0a43cd": "Hugging Face 运营的开源模型专用聊天应用。推理费用以 Inference Providers 积分支付，而免费账号原有的每月积分已取消，需要购买积分或订阅 PRO。",
+  "models@236c9ad7": "Omni（自动路由）",
+  "models@8a6b733d": "约 136 种开放模型",
+  "quota@431025bd": "无（Inference Providers 官方表格：Free Users 为“None”，需购买积分）。PRO 每月包含 $2",
+  "reset@d58fa73a": "无",
+  "watermark@1f889a8e": "不适用（文字）",
+  "commercialUse@94e32530": "因模型许可而异",
+  "signup@595c08d1": "需要登录 Hugging Face 账号",
+  "korea@9614672b": "可用",
+  "notes@bc7f450b": "2026-12-23 核实官方文档。外部跟踪网站报告称于 2026-10-15 取消。未登录时无法开始聊天，用免费账号登录后的画面未能确认。",
+  "howTo@9cd404a2": "想免费使用开放模型，请参考 OpenRouter、Groq、Qwen Chat 条目",
+  "tags@cafdc61b": "已结束",
+  "tags@15a0c464": "开源",
+  "tags@f722286b": "需要登录",
+  "source@b7fbe03d": "Inference Providers 价格与积分"
+}

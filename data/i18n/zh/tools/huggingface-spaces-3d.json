@@ -1,0 +1,22 @@
+{
+  "platform@e82aeafd": "Hugging Face Spaces（TRELLIS.2 · Hunyuan3D-2.1 演示）",
+  "vendor@9220f67f": "Microsoft / 腾讯（托管于 Hugging Face）",
+  "headline@b470b0d1": "登录后每天 5 分钟 GPU（未登录 2 分钟）→ 用 TRELLIS.2 免费图片转 3D",
+  "description@e76bbc4d": "微软开源的 4B 参数图片转 3D 模型 TRELLIS.2，可以在 Hugging Face 官方演示中免费使用。能生成最高 1536³ 分辨率的 PBR 纹理资产，并以 GLB 格式下载；模型采用 MIT 许可，成果的使用也相对自由。用同一份 ZeroGPU 配额还可以使用腾讯 Hunyuan3D-2.1 官方 Space。",
+  "quota@dc16ca60": "ZeroGPU 每日 GPU 时间：未登录 2 分钟，免费账号 5 分钟（所有 ZeroGPU Space 共用）。单次生成所需时间随分辨率和设置而变，估计每天可用几次到十几次",
+  "reset@5aec4e95": "每日（首次使用 GPU 后的 24 小时）",
+  "watermark@d58fa73a": "无",
+  "commercialUse@5a684d00": "TRELLIS.2 采用 MIT 许可，可以商用。Hunyuan3D-2.1 遵循腾讯社区许可，韩国不在其许可使用地区内",
+  "signup@b06f697e": "无需登录（用 Hugging Face 账号登录可增加配额）",
+  "korea@5480f10e": "可用（以 TRELLIS.2 为准）。Hunyuan3D-2.1 按许可条款，韩国不在使用地区内",
+  "notes@9b6000cc": "截至 2026-09-29，两个 Space 都在 ZeroGPU 上运行（RUNNING）。用户多时需要排队，剩余配额越少排位越靠后。使用透明背景的 PNG 效果更好。PRO 账号每天 40 分钟。",
+  "howTo@7993290d": "打开 huggingface.co/spaces/microsoft/TRELLIS.2（想增加配额可登录 Hugging Face）。",
+  "howTo@2f89a158": "上传背景干净（最好是透明）的图片，点击 Generate。",
+  "howTo@fbe91d0e": "查看 3D 预览并导出为 GLB。配额用完后，24 小时后可再次使用。",
+  "tags@840ed9fa": "每日刷新",
+  "tags@18d8b9e7": "无需登录",
+  "tags@15a0c464": "开源",
+  "tags@dfda6373": "图片转 3D",
+  "tags@d7998a8a": "可商用",
+  "source@eb47462c": "Tencent Hunyuan 3D 2.1 License（Territory 条款）"
+}

@@ -1,0 +1,22 @@
+{
+  "platform@191c6446": "Atoms（原 MGX）",
+  "vendor@67c9ecae": "DeepWisdom（MetaGPT 团队）",
+  "headline@e4f0bff0": "Atoms 免费：每天补充 15 积分，每月最多 25 积分 — 由 AI 智能体团队生成网页应用",
+  "description@82d262c0": "开发开源项目 MetaGPT 的 DeepWisdom 团队推出的托管服务，由 MGX 更名为 Atoms。负责策划、开发、审核的多个 AI 智能体协作制作网页应用。免费方案每天补充积分，但每月上限较低，适合简单试用。",
+  "models@124ccb5c": "不明（由多智能体团队自动选择）",
+  "quota@293f71b2": "官方标注“15 per day / 25 per month”— 应为每天 15 积分，每月最多 25 积分。据评测，还包含约 2GB 存储空间和 2 个左右的云端项目",
+  "reset@2a268779": "每日（每月上限 25 积分）",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d27e7347": "不明",
+  "signup@665b2cbc": "注册 atoms.dev 账号，无需绑卡（据评测）",
+  "korea@d27e7347": "不明",
+  "notes@dcb80e40": "有使用体验称因构建错误浪费了积分。Pro 每月 $20（100 积分）起，Max 每月 $100 起。MetaGPT 开源框架（MIT）另外免费提供。",
+  "howTo@3db38139": "在 atoms.dev 注册",
+  "howTo@e9f857f0": "描述要做的应用，智能体团队就会设计并实现",
+  "howTo@4316a439": "在每天 15 积分内提出修改要求",
+  "tags@840ed9fa": "每日刷新",
+  "tags@93c03f6f": "应用生成",
+  "tags@a8a86837": "多智能体",
+  "tags@f722286b": "需要登录",
+  "tags@bca8fb9f": "额度少"
+}

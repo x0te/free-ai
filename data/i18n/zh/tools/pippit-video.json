@@ -1,0 +1,22 @@
+{
+  "headline@8a1655f6": "Pippit（CapCut 营销视频）：免费账号每天发放积分（数量未公开，据报告每天约 80）→ Seedance 2.5 720p 5 秒视频约需 185 积分，免费只能少量制作",
+  "description@5bf89d9c": "CapCut 开发方 ByteDance 的营销视频工具，输入产品链接或照片，Video Agent 就会自动制作电商和社交媒体广告视频。免费方案无需绑卡，每天赠送免费积分，可使用 Video Agent、爆款视频改编和 AI 会说话的照片。但每日发放量未公开，且 Seedance 2.5 视频扣除较多，免费能做的视频不多。",
+  "models@d10ff652": "Video Agent（自动制作营销视频）",
+  "models@9b9a5d11": "AI 会说话的照片",
+  "quota@cdc6a99f": "每日免费积分（官方价目表只标注“Get free daily credits”，数量未公开）。评测报告的数值不一：每天 80 积分（2026-08 实测）和每周 150 积分。Seedance 2.5 720p 每秒 37 积分（Pippit 官方博客 9/21，按年费计）→ 5 秒约 185 积分",
+  "reset@f48686b6": "每日（发放量未公开）",
+  "watermark@0a0dbd6c": "看起来有可见水印（去除水印从付费 Starter 起）",
+  "commercialUse@9c911269": "不明（标注有提供商用模板和素材）",
+  "signup@f641de45": "注册账号（无需绑卡）",
+  "korea@c798d59e": "可用（官方方案页面以韩元显示）",
+  "notes@dedc24a8": "有评测称高级模型的视频一次可能消耗数百积分。付费 Starter 每月 1,575 积分（按年付费 KRW 142,834）起。与 CapCut（capcut-video）、Dreamina（dreamina-video）是不同的服务，积分也各自独立。",
+  "howTo@039c7aca": "打开 pippit.capcut.com 并注册（无需绑卡）",
+  "howTo@7af58cf7": "在 Video Agent 中输入产品链接、照片或创意",
+  "howTo@a9dc180f": "查看剩余积分，以较短长度生成（积分不够则等次日补充后再做）",
+  "tags@840ed9fa": "每日刷新",
+  "tags@1f20153a": "有水印",
+  "tags@475d33c7": "智能体",
+  "tags@1efa0404": "额度未公开",
+  "tags@f722286b": "需要登录",
+  "source@10a5a978": "Pippit Pricing 整理（CapCut Guide，引用 Seedance 2.5 720p 每秒 37 积分）"
+}

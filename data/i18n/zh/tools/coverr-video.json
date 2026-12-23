@@ -1,0 +1,19 @@
+{
+  "headline@eb7175d1": "Coverr：免费账号每月 1,000 AI 积分 → 每月约 1 个 Veo 3.1 Lite 视频（或 2~5 张 Nano Banana 图像）",
+  "description@1d605ca8": "以免费视频素材网站闻名的 Coverr 运营的 AI Studio。免费账号每月也有 1,000 AI 积分，按官方价目表，免费方案可用的视频模型为 Veo 3.1 Lite。还有选择素材片段用 AI 重新制作的“Recreate”功能。",
+  "models@26ba9e00": "Nano Banana 2 / 2 Lite / Pro（图像）",
+  "quota@4d2bc450": "每月 1,000 AI 积分（官方价目表 Free 栏）。官方换算：Veo 3.1 Lite 视频每月约 1 个，Nano Banana 2 图像约 2 张，Nano Banana 2 Lite 约 5 张，Nano Banana Pro 约 2 张。Kling 3.0、LTX、Wan 等其他视频模型的免费方案栏为空（从付费 Basic 起）",
+  "reset@8c1dc6b3": "每月（每个结算周期更新）",
+  "watermark@aaf695d4": "不明（Coverr 自家博客对比表说明“Watermark: No”，需按模型确认）",
+  "commercialUse@d27e7347": "不明",
+  "signup@31db3bd8": "注册账号",
+  "korea@d27e7347": "不明",
+  "notes@39a6d861": "生成失败会自动退还积分。免费视频素材和音乐下载另外不限量。付费 Basic 每月 20,000 积分 $4.20（按年付费）起。",
+  "howTo@8090f44a": "注册 coverr.co 后打开 AI Studio",
+  "howTo@8d6d729f": "在视频模型中选择 Veo 3.1 Lite 并输入提示词（或从素材片段选择 Recreate）",
+  "howTo@9438a254": "下载生成结果 — 免费积分每月更新一次",
+  "tags@5dbb598f": "每月刷新",
+  "tags@caada8b3": "积分较少",
+  "tags@f722286b": "需要登录",
+  "source@5e29287e": "Free AI Video Credits 2026: Coverr vs Runway vs Pollo.ai（Coverr 博客）"
+}

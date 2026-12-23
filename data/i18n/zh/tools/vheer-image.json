@@ -1,0 +1,17 @@
+{
+  "headline@a9be74a6": "Vheer 免费：无需登录，用 Vheer Quality 生成并下载图像，无水印",
+  "description@a3fae90f": "无需注册、直接在浏览器中使用的图像生成和编辑网站。付费方案和积分已取消，改为“100% 免费”，模型也统一为自研的 Vheer Quality。",
+  "quota@5e01dfdf": "免费（官方页面没有次数上限）",
+  "reset@e7d77a94": "不明（未标注额度）",
+  "watermark@3957f4a5": "无（官方说明）",
+  "commercialUse@9d04e471": "说明为可以（官方 FAQ：“can be used for commercial purposes, depending on the licensing options”）",
+  "signup@1a8a15d8": "无需登录（保存记录需登录）",
+  "korea@9614672b": "可用",
+  "notes@14febb9b": "2026-12-23 未登录亲自生成 1 张 1K 图像确认。页面有广告。",
+  "howTo@770b48e9": "打开 vheer.com/ai-text-to-image",
+  "howTo@d8dd52b5": "输入提示词并点击 Generate（最长约 2 分钟）",
+  "howTo@83fd5212": "立即下载结果（未登录的结果不会保存）",
+  "tags@18d8b9e7": "无需登录",
+  "tags@8103e666": "无水印",
+  "source@0018e974": "Vheer 文字转图像"
+}

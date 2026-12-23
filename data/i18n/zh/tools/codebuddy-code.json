@@ -1,0 +1,22 @@
+{
+  "platform@1957b12b": "WorkBuddy Code（原 CodeBuddy 国际版）",
+  "headline@ccf49ef4": "每月免费 100 积分 + 每天签到 25 积分（含签到奖励每月最多 975）+ 注册 250 积分",
+  "description@009ceb25": "腾讯云的 AI 编程 IDE 和 CLI 国际版，由 CodeBuddy 更名为 WorkBuddy Code。产品和账号不变。免费方案每月获得 100 积分，在桌面应用签到可获得更多。",
+  "quota@37faec97": "每月 100 积分（不结转）+ 每天签到 25 积分 + 每月签到满 3 天、7 天、14 天分别奖励 50、50、100 积分 + 注册一次性 250 积分（有效期 14 天）",
+  "reset@4784eca8": "每月 + 每日签到",
+  "watermark@5207bb2a": "不适用（代码生成）",
+  "commercialUse@d27e7347": "不明",
+  "signup@bdd3b2fc": "注册 codebuddy.ai 账号",
+  "korea@dc7a408f": "看起来可用（面向海外的国际版。中国版 CodeBuddy、WorkBuddy 是另外的服务）",
+  "notes@54f60f00": "签到积分在桌面应用中领取，且只能当月使用。价格文档写明免费方案不能使用 GPT、Gemini、Grok 系列，但方案页面的免费栏却列有 GPT、Gemini，两者不一致。开始付费方案后，不再发放每月 100 免费积分。",
+  "howTo@443ffb5a": "在 codebuddy.ai 注册领取 250 积分，并安装桌面应用。",
+  "howTo@61dc72e3": "每天在个人资料菜单的 Check-in Bonus 中签到。",
+  "howTo@f4cc5435": "在 Plan & Credits 中查看剩余积分。",
+  "tags@5dbb598f": "每月刷新",
+  "tags@840ed9fa": "每日刷新",
+  "tags@bff20dc3": "活动",
+  "tags@1f6871f8": "注册奖励",
+  "tags@f722286b": "需要登录",
+  "source@fb196919": "CodeBuddy Docs — Pricing（Free 方案促销条件）",
+  "source@3de95d14": "用免费 codebuddy 站起来蹬了款盯盘软件（V2EX，中国版免费使用体验）"
+}

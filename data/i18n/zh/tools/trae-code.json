@@ -1,0 +1,21 @@
+{
+  "headline@bfc48b08": "免费 → 每月 5,000 次自动补全 + 有限的智能体使用（仅 Auto 模型，普通队列）",
+  "description@cea7afe9": "ByteDance 推出的基于 VS Code 的 AI IDE，提供聊天、智能体功能和自主开发模式 SOLO。免费方案也支持每月 5,000 次自动补全、有限的智能体用量，以及同时运行 2 个云端任务。2026 年 2 月改为基于 token 的四档方案后，免费版不能选择模型，只能使用 Auto 模式。",
+  "models@a457a40b": "Auto 模式",
+  "quota@c1963b61": "每月 5,000 次自动补全 + “有限”的每月用量（把 token 费用折算成美元扣除，数值未公开），同时运行 2 个云端任务",
+  "reset@6154acb5": "每月",
+  "watermark@5207bb2a": "不适用（代码生成）",
+  "commercialUse@3832d435": "不明（没有明确禁止）",
+  "signup@5ca6a33a": "邮箱、Google 或 GitHub 账号",
+  "korea@9614672b": "可用",
+  "notes@4f6d127f": "免费请求走普通（Standard）队列，高峰时段需要等待。不能自选模型（仅 Auto 模式）。按官方文档，TraeCode SOLO 模式为付费方案专用（免费版不含）。中国版（trae.cn）单独运营，以国产模型为主，据报告采用每日签到积分（200→150）的方式（V2EX，2026-09）。社区对其数据收集和隐私政策有所担忧",
+  "howTo@9bedc010": "在 trae.ai 下载 IDE",
+  "howTo@fcbc03b9": "注册账号后导入 VS Code 设置",
+  "howTo@32fd15bf": "在聊天/Builder 模式下达任务（SOLO 模式为付费方案专用）",
+  "tags@56772507": "AI 编辑器",
+  "tags@5dbb598f": "每月刷新",
+  "tags@e10b8589": "自动补全",
+  "tags@e1cef8bc": "需排队",
+  "tags@f722286b": "需要登录",
+  "source@169bf8e1": "有没有可能，AI 始于 token，也止于 token（信任）（V2EX，Trae 签到积分体验）"
+}

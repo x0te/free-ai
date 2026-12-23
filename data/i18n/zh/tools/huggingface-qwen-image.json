@@ -1,0 +1,19 @@
+{
+  "platform@077c5e23": "Hugging Face Spaces（Qwen-Image 2.1 演示）",
+  "headline@2bc3d618": "Qwen-Image 2.1 → 在 Hugging Face 官方演示中免登录免费使用",
+  "description@54ca564c": "阿里巴巴 Qwen 团队于 2026 年 9 月 20 日以开放权重发布的 Qwen-Image 2.1，可以在 Hugging Face 官方演示页面直接试用。没有账号也能测试提示词，登录后 GPU 使用时间会增加。",
+  "quota@a167d7ae": "免费（没有公布固定额度，繁忙时排队）。受 Hugging Face ZeroGPU 每日 GPU 时间限制，未登录时最少（据报告）",
+  "reset@4b03de70": "每日（ZeroGPU 配额，据报告）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@1ca935b6": "不可以（Qwen Research License，仅供研究和评估。商用需另行获得许可）",
+  "signup@53c1924f": "无需登录（登录 Hugging Face 账号可增加额度）",
+  "korea@9614672b": "可用",
+  "notes@9bba7b2a": "通过 ModelScope API-Inference 每天也能免费调用约 250 次，但需要阿里云实名认证账号。如果有 16~24GB 显存的 GPU，可以在本地运行。",
+  "howTo@6c8c6b9c": "打开 huggingface.co/spaces/Qwen/Qwen-Image-2.1",
+  "howTo@f127c863": "输入提示词和选项（比例等）并生成（有队列时需等待）",
+  "howTo@37c9d122": "保存生成的图像（非商业、研究用途）",
+  "tags@18d8b9e7": "无需登录",
+  "tags@5b29fcb2": "开放权重",
+  "tags@4af0e691": "非商用",
+  "tags@f6f0b0ec": "新模型"
+}

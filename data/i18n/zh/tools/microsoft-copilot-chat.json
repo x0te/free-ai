@@ -1,0 +1,21 @@
+{
+  "headline@a19c956a": "Microsoft Copilot 免费版：对话、Bing 搜索、图像生成（免费版不含 Deep Research 和 AI 播客）",
+  "description@3f85213e": "Microsoft 的免费 AI 助手，可在网页、Windows、Edge 和手机上使用。基于 GPT-5 的 Smart 模式会按问题难度在快速回答与深度推理（Think Deeper）之间切换，并免费支持 Bing 网页搜索（附来源链接）、图像生成和语音对话。2026 年 8 月 18 日，消费者版 Copilot 与 Microsoft 365 Copilot 应用合并，免费的 Deep Research、AI 播客、群聊、Copilot Labs 和 Mico 角色随之结束，后续的深度研究功能（Researcher）改为付费 Microsoft 365 Premium 专用。",
+  "models@bd5b6ff3": "GPT-5 系列（Smart 模式）",
+  "quota@11915425": "官方未公布数值（“标准用量”，繁忙时受限）。对话、网页回答、图像生成、语音免费。付费版（Microsoft 365 Personal/Family/Premium）在繁忙时优先处理，并增加 Researcher 等功能",
+  "reset@c61bb292": "不明（按容量动态调整的额度）",
+  "watermark@acb4a24f": "无（文字输出）",
+  "commercialUse@8616d947": "不明（需查看 Microsoft 服务条款）",
+  "signup@9504297d": "需要登录 Microsoft 账号（2026-12-23 未登录时只显示登录提示页面）",
+  "korea@4c16e314": "可用（支持韩语）",
+  "notes@3e3705c2": "2026-08-18 免费的 Deep Research、AI 播客、群聊、Copilot Labs、Mico 结束（原有研究报告可在聊天记录中查看）。合并后的应用于 8 月中旬在手机和网页、9 月中旬在 Windows 和 Mac 推出，支持切换个人和公司账号。据报告，每次对话最多可上传 20 个文件，每个文件 50MB（2025 年数据）。Word、Excel 等 Office 应用内的 Copilot 需付费。",
+  "howTo@35ca7e31": "在 copilot.microsoft.com 或 Copilot 应用中用 Microsoft 账号登录",
+  "howTo@45d5bbeb": "输入问题，或要求生成图像",
+  "howTo@6e138412": "复杂的问题请选择 Smart/Think Deeper 模式",
+  "tags@f722286b": "需要登录",
+  "tags@2444d1ed": "网页搜索",
+  "tags@1efa0404": "额度未公开",
+  "tags@78e87a77": "支持韩语",
+  "source@cdbfcd3c": "Copilot 个人版价格方案",
+  "source@63e1a10a": "Microsoft Copilot - Wikipedia（2026 年 8 月宣布消费者版与 M365 Copilot 合并）"
+}

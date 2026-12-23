@@ -1,0 +1,21 @@
+{
+  "headline@e6cbcaa4": "免费账号 → 每月 1 万积分（1 字 = 1 积分）≈ 约 10 分钟语音，Eleven v4 也可免费使用（支持韩语）",
+  "description@46e2220b": "使用最广泛的 AI 语音平台，免费方案也能使用情感表现丰富的 Eleven v3 模型。除 TTS 外，一个账号还能体验语音转文字、音效、声音设计（用提示词创造声音）和 Studio 项目。Eleven v3（70 多种语言）和 Multilingual v2 都支持韩语。",
+  "quota@939567e0": "每月 10,000 积分（TTS 1 字 = 1 积分 → 约 10 分钟）。3 个 Studio 项目，可用基础语音库。2026-09-28 发布的 Eleven v4 用免费账号也能生成（官方博客“Create a free account to start generating with Eleven v4”）",
+  "reset@10e06f46": "每月（以结算周期为准，免费方案不结转）",
+  "watermark@9aeef228": "无可见/可听水印（但需注明出处 ElevenLabs）",
+  "commercialUse@12881eb7": "不可以 — 免费方案没有商业许可，且必须注明出处（ElevenLabs）",
+  "signup@b67a530a": "邮箱或 Google 账号",
+  "korea@6986342c": "可用（Eleven v4、v3 均支持包括韩语在内的多语言，v4 为 90 多种语言）",
+  "notes@82260b99": "即时/专业声音克隆从付费方案起。音质 128kbps/44.1kHz。每次请求的最大字数：Eleven v4 10,000 字，Eleven v3 5,000 字。API 也从同一份每月积分中扣除。v4 发布纪念积分奖励（v4 用量最多 2 倍不扣除，到 10/12 为 3 倍积分）仅限 Creator 及以上付费方案。",
+  "howTo@605167df": "在 elevenlabs.io 免费注册（可用 Google 账号）",
+  "howTo@3344c879": "在左侧菜单选择 Text to Speech，模型设为 Eleven v4（或 v3）",
+  "howTo@dbd15898": "输入韩语脚本 → 选择语音 → 生成后下载 MP3",
+  "tags@5dbb598f": "每月刷新",
+  "tags@78e87a77": "支持韩语",
+  "tags@f722286b": "需要登录",
+  "tags@4af0e691": "非商用",
+  "tags@57174d3d": "注明出处",
+  "source@6d3a5ab6": "现在 ElevenLabs 好像是第一了（DC Inside 创作者版）",
+  "source@defa4868": "ElevenLabs Models（Eleven v4 字数上限与支持语言）"
+}

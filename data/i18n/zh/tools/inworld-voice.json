@@ -1,0 +1,19 @@
+{
+  "headline@8bc65c84": "免费 On-Demand 账号 → 语音合成最长 70 分钟 + 5 个自定义语音，可商用",
+  "description@22d45390": "可指定情感和语气的实时语音合成服务。免费账号包含最长 70 分钟的语音合成，也可试用声音克隆和声音设计。支持包括韩语在内的多种语言。",
+  "quota@07fd4b24": "On-Demand 账号包含最长 70 分钟语音合成，最多 5 个自定义语音",
+  "reset@8532bba8": "不明（官方文档没有说明是否每月补充）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@9c09e21b": "可以（On-Demand 方案包含商业许可）",
+  "signup@a733ec53": "Inworld 账号",
+  "korea@a5b9ea3c": "网站在韩国可以打开（注册步骤未核实）",
+  "notes@cd6e730d": "超出包含的用量后按使用量计费。免费账号的并发生成等上限可能更低。部分高级语言模型需要绑卡。",
+  "howTo@7e418aaf": "注册 inworld.ai。",
+  "howTo@4ce23c01": "在 TTS Playground 中选择语音和语言。",
+  "howTo@08af2043": "输入文字制作语音并保存。",
+  "tags@3a17b2f2": "声音克隆",
+  "tags@78e87a77": "支持韩语",
+  "tags@d7998a8a": "可商用",
+  "source@705e3bd2": "Inworld 价格方案（官方）",
+  "source@7ee48601": "Inworld 计费文档（官方）"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@85056008": "VOICEVOX：免费日语 TTS 和歌声合成电脑软件 — 生成不限量，标注“VOICEVOX:角色名”即可商用",
+  "description@6aebffad": "因日本 YouTube、niconico 上的“ずんだもん”解说视频而出名的免费开源语音合成软件。安装在电脑上离线使用，因此没有生成量限制，可细致调整语调，也能用哼唱和歌唱功能制作歌曲。还公开了供其他应用调用的引擎（含 Docker）和核心库。",
+  "models@d8dea366": "VOICEVOX 0.25.2（ずんだもん、四国めたん 等角色语音）",
+  "quota@8653c23c": "不限量（本地安装）",
+  "reset@98a1bf67": "不限量",
+  "watermark@d9295b9e": "无（但有署名义务）",
+  "commercialUse@35a057df": "可以（有条件）— 个人标注“VOICEVOX:角色名”即可用于商业和非商业用途。各角色规约不同，部分角色在企业参与时需事先确认，部分（No.7 等）仅限非商业",
+  "signup@596d88e9": "无需登录",
+  "korea@c805b890": "可用（但仅支持日语文字 — 没有韩语语音）",
+  "notes@2a240f5a": "支持 Windows / macOS / Linux，Version 0.25.2。也提供没有角色的“VOICEVOX Nemo”语音。",
+  "howTo@0e57cdd6": "在 voicevox.hiroshiba.jp 下载适合系统的安装文件",
+  "howTo@4787418f": "选择角色 → 输入日语文字，调整语调和语速",
+  "howTo@0f81c80d": "导出为 WAV → 使用时标注“VOICEVOX:角色名”",
+  "tags@98a1bf67": "不限量",
+  "tags@18d8b9e7": "无需登录",
+  "tags@15a0c464": "开源",
+  "tags@aa5ef29c": "安装版",
+  "tags@0cef5a96": "注明出处可商用",
+  "source@5695a2b2": "窓の杜 — VOICEVOX 音声ライブラリ利用規約 相关报道"
+}

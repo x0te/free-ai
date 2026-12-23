@@ -1,0 +1,19 @@
+{
+  "headline@7d68a1cc": "Dzine 免费：注册一次性送 100 积分 → Seedance Pro Fast 5 秒约 6 个，或 Kling 2.5 Turbo 5 秒 3 个，或 Veo 3.1 Fast 5 秒 1 个",
+  "description@e71c03fd": "Dzine 是集图像编辑和生成，以及 Kling、Seedance、Veo、Hailuo、Wan 等视频模型于一处的工作室。以前每天重置 32 积分，现在改为向新的免费注册者一次性赠送 100 积分（12 个月有效）。各模型单价已公开，便于计算免费积分能做几个。",
+  "quota@723cd8fd": "注册一次性送 100 积分（12 个月有效）。5 秒的官方单价：Seedance Pro Fast 720p 15（→约 6 个），Kling 2.5 Turbo STD 720p 30（→3 个），Hailuo 2.3 768p 56（→1 个），Wan 2.6 720p 70（→1 个），Kling 2.6 1080p 85（→1 个），Veo 3.1 Fast 720p 100（→1 个），Seedance 2.0 720p 220（不可用）",
+  "reset@f8a2640b": "注册时一次（以前每天重置 32 积分已取消）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@58492f52": "用邮箱/Google 账号注册",
+  "korea@0cfa4a15": "可用（但官方说明可能按地区和使用情况调整免费体验范围）",
+  "notes@dead9e20": "官方没有写明免费账号是否可用所有视频模型（上述数量按单价计算）。免费和 Beginner 不能额外购买积分。推荐奖励积分另计。",
+  "howTo@3de34852": "注册 dzine.ai（发放 100 积分）",
+  "howTo@6345e691": "在 Video 菜单中选择模型（Seedance Pro Fast、Kling 2.5 Turbo 等）和分辨率",
+  "howTo@5d44ccea": "生成 5 秒片段 — 以便宜的 720p 模型为主可以做更多",
+  "tags@1f6871f8": "注册奖励",
+  "tags@ede25838": "一次性",
+  "tags@f722286b": "需要登录",
+  "tags@adf47889": "多模型",
+  "source@1d6f4639": "Dzine Pricing（Free Credits：新用户 100 积分，取消每日重置 32 / 各模型积分）"
+}

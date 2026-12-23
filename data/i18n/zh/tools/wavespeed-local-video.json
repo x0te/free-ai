@@ -1,0 +1,22 @@
+{
+  "platform@833ff280": "WaveSpeed 本地视频生成器",
+  "headline@fede2a8c": "无需登录、不限量 → 用自己电脑的显卡制作 2~5 秒视频（最大 832×480，无声音）",
+  "description@7ab8bd37": "在浏览器中用自己电脑的显卡制作视频的工具。不使用服务器，因此没有次数限制，并说明提示词和视频不会离开设备。但需要约 8GB 显存和最新版 Chrome 或 Edge。",
+  "models@0babe0c6": "模型名称未公开（约 5.7GB 的本地模型）",
+  "quota@1c354e2a": "不限量（在自己的电脑上运行）",
+  "reset@98a1bf67": "不限量",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d27e7347": "不明",
+  "signup@596d88e9": "无需登录",
+  "korea@49d32877": "可用（网站在韩国可打开，并在设备上运行）",
+  "notes@55d32557": "首次需下载约 5.7GB。速度因显卡而异。额度依据官方说明，我们没有实际制作视频。与在服务器上运行的 WaveSpeedAI 积分方式无关。",
+  "howTo@1e25a63b": "在显存 8GB 以上的电脑上用 Chrome 或 Edge 打开。",
+  "howTo@135aea0a": "描述场景，先用 Quick 尺寸测试。",
+  "howTo@cfd3405b": "把满意的结果下载为 MP4。",
+  "tags@18d8b9e7": "无需登录",
+  "tags@98a1bf67": "不限量",
+  "tags@8103e666": "无水印",
+  "tags@15fb0349": "隐私",
+  "tags@6240b02a": "仅限桌面",
+  "source@221f3757": "WaveSpeed Unlimited AI Video Generator（官方）"
+}

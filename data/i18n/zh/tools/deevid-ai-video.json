@@ -1,0 +1,20 @@
+{
+  "headline@51eb6c1c": "DeeVid AI：注册一次性送 20 积分 → 约 4 个基础模型视频（官方说明，有水印）",
+  "description@3c32ef8b": "用图片或文字制作视频，并支持模板、AI 虚拟形象和音乐生成的 AI 视频网站。Veo 3.1、Sora 2、Kling、Hailuo、Wan 等多种模型共用一种积分。新注册者一次性获赠 20 积分，官方 FAQ 说明约可做 4 个视频。",
+  "models@fe926715": "DeeVid 基础模型",
+  "quota@df27cd64": "注册一次性送 20 积分（官方 FAQ：“approximately 4 videos”）。付费 Lite 标注 200 积分 ≈ 40 个视频，因此每个基础视频约 5 积分。Veo 3.1、Sora 2 等高级模型扣除更多，各模型扣除表未公开",
+  "reset@6cb80b53": "注册时一次",
+  "watermark@9b99d96b": "有可见水印（官方 FAQ：免费用户生成的视频带水印）",
+  "commercialUse@2fc78b5b": "不明（FAQ 称 AI 生成视频可商用，但付费方案福利中另行标注“Full Commercial Use”）",
+  "signup@31db3bd8": "注册账号",
+  "korea@d27e7347": "不明",
+  "notes@0cfbaedf": "付费版 Lite 每月 200 积分（按年付费 $120）起，720p 输出。网页、iOS、Android 应用可用同一账号。",
+  "howTo@9a97ce5f": "打开 deevid.ai 并注册（发放 20 积分）",
+  "howTo@bdca9f84": "在 AI Video Generator 中上传图片或输入提示词，选择基础模型",
+  "howTo@6fcb965f": "下载生成的视频（含水印）",
+  "tags@becc78b7": "注册时一次",
+  "tags@1f20153a": "有水印",
+  "tags@adf47889": "多模型",
+  "tags@caada8b3": "积分较少",
+  "tags@f722286b": "需要登录"
+}

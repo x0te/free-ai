@@ -1,0 +1,21 @@
+{
+  "headline@9df16c2f": "KakaoTalk 里的 ChatGPT：免费对话，图像每天约 5~6 张（据报告）",
+  "description@368ea804": "OpenAI 与 Kakao 合作的服务，可直接在 KakaoTalk 聊天标签页使用 ChatGPT（须年满 14 岁）。与 KakaoMap、预订等功能联动，可免费开始聊天。面向青年的 Plus 2 个月免费活动因说明页面已消失，本站已移除。",
+  "models@d7948a73": "ChatGPT（以所关联 OpenAI 账号的方案为准）",
+  "quota@bcbf16ee": "额度与 ChatGPT 免费方案相近，图像生成和重新生成每天约 5~6 张（IT东亚用免费账号测试）",
+  "reset@8470f740": "每日（图像）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@ae6651a1": "遵循 OpenAI 条款",
+  "signup@0cf982bf": "KakaoTalk + 关联 ChatGPT 账号（年满 14 岁）",
+  "korea@9614672b": "可用",
+  "notes@cc5288a2": "据报告，图像额度用完后次日重置。转为付费会跳转到 OpenAI 的方案页。面向 19~34 岁的 Plus 2 个月免费活动页面截至 2026-12-23 为 404，未找到结束公告。",
+  "howTo@ccb01eb1": "在 KakaoTalk 聊天标签页进入“ChatGPT”，关联 ChatGPT 账号。",
+  "howTo@2a780469": "在聊天框输入问题，或要求生成图像。",
+  "tags@19c74ed2": "韩国服务",
+  "tags@bff20dc3": "活动",
+  "tags@bc983da7": "青年",
+  "tags@bc7a582e": "无需支付方式",
+  "source@7f07c133": "Kakao 版 ChatGPT 帮助文档（官方）",
+  "source@1ab80a4d": "[信息] Kakao ChatGPT Plus 免费活动（DC Inside AI 应用版）",
+  "source@17053854": "[AI 体验] 内置 ChatGPT 的 KakaoTalk，图像重新生成功能什么样（IT东亚）"
+}

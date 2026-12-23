@@ -1,0 +1,20 @@
+{
+  "headline@cc6744f0": "SeaArt 免费：每天 130 体力（约 21 张），用社区模型生成",
+  "description@0f935db4": "汇集数千个社区模型、LoRA、ComfyUI 工作流和“AI 应用”的大型生成平台。体力每天补满，还有任务奖励，适合长期免费使用。也有基于 Nano Banana 2/Pro、GPT Image 2 的 AI 应用。",
+  "models@24357c52": "SD、Flux 系列社区模型、LoRA",
+  "quota@04b2de36": "Basic（免费）用户每天 130 体力。按官方价格页面约可做 21 张图像，完成任务（Task Center）还可获得奖励积分",
+  "reset@6b1cfdef": "每日",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@585112b1": "邮箱/Google/Discord 账号",
+  "korea@9614672b": "可用",
+  "notes@4bed56a2": "生成时先用体力，不足时用积分。免费版为标准质量、标准速度（图像约 1 分钟，视频约 3 分钟）、约可同时进行 2 个任务。高质量模式、高速通道、私有生成、不限量生成、完整模型库为 SVIP 专用。官方指南文档中的“150 体力”是旧数值。免费体力能否用于基于 Nano Banana 的 AI 应用，未能确认。",
+  "howTo@e52995b5": "注册 seaart.ai",
+  "howTo@6a6db030": "在 Create 中选择模型/LoRA 后生成（扣除体力）",
+  "howTo@ce3132dd": "通过 Task Center 任务获得额外积分",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@d04728b6": "社区模型",
+  "source@f45718f0": "SeaArt 指南",
+  "source@acd083b5": "SeaArt Mall（价格/福利页面）"
+}
