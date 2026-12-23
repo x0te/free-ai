@@ -1,0 +1,19 @@
+{
+  "headline@998a41ce": "TTS de código abierto gratis: 5000 caracteres al día sin registro / 10.000 al mes con registro + 15.000 una sola vez (máximo 500 por generación)",
+  "description@6f71e134": "Sitio para usar en el navegador modelos de síntesis de voz de código abierto como Kokoro, Piper, VITS y MeloTTS. Sin registrarte puedes generar hasta cierto número de caracteres al día; al registrarte recibes caracteres gratis cada mes y otros de bonificación que no caducan. Los modelos estándar y premium y la clonación de voz requieren paquetes de caracteres de pago.",
+  "quota@9bfefa39": "Sin registro: 5000 caracteres al día (se reinicia a medianoche UTC; otra página indica 10 usos al día). Con registro: 10.000 caracteres al mes + 15.000 de bonificación sin caducidad (una vez al registrarse). Los modelos gratuitos descuentan 1:1, con un máximo de 500 caracteres por generación",
+  "reset@3c3d661b": "Diaria (sin registro) / mensual (con registro) + bonificación una vez al registrarse",
+  "watermark@67ca934e": "No (no se menciona ninguna marca de agua en el audio)",
+  "commercialUse@ca2df083": "Sin confirmar: la página de precios limita los resultados gratuitos al uso personal y no comercial, mientras que la de herramientas gratuitas dice que se permite el uso comercial porque los modelos son MIT/Apache. Consulta los términos antes de un uso comercial",
+  "signup@a459fd29": "No hace falta iniciar sesión (límite sin registro) / registro con correo (límite mensual)",
+  "korea@84d705e8": "Sí (interfaz en coreano; no se ha comprobado si hay voces en coreano)",
+  "notes@90e4f182": "Los modelos estándar gastan el doble de caracteres (×2) y los premium, ×4. La clonación de voz (Chatterbox, etc.) parece ser sobre todo de pago. Paquetes de caracteres: $5 por 100.000.",
+  "howTo@b91c274d": "Entra en tts.ai/tools/free-tts.",
+  "howTo@a6357080": "Escribe el texto y elige un modelo gratuito, como Kokoro, y una voz.",
+  "howTo@a35b6176": "Genera y descarga el audio. Para usarlo más, regístrate con tu correo.",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@a11690c2": "Modelos de código abierto",
+  "source@ee83b157": "Precios de TTS.ai (oficial)",
+  "source@aa69663b": "Herramienta TTS gratuita de TTS.ai (oficial)"
+}

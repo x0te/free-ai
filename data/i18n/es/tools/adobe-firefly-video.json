@@ -1,0 +1,20 @@
+{
+  "headline@07c0d197": "Adobe Firefly gratis: generaciones diarias (número no publicado) de videos cortos con Luma Ray3.14 — Veo 3.1, Kling 3.0 y Runway requieren créditos de pago",
+  "description@7924b123": "Firefly reúne en un mismo espacio de trabajo los modelos de Adobe y los de socios como Google Veo, Kling, Runway y Luma. Desde el 20 de agosto de 2026 permite «generaciones diarias gratuitas» de imagen, video y audio incluso sin plan, y la página oficial de precios cita como modelos gratuitos Nano Banana (imagen) y Luma Ray3.14 (video). No publica cuántas son al día.",
+  "quota@59656c53": "Límite diario de generaciones gratuitas (cifra no publicada); en video, indica que se puede usar Luma Ray3.14",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@ea99a43d": "Sin confirmar (los resultados de Firefly llevan metadatos Content Credentials)",
+  "commercialUse@98308d20": "Sin confirmar (Adobe solo presenta como seguros para uso comercial los resultados de sus propios modelos Firefly)",
+  "signup@f1c9c618": "Adobe ID (cuenta gratuita)",
+  "korea@70acd91c": "Sí (con página en coreano)",
+  "notes@0d50be84": "Solo de pago (con créditos): Veo 3.1 / Veo 3.1 Fast, Kling 3.0, Runway Gen-4.5, Firefly Video, etc. Standard ($9.99 al mes) da 2000 créditos = unos 40 videos de 5 segundos. La oferta de «generación ilimitada» de los planes de pago no se aplica a cuentas gratuitas.",
+  "howTo@bf4746f6": "Entra en firefly.adobe.com → inicia sesión con una cuenta gratuita de Adobe",
+  "howTo@246d83cb": "En Video > Generate Video, elige el modelo Luma Ray3.14",
+  "howTo@10902c5b": "Genera con un prompt o una imagen (si agotas el límite diario, se recarga al día siguiente)",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@2eaa6691": "Nuevo nivel gratuito",
+  "source@f3c9c297": "Planes de Adobe Firefly (Not ready to buy a plan? … free daily generations … Nano Banana and Luma Ray3.14)",
+  "source@e35415fc": "Adobe Firefly AI Video Generator (modelos asociados: Veo 3.1 Fast, Ray3.14, Runway Gen-4.5, Kling 3.0)"
+}

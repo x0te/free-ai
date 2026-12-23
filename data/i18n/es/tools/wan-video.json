@@ -1,0 +1,22 @@
+{
+  "platform@a60b1ccb": "Wan (sitio oficial)",
+  "headline@5c0bc65a": "Sitio oficial de Wan gratis: créditos por check-in diario (50/día según informes) → unos 5 videos cortos al día con Wan 3.0, con marca de agua",
+  "description@19ae6fcd": "Forma de usar directamente en su sitio global oficial Wan 3.0, el modelo de generación de video de Alibaba (lanzado oficialmente el 24 de agosto). Además de texto e imágenes, admite documentos y páginas web como referencia, y también permite modificar o ampliar videos existentes. La cuenta gratuita recibe créditos con el check-in diario; 1080p, los videos largos de 10-30 segundos y quitar la marca de agua son de pago.",
+  "quota@3b4992ea": "Créditos gratis con el check-in diario (Check In). Según Kapwing (1/9), 50 al registrarse + 50 créditos/día por check-in y 10 créditos por video → unos 5 al día. La tabla oficial indica Pro 300 créditos = hasta 60 videos (unos 5 créditos cada uno), así que el gasto puede variar según los ajustes. 1 envío simultáneo de video y 1 de imagen",
+  "reset@8f1080c4": "Diaria (check-in)",
+  "watermark@92e4bc8a": "Marca de agua visible (descargar sin ella es de pago)",
+  "commercialUse@867a67cd": "Sin confirmar (hay que consultar los términos)",
+  "signup@32b1534a": "Hay que registrarse (versión internacional, create.wan.video)",
+  "korea@1ae38298": "Parece que sí (web internacional. La app no está disponible en algunas regiones, por lo que remiten a la web móvil. La versión china, 通义万相, es aparte)",
+  "notes@7062da8e": "Gratis solo hay 6 estilos de imagen; 1080p y los videos largos de 10-30 segundos son de pago (Pro, $10 al mes; desde $5/mes con pago anual). Según informes, dan créditos extra por publicar y valorar resultados. En las tareas con video de entrada, la suma de entrada + salida es de 30 segundos como máximo. Para los modelos Wan de pesos abiertos, consulta la ficha de Hugging Face.",
+  "howTo@d1c4f4f9": "Entra en create.wan.video y regístrate",
+  "howTo@e49f0f4c": "Tras iniciar sesión, recibe créditos gratis cada día con el botón Check In",
+  "howTo@15c21969": "En Generate, crea videos cortos con texto/imagen (gratis, con marca de agua)",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@660ceb47": "Check-in diario",
+  "tags@1f20153a": "Marca de agua",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@f6f0b0ec": "Modelo nuevo",
+  "source@3759747f": "Wan AI Pricing (Free: Daily check-in to earn free credits / quitar la marca de agua, 1080p y 10-30 segundos son de pago)",
+  "source@678fb3fd": "How to Use Wan 3.0: Alibaba's AI Video Generator (Kapwing) — 50 al registrarse, 50 créditos por check-in, 10 créditos por video"
+}

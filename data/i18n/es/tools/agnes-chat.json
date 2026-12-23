@@ -1,0 +1,15 @@
+{
+  "headline@0914277c": "API gratuita de Agnes AI: llamadas gratis al modelo de texto Agnes 3.0 Flash (Free API oficial, límite no publicado)",
+  "description@96f6d1d5": "Servicio con el que Agnes AI abre gratis por API sus modelos de texto, imagen y video. El de texto es Agnes 3.0 Flash, pensado para conectarlo a agentes de programación o scripts de automatización.",
+  "quota@d54e4f71": "Se ofrece como Free API oficial (la página pública no indica el límite; según la prensa, unas 20-30 llamadas por minuto)",
+  "reset@6b431acc": "Sin confirmar (límite no publicado)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@867a67cd": "Sin confirmar (hay que consultar los términos)",
+  "signup@94e447d7": "Registro con correo u otra opción y clave de API, sin tarjeta (según la prensa)",
+  "korea@da671b4c": "Sin confirmar (no hay noticias de restricciones de acceso)",
+  "notes@9fe3a4f4": "El 2026-12-23 vimos en la portada oficial el menú Free API, que reúne los modelos de texto, imagen y video. El límite y los términos solo se ven al iniciar sesión, así que no los hemos comprobado. Es una API para desarrolladores, sin interfaz de chat.",
+  "howTo@f742607a": "Regístrate en platform.agnes-ai.com y crea una clave de API",
+  "howTo@bd020885": "Comprueba en la consola los modelos gratuitos y sus límites y llámalos por API",
+  "tags@c70ebcad": "Sin tarjeta",
+  "tags@f722286b": "Requiere iniciar sesión"
+}

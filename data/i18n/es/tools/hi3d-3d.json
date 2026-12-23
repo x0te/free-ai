@@ -1,0 +1,21 @@
+{
+  "platform@11e42d57": "Hi3D (antes Hitem3D)",
+  "headline@ff94613d": "100 créditos de por vida al registrarte → para probar unas 3 generaciones 3D, pero sin descargar el modelo (solo 5 envíos a impresora al mes)",
+  "description@866907f3": "Servicio de imagen a 3D de Hi3D, antes llamado Hitem3D, con sus propios modelos Hi3D v3.0 y v2.1. Conserva bien las aristas y los detalles finos, por lo que destaca en figuras y modelos para impresión 3D. Los planes de pago exportan a FBX, GLB, OBJ, STL y USDZ, pero según la tabla de precios oficial la cuenta gratuita no puede descargar: sirve para valorar la calidad y probar el envío a impresora.",
+  "quota@844631e1": "100 créditos de por vida (una sola entrega), hasta 10 assets generados gratis y 7 guardados. Según reseñas, una generación en modo Fast con textura cuesta unos 30 créditos (el modo Pro, cerca del doble, x2). La tabla de precios oficial indica que gratis no se pueden descargar modelos (Download limit: Not available); solo hay 5 envíos al mes a un slicer compatible con «Send to printer»",
+  "reset@8c825fea": "Una vez al registrarse (se pueden ganar más con invitaciones, tareas en la app y eventos)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@8b6d2422": "Los modelos gratuitos son públicos (CC BY 4.0) y exigen atribución. La privacidad y los derechos comerciales exclusivos son de pago",
+  "signup@99941d7a": "Hace falta crear una cuenta (sin tarjeta)",
+  "korea@9614672b": "Sí",
+  "notes@7f17a6fe": "3 reintentos gratuitos por tarea, 1 tarea simultánea, canal estándar. Algunas funciones, como Text to Image e Image to 3D, figuran como prueba («Trial some features»). Por cada persona nueva que se registre con tu enlace ganas 10 créditos (máximo 50 al día, según un aviso oficial en X de 2025-12). Hi3D v3.0 salió en 2026-08 (la promo gratuita de 48 horas por el lanzamiento ya terminó). No está confirmado que v3.0 se pueda usar con créditos gratuitos. Los planes de pago dan entre 1000 y 8000 créditos al mes",
+  "howTo@c57b9d26": "Regístrate en hi3d.ai con «Try for free».",
+  "howTo@108df000": "Sube una imagen en Image to 3D y elige el modo y si quieres textura.",
+  "howTo@750e52fa": "Revisa el resultado en la web o envíalo con «Send to printer» a un slicer compatible, como Bambu Studio u OrcaSlicer (descargar el archivo requiere un plan de pago).",
+  "tags@becc78b7": "Una vez al registrarse",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@dfda6373": "Imagen a 3D",
+  "tags@6ca6b935": "Impresión 3D",
+  "tags@36780f44": "Descarga de pago",
+  "source@aadb4490": "Hi3D Pricing (oficial)"
+}

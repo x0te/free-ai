@@ -1,0 +1,21 @@
+{
+  "headline@1a5b26bb": "Tensor.Art gratis: créditos diarios (50 al día según informes) para crear imágenes con modelos y LoRA de la comunidad de SD y FLUX (con marca de agua, según informes)",
+  "description@f3e08715": "Sitio de generación de imágenes donde, como en Civitai o SeaArt, eliges modelos y LoRA de Stable Diffusion y FLUX subidos por los usuarios y los ejecutas en línea. La cuenta gratuita también recibe créditos diarios para usar los modelos de la comunidad. El gasto depende del modelo, la resolución y los pasos.",
+  "models@ed3789b1": "Modelos y LoRA de la comunidad de las familias SD 1.5 · SDXL · FLUX (más de 10.000)",
+  "quota@8582a1ed": "Créditos gratuitos diarios (la mayoría de reseñas habla de 50 al día y alguna de 100; sin cifra oficial confirmada). El gasto por imagen depende del modelo, la resolución y el número de pasos",
+  "reset@49979ba7": "Diaria (según informes, cada 24 horas)",
+  "watermark@cf0a7c3d": "Marca de agua visible (según informes)",
+  "commercialUse@f9d64b14": "Según la licencia de cada modelo (según informes; no depende de la plataforma, sino del modelo)",
+  "signup@99941d7a": "Hace falta crear una cuenta (sin tarjeta)",
+  "korea@729f3f51": "Sin confirmar (no se mencionan restricciones regionales)",
+  "notes@d3b3513a": "Según informes: resolución gratuita máxima de 1536×1024, 1-2 tareas simultáneas y conservación de imágenes durante 14 días. Hay quejas frecuentes de saturación en horas punta. Pro, desde unos $9.90 al mes, da 300 créditos al día (según informes). No pudimos comprobar el sitio oficial directamente porque bloquea bots (Cloudflare).",
+  "howTo@3296fbfc": "Regístrate en tensor.art.",
+  "howTo@96d3e4b4": "Elige un checkpoint o LoRA en la lista de modelos y pulsa «Run».",
+  "howTo@7b60b4de": "Con menos resolución y menos pasos, los créditos diarios dan para más imágenes.",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@d04728b6": "Modelos de la comunidad",
+  "tags@1f20153a": "Marca de agua",
+  "source@191abbba": "Tensor.Art Review 2026 (aisotools — créditos gratis renovados a diario, uso comercial según la licencia del modelo)",
+  "source@24999eed": "Tensor Art (Tools for Humans — 50 créditos gratis al día, reinicio cada 24 horas, marca de agua en lo gratuito, máximo 1536×1024)"
+}

@@ -1,0 +1,22 @@
+{
+  "headline@38f54825": "Dejará de ser un producto independiente (sin fecha): por ahora mantiene 350 créditos gratis al mes por sitio de Jira",
+  "description@80bda8fd": "Agente de programación con IA de Atlassian para la terminal, la extensión de VS Code y la revisión de código. Atlassian ha anunciado que retirará el producto independiente y pasará sus funciones a la suscripción de Jira. Avisará de la fecha con al menos 60 días de antelación y, hasta entonces, se puede usar como ahora.",
+  "models@f8c1f5d4": "Sin confirmar (Atlassian elige el modelo automáticamente)",
+  "quota@ab9703ac": "350 créditos al mes por usuario en cada sitio de Jira con Rovo Dev Free activado (estimación oficial: unas 2-8 revisiones de código o unas 1-10 tareas de CLI). Al agotarse, se detiene hasta el siguiente ciclo de facturación",
+  "reset@e131bc15": "Mensual (según el ciclo de facturación)",
+  "watermark@d58fa73a": "No",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@c05d8b7c": "Cuenta de Atlassian + ser miembro de un sitio de Jira con Rovo Dev Free activado",
+  "korea@aaa54200": "Parece que sí",
+  "notes@3919786f": "Aún no se ha anunciado la fecha de cierre. No hemos podido confirmar si habrá una parte gratuita tras pasar a Jira. Los 350 créditos gratuitos proceden de la información anterior, que esta vez no pudimos volver a comprobar.",
+  "howTo@4e149a24": "Únete con tu cuenta de Atlassian a un sitio de Jira que tenga Rovo Dev Free activado",
+  "howTo@cfc7a6dd": "Instala Rovo Dev CLI o la extensión de VS Code e inicia sesión",
+  "howTo@c7ec5009": "Consulta los créditos restantes en la pantalla de uso de Rovo Dev",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@0250bcd8": "Agente de programación",
+  "tags@c0614364": "Integración con Jira",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@7415c0c5": "FAQ sobre el fin de Rovo Dev (oficial)",
+  "source@17e50903": "Token limits and usage in Rovo Dev CLI (límites de la beta)",
+  "source@7f2fee6b": "Explicación de los 350 créditos gratuitos de Rovo Dev (issoh, en japonés)"
+}

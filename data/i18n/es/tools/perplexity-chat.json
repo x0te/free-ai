@@ -1,0 +1,21 @@
+{
+  "headline@24b2e5dd": "Perplexity gratis: búsqueda con IA y fuentes al iniciar sesión; pocas búsquedas avanzadas y Deep Research al día",
+  "description@f70452e0": "Buscador con IA que consulta la web y responde citando las fuentes. En la portada puedes escribir la pregunta, pero para ver la respuesta hay que iniciar sesión. La cuenta gratuita se limita al modelo básico, con un cupo diario de búsquedas avanzadas y Deep Research. También ofrece gratis Comet, su navegador con IA (Windows, macOS y móvil).",
+  "models@e95d0571": "Modelo de búsqueda básico (elegir modelo, desde Pro)",
+  "quota@c1f1a291": "Búsqueda básica prácticamente ilimitada; pocas búsquedas avanzadas (Pro) y Deep Research al día. El número exacto no se publica (se ve en la cuenta)",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@acb4a24f": "No (salida de texto)",
+  "commercialUse@4eab51b1": "Sin confirmar (hay que consultar los términos de Perplexity)",
+  "signup@0d6b65a4": "Cuenta de Google/Apple/correo (2026-12-23: sin sesión, la pregunta queda bloqueada con «Sign in to continue»)",
+  "korea@4c16e314": "Sí (disponible en coreano)",
+  "notes@0a305c48": "Elegir modelo, Labs (creación de documentos y apps) y un límite alto de Deep Research requieren Pro ($20) o superior. Las condiciones de la ventaja Pro gratuita con la operadora coreana SKT han cambiado varias veces; consulta los avisos de la operadora.",
+  "howTo@9f423eff": "Inicia sesión en perplexity.ai con Google, Apple o correo",
+  "howTo@8f06db55": "Escribe tu pregunta → comprueba el original en los enlaces de las fuentes",
+  "howTo@38343303": "Usa el modo Deep Research dentro del cupo diario",
+  "tags@4f7b5907": "Cita las fuentes",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@fd30093c": "Búsqueda con IA",
+  "source@9ca82657": "Cómo usar Perplexity: modos de búsqueda, fuentes y planes - Juni Appa Blog"
+}

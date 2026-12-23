@@ -1,0 +1,18 @@
+{
+  "headline@de778682": "Gemini 3.8 Flash TTS gratis solo con una cuenta de Google — más de 130 idiomas (incluido el coreano), diálogos de 2 personas, coste 0 (solo hay límite de solicitudes)",
+  "description@fb729920": "El playground de voz (Generate speech) de Google AI Studio permite usar gratis los modelos TTS más recientes de Gemini. Gemini 3.8 Flash TTS, lanzado el 23 de septiembre de 2026, admite indicaciones de tono línea por línea y sonidos como risas o suspiros, y genera de una vez diálogos de hasta 2 hablantes. También puedes llamarlo desde código con una clave de API del nivel gratuito.",
+  "quota@d43e68c3": "En el nivel gratuito, entrada y salida «gratis» con Gemini 3.8 Flash TTS / 3.8 Flash-Lite TTS / 3.1 Flash TTS Preview. Los límites de solicitudes por minuto y día solo se ven por proyecto en la consola de AI Studio (sin tabla pública); la comunidad informa de que el límite gratuito de TTS es muy bajo (p. ej., error «limit: 3» en 3.1 Flash TTS)",
+  "reset@ffbd2e17": "Diaria (límite de solicitudes al día) + límite por minuto",
+  "watermark@87bc6203": "Solo SynthID (marca de agua inaudible)",
+  "commercialUse@92685018": "Poco claro: la entrada y salida del nivel gratuito se usan para mejorar los productos de Google. Para servicios comerciales se recomienda el nivel de pago",
+  "signup@116943e5": "Cuenta de Google",
+  "korea@fbcf9a2c": "Sí (el coreano está en la lista de idiomas admitidos)",
+  "notes@2e1fb43f": "Gemini 2.5 Pro Preview TTS no está en el nivel gratuito. 3.8 Flash TTS admite hasta 8.192 tokens de entrada. 30 voces básicas + biblioteca ampliada (más de 2.000), diseño de voces y clonación (muestra de 30 segundos + consentimiento de voz); la clonación no está en algunas regiones (EEE, Reino Unido, India, etc.) y no se sabe qué incluye el nivel gratuito.",
+  "howTo@b2015b0e": "Entra en aistudio.google.com e inicia sesión con tu cuenta de Google",
+  "howTo@e5951a00": "En el menú izquierdo, elige Generate speech y el modelo Gemini 3.8 Flash TTS",
+  "howTo@f60b71b0": "Escribe las indicaciones de estilo y el guion en coreano (para diálogos, configura Speaker 1/2) → Run → descarga el audio",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@705ddf10": "Varios hablantes"
+}

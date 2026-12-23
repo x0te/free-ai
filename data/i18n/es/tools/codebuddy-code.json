@@ -1,0 +1,22 @@
+{
+  "platform@1957b12b": "WorkBuddy Code (antes CodeBuddy, versión internacional)",
+  "headline@ccf49ef4": "100 créditos gratis al mes + 25 al día por check-in (hasta 975 al mes con los bonos) + 250 al registrarte",
+  "description@009ceb25": "Versión internacional del IDE y la CLI de programación con IA de Tencent Cloud, que ha pasado de llamarse CodeBuddy a WorkBuddy Code. El producto y las cuentas son los mismos. El plan gratuito recibe 100 créditos al mes, y más si haces check-in en la app de escritorio.",
+  "quota@37faec97": "100 créditos al mes (no se acumulan) + 25 al día por check-in + bonos de 50, 50 y 100 créditos por 3, 7 y 14 días de check-in al mes + 250 créditos una vez al registrarse (válidos 14 días)",
+  "reset@4784eca8": "Mensual + check-in diario",
+  "watermark@5207bb2a": "No aplica (generación de código)",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@bdd3b2fc": "Crear una cuenta en codebuddy.ai",
+  "korea@dc7a408f": "Parece que sí (versión internacional; las versiones chinas de CodeBuddy y WorkBuddy son servicios aparte)",
+  "notes@54f60f00": "Los créditos de check-in se obtienen en la app de escritorio y solo valen durante ese mes. La documentación de precios dice que el plan gratuito no puede usar las familias GPT, Gemini y Grok, pero la columna gratuita de la pantalla de planes sí menciona GPT y Gemini: no coinciden. Si contratas un plan de pago, dejas de recibir los 100 créditos gratuitos mensuales.",
+  "howTo@443ffb5a": "Regístrate en codebuddy.ai para recibir 250 créditos e instala la app de escritorio.",
+  "howTo@61dc72e3": "Haz check-in cada día en Check-in Bonus, dentro del menú de perfil.",
+  "howTo@f4cc5435": "Consulta los créditos que te quedan en Plan & Credits.",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@bff20dc3": "Promo",
+  "tags@1f6871f8": "Bono de registro",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@fb196919": "CodeBuddy Docs — Pricing (condiciones de la promoción del plan Free)",
+  "source@3de95d14": "用免费 codebuddy 站起来蹬了款盯盘软件 (V2EX, experiencia con la versión china gratuita)"
+}

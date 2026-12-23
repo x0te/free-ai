@@ -1,0 +1,18 @@
+{
+  "headline@13404ea3": "MAI-Image-2.6-Flash → 5 imágenes al día sin iniciar sesión; con sesión, 15 generaciones rápidas al día + velocidad estándar después",
+  "description@5df54469": "Generador de imágenes gratuito de Microsoft. Usa automáticamente su propio modelo, MAI-Image-2.6-Flash, y funciona sin iniciar sesión. Con la sesión iniciada tienes hasta 15 generaciones rápidas al día y después continúa a la velocidad estándar, más lenta.",
+  "quota@15b6a493": "Sin iniciar sesión, hasta 5 imágenes al día. Con sesión, 15 generaciones rápidas al día y luego pasa automáticamente a velocidad estándar (Microsoft puede limitarlo a su criterio)",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@74888dd2": "Sin sesión, marca visible «Made with AI». Con sesión se puede desactivar en los ajustes",
+  "commercialUse@a2c4310a": "Según informes, los términos de Image Creator lo limitan en principio al uso personal y no comercial (por verificar)",
+  "signup@148f1a8d": "No hace falta iniciar sesión (subir y editar imágenes requiere una cuenta personal de Microsoft; no valen las de trabajo o centro educativo)",
+  "korea@8a9f6366": "Sí (con ayuda en coreano)",
+  "notes@22c09787": "El 2026-12-23 comprobamos directamente que se generan 4 imágenes sin iniciar sesión. No se puede elegir modelo. Las imágenes se guardan hasta 90 días. Con puntos Rewards se amplían las generaciones rápidas.",
+  "howTo@8357420b": "En bing.com/images/create, escribe un prompt y haz clic en Generate (sin iniciar sesión)",
+  "howTo@354bd8e1": "Para crear más o subir y editar imágenes, inicia sesión con una cuenta personal de Microsoft",
+  "howTo@815eb6a7": "Descarga el resultado que te guste",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@78e87a77": "Disponible en coreano",
+  "source@9e677599": "Ayuda de Bing Image Creator"
+}

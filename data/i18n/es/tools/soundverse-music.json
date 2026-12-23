@@ -1,0 +1,23 @@
+{
+  "headline@6f97d547": "Soundverse: 1000 tokens una vez al registrarte (1 segundo de música = 1 token) → unas 5 canciones de 3 minutos, 10 exportaciones MP3 al mes (según informes), no comercial",
+  "description@c00ba616": "Plataforma de producción musical que reúne composición con IA, clonación de voz y separación de pistas en una pantalla. Creas la canción con texto, la alargas con la herramienta Extend o la pules en el editor multipista. La cuenta gratuita es una prueba única con los tokens que recibes al registrarte.",
+  "models@a0573392": "Modelos propios de Soundverse (Text to Music, etc.)",
+  "quota@fda147e2": "1000 tokens una vez al registrarse (tabla oficial). Text to Music gasta según la duración: 15 segundos = 15; 1 minuto = 60; 3 minutos = 180; 5 minutos = 300 tokens → unas 5 canciones de 3 minutos o 3 de 5 minutos. La separación de pistas y los modelos de voz gastan los mismos tokens",
+  "reset@c721d26f": "Una vez al registrarse (las FAQ de la ayuda oficial aún dicen «100 tokens gratis»: no coinciden)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@bafd76ea": "No — el uso comercial es de los planes de pago (los resultados gratuitos son no comerciales)",
+  "signup@49c3f33c": "Cuenta de correo/Google",
+  "korea@0ba4e528": "Sí (web internacional; no se indican restricciones por país)",
+  "notes@a7dfb8df": "Según un sitio de reseñas, gratis incluye 10 exportaciones MP3 al mes y separación de pistas (según informes). Exportar WAV y stems es de pago. Las FAQ de la ayuda (100 tokens) y la tabla de precios (1000 tokens) no coinciden, así que comprueba cuántos recibes.",
+  "howTo@d0947964": "Regístrate gratis en soundverse.ai (recibes 1000 tokens)",
+  "howTo@c3dd6a86": "En Text to Music, escribe el género y el ambiente y elige la duración (de 15 segundos a 5 minutos)",
+  "howTo@fe3d98f6": "Exporta el resultado en MP3 (los tokens se gastan según la duración)",
+  "tags@becc78b7": "Una vez al registrarse",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@4af0e691": "No comercial",
+  "tags@3a17b2f2": "Clonación de voz",
+  "tags@cf53fdf7": "Separación de pistas",
+  "tags@89aec3a8": "Datos contradictorios",
+  "source@b7c49f33": "FAQ de la ayuda de Soundverse — tokens según la duración (3 minutos = 180 tokens)",
+  "source@121d4853": "Reseña de Soundverse AI — Free: 1,000 tokens, 10 MP3 exports/month, non-commercial"
+}

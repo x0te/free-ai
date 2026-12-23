@@ -1,0 +1,23 @@
+{
+  "headline@c1ebc1a9": "Cuenta de Google gratuita → crea apps web full-stack con palabras y despliega gratis hasta 2 en Cloud Run sin método de pago",
+  "description@04282fb7": "El modo Build (vibe coding) de Google AI Studio es un creador de apps en el navegador: describes la app y Gemini escribe el código y muestra una vista previa. La actualización full-stack de marzo de 2026 añadió inicio de sesión con Firebase, base de datos Firestore, multijugador y soporte para Next.js, y toma el relevo de Firebase Studio. No hay que instalar nada ni dar datos de pago, así que es de los creadores de apps gratuitos más fáciles para empezar.",
+  "models@8e5d5e91": "Familia Gemini Flash",
+  "quota@6bfbc15c": "Crear y modificar apps es casi ilimitado dentro del nivel gratuito (cifra exacta no publicada). Con Starter Tier se pueden desplegar hasta 2 servicios en Cloud Run sin cuenta de facturación",
+  "reset@345c43fc": "Sin confirmar (al agotar la cuota gratuita se pasa a tu propia clave de API y se vuelve automáticamente cuando se renueva el límite)",
+  "watermark@5207bb2a": "No aplica (generación de código)",
+  "commercialUse@ba205e75": "Sin confirmar (no hay prohibición expresa). Los datos introducidos en el nivel gratuito pueden usarse para mejorar servicios de Google",
+  "signup@09b69168": "Cuenta de Google (las cuentas de Workspace y las que hayan pagado GCP antes no tienen despliegue gratuito)",
+  "korea@9614672b": "Sí",
+  "notes@14d3a873": "Según informes, desde la primavera de 2026 los modelos Pro son de pago y gratis quedan sobre todo los Flash. El despliegue gratuito es en una sola región de Cloud Run. Si compartes una app, las llamadas de sus usuarios se descuentan de tu límite. Hay informes de que el límite se ajusta cuando hay mucha carga",
+  "howTo@6e8ee8eb": "Entra en aistudio.google.com e inicia sesión con tu cuenta de Google",
+  "howTo@c9c5f127": "En la pestaña Build (apps) del menú izquierdo, describe la app que quieres (también vale en coreano)",
+  "howTo@5f1dee80": "Revisa la vista previa y modifícala conversando; si hace falta, añade inicio de sesión y base de datos de Firebase",
+  "howTo@080ef7e6": "Despliega en Cloud Run con el botón Deploy o expórtala a GitHub",
+  "tags@cc0bedc6": "Vibe coding",
+  "tags@f387c0d8": "Full-stack",
+  "tags@77637ab7": "Despliegue gratis",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@03b5b700": "Sin instalación",
+  "source@67d380bb": "Google actualiza AI Studio para ayudar al vibe coding de aficionados (AI Times)"
+}

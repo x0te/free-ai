@@ -1,0 +1,5 @@
+{
+  "act@4c543354": "Describe el género, los instrumentos y el ambiente de la música que quieres crear.",
+  "act@b175e3da": "Deja el motor en ACE-Step y elige la duración. Las duraciones para las que no te quedan tokens llevan un candado.",
+  "act@b7fbb864": "Comprueba los tokens necesarios y pulsa «음악 생성» (Generar música). En esta captura el botón aparece atenuado porque ya se habían gastado los tokens del día."
+}

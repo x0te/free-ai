@@ -1,0 +1,20 @@
+{
+  "platform@87ee93fa": "Arena (antes LMArena) Video Arena",
+  "headline@fbfba98d": "Video Arena de Arena gratis: 2 generaciones cada 24 horas; cada vez, compara videos de 5-8 segundos de 2 modelos recientes anónimos",
+  "description@6ccda367": "Modo de batalla de video de Arena. Escribes un prompt (o subes una imagen), dos modelos anónimos crean cada uno un video de 5-8 segundos y, tras votar, se revelan sus nombres. No puedes elegir modelo, pero permite probar gratis los modelos comerciales de video más recientes.",
+  "models@ba18b752": "Modelos de video recientes y anónimos (solo modo batalla, sin elegir modelo)",
+  "quota@42fe46ca": "2 generaciones cada 24 horas (cada una da el resultado de 2 modelos anónimos → 2 videos), de 5-8 segundos",
+  "reset@730e1dc8": "Ventana móvil de 24 horas",
+  "watermark@dd4dc380": "Sin confirmar (según la política del proveedor del modelo)",
+  "commercialUse@7be91196": "Sin confirmar — plataforma para investigación y evaluación",
+  "signup@f33ed1d0": "Hay que iniciar sesión",
+  "korea@9614672b": "Sí",
+  "notes@f03570ea": "Solo modo Battle (sin Direct ni Side by Side) → no se puede elegir modelo. Generar tarda hasta 10 minutos. Advierten de que el límite puede cambiar. Los resultados cuentan para las clasificaciones Text-to-Video e Image-to-Video.",
+  "howTo@de79fcf6": "Inicia sesión en arena.ai",
+  "howTo@ae0222cc": "Haz clic en el icono del carrete (video) junto al cuadro de texto",
+  "howTo@2d1a9aea": "Escribe un prompt → compara los dos videos y vota para ver los nombres de los modelos",
+  "tags@9caae35a": "Gratis",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@435314db": "2 al día",
+  "tags@563cb249": "Comparar modelos"
+}

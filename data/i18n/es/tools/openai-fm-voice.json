@@ -1,0 +1,19 @@
+{
+  "headline@d5e49c6f": "Gratis sin iniciar sesión — genera y descarga voces de gpt-4o-mini-tts con indicaciones de estilo («Vibe»)",
+  "description@0d925f11": "Demo de TTS publicada por OpenAI: eliges una voz y añades una indicación de estilo (Vibe), como «asesor tranquilo» o «comentarista deportivo», para que lea el texto. Se puede escuchar y guardar sin registrarse, así que va bien para probar tonos de locución. También lee frases en coreano (al nivel de los idiomas que admite Whisper).",
+  "quota@0fa59aff": "Prueba gratuita sin iniciar sesión (límite oficial no publicado; puede bloquearse con demasiadas solicitudes)",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@7b5e0ecf": "No (sin confirmar)",
+  "commercialUse@fcdd00d0": "Sin confirmar: según las políticas de uso de OpenAI, hay que avisar a los oyentes de que la voz está generada con IA",
+  "signup@596d88e9": "Sin iniciar sesión",
+  "korea@9614672b": "Sí",
+  "notes@28b98478": "Es una demo, así que no sirve para guiones largos ni generación masiva. Tiene protección contra bots (comprobación de seguridad de Vercel), por lo que hay que entrar con un navegador. Código fuente publicado con licencia MIT.",
+  "howTo@d3587c88": "Entra en openai.fm (sin registro)",
+  "howTo@5b8a9786": "Elige una voz y un estilo predefinido (Vibe), o escribe tus indicaciones",
+  "howTo@6e10318f": "Escribe el texto en coreano → escúchalo con Play y guárdalo con Download",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@98a1bf67": "Ilimitado",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@ac9d7edf": "Demo",
+  "source@672478eb": "Text to speech | OpenAI API (menciona OpenAI.fm)"
+}

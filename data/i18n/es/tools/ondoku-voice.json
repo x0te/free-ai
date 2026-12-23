@@ -1,0 +1,21 @@
+{
+  "platform@e3af0c23": "Ondoku (音読さん)",
+  "headline@264e1b86": "Ondoku: TTS de 1000 caracteres al mes sin registro / 5000 al mes con registro gratuito, descarga en MP3 — uso comercial si citas la fuente",
+  "description@e071ca86": "Servicio web de TTS muy usado en Japón, con voces en unos 80 idiomas, incluido el coreano, y descarga directa en MP3. También lee el texto de las imágenes y tiene extensión para Chrome. Según los términos, las cuentas gratuitas pueden publicar y usar los audios si indican el nombre del servicio y el enlace.",
+  "models@95aa6b53": "Síntesis de voz de Ondoku (voces neuronales multilingües, motor no publicado)",
+  "quota@b5e3ae9a": "1000 caracteres al mes sin iniciar sesión, 5000 al mes con registro gratuito",
+  "reset@330c7ed1": "Mensual (la cuenta gratuita se reinicia cada 30 días desde el registro)",
+  "watermark@d58fa73a": "No",
+  "commercialUse@e3cb43fd": "Sí (con condiciones): al publicar o distribuir, la cuenta gratuita debe indicar el nombre «Ondoku» y el enlace al sitio. Algunos usos, como programas de radio/TV o contenidos de audio para distribución, solo se permiten en el plan Business",
+  "signup@6179de56": "No hace falta iniciar sesión (correo para registrarse)",
+  "korea@13cab13b": "Sí (interfaz y voces en coreano)",
+  "notes@40dff26b": "Solo se permite 1 cuenta gratuita por persona. De pago (desde ¥980 al mes) no hay que citar la fuente. 5000 caracteres al mes equivalen más o menos a 1 video corto.",
+  "howTo@7c231534": "Entra en ondoku3.com/ko (1000 caracteres al mes sin registro)",
+  "howTo@3bcd29a1": "Elige el idioma «한국어 (대한민국)» (Coreano, Corea del Sur) y una voz, y ajusta velocidad y tono",
+  "howTo@f1f843a8": "Escribe el texto → convierte y descarga el MP3 (5000 caracteres al mes con registro gratuito)",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@0cef5a96": "Comercial con atribución",
+  "source@8349753a": "Software para leer frases en coreano | Ondoku (5000 caracteres con registro gratuito, descarga en MP3)"
+}

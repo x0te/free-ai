@@ -1,0 +1,20 @@
+{
+  "platform@772b6882": "Modo IA de la Búsqueda de Google",
+  "headline@81e1d0e8": "Nano Banana → hasta 25 imágenes gratis cada 24 horas en el Modo IA de la Búsqueda de Google",
+  "description@9095c005": "Con la función «Create Images» del Modo IA de la Búsqueda de Google puedes crear imágenes desde el propio buscador y retocarlas conversando. Es uno de los pocos servicios de imagen de Google con un límite gratuito publicado en cifras, lo que facilita planificar. Admite prompts en coreano.",
+  "models@9a8b4c86": "Nano Banana 2.1 (en el Modo IA, según la prensa)",
+  "quota@eded85cd": "Hasta 25 imágenes cada 24 horas sin plan Google AI (AI Plus 50, Pro 100, Ultra 1000)",
+  "reset@039612f8": "Diaria (24 horas móviles)",
+  "watermark@9474985a": "Parece que SynthID (invisible). La ayuda no menciona marca de agua visible",
+  "commercialUse@de90e090": "Se puede usar dentro de los términos de Google (sin restricción comercial expresa)",
+  "signup@c6621f8e": "Cuenta personal de Google gestionada por ti (a partir de 18 años)",
+  "korea@ca731dc9": "Sí (Corea del Sur figura entre los países admitidos y el coreano entre los idiomas)",
+  "notes@946bf96c": "La ayuda indica que, para usuarios gratuitos, Nano Banana Pro solo está disponible en EE. UU. Pedir imágenes desde el buscador normal solo funciona en inglés; el menú «Create Images» del Modo IA también admite coreano. El límite puede cambiar según la demanda (antes 20 → ahora 25). Algunos medios (Search Engine Roundtable, etc.) informan de que Nano Banana 2.1, lanzado el 2026-10-06, ya está en el Modo IA, pero Google no ha publicado su límite gratuito, así que mantenemos las 25 imágenes de la ayuda oficial.",
+  "howTo@6604e2f8": "Abre el Modo IA en google.com (con tu cuenta personal de Google)",
+  "howTo@18097d33": "Botón + a la izquierda del cuadro de texto → elige «Create Images»",
+  "howTo@f93504c6": "Escribe un prompt o sube una imagen y pide cambios",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@644d2689": "Límite publicado"
+}

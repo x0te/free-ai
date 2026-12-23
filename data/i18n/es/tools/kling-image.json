@@ -1,0 +1,21 @@
+{
+  "headline@a025a179": "Imágenes en Kling: según la tabla de precios oficial, el plan gratuito (Basic) no tiene créditos mensuales y los diarios son para suscriptores; difícil generar gratis",
+  "description@6e20ff3f": "Plataforma de generación de video e imágenes de la china Kuaishou. Es famosa por sus modelos de video, pero con Kling Image 3.0 también crea imágenes realistas de aire cinematográfico, mantiene la coherencia de personajes a partir de referencias y genera storyboards. Puedes convertir la imagen creada en video directamente.",
+  "quota@8d8ff172": "Información oficial: Basic no tiene créditos mensuales y los diarios son para suscriptores. Los 66 créditos diarios que se anunciaban antes no aparecen en la tabla de precios oficial",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@2c1c7962": "Marca de agua visible (logotipo de Kling)",
+  "commercialUse@f26ca991": "No (el plan gratuito es solo para uso personal)",
+  "signup@e4809fb3": "Correo, Google, etc.",
+  "korea@6382b7ad": "Sí (versión global)",
+  "notes@3a81373c": "Comprobado el 2026-12-23: en la tabla de planes del blog oficial, Basic (gratis) no tiene créditos mensuales y es no comercial, y la tabla de precios oficial presenta los créditos diarios como ventaja de suscriptores (Daily Free Credits for Subscribers). Muchos textos externos siguen hablando de 66 créditos diarios, así que comprueba lo que recibes en la pantalla de créditos tras iniciar sesión.",
+  "howTo@944e3f85": "Regístrate en kling.ai (antes klingai.com/global)",
+  "howTo@74b69be7": "En el menú AI Images, elige Kling Image 3.0",
+  "howTo@29050cb9": "Añade un prompt o una referencia y genera (comprueba cuántos créditos gasta)",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@1f20153a": "Marca de agua",
+  "tags@4af0e691": "No comercial",
+  "tags@de946e62": "Integrado con video",
+  "source@bd4acb1e": "Precios de la membresía de Kling",
+  "source@a21a74df": "Información sobre créditos de Kling (tabla de planes)",
+  "source@8f363497": "Plan gratuito de Kling AI: noticias contradictorias (Basic sin créditos diarios frente a 66 al día)"
+}

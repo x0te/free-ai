@@ -1,0 +1,21 @@
+{
+  "headline@742b8fc9": "Totalmente gratis → 400 créditos de diseño + 15 de rediseño al día (una pantalla sencilla cuesta unos 3 créditos)",
+  "description@32c2a323": "Stitch es la herramienta de diseño con IA de Google Labs que genera pantallas de apps y webs a partir de texto, bocetos o capturas. Permite crear varias pantallas en un mismo lienzo, prototipos interactivos, exportar código HTML/Tailwind y React y pegar en Figma. No tiene planes de pago, así que todas las funciones son gratis, y puedes pasar el diseño a AI Studio o Antigravity para convertirlo en una app real.",
+  "quota@668dbc50": "400 créditos de diseño + 15 de rediseño al día (unos 12.450 al mes). El coste depende de la complejidad: un portafolio de una página (Gemini 3 Flash), unos 3 créditos; una app con varias pantallas, decenas",
+  "reset@6bdf095a": "Diaria (medianoche UTC, 9:00 en Corea)",
+  "watermark@cbb81651": "No aplica (diseño de interfaz y código)",
+  "commercialUse@c1aa32ea": "Sin confirmar (servicio experimental de Google Labs)",
+  "signup@116943e5": "Cuenta de Google",
+  "korea@2a428b3f": "Sí (según informes)",
+  "notes@3677119b": "Sin planes de pago ni compra de créditos (a septiembre de 2026). Al principio ofrecía 350 generaciones estándar + 200 experimentales al mes; con Stitch 2.0, en 2026, pasó a créditos diarios. En mayo de 2026 se añadió la exportación a Antigravity y Netlify",
+  "howTo@ec9bc42d": "Entra en stitch.withgoogle.com e inicia sesión con tu cuenta de Google",
+  "howTo@24d1bc2a": "Elige móvil o web y describe la pantalla que quieres o sube una imagen",
+  "howTo@3db4feca": "Modifica las pantallas generadas conversando y conéctalas como prototipo",
+  "howTo@9872c74b": "Pégalas en Figma o expórtalas como código HTML o React",
+  "tags@7a8c463f": "Diseño de interfaz",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@c01ff744": "Totalmente gratis",
+  "tags@c75f30ea": "Exporta a Figma",
+  "tags@8d3e7506": "Exporta código",
+  "tags@f722286b": "Requiere iniciar sesión"
+}

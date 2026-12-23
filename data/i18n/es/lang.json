@@ -1,6 +1,6 @@
 {
   "name": "Español",
-  "publish": false,
+  "publish": true,
   "html": "es",
   "hreflang": "es",
   "og": "es_ES",

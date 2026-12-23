@@ -1,0 +1,19 @@
+{
+  "headline@2c3c72f6": "Viggle gratis: 5 videos al día (hacer bailar a la persona de una foto, cambio de personaje), con marca de agua",
+  "description@faa2d24a": "Servicio especializado en videos meme que hace moverse a la persona de una foto como en otro video (transferencia de movimiento) o cambia a la persona de un video por tu personaje. La cuenta gratuita puede crear 5 videos al día y probar 5 minutos Real-Time Swap, que cambia el personaje en directo ante la cámara. Los modelos externos, como Kling, Veo, Wan y Nano Banana, requieren créditos de pago.",
+  "models@9143a430": "Modelos propios de Viggle de transferencia de movimiento y cambio de personaje",
+  "quota@0b08d7bc": "5 videos al día (1 generación simultánea), sesión de Real-Time Swap de 5 minutos, videos subidos de hasta 1 minuto. 0 créditos al mes → no se pueden usar los modelos externos que gastan créditos (Kling, Veo, Wan, Nano Banana, Seedance, etc.)",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@2cccd2af": "Marca de agua visible (se quita desde los planes de pago)",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@83da9a5b": "Hace falta crear una cuenta",
+  "korea@cd5d8f9f": "Parece que sí (no hay avisos de restricción regional)",
+  "notes@d3fe7a43": "Los resultados y recursos solo se guardan 7 días. Las sesiones multipista con varios personajes están limitadas. Videos ilimitados desde Pro, de pago, a $9.99/mes ($7.99 con pago anual).",
+  "howTo@c804a132": "Regístrate en viggle.ai",
+  "howTo@73406d66": "Elige la foto de la persona y el video con el movimiento que imitará (o una plantilla)",
+  "howTo@686bf520": "Genera y descarga antes de 7 días (gratis, con marca de agua)",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@1f20153a": "Marca de agua",
+  "tags@8c2f54e0": "Cambio de personaje",
+  "tags@f722286b": "Requiere iniciar sesión"
+}

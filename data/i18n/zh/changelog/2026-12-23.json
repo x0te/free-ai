@@ -77,5 +77,10 @@
   "item@3624c1ae": "CLōD — 免费 API 每天 50 次请求、20 万 token",
   "item@ce591534": "Public AI（Apertus）— 无需登录即可与瑞士公开模型 Apertus 8B 聊天",
   "item@4d21ad9c": "Google Vids — 2027 年 1 月 31 日前免费 AI 视频最多 25 个（平时每月 4 个）",
-  "item@e3c34612": "DeepSeek — 通过官方更新记录确认网页和应用模型已更新为 V4.1-Flash 新版本（12 月 14 日）"
+  "item@e3c34612": "DeepSeek — 通过官方更新记录确认网页和应用模型已更新为 V4.1-Flash 新版本（12 月 14 日）",
+  "item@09ee6500": "Free.ai 图像 — 每张 1,000 token 仅适用于 Stable Diffusion XL。反映 FLUX.2 Klein 约 5,000 token 等各模型所需 token",
+  "item@db4ac6f1": "Free.ai 聊天 — 按每条消息约 100 token 计算，更正为无需登录约 60 次，免费账号约 300 次",
+  "item@2062236b": "Free.ai 音乐 — 无需登录时最长可做 ACE-Step 1 分钟歌曲，新增 MiniMax-Music3",
+  "item@094bd119": "Free.ai 语音 — 确认有 4 种韩语声音",
+  "item@62bb4433": "CLōD — 补充说明：对超出上限的请求如何计费，官方页面之间说法不同；并新增图像、视频免费的说明"
 }

@@ -1,0 +1,19 @@
+{
+  "headline@bb143469": "Cuenta gratuita → 10.000 caracteres de TTS al mes (unos 10 minutos) + clonación de voz ilimitada + 5 minutos de conversación por voz con EVI",
+  "description@563597dd": "Ofrece Octave, un TTS expresivo basado en un LLM que entiende la emoción y la intención de la frase para ajustar entonación y velocidad. El plan gratuito también permite clonar voces con una muestra de 15 segundos y probar la IA de conversación por voz en tiempo real (EVI). Octave 2 admite 11 idiomas, incluido el coreano.",
+  "quota@84f749e6": "10.000 caracteres de TTS al mes (unos 10 minutos), clonación de voz «ilimitada (crear y usar)», 5 minutos al mes de conversación por voz con EVI, 1 conexión simultánea, 15 solicitudes por minuto",
+  "reset@6154acb5": "Mensual",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@7512735e": "No: el plan gratuito no incluye licencia comercial",
+  "signup@49c3f33c": "Cuenta de correo/Google",
+  "korea@50edf19b": "Sí (Octave 2 admite coreano; Octave 1, solo inglés y español)",
+  "notes@ad63fbea": "El diseño de voces a partir de un prompt es solo en inglés (más idiomas previstos). Octave 2 está en versión preliminar.",
+  "howTo@79179a17": "Regístrate gratis en app.hume.ai",
+  "howTo@48dc497d": "En el menú Text to Speech (Octave), elige el modelo Octave 2",
+  "howTo@799106f5": "Elige una voz o clónala subiendo una muestra → escribe el texto en coreano → genera y descarga",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@3a17b2f2": "Clonación de voz",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@4af0e691": "No comercial"
+}

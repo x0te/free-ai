@@ -1,0 +1,20 @@
+{
+  "headline@83396ff0": "$50 de uso gratis al mes → unos 1000 minutos de voz con Coda v2 o unos 1600 con Mist v3 (sin coreano)",
+  "description@83e2790a": "API de síntesis de voz para atención telefónica y agentes de voz. Aunque te registres sin tarjeta, puedes usar $50 al mes en todos los modelos. Admite inglés, español, japonés y otros, pero no tiene voces en coreano.",
+  "quota@5c35abca": "$50 de uso al mes. Por minuto: Mist v3, $0.03; Coda v2, $0.05; Prism, $0.08",
+  "reset@6bef8c74": "Mensual (el importe sobrante no se acumula)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@27a819d5": "Registro con correo, sin tarjeta",
+  "korea@a5b9ea3c": "El sitio se abre desde Corea (el registro no se ha comprobado)",
+  "notes@e29b8df3": "No admite coreano. Coda admite 10 idiomas: inglés, español, portugués, japonés, francés, alemán, árabe, italiano, hindi y neerlandés. 1 minuto se calcula como unos 1000 caracteres.",
+  "howTo@fd233d71": "Regístrate gratis en rime.ai.",
+  "howTo@c3500eba": "Elige el modelo y la voz adecuados para el idioma.",
+  "howTo@5fac9fa7": "Crea la voz desde el panel o la API.",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@c70ebcad": "Sin tarjeta",
+  "tags@7f1bc61f": "Límite generoso",
+  "source@79871f23": "Precios de Rime (oficial)",
+  "source@1a280355": "Lista de voces e idiomas de Rime (oficial)",
+  "source@f2a30699": "80aj (presenta una publicación de Linux.do): $50 gratis al mes en Rime"
+}

@@ -1,0 +1,21 @@
+{
+  "headline@b90965f2": "6000 tokens al día sin iniciar sesión → cerca de 1 canción; 30.000 con cuenta gratuita → unas 6 (unos 5000 tokens por canción)",
+  "description@a6a04156": "Herramienta que crea música a partir de una descripción del ambiente y los instrumentos. Puedes añadir letra o crear solo la base instrumental, y elegir el tempo. Los tokens gratuitos que se recargan cada día se comparten con imágenes y chat.",
+  "quota@d27749be": "6000 tokens al día sin iniciar sesión (cerca de 1 canción), 30.000 con cuenta de correo verificado (unas 6). Desde unos 5000 tokens por canción",
+  "reset@3424af0e": "Diaria (0:00 UTC = 9:00 en Corea, no se acumulan)",
+  "watermark@d58fa73a": "No",
+  "commercialUse@a0d036d0": "Sí (página oficial de herramientas: «Commercial use OK»)",
+  "signup@9bdf7554": "No hace falta iniciar sesión (6000 tokens al día). Con cuenta de correo verificado, 30.000 al día",
+  "korea@2ebb4fd3": "Sí (oficial: disponible en todo el mundo)",
+  "notes@7a9c26b8": "Los tokens diarios se comparten entre chat, imagen, música y voz. El video es solo para cuentas de pago. ACE-Step gasta unos 5000 tokens hasta 1 minuto y unos 7000 por 2 minutos, así que sin iniciar sesión llega a 1 minuto. MiniMax-Music3 gasta unos 4000 tokens por 15 segundos y unos 6000 por 30. Las canciones largas, de 3-10 minutos, exigen registrarse y gastan unos 9000-23.000 tokens. La página de precios también habla de unos 2000 tokens por canción, así que comprueba los que indica la pantalla antes de crear. No hemos creado canciones: solo comprobamos los tokens que muestra la pantalla oficial.",
+  "howTo@02b5fdb7": "Abre free.ai/music (sin registro)",
+  "howTo@cff4ad61": "Describe género, instrumentos y ambiente, y elige la duración",
+  "howTo@e7c3ac21": "Comprueba los tokens indicados, genera y descarga en WAV",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@8103e666": "Sin marca de agua",
+  "tags@c70ebcad": "Sin tarjeta",
+  "source@1d8c9ed3": "Generador de música de Free.ai",
+  "source@954b228e": "Free.ai: información sobre los tokens",
+  "source@622bd0f3": "Precios de Free.ai"
+}

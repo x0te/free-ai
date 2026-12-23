@@ -1,0 +1,20 @@
+{
+  "headline@546136e5": "YuE2-3B (Hugging Face): modelo abierto, demo gratuita de letra a canción con voz y covers (no comercial)",
+  "description@0439529d": "Demo de la comunidad para probar gratis YuE2-3B, un modelo abierto de composición publicado el 9 de septiembre de 2026. Con un prompt de estilo y una letra crea canciones con voz en estéreo a 48 kHz, y también admite covers a partir de un audio y correcciones en varios turnos. En 2 semanas aparecieron varios Spaces derivados, como el que convierte tarareos en canciones.",
+  "quota@d5d60aa0": "Cuota de ZeroGPU en Hugging Face: 2 minutos de GPU al día sin iniciar sesión, 5 con cuenta gratuita (cada canción tarda bastante; se estiman 1-3 al día)",
+  "reset@501bd4c9": "Diaria (se reinicia 24 horas después del primer uso de GPU)",
+  "watermark@caeb2d9b": "No (modelo de código abierto; no se menciona marca de agua)",
+  "commercialUse@2aba4014": "No — CC BY-NC 4.0 (no comercial)",
+  "signup@6e868ec8": "No hace falta iniciar sesión (con sesión, la cuota es mayor)",
+  "korea@c22b0c29": "Sí (la documentación oficial se centra en inglés y chino y no menciona el coreano)",
+  "notes@205ea1c1": "Es un Space gestionado por la comunidad (mrfakename) y puede desaparecer sin aviso. En local se recomienda una GPU de 24 GB; con una RTX 4090, unos 71 segundos por canción.",
+  "howTo@7c2d55c8": "Entra en huggingface.co/spaces/mrfakename/yue2-3b",
+  "howTo@e03a4479": "Escribe un prompt de estilo con el género y el ambiente, y la letra (separando verse/chorus)",
+  "howTo@116bf25d": "Genera y escucha o descarga el resultado (uso no comercial)",
+  "tags@15a0c464": "Código abierto",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@5c8cae84": "Canciones con voz",
+  "tags@88400991": "Nuevo",
+  "tags@4af0e691": "No comercial",
+  "source@19f678d6": "m-a-p/YuE2-3B (ficha del modelo en Hugging Face)"
+}

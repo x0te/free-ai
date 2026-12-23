@@ -1,0 +1,21 @@
+{
+  "headline@e6cbcaa4": "Cuenta gratuita → 10.000 créditos al mes (1 carácter = 1 crédito) ≈ unos 10 minutos de voz, con Eleven v4 también gratis (admite coreano)",
+  "description@46e2220b": "La plataforma de voz con IA más usada; su expresivo modelo Eleven v3 también está en el plan gratuito. Además de TTS, con la misma cuenta puedes probar voz a texto, efectos de sonido, diseño de voces (crearlas con un prompt) y proyectos de Studio. Tanto Eleven v3 (más de 70 idiomas) como Multilingual v2 admiten coreano.",
+  "quota@939567e0": "10.000 créditos al mes (TTS, 1 carácter = 1 crédito → unos 10 minutos). 3 proyectos de Studio y biblioteca de voces básica. La cuenta gratuita también puede generar con Eleven v4, lanzado el 2026-09-28 (blog oficial: «Create a free account to start generating with Eleven v4»)",
+  "reset@10e06f46": "Mensual (según el ciclo de facturación; en el plan gratuito no se acumulan)",
+  "watermark@9aeef228": "Sin marca de agua visible ni audible (pero hay que citar a ElevenLabs)",
+  "commercialUse@12881eb7": "No: el plan gratuito no tiene licencia comercial y es obligatorio citar la fuente (ElevenLabs)",
+  "signup@b67a530a": "Correo o cuenta de Google",
+  "korea@6986342c": "Sí (Eleven v4 y v3 son multilingües e incluyen el coreano; v4, más de 90 idiomas)",
+  "notes@82260b99": "La clonación de voz instantánea/profesional es de los planes de pago. Calidad de 128 kbps/44.1 kHz. Máximo de caracteres por solicitud: 10.000 en Eleven v4 y 5000 en Eleven v3. La API gasta los mismos créditos mensuales. El bono de créditos por el lanzamiento de v4 (sin descontar hasta 2 veces lo usado en v4; créditos ×3 hasta el 12/10) es solo para planes de pago desde Creator.",
+  "howTo@605167df": "Regístrate gratis en elevenlabs.io (vale una cuenta de Google)",
+  "howTo@3344c879": "En el menú izquierdo, elige Text to Speech y el modelo Eleven v4 (o v3)",
+  "howTo@dbd15898": "Escribe el guion en coreano → elige una voz → genera y descarga el MP3",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@4af0e691": "No comercial",
+  "tags@57174d3d": "Con atribución",
+  "source@6d3a5ab6": "Parece que ElevenLabs es ahora el número uno indiscutible (DC Inside, galería de creadores)",
+  "source@defa4868": "ElevenLabs Models (límite de caracteres e idiomas de Eleven v4)"
+}

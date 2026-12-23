@@ -1,0 +1,17 @@
+{
+  "headline@1ee8f2f9": "Clave de prueba gratuita de Cohere: con solo registrarte, 1000 llamadas al mes a todos los modelos, como Command A y Command A Reasoning (Chat, 20 por minuto)",
+  "description@796dea66": "Panel para desarrolladores de la canadiense Cohere que da una clave de API de prueba (trial) gratuita nada más registrarse. Con ella puedes usar todos los modelos, incluida la familia Command A, y todas las API, y probarlos como en un chat en el playground del panel. La clave de prueba es para prototipos y tests.",
+  "quota@67f22bbf": "Clave de prueba: 1000 llamadas a la API al mes; modelos de Chat, 20 por minuto (Command A, A+, Reasoning, Vision, Translate, familia R, North Mini Code). Embeddings, 2000 entradas por minuto; reconocimiento de voz, 5 por minuto",
+  "reset@6154acb5": "Mensual",
+  "watermark@d58fa73a": "No",
+  "commercialUse@4848ad61": "No (la clave de prueba es para tests y prototipos; el uso comercial requiere una clave de producción de pago)",
+  "signup@c621dba9": "Crear una cuenta de Cohere, sin tarjeta",
+  "korea@9614672b": "Sí",
+  "notes@a0826942": "Las variantes nuevas, como Command A Reasoning, se limitan a 1000 llamadas al mes también con clave de producción. No tenemos fuente de la comunidad.",
+  "howTo@efeefb6b": "Regístrate en dashboard.cohere.com (la clave de prueba se crea automáticamente)",
+  "howTo@ef4042c3": "En Playground, elige Command A u otro modelo y chatea",
+  "howTo@c8885629": "Copia la clave de prueba del menú API Keys y conéctala a otra app",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@c70ebcad": "Sin tarjeta",
+  "tags@f722286b": "Requiere iniciar sesión"
+}

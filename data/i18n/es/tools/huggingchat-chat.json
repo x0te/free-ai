@@ -1,0 +1,18 @@
+{
+  "headline@ead16a4c": "HuggingChat ya no da créditos gratis: la cuenta gratuita no recibe créditos mensuales; hay que comprarlos o tener PRO (documentación oficial)",
+  "description@3c0a43cd": "App de chat de Hugging Face dedicada a modelos de código abierto. El coste de la inferencia se paga con créditos de Inference Providers; los créditos mensuales de las cuentas gratuitas han desaparecido, así que hay que comprarlos o suscribirse a PRO.",
+  "models@236c9ad7": "Omni (enrutador automático)",
+  "models@8a6b733d": "Unos 136 modelos abiertos",
+  "quota@431025bd": "Ninguno (tabla oficial de Inference Providers: Free Users «None», hay que comprar créditos). PRO incluye $2 al mes",
+  "reset@d58fa73a": "No",
+  "watermark@1f889a8e": "No aplica (texto)",
+  "commercialUse@94e32530": "Depende de la licencia de cada modelo",
+  "signup@595c08d1": "Hace falta iniciar sesión con una cuenta de Hugging Face",
+  "korea@9614672b": "Sí",
+  "notes@bc7f450b": "Documentación oficial consultada el 2026-12-23. Un sitio externo de seguimiento informa de que desaparecieron el 2026-10-15. El chat sin iniciar sesión no arrancó y no pudimos comprobar la pantalla con una cuenta gratuita.",
+  "howTo@9cd404a2": "Para usar modelos abiertos gratis, consulta las fichas de OpenRouter, Groq y Qwen Chat",
+  "tags@cafdc61b": "Fin",
+  "tags@15a0c464": "Código abierto",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@b7fbe03d": "Precios y créditos de Inference Providers"
+}

@@ -1,0 +1,16 @@
+{
+  "headline@07ed4198": "Bing Video Creator: ha desaparecido la pantalla de generación de video (comprobado el 2026-12-23; no hemos encontrado un aviso oficial de cierre)",
+  "description@2d893c71": "Servicio que abrió la generación gratuita de video con Sora en junio de 2025 y pasó a Sora 2 en marzo de 2026. Al abrirlo el 2026-12-23, todas las direcciones de video llevan al generador de imágenes, y ni el menú ni la ayuda mencionan el video. También Sora 2 en Azure tenía prevista su retirada el 2026-10-15.",
+  "quota@a06f239d": "No hay (la pantalla de generación de video ha desaparecido)",
+  "reset@d27e7347": "Sin confirmar",
+  "watermark@67bbcdcc": "Sin confirmar (incluye metadatos de credenciales de contenido C2PA)",
+  "commercialUse@a36f0d25": "Sin confirmar (según los términos es un servicio «con fines de entretenimiento» y se concede a Microsoft una licencia de uso sobre lo generado)",
+  "signup@6a4b7b05": "Cuenta de Microsoft",
+  "korea@3bf22c46": "Sí (lanzado en todo el mundo, excepto China y Rusia)",
+  "notes@b0241689": "No hemos podido comprobar la pantalla con la sesión iniciada. Si vuelve a abrir, lo restableceremos.",
+  "howTo@5dfbc250": "Ahora solo se pueden crear imágenes; consulta la ficha de Bing Image Creator",
+  "tags@cafdc61b": "Fin",
+  "source@e6331a1c": "Página de creación de Bing Image Creator / Video Creator",
+  "source@32708a95": "Introducing Bing Video Creator (blog de Bing)",
+  "source@52d2e765": "Foundry Models retirement schedule (retirada de sora-2 el 2026-10-15)"
+}

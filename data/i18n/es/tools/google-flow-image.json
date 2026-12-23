@@ -1,0 +1,19 @@
+{
+  "headline@1add21e2": "Nano Banana 2 Lite y Nano Banana 2 → imágenes gratis en Google Flow sin gastar créditos",
+  "description@9bcd866d": "Estudio de Google para crear videos e imágenes con IA. En febrero de 2026 Whisk e ImageFX se integraron en Flow, que ahora también se encarga de crear y editar imágenes. En la tabla oficial de créditos solo se cobran los modelos de video; las imágenes son gratis. Puedes usar la imagen creada como primer fotograma o material para videos con Veo o Gemini Omni.",
+  "quota@3ba7753c": "Generar imágenes no gasta créditos de Flow (la tabla oficial no incluye modelos de imagen; aviso de Google: «en Flow, las imágenes son gratis»). Aparte, la cuenta gratuita recibe 50 créditos al día, que son para video.",
+  "reset@9aed6663": "Ilimitado (imágenes) / créditos de video: 50 al día (se recargan según la hora de la primera generación del día; no se acumulan)",
+  "watermark@cbbe5653": "Incluye SynthID (invisible). Sobre la marca visible, los informes no coinciden (algunos dicen que se puede elegir al exportar)",
+  "commercialUse@8d1cfc5d": "Se puede usar dentro de los términos de Google. No hay prohibición expresa de uso comercial en el plan gratuito (sí restricciones sobre famosos y menores)",
+  "signup@4937dbf9": "Cuenta de Google (a partir de 18 años)",
+  "korea@29e49bac": "Sí (Corea del Sur está en la lista oficial de países, con interfaz en coreano)",
+  "notes@805352a1": "Según la ayuda oficial, el modelo gratuito predeterminado es Nano Banana 2 Lite («modelo predeterminado sin coste»). También se puede elegir Nano Banana 2; Nano Banana Pro es el predeterminado de los suscriptores Ultra. En marzo la comunidad informó de que Pro costaba 0 créditos también en cuentas gratuitas, pero puede variar según la cuenta y el momento. En horas punta (14-17 h UTC, 23-02 h en Corea) las cuentas gratuitas pueden tener bloqueada la generación de video, pero la de imágenes sigue funcionando.",
+  "howTo@6c0de1b8": "Inicia sesión en flow.google.com con tu cuenta de Google",
+  "howTo@dccf3857": "Crea un proyecto, pulsa el nombre del modelo en el cuadro de prompt y elige «Image»",
+  "howTo@d1a28f70": "Elige modelo (Nano Banana 2 Lite/2), proporción y número de resultados, escribe el prompt y pulsa Generate",
+  "tags@98a1bf67": "Ilimitado",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@de946e62": "Integrado con video",
+  "source@dd9cf5af": "Flow update (integración de Whisk e ImageFX, imágenes gratis)"
+}

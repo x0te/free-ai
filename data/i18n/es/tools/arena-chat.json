@@ -1,0 +1,22 @@
+{
+  "platform@e7378c33": "Arena (antes LMArena)",
+  "headline@b7b158ea": "Arena gratis: usa los modelos punteros más recientes en modo batalla, lado a lado o directo (no existe plan de pago)",
+  "description@67338cbc": "Plataforma para comparar modelos que nació como Chatbot Arena en UC Berkeley y pasó a llamarse «Arena» (arena.ai) en enero de 2026. En el modo batalla recibes las respuestas de dos modelos anónimos y votas; en el modo Direct eliges un modelo y chateas con él. A menudo aparecen de forma anónima modelos aún no lanzados, así que es de los primeros sitios donde probar gratis lo nuevo.",
+  "models@136718e4": "Modelos de texto registrados en Arena (batalla: comparar 2 anónimos / Direct: elegir uno)",
+  "models@5b7576a5": "Muchos modelos recientes: GPT, Gemini, Claude, Grok, DeepSeek, etc.",
+  "quota@25f3e0a4": "Gratis. No se publica un límite diario; solo hay límites de velocidad (rate limit) por modelo y para el chat en general. Si una sesión llega al límite de tokens, hay que abrir un chat nuevo",
+  "reset@58cc3635": "Sin confirmar (el límite de velocidad se levanta pasado un tiempo)",
+  "watermark@1f889a8e": "No aplica (texto)",
+  "commercialUse@3e3b553e": "Sin confirmar — las conversaciones pueden anonimizarse y compartirse en conjuntos de datos públicos de investigación o con los proveedores de los modelos",
+  "signup@be1fbcab": "Hace falta una cuenta de Google o correo (2026-12-23: sin sesión, la pregunta queda bloqueada con «Log In or Create Account»)",
+  "korea@9614672b": "Sí",
+  "notes@ebe12de9": "Arena indica expresamente que no ofrece un servicio de pago para quitar los límites. Solo los votos del modo batalla cuentan para la clasificación. También hay un modo Agent para programar (con GitHub, presentado en el blog en 2026-08). Recomiendan no introducir información sensible.",
+  "howTo@a516990c": "Inicia sesión en arena.ai con Google o correo",
+  "howTo@26994bd4": "Elige arriba el modo: Battle / Side by Side / Direct",
+  "howTo@9da7b59f": "En Direct, elige el modelo que quieras; en Battle, compara las respuestas de dos modelos anónimos y vota",
+  "tags@9caae35a": "Gratis",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@ae42dd3d": "Modelo reciente",
+  "tags@563cb249": "Comparar modelos",
+  "tags@71945e03": "Ojo: comparte datos"
+}

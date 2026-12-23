@@ -1,0 +1,18 @@
+{
+  "headline@86fd2435": "FLORA gratis: límite de uso de $2.50 (unas 17 imágenes con Nano Banana 2) + agente FAUNA ilimitado",
+  "description@fb4fbfff": "Herramienta creativa en forma de lienzo donde se conectan modelos de texto, imagen y video como nodos para montar flujos de trabajo. El plan gratuito permite probar el lienzo y el agente asistente FAUNA, con un número limitado de generaciones.",
+  "models@c7bafe2c": "Modelos de texto e imagen, como Nano Banana 2",
+  "quota@7af840af": "Hasta 17 generaciones gratis. Según la nota oficial, se calcula con una media de $0.151 por imagen de Nano Banana 2 y un tope de uso total de $2.50. 3 proyectos activos; FAUNA (agente asistente), gratis e ilimitado",
+  "reset@37657c0c": "Sin confirmar (la nota habla de un «tope de uso total de $2.50», lo que apunta a una sola vez, pero no aclara si se renueva cada mes)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@49c3f33c": "Cuenta de correo/Google",
+  "korea@9614672b": "Sí",
+  "notes@a298b1f5": "Gratis solo hay modelos de texto e imagen (sin video). Se puede descargar y exportar. Todos los modelos, la API/MCP y la colaboración en tiempo real, desde Starter ($18 por usuario al mes).",
+  "howTo@7566a046": "Regístrate en flora.ai",
+  "howTo@1adbea81": "Añade un nodo de imagen en un lienzo nuevo y elige el modelo",
+  "howTo@701e9bc3": "Genera dentro del máximo de 17 usos",
+  "tags@4fa635b5": "Número de usos limitado",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@570eabc5": "Lienzo de nodos"
+}

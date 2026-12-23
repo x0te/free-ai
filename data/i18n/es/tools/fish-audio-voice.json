@@ -1,0 +1,20 @@
+{
+  "headline@fb1f0e3b": "Web gratis: 8000 créditos al mes (hasta unos 7 minutos) + clonación de voz / API S3 Pro para desarrolladores a coste 0 con s3-pro-free (límite de uso razonable)",
+  "description@58ea3723": "Plataforma de TTS y clonación de voz que copia una voz con una muestra de 15 segundos y da acceso a muchísimas voces públicas subidas por la comunidad. Los desarrolladores pueden usar a coste 0 su modelo recomendado más reciente, S3 Pro, llamándolo como s3-pro-free dentro del límite de uso razonable. Admite coreano.",
+  "quota@5efe8ca6": "Web: 8000 créditos al mes (hasta unos 7 minutos), máximo 500 caracteres por vez, 3 espacios para voces públicas, clonación de voz incluida. API: «s3-pro-free», coste 0 (límite de uso razonable, para pruebas, prototipos y desarrollo)",
+  "reset@15ca06ab": "Web, mensual / API, sin fecha de fin anunciada",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@bad1dd1e": "El plan web gratuito es para uso personal y no comercial (FAQ). Para la API gratuita, las empresas con ingresos anuales superiores a 1 millón de dólares deben consultar antes",
+  "signup@e6119254": "Correo/cuenta de Google (sin tarjeta de crédito para obtener la clave de API)",
+  "korea@4c16e314": "Sí (disponible en coreano)",
+  "notes@85032530": "Tabla oficial y documentación de la API consultadas el 2026-12-23. El modelo gratuito anterior, s2.1-pro-free, estaba anunciado hasta el 30/11 y en la tabla actual solo queda s3-pro-free. En la web, cada carácter coreano cuenta como 3 bytes, así que los créditos pueden gastarse más rápido que en inglés (1 byte = 1 crédito). La suscripción y la API se pagan por separado.",
+  "howTo@a46c3c33": "Regístrate en fish.audio (sin tarjeta)",
+  "howTo@c6b160c8": "Web: en Text to Speech, elige una voz (o clónala con una muestra de 15 segundos o más) → escribe el texto en coreano → genera",
+  "howTo@53b74def": "Desarrolladores: obtén una clave de API y llama al modelo «s3-pro-free»",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@3a17b2f2": "Clonación de voz",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@7b86f8d7": "Precios de Fish Audio",
+  "source@36641c01": "Precios y límites de la API de Fish Audio"
+}

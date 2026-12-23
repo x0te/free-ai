@@ -1,0 +1,20 @@
+{
+  "headline@7276cc54": "Genspark gratis: 100 créditos al día para chat con IA, Super Agent y diapositivas (la recarga se detiene al agotar el límite gratuito de por vida)",
+  "description@933323ae": "Servicio «agente todo en uno» que reúne varios LLM y modelos de imagen y video para chatear, investigar y crear diapositivas y documentos. La cuenta gratuita recibe créditos cada día y permite probar un poco de todo. Corea es uno de sus mercados clave, así que funciona bien en coreano.",
+  "models@84361dec": "Modelos básicos de Genspark AI Chat y Super Agent (gastan créditos; la selección cambia a menudo)",
+  "quota@922ae2a4": "100 créditos al día (según la ayuda oficial; los 200 que citan algunos textos externos son un dato antiguo). La cuenta gratuita tiene un «límite de créditos gratis de por vida»: si el uso acumulado lo supera, la recarga diaria se detiene (total no publicado)",
+  "reset@4826713f": "Diaria (según informes, hacia las 9:00 en Corea y Japón; no se acumula)",
+  "watermark@3fce6055": "No aplica (texto) / imágenes y video, sin confirmar",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@e1b7febd": "Cuenta de Google o correo, sin tarjeta",
+  "korea@4c16e314": "Sí (disponible en coreano)",
+  "notes@10e0cda9": "La generación de video y Super Agent gastan mucho, así que 100 créditos se agotan pronto. Los planes de pago (Plus/Pro) usan los modelos principales de AI Chat y AI Image sin gastar créditos (dentro de un límite). La documentación oficial no detalla qué modelos se pueden usar gratis.",
+  "howTo@ab3f4e59": "Entra en genspark.ai y regístrate con tu cuenta de Google",
+  "howTo@3596bc83": "Elige AI Chat o Super Agent y escribe tu petición",
+  "howTo@73e692f8": "Consulta los créditos que te quedan arriba a la derecha",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@475d33c7": "Agente",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@78e87a77": "Disponible en coreano",
+  "tags@414bcea3": "Límite de por vida"
+}

@@ -1,0 +1,19 @@
+{
+  "headline@571d5d18": "Gratis → autocompletado con Tab y Command ilimitados + agentes Gemini con un límite semanal básico, CLI incluida (Claude queda fuera)",
+  "description@125b3005": "Plataforma de desarrollo de Google centrada en agentes, formada por un IDE, Antigravity CLI (agy) para la terminal y un gestor de agentes. En junio de 2026 absorbió Gemini CLI. Claude Sonnet y Opus 4.6 y gpt-oss-120b se retiraron del plan individual gratuito el 2 de noviembre; su sucesor, Claude 5.5, es exclusivo de los planes de pago (Pro y Ultra), así que gratis se usan los modelos Gemini. El agente planifica, modifica varios archivos y comprueba el resultado en el navegador, un método adecuado para el vibe coding.",
+  "quota@a126719e": "Autocompletado con Tab y solicitudes Command ilimitados; los modelos de agente Gemini tienen un «límite semanal básico» (cifra no publicada). Según la comunidad, unas 20 solicitudes de agente al día",
+  "reset@e00dde07": "Semanal (los planes de pago se renuevan cada 5 horas)",
+  "watermark@5207bb2a": "No aplica (generación de código)",
+  "commercialUse@3832d435": "Sin confirmar (no hay prohibición expresa)",
+  "signup@116943e5": "Cuenta de Google",
+  "korea@526f5ec7": "Sí (para la interfaz en coreano hay que instalar Korean Language Pack)",
+  "notes@4203ec2f": "El límite se mide por trabajo procesado, no por número de prompts, y los modelos Gemini comparten la misma bolsa (Flash gasta más despacio que Pro). Gratis no se pueden comprar créditos de IA ni excederse. Google advierte de que «los límites no están garantizados» y ha recortado varias veces el límite gratuito desde el lanzamiento, en noviembre de 2025",
+  "howTo@8ac65529": "Descarga la app para Windows/macOS/Linux en antigravity.google",
+  "howTo@37aadd2d": "Inicia sesión con tu cuenta personal de Google y elige el plan Individual (gratis)",
+  "howTo@bfac123a": "En el gestor de agentes, elige un modelo (Gemini 3.1 Pro, etc.) y encarga una tarea",
+  "howTo@654380fc": "Para usarlo en la terminal, instala Antigravity CLI (agy) e inicia sesión con la misma cuenta",
+  "tags@0250bcd8": "Agente de programación",
+  "tags@4ddfa9d5": "Recarga semanal",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "source@4536243c": "Guía completa de Google Antigravity: condiciones gratuitas y comparación con Claude Code"
+}

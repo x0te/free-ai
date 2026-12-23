@@ -1,0 +1,22 @@
+{
+  "headline@4bd4ea4b": "Poe gratis: 300 puntos al día, decenas de mensajes con bots baratos tipo GPT-5 nano o 2-3 con los de nivel Claude Haiku",
+  "description@b511e809": "Sitio de Quora que reúne chatbots de muchos modelos: con una sola cuenta eliges bots de LLM e imagen de varias empresas. Todos gastan «puntos de cómputo», así que con la cuenta gratuita conviene usar los modelos baratos. A finales de marzo de 2026 los puntos gratuitos se redujeron a la décima parte y ya no es tan generoso como antes.",
+  "models@8e5d5e91": "Familia Gemini Flash",
+  "models@dbb02af6": "Claude Haiku 4.5 (unos 2-3 mensajes al día)",
+  "quota@f87e69e8": "300 puntos de cómputo al día (desde el 2026-03-30, recorte de 3000 → 300). Por mensaje: GPT-5 nano, unos 6 pt; Gemini Flash, unos 9; Claude Haiku 4.5, unos 80-120 (según informes) → unos 30-50 mensajes con bots baratos",
+  "reset@808c98be": "Diaria (no se acumula; máximo 300 pt)",
+  "watermark@07628c0d": "No aplica (texto) / en los bots de imagen, según la política del proveedor",
+  "commercialUse@71c6e5f5": "Sin confirmar (según los términos de cada proveedor de modelos)",
+  "signup@a4a36a78": "Cuenta de correo, Google o Apple",
+  "korea@9614672b": "Sí",
+  "notes@466cc494": "Los modelos de razonamiento caros gastan de una vez casi todos los puntos del día, y 300 pt no bastan para bots agente como Manus. Solo de pago (según informes): modelos premium como GPT-5.5 y Claude Opus 4.7 y algunos bots exclusivos. El precio en puntos de cada bot cambia a menudo.",
+  "howTo@fd872fc2": "Entra en poe.com y regístrate con correo o Google",
+  "howTo@196ab091": "En el explorador de bots de la izquierda, elige uno que gaste pocos puntos (nano, Flash, Haiku, etc.)",
+  "howTo@fe71a8e5": "Consulta los puntos diarios que te quedan en Ajustes > saldo de puntos",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@adf47889": "Varios modelos",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@b848fcd6": "Sistema de puntos",
+  "source@76439096": "Poe FAQ (los puntos gratuitos se reinician cada día)",
+  "source@da676cf8": "Poe AI Compute Points Explained (actualizado en 2026-04)"
+}

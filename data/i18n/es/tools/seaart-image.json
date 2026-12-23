@@ -1,0 +1,20 @@
+{
+  "headline@cc6744f0": "SeaArt gratis: 130 de energía al día (unas 21 imágenes) para generar con modelos de la comunidad",
+  "description@0f935db4": "Gran plataforma de generación con miles de modelos y LoRA de la comunidad, flujos de ComfyUI y «apps de IA». La energía (stamina) se recarga a diario y hay recompensas por tareas, así que va bien para un uso gratuito constante. También tiene apps de IA basadas en Nano Banana 2/Pro y GPT Image 2.",
+  "models@24357c52": "Modelos y LoRA de la comunidad de las familias SD y Flux",
+  "quota@04b2de36": "Los usuarios Basic (gratis) reciben 130 de energía al día. Según la página de precios oficial, equivale a unas 21 imágenes; con las tareas del Task Center se ganan créditos extra",
+  "reset@6b1cfdef": "Diaria",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@d27e7347": "Sin confirmar",
+  "signup@585112b1": "Cuenta de correo/Google/Discord",
+  "korea@9614672b": "Sí",
+  "notes@4bed56a2": "Al generar se gasta primero la energía y, si falta, los créditos. Gratis: calidad y velocidad estándar (imagen, cerca de 1 minuto; video, unos 3) y unas 2 tareas simultáneas. El modo de alta calidad, el canal rápido, la generación privada, la ilimitada y la biblioteca completa de modelos son exclusivos de SVIP. Los «150 de energía» de la guía oficial son un dato antiguo. No hemos podido comprobar si las apps de IA basadas en Nano Banana funcionan con la energía gratuita.",
+  "howTo@e52995b5": "Regístrate en seaart.ai",
+  "howTo@6a6db030": "En Create, elige un modelo o LoRA y genera (gasta energía)",
+  "howTo@ce3132dd": "Gana créditos extra con las tareas del Task Center",
+  "tags@840ed9fa": "Recarga diaria",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@d04728b6": "Modelos de la comunidad",
+  "source@f45718f0": "Guía de SeaArt",
+  "source@acd083b5": "SeaArt Mall (página de precios y ventajas)"
+}

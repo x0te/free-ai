@@ -1,0 +1,19 @@
+{
+  "headline@f1e7aacd": "Música en MiniMax Audio: 10.000 créditos gratis al mes ≈ unas 33 canciones con Music-3.0 (créditos compartidos con TTS)",
+  "description@42dd3872": "Función de composición de MiniMax Audio, el servicio web de voz y música de MiniMax, con el modelo Music-3.0, presentado en agosto. Puedes escribir la letra o generarla automáticamente, y crear instrumentales y covers (subiendo un audio). Los créditos se comparten con el TTS y la clonación de voz de la misma cuenta.",
+  "quota@32ff0060": "Tabla oficial: 10.000 créditos gratis al mes («Monthly Gift») ≈ unas 33 canciones (compartidos con TTS: si los gastas en voz, salen menos)",
+  "reset@ace85da1": "Mensual (al iniciar sesión; según los términos son «créditos gratuitos por tiempo limitado» y pueden cambiar)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@4a546385": "Con condiciones — según la tabla de precios, las canciones creadas en el periodo gratuito se pueden usar comercialmente. Las FAQ mencionan un «periodo gratuito de 14 días», así que quizá solo valga para las creadas en los 14 días posteriores al registro",
+  "signup@49c3f33c": "Cuenta de correo/Google",
+  "korea@682514db": "Sí (calidad con letras en coreano sin comprobar)",
+  "notes@3d6a56bc": "Gratis, velocidad de generación estándar. La tabla no indica si la cuenta gratuita puede descargar. La Music API para desarrolladores figura como descatalogada. La versión de pesos abiertos se puede probar sin iniciar sesión en el Space MiniMax-Music3 de Hugging Face (ficha aparte).",
+  "howTo@fd3f2506": "Entra en minimax.io/audio e inicia sesión (recibes créditos gratis)",
+  "howTo@5ae4406c": "Elige Music en el menú izquierdo → escribe la letra o elige Instrumental y describe el estilo (para covers, sube un audio)",
+  "howTo@048e0eb0": "Escucha y guarda la canción generada",
+  "tags@5dbb598f": "Recarga mensual",
+  "tags@5c8cae84": "Canciones con voz",
+  "tags@f722286b": "Requiere iniciar sesión",
+  "tags@90913dad": "Uso comercial con condiciones",
+  "tags@88400991": "Nuevo"
+}
