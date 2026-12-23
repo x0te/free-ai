@@ -3864,5 +3864,71 @@
     "added": "2026-12-23",
     "updated": "2026-12-23",
     "lastVerified": "2026-12-23"
+  },
+  {
+    "id": "clod-image",
+    "category": "image",
+    "platform": "CLōD (이미지)",
+    "vendor": "LOD Technologies",
+    "access": "wrapper",
+    "url": "https://clod.io/flux-api",
+    "logo": "clod",
+    "logoDomain": "clod.io",
+    "models": [
+      "FLUX.1 Schnell"
+    ],
+    "headline": "무료 API 하루 이미지 5장 + 평생 1회 프리미엄 이미지 5장 (카드 불필요)",
+    "description": "텍스트·이미지·영상 모델을 키 하나로 부르는 API입니다. 무료 표시가 있는 이미지 모델로 매일 5장을 만들 수 있고, 프리미엄 모델 이미지는 계정당 5장을 한 번만 줍니다. 한도를 넘으면 요금 대신 오류가 납니다.",
+    "freeTier": {
+      "quota": "하루 5장 + 계정당 1회 프리미엄 이미지 5장",
+      "reset": "매일 (00:00 UTC = 한국 시간 오전 9시), 프리미엄 5장은 1회",
+      "watermark": "불명",
+      "commercialUse": "불명",
+      "signup": "CLōD 계정 (카드 불필요)",
+      "korea": "불명",
+      "notes": "FLUX.1 Schnell은 공식 예제의 기본 이미지 모델. 어떤 모델이 무료인지는 가입 후 모델 목록의 Free 표시로 확인해야 한다."
+    },
+    "flags": {
+      "reset": "daily",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "clod.io에서 무료 계정을 만듭니다.",
+      "대시보드에서 API 키를 만듭니다.",
+      "api.clod.io/v1/images/generations로 프롬프트를 보냅니다."
+    ],
+    "tags": [
+      "API",
+      "개발자용",
+      "매일충전",
+      "카드불필요"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-23",
+    "updated": "2026-12-23",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "title": "CLōD FLUX API 안내(공식)",
+        "url": "https://clod.io/flux-api",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "CLōD Free usage 문서(공식)",
+        "url": "https://app.clod.io/docs/free-usage.md",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "CLōD 요금 안내(공식)",
+        "url": "https://clod.io/pricing",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]

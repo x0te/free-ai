@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-23",
-    "summary": "공식 페이지를 브라우저로 직접 열어 48개 항목 재확인. Ollama Cloud·HuggingChat·Bing Video Creator 무료 종료, Gemini 앱 무료 Nano Banana 3, Bing 이미지 로그인 없이 하루 5장 반영. 여러 나라 커뮤니티와 공식 페이지에서 새 항목 17개 추가. Reve·remove.bg·Soundful·AI21·Jules 무료 종료와 Marble 종료 예정 반영. 한국·러시아권·중남미·중동·아프리카 조사에서 ZSky AI·Free.ai·Bria·Fikra Code 추가. 아시아 출처 조사에서 SEA-LION·Typhoon·Sarvam AI 추가",
+    "summary": "공식 페이지를 브라우저로 직접 열어 48개 항목 재확인. Ollama Cloud·HuggingChat·Bing Video Creator 무료 종료, Gemini 앱 무료 Nano Banana 3, Bing 이미지 로그인 없이 하루 5장 반영. 여러 나라 커뮤니티와 공식 페이지에서 새 항목 17개 추가. Reve·remove.bg·Soundful·AI21·Jules 무료 종료와 Marble 종료 예정 반영. 한국·러시아권·중남미·중동·아프리카 조사에서 ZSky AI·Free.ai·Bria·Fikra Code 추가. 아시아 출처 조사에서 SEA-LION·Typhoon·Sarvam AI 추가. 영어권·유럽 출처 조사에서 새 항목 6개 추가, Google Vids 무료 영상 25개 행사 반영",
     "items": [
       {
         "type": "new",
@@ -391,6 +391,41 @@
         "type": "new",
         "id": "sarvam-voice",
         "text": "Sarvam AI — 가입 시 1회 ₹100 크레딧(만료 없음) → Bulbul v4 Flash 음성 약 5만 자 (인도 언어·영어용)"
+      },
+      {
+        "type": "new",
+        "id": "clod-video",
+        "text": "CLōD (영상) — 무료 API 하루 영상 3개 (카드 불필요)"
+      },
+      {
+        "type": "new",
+        "id": "clod-image",
+        "text": "CLōD (이미지) — 무료 API 하루 5장 + 1회 프리미엄 5장"
+      },
+      {
+        "type": "new",
+        "id": "clod-chat",
+        "text": "CLōD — 무료 API 하루 50요청·20만 토큰"
+      },
+      {
+        "type": "new",
+        "id": "publicai-chat",
+        "text": "Public AI (Apertus) — 로그인 없이 스위스 공개 모델 Apertus 1.5 채팅"
+      },
+      {
+        "type": "new",
+        "id": "gonka-broker-chat",
+        "text": "Gonka Broker — 무료 API 매월 100만 토큰 이상"
+      },
+      {
+        "type": "new",
+        "id": "dahl-chat",
+        "text": "Dahl Inference — 가입 시 1회 1억 토큰 (7일 미사용 시 소멸)"
+      },
+      {
+        "type": "promo",
+        "id": "google-vids-video",
+        "text": "Google Vids — 2027년 1월 31일까지 무료 AI 영상 최대 25개 (평소 월 4개)"
       }
     ]
   },
