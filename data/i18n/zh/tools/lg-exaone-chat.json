@@ -1,0 +1,22 @@
+{
+  "headline@63dc2d71": "LG AI 研究院 K-EXAONE API 免费：获取密钥即可使用（有每日上限，数值未公开）",
+  "description@c0279be1": "LG AI 研究院 11 月 9 日在 NVIDIA AI Day Seoul 2026 上宣布，通过自有平台全面免费开放 K-EXAONE 2.5 API。开放目的是验证实际使用情况，未公布结束时间。这是开发者 API，没有聊天界面，需接入编程智能体或应用使用。",
+  "models@3de72ddb": "K-EXAONE（原 K-EXAONE 2.5）",
+  "quota@52eddfa8": "免费（官方变更记录：“currently available free of charge”）。有每分钟和每天的请求上限，数值可从响应头查看，同意数据使用后每日上限会提高。个人使用体验中报告为每天约 100 次",
+  "reset@6392bad1": "不明（免费期限未公布，实际使用验证期）",
+  "watermark@f1a3a907": "不适用",
+  "commercialUse@0be4ba49": "据报告不可以（有解读认为条款只允许非商业使用，新闻稿的表述是“用于开发和研究”）",
+  "signup@63d03e41": "在 docs.exaone.ai 注册后获取 API 密钥（据报道无需绑卡）",
+  "korea@9614672b": "可用",
+  "notes@92b9ebfc": "2026-12-23 核实官方文档。未公布免费结束日期。密钥 30 天到期和非商业条件依据个人使用体验。",
+  "howTo@7b000449": "在 docs.exaone.ai 创建账号并获取 API 密钥",
+  "howTo@607223ed": "用兼容 OpenAI 的客户端或官方文档中的端点调用（据报告需每 30 天更新密钥）",
+  "tags@6e081b59": "韩语",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@f722286b": "需要登录",
+  "tags@4af0e691": "非商用",
+  "source@bf3f7e09": "EXAONE API 变更记录",
+  "source@2ce2dc2a": "EXAONE API 请求上限",
+  "source@7003a1a7": "LG AI 研究院免费开放韩国自主基础模型“K-EXAONE 2.5”API（NewsTomato）",
+  "source@29ba46ca": "LG EXAONE 免费 API 亲测"
+}

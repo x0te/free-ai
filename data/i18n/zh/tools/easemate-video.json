@@ -1,0 +1,18 @@
+{
+  "headline@af6d3f62": "EaseMate 免费：用基础模型每天 2 个视频 + 注册送 30 积分（Seedance 2.5、Kling 3.0、Veo 3.1 需付费）",
+  "description@d69c5e58": "EaseMate 是整合聊天机器人、图像和视频工具的综合 AI 网站，付费方案提供 Seedance 2.5、Kling 3.0、Veo 3.1、Wan 3.0、MiniMax H3 等。免费（Basic）方案限用基础模型，每天可制作 5 张图像 + 2 个视频，注册送 30 积分，另有签到积分。",
+  "models@5e5303f0": "基础（Basic）视频模型 — 模型名称未公开",
+  "quota@13b0a007": "Basic（免费）：每天 5 张图像 + 2 个视频（基础模型），注册送 30 积分，每日签到另有积分",
+  "reset@5506f5b6": "每日（注册积分仅一次）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@49c3f33c": "邮箱/Google 账号",
+  "korea@9614672b": "可用",
+  "notes@cd0e7283": "免费视频的底层模型和长度未公开（“Basic only”）。付费专用：Seedance 2.5、Kling 3.0、Veo 3.1、Wan 3.0、MiniMax H3 等。30 积分能否用于高级模型不明。",
+  "howTo@a0e10d1e": "注册 easemate.ai（30 积分）",
+  "howTo@d91c16d8": "在 AI Video Generator 中选择基础模型",
+  "howTo@94530fe3": "每天最多免费生成 2 个，通过签到增加积分",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@af74463c": "基础模型"
+}

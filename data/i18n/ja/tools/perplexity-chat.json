@@ -1,0 +1,21 @@
+{
+  "headline@24b2e5dd": "Perplexity無料: ログインすると出典付きのAI検索、高度な検索・Deep Researchは1日に少量",
+  "description@f70452e0": "質問するとWebを検索し、出典（引用）を付けて答えてくれるAI検索エンジンです。最初の画面で質問は入力できますが、回答を見るにはログインが必要です。無料アカウントは基本モデルに限られ、高度な検索・Deep Researchは1日の使用量が制限されます。無料のAIブラウザComet（Windows・macOS・モバイル）もあわせて提供しています。",
+  "models@e95d0571": "基本の検索モデル（モデル選択はPro以上）",
+  "quota@c1f1a291": "基本検索は事実上無制限、高度な（Pro）検索・Deep Researchは1日に少量 — 正確な回数は公式非公開（アカウント画面で確認）",
+  "reset@6b1cfdef": "毎日",
+  "watermark@acb4a24f": "なし（テキスト出力）",
+  "commercialUse@4eab51b1": "不明（Perplexityの規約の確認が必要）",
+  "signup@0d6b65a4": "Google/Apple/メールアカウント（2026-12-23時点、未ログインの質問は「Sign in to continue」で止まる）",
+  "korea@4c16e314": "可（韓国語対応）",
+  "notes@0a305c48": "モデルの直接選択・Labs（文書/アプリ生成）・Deep Researchの高い上限はPro（$20）以上。韓国の通信会社SKTとの提携による無料Pro特典は条件が何度も変わっており、通信会社の告知の確認が必要。",
+  "howTo@9f423eff": "perplexity.aiでGoogle・Apple・メールでログイン",
+  "howTo@8f06db55": "質問を入力 → 回答の出典リンクで原文を確認",
+  "howTo@38343303": "Deep Researchモードは1日の制限回数内で利用",
+  "tags@4f7b5907": "出典表示",
+  "tags@f722286b": "ログイン必要",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@78e87a77": "韓国語対応",
+  "tags@fd30093c": "AI検索",
+  "source@9ca82657": "Perplexityの使い方: 検索モードと出典の確認、料金プランのまとめ - ジュニパパブログ"
+}

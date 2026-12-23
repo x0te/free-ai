@@ -1,0 +1,19 @@
+{
+  "headline@7073b0ab": "無料 → 毎月50クレジット（Claude Sonnet 4.5と、Qwen3 Coder Nextなどのオープンウェイトモデル）、カード不要",
+  "description@5dab331f": "AWSが作った仕様駆動（spec-driven）のAI IDEで、要件・設計・タスク一覧の文書を先に作ってから、エージェントが段階的に実装します。IDEとKiro CLIの両方を提供し、無料プランでもClaude Sonnet 4.5を使えます。即興的なバイブコーディングより、構造を固めて開発したいときに向いています。",
+  "quota@790e7d66": "月50クレジット（0.01単位で消費）。モデルごとの倍率: Claude Sonnet 4.5 1.3倍、Auto 1倍、GLM-5 0.5倍、DeepSeek 3.2・MiniMax M2.5 0.25倍、MiniMax M2.1 0.15倍、Qwen3 Coder Next 0.05倍なので、オープンウェイトモデルを使えばはるかに長く持つ。使用量制限（rate limit）と週間クォータも適用",
+  "reset@b0185b49": "毎月（請求月の開始時、繰り越しなし）",
+  "watermark@5207bb2a": "該当なし（コード生成）",
+  "commercialUse@3832d435": "不明（明示的な禁止なし）",
+  "signup@3b439cac": "Google、GitHubまたはAWS Builder ID（カード不要）",
+  "korea@2a428b3f": "可（報告による）",
+  "notes@19d10512": "新規登録ボーナス500クレジット（14日間）は2026-05-08に廃止され、「初めて有料に切り替えると20ドルのクレジット（カード必要）」に変更（それ以前の登録者の未使用分のみ維持）。無料はプレミアムモデル（Claude Opus・Sonnet 5、GPT-5.6など）・Kiro Webが不可。無料ユーザーのリクエストは米国リージョンで処理。公式の支払いドキュメントによると、2026-11-01から、無料から初めて有料に切り替えると500体験クレジットがもらえる無料体験が提供されるとの報告（有料への切り替えが前提、カード必要）。",
+  "howTo@72edb5e7": "kiro.devからIDEをダウンロード（またはKiro CLIをインストール）",
+  "howTo@e32d85cb": "Google・GitHub・AWS Builder IDでログイン",
+  "howTo@9bf10ef1": "Specモードで作りたい機能を説明し、生成された要件・タスク一覧を承認しながら進行",
+  "tags@bcd8aeb4": "仕様駆動",
+  "tags@5dbb598f": "毎月リセット",
+  "tags@c70ebcad": "カード不要",
+  "tags@f722286b": "ログイン必要",
+  "source@a8d604d3": "Models - Kiro Docs（プランごとの利用可能モデル・倍率）"
+}

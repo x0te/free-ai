@@ -1,0 +1,19 @@
+{
+  "headline@f1e7aacd": "MiniMax Audio 音乐：每月免费 1 万积分 ≈ 约 33 首 Music-3.0 歌曲（与 TTS 共用积分）",
+  "description@42dd3872": "MiniMax 的语音和音乐网页服务 MiniMax Audio 的作曲功能，使用 8 月发布的 Music-3.0 模型。可自己填写歌词或自动生成，也能制作纯音乐和翻唱（上传音源）。积分与同一账号的 TTS、声音克隆共用。",
+  "quota@32ff0060": "官方价目表：每月免费 10,000 积分（“Monthly Gift”）≈ 约 33 首歌曲（与 TTS 共用 — 用于语音则首数减少）",
+  "reset@ace85da1": "每月（登录时发放 — 按条款为“限时免费积分”，可能变动）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@4a546385": "有条件 — 价目表写明“免费期间制作的歌曲可商用”。FAQ 有“14 天免费期”的说法，可能只适用于注册后 14 天内制作的歌曲",
+  "signup@49c3f33c": "邮箱/Google 账号",
+  "korea@682514db": "可用（韩语歌词质量未核实）",
+  "notes@3d6a56bc": "免费版为标准生成速度。价目表没有单独标明免费账号能否下载。面向开发者的 Music API 标注为停用。开放权重版本可在 Hugging Face MiniMax-Music3 Space 免登录体验（另有条目）。",
+  "howTo@fd3f2506": "打开 minimax.io/audio 并登录（发放免费积分）",
+  "howTo@5ae4406c": "在左侧菜单选择 Music → 输入歌词或选择 Instrumental，再描述风格（翻唱需上传音源）",
+  "howTo@048e0eb0": "播放并保存生成的歌曲",
+  "tags@5dbb598f": "每月刷新",
+  "tags@5c8cae84": "人声歌曲",
+  "tags@f722286b": "需要登录",
+  "tags@90913dad": "有条件商用",
+  "tags@88400991": "新增"
+}

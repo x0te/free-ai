@@ -1,0 +1,21 @@
+{
+  "headline@8be5781d": "Runway無料: 登録時に125クレジット1回 → Nano Banana Pro 2K画像約6枚（1枚20クレジット、報告）— 無料アカウントは動画が使えず画像のみ可との報告",
+  "description@781f34fb": "AI動画ツールで有名なRunwayの無料プランで行う画像生成です。登録すると125クレジットが1回付与され、有効期限はありません。2026年8月から公式料金表の無料モデル一覧が一般的な文言に変わり、その後のテスト記事では、無料アカウントでNano Banana Proの画像は作れるが、動画はアップグレードを求められたと報告されています。",
+  "models@c3bb2c2b": "Nano Banana Pro（報告）",
+  "models@4433a698": "Gen-4 Image · Gen-4 Image Turbo（無料で使えるかは不明）",
+  "quota@1a2d78ef": "登録時に125クレジット1回（公式、有効期限・再補充なし）。テストの報告（2026-08）: Nano Banana Pro 2K 1枚20クレジット → 約6枚。公式料金表の単価では、Gen-4 Image 1080p 8クレジット（→ 約15枚）、Gen-4 Image Turbo 2クレジット（→ 約62枚）だが、無料アカウントで使えるかは未確認",
+  "reset@db2aad42": "登録時1回（有効期限なし、再補充なし）",
+  "watermark@44e522ee": "不明（テストの報告では2Kプレビューに透かしなし。公式料金表の「透かしなし」は有料のStandardの項目）",
+  "commercialUse@d27e7347": "不明",
+  "signup@b67a530a": "メールまたはGoogleアカウント",
+  "korea@9614672b": "可",
+  "notes@426be1cc": "2026-08-05に公式料金表の無料プランのモデル一覧（Gen-4 Turbo、Gen-4 Text-to-Image、Gemini 3 Proなど）が、「A selection of generative creative models」という文言に変わった（pricingsaasの追跡）。同月のテスト記事は、Seedance 2の動画生成が「Standardプランが必要」として使えなかったと報告。一部のアカウントでは500クレジットと表示されたとの報告もあり、実際の残高はアカウント画面で確認。ストレージ5GB。",
+  "howTo@a47d7e36": "runway.comで登録します（125クレジット付与）。",
+  "howTo@667a7db1": "画像生成ツールで使えるモデルを選び、消費クレジットを確認します。",
+  "howTo@b52b1447": "クレジットを使い切ると有料プランが必要です。",
+  "tags@becc78b7": "登録時1回",
+  "tags@f722286b": "ログイン必要",
+  "tags@adf47889": "マルチモデル",
+  "source@32a324c3": "Runway料金表",
+  "source@993c8d68": "Runway Free Plan 2026: It Makes Images, Not Video（Marc Andrews、Nano Banana Pro 2K 20クレジットのテスト）"
+}

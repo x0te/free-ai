@@ -1,0 +1,22 @@
+{
+  "headline@5e9500ce": "MakerWorld MakerLab：每个账号可免费体验 Image to 3D 2 次（官方指南）→ 试用 Tripo、Hunyuan 3D、Meshy 等，之后每次 24~45 积分",
+  "description@2cb5aa6f": "Bambu Lab 的 3D 打印模型分享网站 MakerWorld 内 AI 工具合集（MakerLab）中的图片转 3D 功能。可选择 Tripo、Hitem3D、Hunyuan 3D、Meshy、Rodin 等外部模型来制作打印模型。2026 年 6 月改版后，从每月赠送免费积分改为每个账号提供固定的体验次数。",
+  "quota@55075c4b": "每个账号免费体验 Image to 3D 2 次（官方指南；不会每月重置，用完不补充；可能通过活动额外发放）。体验用完后每次扣除积分：Tripo AI 3.1 24、Hitem3D 2.1 24、Hunyuan 3D 3.1 28、Meshy 6 45、Rodin Gen-2 45。通过社区活动积攒的 MakerWorld 点数可按 80 点 → 600 积分兑换",
+  "reset@83ebe772": "注册时一次（Image to 3D 体验 2 次）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@f21933cc": "Bambu Lab / MakerWorld 账号",
+  "korea@4a3569fb": "可用（MakerWorld 设有韩语页面）",
+  "notes@acd9f1d6": "2026-06 公告：每月发放的免费积分改为按账号提供体验次数，部分生成功能从“导出时扣除”改为“生成时扣除”，原有的 1:10 点数兑换取消。有体验次数时优先于积分使用。Basic Image to Keychain（图片转钥匙扣）仍然免费。购买的积分不过期。",
+  "howTo@d1d11695": "用 Bambu Lab 账号登录 makerworld.com。",
+  "howTo@b7120018": "在 MakerLab → Image to 3D 上传图片并选择模型（Tripo、Hunyuan 3D 等）。",
+  "howTo@d6824d05": "如果还有免费体验次数会先扣除，之后需要积分（用点数兑换或购买）。",
+  "tags@becc78b7": "注册时一次",
+  "tags@f722286b": "需要登录",
+  "tags@adf47889": "多模型",
+  "tags@6ca6b935": "3D 打印",
+  "tags@dfda6373": "图片转 3D",
+  "tags@1f07774f": "体验 2 次",
+  "source@7f227f55": "MakerLab 积分说明",
+  "source@fd972876": "MakerLab 积分规则调整公告（每月免费积分 → 每个账号固定体验次数，2026-06 月末起实行）"
+}

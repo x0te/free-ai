@@ -1,0 +1,22 @@
+{
+  "headline@d81bad6a": "PicLumen 免费：每天 10 Lumen → 基础模型图像每天约 10 张，用完后可用 Relax 模式（慢速）继续生成（有水印、非商用）",
+  "description@3fb2c3df": "在一处使用自研图像模型和多种外部模型的 AI 图像和视频生成网站。免费 Basic 方案每天获得 Lumen（积分）用来制作图像，官方 FAQ 说明 Lumen 用完后仍可用低优先级的 Relax 模式继续生成。免费图像不能商用。",
+  "models@cf6351ee": "PicLumen 自研模型（Realistic、Anime 等）",
+  "models@d6a109e1": "Seedance 2.5 · Wan 3.0 · GPT-Image-2.5 等（扣除付费积分较多，免费可用范围不明）",
+  "quota@124daa0f": "Basic（免费）每天 10 Lumen（官方 FAQ“receive 10 Lumens per day”）。按价目表 750 Lumen ≈ 750 张图像 → 基础模型每张约 1 Lumen，每天约 10 张。Lumen 用完后可用 Relax 模式（低优先级）继续生成（官方 FAQ，PicLumen 自研模型）",
+  "reset@6b1cfdef": "每日",
+  "watermark@106407b8": "有可见水印（价目表中“无水印生成”为付费，评测报告也一致）",
+  "commercialUse@2ea49b6c": "不可以（官方 FAQ：“Basic: No commercial use rights”）",
+  "signup@eca50e9b": "需要注册账号（邮箱/Google）",
+  "korea@aaa54200": "看起来可用",
+  "notes@f9a5a3b4": "免费版为 Normal 模式，另设每日生成上限（数值未公开）。Relax 模式对免费账号适用到什么程度，价目表和 FAQ 的说法不一，需要核实。未使用的 Lumen 不结转。邀请好友，双方都可获得奖励 Lumen。",
+  "howTo@3a8e9af8": "在 piclumen.com 注册。",
+  "howTo@1b4abfb2": "在 Text to Image 中选择 PicLumen 自研模型并生成（每张约 1 Lumen）。",
+  "howTo@9b926785": "Lumen 用完后，会以 Relax 模式排队生成。",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@1f20153a": "有水印",
+  "tags@4af0e691": "非商用",
+  "source@2d6d0b30": "PicLumen FAQ（Basic(Free) plan：10 Lumens per day，Lumen 用完后为 Relax Mode）",
+  "source@8df558d6": "PicLumen Alternative（Pixo — 免费每天 10 Lumen，有水印）"
+}

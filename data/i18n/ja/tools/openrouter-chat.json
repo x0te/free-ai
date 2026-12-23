@@ -1,0 +1,20 @@
+{
+  "headline@7aae4436": "OpenRouterの無料（:free）モデル: 1日50リクエストでNemotron 3 Ultra・Inkling・Qwen3.8など20種余り（Webチャット・API）",
+  "description@27703d37": "数百のLLMを1つのAPI・チャット画面にまとめたルーターです。モデルIDの末尾に「:free」が付いた無料モデルは、カード登録なしでWebチャットやAPIからすぐ使えます。新モデル・ステルスモデルが先に無料で公開されることが多いです。",
+  "quota@e83e066b": "無料モデル合計で1日50リクエスト・毎分20リクエスト（累計$10以上のクレジット購入履歴があれば1日1,000リクエスト）",
+  "reset@6b1cfdef": "毎日",
+  "watermark@1f889a8e": "該当なし（テキスト）",
+  "commercialUse@934ae9ff": "モデルごとのライセンス・提供元の規約に従う",
+  "signup@b3dbfb80": "メール・Google・GitHubアカウント（無料モデルはカード不要）",
+  "korea@9614672b": "可",
+  "notes@6b4e969f": "無料モデルの一覧は随時変わる（2026-09-29時点で約14〜21種）。一部の無料提供元は入力・出力を学習に使うと明記（Poolside Laguna、Liquid LFMなど）。OpenRouter自体は標準ではプロンプトを記録しない。ステルスモデルのSpace Bunny AlphaはMiniMax M3.1 Flashとして公開され、ステルスの無料期間が終了（10/23確認）。",
+  "howTo@9e0af857": "openrouter.aiに登録",
+  "howTo@5b376b12": "Modelsで価格「Free」フィルターまたは「:free」モデルを選択",
+  "howTo@158f2a96": "Chat画面ですぐに会話するか、APIキーを発行して利用",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f6f0b0ec": "新モデル",
+  "tags@c70ebcad": "カード不要",
+  "tags@f722286b": "ログイン必要",
+  "source@e925b625": "awesome-free-models（2026-09-27再検証）",
+  "source@8663e664": "Space Bunny Alpha:free — ステルス無料期間終了の案内 | OpenRouter"
+}

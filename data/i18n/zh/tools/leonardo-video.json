@@ -1,0 +1,20 @@
+{
+  "headline@8fb5129a": "Leonardo 免费：每天 150 代币，仅限部分视频模型（默认 Motion 2.0 Fast）— 免费视频带水印，上传自己的图片需付费",
+  "description@bf7be50d": "Leonardo.Ai 以图像生成闻名，也提供 Motion 2.0 等自研视频模型以及 Veo 3/3.1、Kling 2.5/2.1、LTX-2、Hailuo、Wan 等外部模型。免费账号每天获得 150 代币，但官方帮助文档说明，出于成本原因，部分视频模型不向免费用户提供。视频消耗代币较多，免费使用非常有限。",
+  "models@e47bebb4": "仅部分视频模型（免费可用列表未公开，默认为 Motion 2.0 Fast）",
+  "quota@2a2da259": "每天 150 Fast 代币（各视频模型的代币费用只显示在生成按钮上，没有公开单价表）",
+  "reset@86578d1b": "每日（每 24 小时）",
+  "watermark@2b3d56ca": "有可见水印（官方帮助文档：无水印视频需付费方案）",
+  "commercialUse@849f0169": "可以（免费用户也获得非独占商用许可，但 Leonardo 拥有成果使用权且会公开）",
+  "signup@bfa644f1": "邮箱/Google/Apple 账号",
+  "korea@9614672b": "可用",
+  "notes@ef0410eb": "官方帮助文档：“因成本较高，仅部分视频模型提供给免费用户”“上传自己的图片制作视频仅限付费用户”→ 免费版只能用在 Leonardo 中制作的图像进行图片转视频。外部模型（Veo 3/3.1/3.1 Fast、Kling 2.5 Turbo/2.1 Pro、Sora 2、LTX-2 等）每次都消耗代币。成果默认公开。",
+  "howTo@bede7adc": "注册 app.leonardo.ai",
+  "howTo@2b8df076": "在 Video 菜单中选择模型 — 查看没有锁定标志的模型和代币费用",
+  "howTo@6e0f80a9": "在 150 代币内生成",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@aaba9de0": "受限",
+  "tags@d7998a8a": "可商用",
+  "source@d5c4e13e": "Leonardo.Ai Pricing（FREE: 150 Fast Tokens daily，外部模型代币规定）"
+}

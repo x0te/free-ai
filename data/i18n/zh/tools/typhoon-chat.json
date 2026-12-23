@@ -1,0 +1,18 @@
+{
+  "headline@94825fd6": "通过网页和 API 免费使用泰语专用 AI → Typhoon 2.5 每分钟 200 次，文档识别（OCR）每分钟 20 次",
+  "description@ad192134": "泰国 SCB 集团公开的泰语和英语模型。可在网页 Playground 中对话、识别图片和 PDF 文字、转写语音。官方文档说明 API“供研究公开使用，免费”。",
+  "quota@e7ac343b": "API 免费。Typhoon 2.5、2.1 每秒 5 次、每分钟 200 次，OCR 每秒 2 次、每分钟 20 次，语音识别每分钟 100 次",
+  "reset@6e64e33e": "不明（仅公开每秒和每分钟的限制）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@867a67cd": "不明（需查看条款）",
+  "signup@116943e5": "Google 账号",
+  "korea@585f0eb5": "不明（网站在韩国可打开，登录后未核实）",
+  "notes@5ef9f5d1": "官方表明会将使用数据用于改进模型，建议不要输入敏感内容。韩语质量未能确认。",
+  "howTo@c064ea29": "在 playground.opentyphoon.ai 用 Google 账号登录。",
+  "howTo@f3f99090": "从 Text、OCR、ASR 中选择一项，输入文字、文档或语音。",
+  "howTo@f85f5c7d": "如需通过 API 使用，申请 API 密钥后以 OpenAI 兼容方式调用。",
+  "tags@7386f4b7": "泰语",
+  "tags@f722286b": "需要登录",
+  "source@309b4915": "Typhoon API 用量限制（官方）",
+  "source@086f96cd": "Typhoon FAQ：免费说明（官方）"
+}

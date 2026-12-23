@@ -1,0 +1,22 @@
+{
+  "headline@38f54825": "独立产品即将终止（日期未定）：目前每个 Jira 站点每月仍可免费使用 350 积分",
+  "description@80bda8fd": "Atlassian 的 AI 编程智能体，可在终端、VS Code 扩展和代码审查中使用。Atlassian 公告将终止独立产品，把功能并入 Jira 订阅。终止日期会至少提前 60 天通知，在此之前可照常使用。",
+  "models@f8c1f5d4": "不明（由 Atlassian 自动选择模型）",
+  "quota@ab9703ac": "在启用 Rovo Dev Free 的 Jira 站点，每位用户每月 350 积分（官方估算：代码审查约 2~8 次，或 CLI 任务约 1~10 个）。用完后停用至下个结算周期",
+  "reset@e131bc15": "每月（以结算周期为准）",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d27e7347": "不明",
+  "signup@c05d8b7c": "Atlassian 账号 + 启用 Rovo Dev Free 的 Jira 站点成员",
+  "korea@aaa54200": "看起来可用",
+  "notes@3919786f": "终止日期尚未公布。并入 Jira 后是否仍有免费额度，未能确认。免费 350 积分依据的是原有说明，这次未能重新核实。",
+  "howTo@4e149a24": "用 Atlassian 账号以成员身份加入启用 Rovo Dev Free 的 Jira 站点",
+  "howTo@cfc7a6dd": "安装 Rovo Dev CLI 或 VS Code 扩展后登录",
+  "howTo@c7ec5009": "在 Rovo Dev 用量页面查看剩余积分",
+  "tags@5dbb598f": "每月刷新",
+  "tags@0250bcd8": "编程智能体",
+  "tags@c0614364": "关联 Jira",
+  "tags@f722286b": "需要登录",
+  "source@7415c0c5": "Rovo Dev 终止 FAQ（官方）",
+  "source@17e50903": "Token limits and usage in Rovo Dev CLI（测试版额度）",
+  "source@7f2fee6b": "Rovo Dev 免费 350 积分解说（issoh，日语）"
+}

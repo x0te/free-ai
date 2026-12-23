@@ -1,0 +1,19 @@
+{
+  "headline@7073b0ab": "免费 → 每月 50 积分（Claude Sonnet 4.5、Qwen3 Coder Next 等开放权重模型），无需绑卡",
+  "description@5dab331f": "AWS 推出的基于规格（spec-driven）的 AI IDE，先制作需求、设计和任务列表文档，再由智能体分步实现。同时提供 IDE 和 Kiro CLI，免费方案也能使用 Claude Sonnet 4.5。比起即兴的氛围编程，更适合想先搭好结构再开发的人。",
+  "quota@790e7d66": "每月 50 积分（以 0.01 为单位扣除）。各模型倍率：Claude Sonnet 4.5 1.3 倍，Auto 1 倍，GLM-5 0.5 倍，DeepSeek 3.2、MiniMax M2.5 0.25 倍，MiniMax M2.1 0.15 倍，Qwen3 Coder Next 0.05 倍，因此使用开放权重模型能用得更久。同时有速率限制（rate limit）和每周配额",
+  "reset@b0185b49": "每月（结算月开始时，不结转）",
+  "watermark@5207bb2a": "不适用（代码生成）",
+  "commercialUse@3832d435": "不明（没有明确禁止）",
+  "signup@3b439cac": "Google、GitHub 或 AWS Builder ID（无需绑卡）",
+  "korea@2a428b3f": "可用（据报告）",
+  "notes@19d10512": "新注册奖励 500 积分（14 天）已于 2026-05-08 取消，改为“首次转为付费时赠送 20 美元积分（需绑卡）”（仅保留此前注册者未使用的部分）。免费版不能使用高级模型（Claude Opus、Sonnet 5、GPT-5.6 等）和 Kiro Web。免费用户的请求在美国区域处理。有报告称，按官方结算文档，自 2026-11-01 起免费用户首次转为付费时可获得赠送 500 体验积分的免费试用（以转为付费为前提，需绑卡）。",
+  "howTo@72edb5e7": "在 kiro.dev 下载 IDE（或安装 Kiro CLI）",
+  "howTo@e32d85cb": "用 Google、GitHub、AWS Builder ID 登录",
+  "howTo@9bf10ef1": "在 Spec 模式中描述要做的功能，逐步批准生成的需求和任务列表",
+  "tags@bcd8aeb4": "基于规格",
+  "tags@5dbb598f": "每月刷新",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@f722286b": "需要登录",
+  "source@a8d604d3": "Models - Kiro Docs（各方案可用模型与倍率）"
+}

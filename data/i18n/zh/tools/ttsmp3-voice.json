@@ -1,0 +1,22 @@
+{
+  "headline@d621cc85": "ttsMP3：无需登录每天免费 3,000 字（Amazon Polly）+ AI 语音 1,000 字（OpenAI TTS），可下载 MP3、可商用",
+  "description@325b8884": "无需注册的免费 TTS 网站，提供基于 Amazon Polly 的普通语音（包括韩语“Seoyeon”在内的 28 种以上语言）和基于 OpenAI TTS 的 AI 语音。普通语音可用 SSML 调节停顿、重音、语速、音高和耳语，AI 语音可加入语气指示（Voice Instructions）。官方 FAQ 写明可商用、无需注明出处。",
+  "models@0be286b7": "Amazon Polly（普通语音）",
+  "models@4f5cdc2b": "OpenAI Text-To-Speech（AI 语音）",
+  "quota@c6c5b1aa": "普通语音（Amazon Polly）每天 3,000 字（约 375 个单词），AI 语音（OpenAI TTS）每天 1,000 字（约 125 个单词）。每次最多输入 3,000 字",
+  "reset@6b1cfdef": "每日",
+  "watermark@d58fa73a": "无",
+  "commercialUse@9dc42990": "可以 — 官方 FAQ：可用于商业和非商业项目（YouTube、应用、在线学习等），无需注明出处",
+  "signup@596d88e9": "无需登录",
+  "korea@97e0b932": "可用（提供韩语语音 Seoyeon）",
+  "notes@da5cd93e": "想用更多需购买 24 小时高级等付费套餐。AI 语音自动识别语言。网站带广告。",
+  "howTo@72b08bd0": "打开 ttsmp3.com（无需注册）",
+  "howTo@9354724a": "在语言中选择“Korean / Seoyeon”（或在 AI Voices 页面选择 OpenAI 语音）",
+  "howTo@b5112b48": "输入文字 → 转换后下载 MP3",
+  "tags@18d8b9e7": "无需登录",
+  "tags@840ed9fa": "每日刷新",
+  "tags@78e87a77": "支持韩语",
+  "tags@d7998a8a": "可商用",
+  "tags@f7081dc8": "有广告",
+  "source@8ff4f728": "What is ttsMP3.com?（用户评价汇总）"
+}

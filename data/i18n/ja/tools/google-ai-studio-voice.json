@@ -1,0 +1,18 @@
+{
+  "headline@de778682": "GoogleアカウントだけでGemini 3.8 Flash TTSが無料 — 130以上の言語（韓国語）・2人の対話音声、料金0ウォン（リクエスト数の上限のみ）",
+  "description@fb729920": "Google AI Studioの音声生成（Generate speech）プレイグラウンドで、最新のGemini TTSモデルを無料で使えます。2026年9月23日にリリースされたGemini 3.8 Flash TTSは、セリフ1行ごとに演技のトーンを指示したり、笑い・ため息などの音声イベントを入れたりでき、最大2人の話者の対話も一度に生成します。無料枠のAPIキーで、コードからもすぐに呼び出せます。",
+  "quota@d43e68c3": "無料枠ではGemini 3.8 Flash TTS / 3.8 Flash-Lite TTS / 3.1 Flash TTS Previewの入力・出力がすべて「無料」。1分・1日あたりのリクエスト数の上限は、プロジェクトごとにAI Studioのコンソールにのみ表示（公開の表なし）— コミュニティではTTSの無料上限が非常に低いとの報告（例: 3.1 Flash TTS「limit: 3」エラー）",
+  "reset@ffbd2e17": "毎日（1日のリクエスト数上限）+ 1分あたりの上限",
+  "watermark@87bc6203": "SynthID（聞こえない透かし）のみ",
+  "commercialUse@92685018": "不明確 — 無料枠の入力・出力はGoogleの製品改善に使われる。商用サービスには有料枠を推奨",
+  "signup@116943e5": "Googleアカウント",
+  "korea@fbcf9a2c": "可（対応言語の一覧に韓国語を含む）",
+  "notes@2e1fb43f": "Gemini 2.5 Pro Preview TTSは無料枠では提供なし。3.8 Flash TTSは入力8,192トークンまで。基本ボイス30種 + 拡張ボイスライブラリー（2,000以上）、ボイスデザイン・音声複製（30秒のサンプル+音声による同意が必要）機能 — 複製は一部地域（EEA・英国・インドなど）で提供されず、無料枠での提供範囲は不明。",
+  "howTo@b2015b0e": "aistudio.google.comを開き、Googleアカウントでログイン",
+  "howTo@e5951a00": "左メニューでGenerate speech（音声生成）を選び、モデルをGemini 3.8 Flash TTSに指定",
+  "howTo@f60b71b0": "スタイルの指示文と韓国語の台本を入力（2人の対話はSpeaker 1/2を設定）→ Run → 音声をダウンロード",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@78e87a77": "韓国語対応",
+  "tags@f722286b": "ログイン必要",
+  "tags@705ddf10": "複数話者"
+}

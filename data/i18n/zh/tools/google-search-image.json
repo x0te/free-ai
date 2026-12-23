@@ -1,0 +1,20 @@
+{
+  "platform@772b6882": "Google 搜索 AI 模式",
+  "headline@81e1d0e8": "Nano Banana → 在 Google 搜索 AI 模式中每 24 小时最多免费 25 张",
+  "description@9095c005": "用 Google 搜索 AI 模式的“Create Images”功能，直接在搜索框里制作图像并以对话方式修改。它是少数公布具体免费额度的 Google 图像服务，便于规划。支持韩语提示词。",
+  "models@9a8b4c86": "Nano Banana 2.1（据报道已用于 AI 模式）",
+  "quota@eded85cd": "没有 Google AI 方案时每 24 小时最多 25 张（AI Plus 50 张，Pro 100 张，Ultra 1,000 张）",
+  "reset@039612f8": "每日（滚动 24 小时）",
+  "watermark@9474985a": "看起来是 SynthID（隐形）。帮助文档未提及可见水印",
+  "commercialUse@de90e090": "可在 Google 条款范围内使用（没有明确的商业限制）",
+  "signup@c6621f8e": "自行管理的个人 Google 账号（年满 18 岁）",
+  "korea@ca731dc9": "可用（支持国家包含韩国，支持语言包含韩语）",
+  "notes@946bf96c": "帮助文档写明，免费用户只能在美国使用 Nano Banana Pro。在普通搜索框中要求生成图像的方式仅支持英语，AI 模式的“Create Images”菜单也支持韩语。额度可能随需求变动（之前 20 张 → 现在 25 张）。有报道（Search Engine Roundtable 等）称 2026-10-06 发布的 Nano Banana 2.1 已用于 AI 模式，但 Google 没有公布相应的免费额度，因此 25 张仍以官方帮助文档为准。",
+  "howTo@6604e2f8": "在 google.com 打开 AI 模式（用个人 Google 账号登录）",
+  "howTo@18097d33": "点击输入框左侧的 + 按钮 → 选择“Create Images”",
+  "howTo@f93504c6": "输入提示词，或上传图片提出修改要求",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@78e87a77": "支持韩语",
+  "tags@644d2689": "公布额度"
+}

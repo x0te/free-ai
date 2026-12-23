@@ -1,0 +1,20 @@
+{
+  "platform@772b6882": "Google検索 AIモード",
+  "headline@81e1d0e8": "Nano Banana → Google検索のAIモードで24時間あたり最大25枚無料",
+  "description@9095c005": "Google検索のAIモードの「Create Images」機能で、検索欄からすぐに画像を作り、会話しながら直せます。無料の上限が数字で公開されている数少ないGoogleの画像サービスなので、計画を立てやすいです。韓国語のプロンプトに対応しています。",
+  "models@9a8b4c86": "Nano Banana 2.1（AIモードへの適用を報道）",
+  "quota@eded85cd": "Google AIプランなしで24時間あたり最大25枚（AI Plus 50枚、Pro 100枚、Ultra 1,000枚）",
+  "reset@039612f8": "毎日（24時間ローリング）",
+  "watermark@9474985a": "SynthID（不可視）とみられる。ヘルプに見える透かしへの言及なし",
+  "commercialUse@de90e090": "Googleの規約の範囲内で利用可（明示的な商用制限なし）",
+  "signup@c6621f8e": "自分で管理する個人のGoogleアカウント（満18歳以上）",
+  "korea@ca731dc9": "可（対応国に韓国、対応言語に韓国語を含む）",
+  "notes@946bf96c": "Nano Banana Proは、無料ユーザーの場合は米国でのみ使えるというヘルプの文言がある。通常の検索欄から画像生成を依頼する方法は英語のみ対応で、AIモードの「Create Images」メニューは韓国語も可。上限は需要によって変わる場合がある（以前の20枚 → 現在25枚）。2026-10-06にリリースされたNano Banana 2.1がAIモードに適用されたとの報道（Search Engine Roundtableなど）があるが、無料の上限の数値をGoogleが公開していないため、25枚という基準は公式ヘルプに基づいて維持。",
+  "howTo@6604e2f8": "google.comでAIモードを開く（個人のGoogleアカウントでログイン）",
+  "howTo@18097d33": "入力欄の左の+ボタン → 「Create Images」を選択",
+  "howTo@f93504c6": "プロンプトを入力するか、画像をアップロードして修正を依頼",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@78e87a77": "韓国語対応",
+  "tags@644d2689": "上限公開"
+}

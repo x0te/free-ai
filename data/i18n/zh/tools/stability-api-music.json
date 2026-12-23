@@ -1,0 +1,18 @@
+{
+  "headline@37263395": "注册时一次性 25 积分 → 用 Stable Audio 3.0 制作 3 首最长 6 分钟的歌曲",
+  "description@bbd671d4": "Stability AI 的官方开发者 API。新账号赠送 25 积分，Stable Audio 3.0 每次生成需 8 积分。可用文字描述或输入音频来制作音乐和音效。",
+  "quota@3b81bb43": "一次性 25 积分。Stable Audio 3.0、2.5 每次生成均为 8 积分 → 3 次",
+  "reset@6cb80b53": "注册时一次",
+  "watermark@d27e7347": "不明",
+  "commercialUse@867a67cd": "不明（需查看条款）",
+  "signup@1c18491f": "Stability AI 账号",
+  "korea@a5b9ea3c": "网站在韩国可以打开（注册步骤未核实）",
+  "notes@14ae974d": "需要通过 API 调用。3.0 每首最长 6 分钟，2.5 最长 3 分钟。使用 Signature Model 每个另加 2 积分。",
+  "howTo@6031930b": "注册 platform.stability.ai。",
+  "howTo@f0f3e96a": "在账号页面查看 25 积分和 API 密钥。",
+  "howTo@76292164": "向 Stable Audio 3.0 API 发送提示词并获取歌曲。",
+  "tags@becc78b7": "注册时一次",
+  "tags@05d7919e": "面向开发者",
+  "tags@526f8b3a": "免费积分",
+  "source@25d32f63": "Stability AI API 价格（官方）"
+}

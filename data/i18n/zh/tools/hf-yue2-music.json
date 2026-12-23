@@ -1,0 +1,20 @@
+{
+  "headline@546136e5": "YuE2-3B（Hugging Face）：开放模型，歌词转人声歌曲、翻唱免费演示（非商用）",
+  "description@0439529d": "可免费运行 2026 年 9 月 9 日发布的开源作曲模型 YuE2-3B 的社区演示。用风格提示词和歌词制作 48kHz 立体声人声歌曲，也支持基于现有音源的翻唱和多轮修改。发布 2 周内就出现了哼唱转歌曲等多个衍生 Space。",
+  "quota@d5d60aa0": "Hugging Face ZeroGPU 配额：未登录每天 2 分钟 GPU，免费账号每天 5 分钟（每首生成时间较长，推测每天约 1~3 首）",
+  "reset@501bd4c9": "每日（首次使用 GPU 后 24 小时重置）",
+  "watermark@caeb2d9b": "无（开源模型，未提及水印功能）",
+  "commercialUse@2aba4014": "不可以 — CC BY-NC 4.0（非商业）",
+  "signup@6e868ec8": "无需登录（登录可增加配额）",
+  "korea@c22b0c29": "可用（官方文档以英语和中文为主，未写明韩语）",
+  "notes@205ea1c1": "由社区（mrfakename）运营的 Space，可能不经通知就停止。本地运行建议 24GB GPU，RTX 4090 每首约 71 秒。",
+  "howTo@7c2d55c8": "打开 huggingface.co/spaces/mrfakename/yue2-3b",
+  "howTo@e03a4479": "输入类型和氛围的风格提示词及歌词（区分 verse/chorus）",
+  "howTo@116bf25d": "生成后播放并下载结果（非商业用途）",
+  "tags@15a0c464": "开源",
+  "tags@18d8b9e7": "无需登录",
+  "tags@5c8cae84": "人声歌曲",
+  "tags@88400991": "新增",
+  "tags@4af0e691": "非商用",
+  "source@19f678d6": "m-a-p/YuE2-3B（Hugging Face 模型卡）"
+}

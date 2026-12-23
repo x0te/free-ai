@@ -1,0 +1,20 @@
+{
+  "headline@b28c58db": "Ollama Cloudの無料使用量が終了: 現在はクレジットを購入して使う従量制（2026年10月末に変更）。自分のPCで動かすローカルモデルは引き続き無料",
+  "description@c982ef1b": "ローカルLLMの実行ツールで知られるOllamaのクラウド推論サービスです。以前は登録するだけでスターターモデルを少量無料で動かせましたが、現在はクレジットの購入かサブスクリプションが必要です。自分のPCで直接動かすモデルは、これまでどおり無料です。",
+  "models@d4b4fa4c": "クラウドモデルはすべて有料（ローカルモデルは無料）",
+  "quota@801237fc": "クラウドの無料使用量なし（Pay as you goは月$0だが、リクエストごとに購入したクレジットを消費）。ローカルモデルの実行は無制限で無料",
+  "reset@d58fa73a": "なし",
+  "watermark@d58fa73a": "なし",
+  "commercialUse@d27e7347": "不明",
+  "signup@d552f454": "ollama.comアカウント",
+  "korea@9614672b": "可",
+  "notes@26e90e11": "2026-12-23に公式料金表で確認: Pay as you go・Pro・Maxのみ。変更時期（10/26〜27）は外部報道による。",
+  "howTo@95fcf456": "クラウドの代わりにOllamaアプリをインストールし、自分のPCでモデルを実行すれば無料",
+  "howTo@977f7cfa": "クラウドモデルはollama.comでのクレジット購入またはサブスクリプションが必要",
+  "tags@cafdc61b": "終了",
+  "tags@65bf675a": "オープンモデル",
+  "tags@f722286b": "ログイン必要",
+  "source@9adb4c3f": "Ollama料金表",
+  "source@f81e3850": "Ollama Cloud（Freeの使用量は登録日を基準に毎月リセット）",
+  "source@ebac37c8": "Ollama Cloud Free vs Pro limits & pricing 2026（DevToolHub、8/31の改定を反映）"
+}

@@ -1,0 +1,22 @@
+{
+  "vendor@cf8749ac": "Metagov（非营利）· Swiss AI Initiative",
+  "headline@d4d56318": "无需登录即可与瑞士公开模型 Apertus 8B 聊天，免费注册后可用 Apertus 1.5 70B 推理模型（次数上限未公开）",
+  "description@8c7cefea": "可体验瑞士 EPFL、ETH Zurich、CSCS 开发的公开语言模型 Apertus 的非营利聊天服务。无需登录可用 8B 模型，免费账号可用 70B 推理模型。该模型连权重和训练数据都已公开，也可以自行下载运行。",
+  "quota@1f385cce": "免费。8B 无需登录，70B 用免费账号使用。没有公开的次数上限数值",
+  "reset@6b431acc": "不明（额度未公开）",
+  "watermark@f1a3a907": "不适用",
+  "commercialUse@6aded4e4": "不明（按条款成果归用户所有，但说明服务为研究和教育用途而设计）",
+  "signup@f064d139": "8B 无需登录，70B 需免费账号",
+  "korea@d27e7347": "不明",
+  "notes@d40eb97d": "年满 18 岁。官方介绍称免登录聊天也是 1.5 版 8B，但 2026-12-23 打开时页面显示为“Apertus 1 8B”。模型较小，简单计算也可能出错。",
+  "howTo@5a5f6f67": "打开 publicai.co/chat。",
+  "howTo@0f86ba63": "输入问题后由 Apertus 1.5 8B 回答。",
+  "howTo@c9237445": "70B 模型需在 chat.publicai.co 注册免费账号并开启 Thinking Mode。",
+  "tags@18d8b9e7": "无需登录",
+  "tags@5b29fcb2": "开放权重",
+  "tags@23cc5490": "瑞士",
+  "tags@322ffb8b": "非营利",
+  "source@4a4c6a75": "Public AI：Apertus 1.5 发布（官方）",
+  "source@36b68aaa": "Public AI 使用条款（官方）",
+  "source@d17e97b3": "Liip：体验 Apertus 1.5 的 6 种方法"
+}

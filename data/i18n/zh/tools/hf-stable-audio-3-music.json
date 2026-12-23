@@ -1,0 +1,19 @@
+{
+  "headline@c0f56d56": "Stable Audio 3（Hugging Face）：无人声配乐和音效的免费演示，小规模可商用",
+  "description@1c4e3c93": "Stability AI 于 2026 年 5 月 20 日发布的 Stable Audio 3.0 系列（用授权和 CC 数据训练）的官方演示，可选择用于音乐的 Medium、Small Music 和用于音效的 Small SFX 模型。不能制作歌曲（人声），但擅长视频、游戏、播客用的纯音乐和音效。",
+  "quota@90b626a0": "Hugging Face ZeroGPU 配额：未登录每天 2 分钟 GPU，免费账号每天 5 分钟",
+  "reset@501bd4c9": "每日（首次使用 GPU 后 24 小时重置）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@c37c1932": "有条件可以 — Stability AI Community License：年营收低于 100 万美元的个人和企业可将成果商用",
+  "signup@6e868ec8": "无需登录（登录可增加配额）",
+  "korea@9614672b": "可用",
+  "notes@2ad9e995": "不能生成人声和歌词（仅纯音乐和音效）。Small 最长约 2 分钟，Medium 最长 6 分 20 秒。官方网页 stableaudio.com 的价格 FAQ 也写有“免费方案每月 1 日更新”，说明有免费方案（价目表没有免费积分数值，评测称每月 50 积分）。",
+  "howTo@61a24d32": "打开 huggingface.co/spaces/stabilityai/stable-audio-3",
+  "howTo@61d5cf73": "选择模型（Medium / Small Music / Small SFX），输入英语提示词和长度",
+  "howTo@a7bb1b7a": "生成后播放并下载音频",
+  "tags@15a0c464": "开源",
+  "tags@18d8b9e7": "无需登录",
+  "tags@d711948d": "纯音乐",
+  "tags@9c24201a": "音效",
+  "tags@90913dad": "有条件商用"
+}

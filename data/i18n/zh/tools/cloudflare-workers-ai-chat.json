@@ -1,0 +1,20 @@
+{
+  "headline@4c626c86": "免费 API 每天 10,000 神经元 → gpt-oss-20b 约可输出 36 万 token",
+  "description@5dd8b354": "通过 API 调用 Cloudflare 服务器上开放权重模型的开发者服务。免费方案每天也有 10,000 神经元（用量单位），超出后不会计费，而是请求失败。Kimi K2.6、GLM-5.2 及以上、DeepSeek V4 系列等重型模型需要付费支付方式。",
+  "quota@160753a5": "每天 10,000 神经元（所有模型合计）。gpt-oss-20b 每 100 万输出 token 消耗 27,273 神经元，因此只算输出每天约 36 万 token",
+  "reset@85b89d8b": "每日（UTC 0 点 = 韩国时间上午 9 点）",
+  "watermark@f1a3a907": "不适用",
+  "commercialUse@98718113": "不明（需查看各模型的许可）",
+  "signup@75179225": "Cloudflare 账号",
+  "korea@a5b9ea3c": "网站在韩国可以打开（注册步骤未核实）",
+  "notes@d2b2c43c": "这是 API，不是聊天应用。与图像、语音模型共用神经元额度。部分模型在免费方案下会返回 403 错误。",
+  "howTo@c4cd5279": "注册 Cloudflare，在控制台打开 Workers AI。",
+  "howTo@b8e2b362": "创建 API 令牌，选择免费方案可用的模型。",
+  "howTo@a04d8d3a": "通过 REST API 调用，并在控制台查看神经元用量。",
+  "tags@840ed9fa": "每日刷新",
+  "tags@05d7919e": "面向开发者",
+  "tags@5b29fcb2": "开放权重",
+  "source@78b1bfe7": "Workers AI 价格（官方）",
+  "source@497124a5": "Workers AI 部分模型转为付费的公告（官方）",
+  "source@e351d143": "free-llm-api-resources 整理（Cloudflare Workers AI）"
+}

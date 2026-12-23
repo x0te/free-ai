@@ -1,0 +1,22 @@
+{
+  "headline@d621cc85": "ttsMP3: ログインなしで1日3,000文字（Amazon Polly）+ AI音声1,000文字（OpenAI TTS）無料、MP3ダウンロード・商用利用可",
+  "description@325b8884": "登録なしで使える無料TTSサイトで、Amazon Pollyベースの通常音声（韓国語「Seoyeon」を含む28以上の言語）と、OpenAI TTSベースのAI音声を提供します。通常音声はSSMLで間・強調・速度・高さ・ささやきを調整でき、AI音声には話し方の指示（Voice Instructions）を入れられます。公式FAQに、商用利用可・出典表記不要と明記されています。",
+  "models@0be286b7": "Amazon Polly（通常音声）",
+  "models@4f5cdc2b": "OpenAI Text-To-Speech（AI音声）",
+  "quota@c6c5b1aa": "通常音声（Amazon Polly）1日3,000文字（約375単語）、AI音声（OpenAI TTS）1日1,000文字（約125単語）。1回の入力は最大3,000文字",
+  "reset@6b1cfdef": "毎日",
+  "watermark@d58fa73a": "なし",
+  "commercialUse@9dc42990": "可 — 公式FAQ: 商用・非商用プロジェクト（YouTube・アプリ・eラーニングなど）で利用可、出典表記は不要",
+  "signup@596d88e9": "ログイン不要",
+  "korea@97e0b932": "可（韓国語音声Seoyeonを提供）",
+  "notes@da5cd93e": "さらに使うには24時間プレミアムなどの有料パッケージ。AI音声は言語の自動検出方式。広告が表示されるサイト。",
+  "howTo@72b08bd0": "ttsmp3.comを開く（登録不要）",
+  "howTo@9354724a": "言語で「Korean / Seoyeon」を選択（またはAI VoicesページでOpenAIの音声を選択）",
+  "howTo@b5112b48": "テキストを入力 → 変換後にMP3をダウンロード",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@78e87a77": "韓国語対応",
+  "tags@d7998a8a": "商用利用可",
+  "tags@f7081dc8": "広告あり",
+  "source@8ff4f728": "What is ttsMP3.com?（ユーザーレビュー集）"
+}

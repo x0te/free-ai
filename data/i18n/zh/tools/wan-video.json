@@ -1,0 +1,22 @@
+{
+  "platform@a60b1ccb": "Wan（官方网站）",
+  "headline@5c0bc65a": "Wan 官方网站免费：每日签到积分（据报告每天 50）→ 每天约 5 个 Wan 3.0 短视频，有水印",
+  "description@19ae6fcd": "在官方国际网站上直接使用阿里巴巴视频生成模型 Wan 3.0（8 月 24 日正式发布）的方法。除文字和图片外，还能把文档、网页作为参考资料来制作视频，也支持修改和拼接现有视频。免费账号每天签到领取积分使用，1080p、10~30 秒长视频和去除水印需付费。",
+  "quota@3b4992ea": "每日签到（Check In）累积免费积分。据 Kapwing（9/1）报道，注册送 50 + 签到每天 50 积分，每个视频 10 积分 → 每天约 5 个。官方价目表标注 Pro 300 积分 = 最多 60 个视频（每个约 5 积分），扣除量可能因设置而异。视频和图像各可同时提交 1 个",
+  "reset@8f1080c4": "每日（签到）",
+  "watermark@92e4bc8a": "有可见水印（无水印下载需付费）",
+  "commercialUse@867a67cd": "不明（需查看条款）",
+  "signup@32b1534a": "需要注册账号（国际版 create.wan.video）",
+  "korea@1ae38298": "看起来可用（国际版网页。应用在部分地区不提供，官方建议使用手机网页。中国版通义万相是另外的服务）",
+  "notes@7062da8e": "免费版仅有 6 种图像风格，1080p 和 10~30 秒长视频需付费（Pro 每月 $10，按年付费每月 $5 起）。有报告称公开成果和评分可获额外积分。含视频输入的任务，输入 + 输出合计最长 30 秒。开放权重的 Wan 模型请参考 Hugging Face 条目。",
+  "howTo@d1c4f4f9": "打开 create.wan.video 并注册",
+  "howTo@e49f0f4c": "登录后每天点击 Check In 按钮领取免费积分",
+  "howTo@15c21969": "在 Generate 中用文字/图片生成短视频（免费版有水印）",
+  "tags@840ed9fa": "每日刷新",
+  "tags@660ceb47": "签到",
+  "tags@1f20153a": "有水印",
+  "tags@f722286b": "需要登录",
+  "tags@f6f0b0ec": "新模型",
+  "source@3759747f": "Wan AI Pricing（Free: Daily check-in to earn free credits / 去除水印、1080p、10~30 秒需付费）",
+  "source@678fb3fd": "How to Use Wan 3.0: Alibaba's AI Video Generator（Kapwing）— 注册 50、签到 50 积分，每个视频 10 积分"
+}

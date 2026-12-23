@@ -1,0 +1,17 @@
+{
+  "headline@fbd00611": "只需 Google 登录即可获得 1 个免费体验 API 密钥 → 每分钟调用 SEA-LION v5 10 次",
+  "description@67a1978e": "新加坡国家 AI 机构 AI Singapore 开发的东南亚语言专用模型。可在网页 Playground 领取免费体验用 API 密钥，用于对话、翻译和摘要；采用 OpenAI 兼容方式，可直接接入现有工具。",
+  "quota@b4549f67": "每个账号 1 个体验 API 密钥，每分钟 10 次（依据 2026-06-04 官方文档）。每日总量未公开",
+  "reset@83ed9067": "不明（仅公开每分钟限制）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@867a67cd": "不明（需查看条款）",
+  "signup@116943e5": "Google 账号",
+  "korea@585f0eb5": "不明（网站在韩国可打开，登录后未核实）",
+  "notes@0844f502": "这是面向印尼语、泰语、越南语等东南亚语言的模型，韩语质量未能确认。可用模型随时变动，以 API 的模型列表为准。",
+  "howTo@b101c9eb": "在 playground.sea-lion.ai 用 Google 账号登录。",
+  "howTo@7738f182": "在 API Key 菜单点击“Create New Trial API Key”创建密钥。密钥之后无法再次查看，请保存好。",
+  "howTo@6e4cb6ee": "将地址改为 https://api.sea-lion.ai/v1 ，在 OpenAI 兼容工具中调用。",
+  "tags@6b913bfe": "东南亚语言",
+  "tags@f722286b": "需要登录",
+  "source@811bb57c": "SEA-LION API 说明（官方）"
+}

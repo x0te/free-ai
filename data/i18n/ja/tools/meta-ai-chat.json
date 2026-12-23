@@ -1,0 +1,18 @@
+{
+  "headline@d0310a6f": "Meta AI無料: Llamaに代わり自社の新モデルMuse Sparkに交代、基本利用は無料（有料は上限を拡大）",
+  "description@3414e890": "MetaがInstagram・WhatsApp・Messengerと、単独アプリ/Web（meta.ai）で提供するAIアシスタントです。2026年にMeta Superintelligence Labsの新モデルMuse Spark（4月公開、7月にv1.1正式版）がLlama 4に取って代わり、テキスト会話と画像生成を基本無料で提供します。重い創作・推論機能には使用量の制限があり、有料サブスクリプションで上限を増やせます。",
+  "quota@13b982ca": "テキスト・画像生成の基本上限は無料（具体的な数値は非公開）。有料サブスクリプション（月$7.99/$19.99と報告）は月間使用量を拡大",
+  "reset@d27e7347": "不明",
+  "watermark@cb926fa5": "なし（テキスト出力）/ 生成画像はAI表示あり",
+  "commercialUse@4abf57ec": "不明（Meta AIの規約の確認が必要）",
+  "signup@6c726b58": "Meta（Facebook/Instagram）アカウント",
+  "korea@e117c6a7": "不明（韓国語は対応言語に含まれるが、韓国での正式サービスの有無は未確認 — 地域制限の可能性）",
+  "notes@9c7c3f0c": "提供国が限られているため、韓国のアカウントではメニューが表示されない場合がある。上限・料金の情報はコミュニティWikiによるもので確認が必要。",
+  "howTo@2c4522d1": "meta.aiを開くか、Meta AIアプリをインストール",
+  "howTo@7bf64e49": "Metaアカウント（Facebook/Instagram）でログイン",
+  "howTo@5b1a00c2": "会話を入力するか、「画像を作成」で生成",
+  "tags@f722286b": "ログイン必要",
+  "tags@7eb2e059": "画像生成",
+  "tags@a3a7251d": "地域制限の可能性",
+  "source@23a2da92": "Meta AI - ナムウィキ"
+}

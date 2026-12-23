@@ -1,0 +1,20 @@
+{
+  "headline@b28c58db": "Ollama Cloud 免费用量结束：现在是需要购买积分的按量计费（2026 年 10 月底变更）。在自己电脑上运行的本地模型仍然免费",
+  "description@c982ef1b": "以本地 LLM 运行工具闻名的 Ollama 推出的云端推理服务。以前注册后就能少量免费运行入门模型，现在必须购买积分或订阅。在自己电脑上运行的模型依旧免费。",
+  "models@d4b4fa4c": "云端模型全部收费（本地模型免费）",
+  "quota@801237fc": "没有云端免费用量（Pay as you go 每月 $0，但每次请求都从购买的积分中扣除）。运行本地模型不限量且免费",
+  "reset@d58fa73a": "无",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d27e7347": "不明",
+  "signup@d552f454": "ollama.com 账号",
+  "korea@9614672b": "可用",
+  "notes@26e90e11": "2026-12-23 核实官方价目表：只有 Pay as you go、Pro、Max。变更时间（10/26~27）依据外部报道。",
+  "howTo@95fcf456": "不用云端，安装 Ollama 应用在自己电脑上运行模型则免费",
+  "howTo@977f7cfa": "云端模型需要在 ollama.com 购买积分或订阅",
+  "tags@cafdc61b": "已结束",
+  "tags@65bf675a": "开放模型",
+  "tags@f722286b": "需要登录",
+  "source@9adb4c3f": "Ollama 价目表",
+  "source@f81e3850": "Ollama Cloud（Free 用量按注册日每月重置）",
+  "source@ebac37c8": "Ollama Cloud Free vs Pro limits & pricing 2026（DevToolHub，已反映 8/31 改版）"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@af6d3f62": "EaseMate無料: 基本モデルで1日動画2本 + 登録30クレジット（Seedance 2.5・Kling 3.0・Veo 3.1は有料）",
+  "description@d69c5e58": "EaseMateは、チャットボット・画像・動画のツールをまとめたオールインワンのAIサイトで、有料プランではSeedance 2.5・Kling 3.0・Veo 3.1・Wan 3.0・MiniMax H3などを提供します。無料（Basic）プランは、基本モデル限定で1日に画像5枚 + 動画2本を作れ、登録時の30クレジットとチェックインのクレジットをもらえます。",
+  "models@5e5303f0": "基本（Basic）動画モデル — モデル名は非公開",
+  "quota@13b0a007": "Basic（無料）: 1日画像5枚 + 動画2本（基本モデル）、登録時30クレジット、毎日のチェックインで追加クレジット",
+  "reset@5506f5b6": "毎日（登録クレジットは1回）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@49c3f33c": "メール/Googleアカウント",
+  "korea@9614672b": "可",
+  "notes@cd0e7283": "無料動画のベースモデル・長さは公開されていない（「Basic only」）。有料専用: Seedance 2.5、Kling 3.0、Veo 3.1、Wan 3.0、MiniMax H3など。30クレジットでプレミアムモデルを使えるかは不明。",
+  "howTo@a0e10d1e": "easemate.aiに登録（30クレジット）",
+  "howTo@d91c16d8": "AI Video Generatorで基本モデルを選択",
+  "howTo@94530fe3": "1日2本まで無料生成、チェックインでクレジット追加",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@af74463c": "基本モデル"
+}

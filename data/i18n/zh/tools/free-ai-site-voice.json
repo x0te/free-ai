@@ -1,0 +1,20 @@
+{
+  "headline@eb77ec45": "无需登录每天 6,000 token → 约 1,100 字，免费账号每天 30,000 token → 1,000 字语音约 5 个",
+  "description@d8bee3f7": "用 Kokoro 等公开语音模型朗读文字的工具。可调整语速和音高，并下载 WAV、MP3。每日补充的免费 token 与图像、聊天共用。",
+  "quota@557ebef3": "无需登录每天 6,000 token（约 1,100 字），邮箱验证账号每天 30,000 token（1,000 字约 5 个）。每次 500 token + 每字 5 token",
+  "reset@3424af0e": "每日（UTC 0 点 = 韩国上午 9 点，不结转）",
+  "watermark@d58fa73a": "无",
+  "commercialUse@a0d036d0": "可以（官方工具页面“Commercial use OK”）",
+  "signup@9bdf7554": "无需登录（每天 6,000 token）。邮箱验证账号为每天 30,000 token",
+  "korea@2ebb4fd3": "可用（官方：全球提供）",
+  "notes@df4c8394": "每日 token 由聊天、图像、音乐、语音共用。视频生成仅限付费账号。字数为按 Kokoro 计算的数值，高级语音消耗更多。是否支持韩语语音未能确认。2026-12-23 确认无需登录即可生成 Kokoro 语音。",
+  "howTo@2b43ddf0": "打开 free.ai/tts（无需注册）",
+  "howTo@654f457a": "选择语言和声音并粘贴文字",
+  "howTo@a418ba4f": "确认显示的 token 后生成并下载",
+  "tags@840ed9fa": "每日刷新",
+  "tags@18d8b9e7": "无需登录",
+  "tags@8103e666": "无水印",
+  "tags@c70ebcad": "无需绑卡",
+  "source@954b228e": "Free.ai token 说明",
+  "source@622bd0f3": "Free.ai 价格方案"
+}

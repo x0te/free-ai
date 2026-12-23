@@ -1,0 +1,22 @@
+{
+  "headline@23e90cb4": "MiniMax Code 桌面版：每天签到 400 点（第 4、7 天为 1,000），一周 4,000 点 → 用于编程、研究、文档、图像任务（各任务扣除量未公开）",
+  "description@a4100fe7": "MiniMax 的桌面 AI 智能体应用（macOS、Windows，也提供 CLI），同时有编程模式和办公模式。每天在应用中签到可累积点数，用于编程、深度研究、演示文稿、图像和视频生成等。想长期使用，主要靠订阅 M Plan（基于 Token Plan）。",
+  "models@4d876a9f": "MiniMax 托管模型（免费可用范围不明）",
+  "models@1eafa4af": "H3 等完整模型阵容需部分付费等级",
+  "quota@7a221749": "每天签到 400 点，第 4 天和第 7 天为 1,000 点（一周全勤 4,000 点）。点数自获得之日起 30 天有效。点数与用量的换算率及各任务扣除量未公开",
+  "reset@8f1080c4": "每日（签到）",
+  "watermark@d58fa73a": "无",
+  "commercialUse@d27e7347": "不明",
+  "signup@06407c68": "MiniMax 账号（安装应用后登录）",
+  "korea@7ef2957a": "看起来可用（国际版 agent.minimax.io）",
+  "notes@7f7284cd": "官方文档未写明免费用户可选的模型范围（说明价格和额度以应用界面为准）。有非官方报道称 9/28~10/7 有签到点数翻倍活动。也可连接自己的 MiniMax API 密钥和其他公司的模型（BYOK）。",
+  "howTo@40d4509b": "在 agent.minimax.io 安装 MiniMax Code 桌面应用并登录",
+  "howTo@f48335a8": "每天在应用中签到累积点数",
+  "howTo@da0503e1": "在 Coding 模式中关联项目文件夹并提出任务",
+  "tags@840ed9fa": "每日刷新",
+  "tags@660ceb47": "签到",
+  "tags@0250bcd8": "编程智能体",
+  "tags@f722286b": "需要登录",
+  "source@688c71ad": "MiniMax Code 价格与积分",
+  "source@e8df87c9": "MiniMax Code（AI Wiki：免费签到点数与方案整理）"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@37263395": "登録時1回25クレジット → Stable Audio 3.0で最大6分の曲を3曲",
+  "description@bbd671d4": "Stability AIの公式開発者APIです。新規アカウントに25クレジットが付与され、Stable Audio 3.0は1回の生成に8クレジットかかります。文章で説明するか音声を入れて、音楽や効果音を作ります。",
+  "quota@3b81bb43": "25クレジット1回。Stable Audio 3.0・2.5とも1回の生成に8クレジット → 3回",
+  "reset@6cb80b53": "登録時1回",
+  "watermark@d27e7347": "不明",
+  "commercialUse@867a67cd": "不明（規約の確認が必要）",
+  "signup@1c18491f": "Stability AIアカウント",
+  "korea@a5b9ea3c": "サイトは韓国から開ける（登録の手順は未確認）",
+  "notes@14ae974d": "APIで呼び出す必要がある。3.0は1曲最大6分、2.5は最大3分。Signature Modelを使うと1つにつき2クレジット追加。",
+  "howTo@6031930b": "platform.stability.aiに登録します。",
+  "howTo@f0f3e96a": "アカウント画面で25クレジットとAPIキーを確認します。",
+  "howTo@76292164": "Stable Audio 3.0 APIにプロンプトを送り、曲を受け取ります。",
+  "tags@becc78b7": "登録時1回",
+  "tags@05d7919e": "開発者向け",
+  "tags@526f8b3a": "無料クレジット",
+  "source@25d32f63": "Stability AI API料金（公式）"
+}

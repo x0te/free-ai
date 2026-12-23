@@ -1,0 +1,21 @@
+{
+  "headline@24674b7f": "Venice 免费：注册后每天 15 次图像（基础模型，有水印）— Nano Banana Pro 等前沿模型为 Pro 积分专用",
+  "description@e67f3449": "主打不在服务器保存对话和生成内容的隐私型 AI 服务的图像生成功能。免费账号每天可用基础（Base）开放模型制作 15 次图像。Nano Banana Pro、GPT Image 2.5、Grok Imagine、Flux 3 等前沿模型以及放大、背景移除等编辑工具只能用付费（Pro）积分。",
+  "models@0b4a24c9": "Venice 基础图像模型（Base models，模型名称未公开）",
+  "quota@43bab586": "每天 15 次图像提示 + 10 次文字提示（官方价目表，仅限“Base AI models”）。前沿图像模型（Nano Banana Pro、GPT Image 2.5、Grok Imagine、Flux 3）为 Pro 积分专用",
+  "reset@6b1cfdef": "每日",
+  "watermark@054ed388": "有可见水印（官方 FAQ：去除水印需付费）",
+  "commercialUse@d27e7347": "不明",
+  "signup@96f82049": "需要注册账号（Sign up for free）",
+  "korea@aaa54200": "看起来可用",
+  "notes@4777edce": "由于是无审查模型，设有成人内容过滤（Mature Filter）选项 — 使用时请注意。2025 年的报道（Xataka）介绍为未登录每天 5 张图像，但现况未能确认。放大、背景移除、生成式编辑标注为 Pro 项目。Pro 每月 $18 起，文字不限量、图像每天 1,000 张。",
+  "howTo@8f1d7181": "在 venice.ai 点击“Sign Up for Free”注册。",
+  "howTo@7a5d0eae": "选择图像模式并输入提示词（基础模型）。",
+  "howTo@887440bc": "每天最多生成 15 次并下载（含水印）。",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@1f20153a": "有水印",
+  "tags@15fb0349": "隐私",
+  "source@fea66c58": "Venice Pricing（Free：Base AI models，15 image prompts per day，Watermark removal 为 Pro）",
+  "source@e5ec8193": "Venice FAQs（关于去除水印）"
+}

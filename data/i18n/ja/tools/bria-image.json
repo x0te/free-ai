@@ -1,0 +1,19 @@
+{
+  "headline@cdc51a5c": "無料プラン100回（1回限り）→ Fibo画像生成約100枚、カード登録なし",
+  "description@c56c068d": "イスラエルのBriaが、ライセンスを受けたデータだけで学習させた画像モデルFiboを使う開発者向けプラットフォームです。API・SDK・MCPで画像の生成、編集、背景除去を呼び出します。無料プランでは全機能を100回まで試せます。",
+  "quota@a5c19b94": "合計100回の無料生成（API呼び出し）。1分あたり10リクエスト",
+  "reset@150832e1": "登録時1回（毎月補充の案内なし）",
+  "watermark@eb4512e8": "見える表示については案内なし。C2PA情報と見えない透かしを含む",
+  "commercialUse@746ac7f4": "不明（無料プランの商用利用の条件は料金表に記載なし）",
+  "signup@9fa2a19b": "アカウントが必要、カード不要",
+  "korea@b8dfedec": "不明（韓国で提供しているかの案内なし）",
+  "notes@5094662a": "100回は、画像の生成と編集などすべての呼び出しを合計した数。待機列方式のため、有料より遅い場合がある。",
+  "howTo@ba544f10": "bria.ai/pricingのTry for freeから登録",
+  "howTo@df5c1bb5": "Bria ConsoleでAPIトークンを作成",
+  "howTo@cf698e94": "文書のQuickstartの例にトークンを入れてimage/generateを呼び出し",
+  "tags@1cec932f": "登録クレジット",
+  "tags@c70ebcad": "カード不要",
+  "source@80e0f6cb": "Bria 料金プラン",
+  "source@a8d354fa": "Bria 開発者向け文書",
+  "source@8683d820": "Bria リクエスト上限"
+}

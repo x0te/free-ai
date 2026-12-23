@@ -1,0 +1,5 @@
+{
+  "act@4c543354": "Describe the genre, instruments and mood of the music you want.",
+  "act@b175e3da": "Leave the engine set to ACE-Step and choose a length. Lengths you do not have enough tokens left for show a lock.",
+  "act@b7fbb864": "Check the tokens needed and click \"음악 생성\" (Generate music). The button is dimmed in this screenshot because that day's tokens had already been used."
+}

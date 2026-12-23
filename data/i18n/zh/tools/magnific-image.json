@@ -1,0 +1,22 @@
+{
+  "platform@a3a4259f": "Magnific（原 Freepik）",
+  "headline@7770f8b2": "Magnific（原 Freepik）免费：用自研模型每天最多约 20 张（Nano Banana、Seedream 等需付费）",
+  "description@1afbab47": "Freepik 于 2026 年 4 月更名为 Magnific，把图库、图像、视频、音频 AI 工具整合到一处。付费方案可使用 Nano Banana、Seedream、Flux、GPT Image 等 30 多个模型，而免费账号每天只能少量使用自研（in-house）的“Auto”模型。适合同时使用图库素材和 AI 生成的个人创作。",
+  "models@6a8f03a7": "Magnific 自研图像模型（Auto）",
+  "models@a0013edb": "Mystic 等",
+  "quota@97b8082e": "用自研模型每天最多约 20 张 AI 图像 + 每天免费下载 10 个图库素材",
+  "reset@6b1cfdef": "每日",
+  "watermark@12ba1fbe": "不明（使用图库素材需注明出处）",
+  "commercialUse@8ecce5e0": "不可以 — 仅限个人、非商业用途，需注明出处",
+  "signup@7184cedc": "免费账号（邮箱/Google 等），无需绑卡",
+  "korea@9614672b": "可用",
+  "notes@8505e77e": "付费专用：Nano Banana Pro/2、Seedream、Flux、GPT Image、Kling 等全部高级模型。免费方案没有可自由使用的 AI 积分余额，也不能额外购买。截至 2026-09-30，官方方案页面（magnific.com/pricing）没有免费方案卡片（从 Premium $20 起）。不过官方帮助文档“How can I use the AI tools as a free user?”和多篇评测都说明免费账号可用自研模型每天 20 张。freepik.com 会重定向到 magnific.com。",
+  "howTo@742fa570": "打开 magnific.com，注册免费账号",
+  "howTo@a72adb50": "在 AI Image Generator 中把模型保持为 Auto（免费）并输入提示词",
+  "howTo@f3f810a4": "在每日额度（约 20 张）内生成和下载",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@8b07f234": "仅限非商用",
+  "tags@0b70bbed": "仅自研模型",
+  "source@0af20847": "Free AI Image Generator | Magnific（FAQ：免费方案每日配额）"
+}

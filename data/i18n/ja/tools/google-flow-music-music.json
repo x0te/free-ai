@@ -1,0 +1,18 @@
+{
+  "headline@7ffff05d": "Google Flow Music: Lyria 3.5が無料 + 毎日クレジットを自動補充、MP3・WAVでダウンロード可",
+  "description@e7eb1e37": "Googleが2026年2月に買収したProducerAI（旧Riffusion）をGoogle Labsで刷新し、4月に公開したAI音楽スタジオです。会話形式で曲を作り、特定の区間だけを直したり、ステム分離やミュージックビデオの生成までできます。7月29日からLyria 3.5が無料で使えるようになりました。以前のMusicFX・MusicFX DJのアドレスや、riffusion.com・producer.aiもすべてここにつながります。",
+  "quota@8208cc2d": "毎日無料クレジットを自動補充（正確な量は公式非公開）。登録時に500クレジット付与との報告あり。有料プランからの換算で1曲約5クレジット、ユーザーの報告では1日約20曲程度",
+  "reset@f725bd29": "毎日（Daily top-up）",
+  "watermark@1839cea7": "SynthID（不可視）のみ",
+  "commercialUse@6bcf8dda": "不明確 — 公式ヘルプは有料（Starter・Plus・Member、またはGoogle AI Plus/Pro/Ultra）プランに商用利用の権利を明記、無料アカウントについては明記なし。Googleは生成物の所有権を主張しない",
+  "signup@a465f3d1": "Googleアカウント（満18歳以上、対応地域に居住）",
+  "korea@50247937": "可とみられる（韓国語ヘルプあり、公式の対応国一覧は未確認）",
+  "notes@0b4f6eeb": "無料でもLyriaモデル・Producer・プロジェクト・MP3/WAV/M4Aダウンロードなどの主要機能を利用可、同時生成2件。ステムのダウンロードと追加クレジットの購入は有料（Starter $6/月〜）。曲は最大約3分。Turntableでサンプルに投票するとクレジットを追加獲得できる。",
+  "howTo@22ed1ea0": "flowmusic.appを開き、Googleアカウントで登録（無料、カード不要）",
+  "howTo@e1510f2c": "チャット欄に、作りたい曲のジャンル・雰囲気・歌詞を説明して生成",
+  "howTo@e1c6fc0c": "気に入った区間を会話で修正し、MP3/WAVでダウンロード",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@5c8cae84": "ボーカル曲",
+  "tags@a1fb7b11": "ダウンロード可",
+  "tags@f722286b": "ログイン必要"
+}

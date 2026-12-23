@@ -1,0 +1,8 @@
+{
+  "url": "https://playground.sea-lion.ai/",
+  "end": "login",
+  "shots": [
+    { "acts": [{ "click": "@Continue with Google" }], "settle": 6000 },
+    { "acts": [{ "login": true }] }
+  ]
+}

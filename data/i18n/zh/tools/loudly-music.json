@@ -1,0 +1,21 @@
+{
+  "headline@d913a5d4": "Loudly：免费账号每天下载 1 首（免费生成的歌曲长 0.5 分钟、基础音质），非商用",
+  "description@299e6336": "柏林 AI 音乐公司 Loudly 的生成器，可选择类型、氛围和长度，或用文字描述来制作免版税音乐。还提供混音、样本生成、音源分离和母带处理工具。免费方案无需绑卡，但长度和下载数限制较紧。",
+  "models@fc5d0bf1": "Loudly 自研模型",
+  "quota@c696b3f5": "音轨生成“有限”（数量未公开，外部对比网站报告为每月 25 次），歌曲试听 0.5 分钟，每天下载 1 个",
+  "reset@df7e2d80": "每日（下载 1 个）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@4ecbd0fa": "不可以 — 免费版为非商业用途（从 Personal 每月 $8 起可变现和发行）",
+  "signup@7975e9db": "邮箱（下载需验证邮箱）",
+  "korea@0ba4e528": "可用（海外网页，没有国家限制说明）",
+  "notes@d6992528": "基础音质，音源分离分量有限。官方价目表写着“0.5 minutes song previews”，免费成果长度看起来限为 30 秒。官方 FAQ 说明免费方案“每天最多生成 15 首”（第三方报告为每月 25 次，不一致）。",
+  "howTo@e40478c9": "在 loudly.com 点击“Start Free Now”注册并验证邮箱",
+  "howTo@3ea2605d": "在 AI Music Generator 或 Text to Music 中指定类型和氛围并生成",
+  "howTo@8f8dd2aa": "在每天 1 个的下载额度内获取 MP3",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@4af0e691": "非商用",
+  "tags@c70ebcad": "无需绑卡",
+  "tags@d711948d": "纯音乐",
+  "tags@e8b594b1": "下载受限"
+}

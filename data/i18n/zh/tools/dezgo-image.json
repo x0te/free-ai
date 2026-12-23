@@ -1,0 +1,21 @@
+{
+  "headline@8449f1db": "无需登录免费 → SD 1.5 系列 512px 图像（次数上限未公开）",
+  "description@6224fc3d": "不用注册，输入提示词就能制作图像的网站。免费版限用旧款 Stable Diffusion 模型和低分辨率，并需排队。最新图像模型和视频只能在预付充值的 Power Mode 中使用。",
+  "models@e33c8780": "Stable Diffusion 1.5 系列（AbsoluteReality 1.8.1 等）",
+  "quota@626c92cb": "免费模式无需登录即可使用。只说明有速率限制，未公开次数",
+  "reset@d27e7347": "不明",
+  "watermark@1ceb1498": "无（在亲自制作的图像上没有看到）",
+  "commercialUse@08d3bafd": "可以（须遵守模型许可条件）",
+  "signup@596d88e9": "无需登录",
+  "korea@05074037": "可用（已确认在韩国无需登录即可生成）",
+  "notes@8e61c18e": "2026-12-23 亲自制作时，排队后约 1 分钟内得到 512×512 图像。同时生成多张为 Power Mode 专用。",
+  "howTo@37d49c49": "打开 dezgo.com 的 Text-to-image SD1 页面。",
+  "howTo@22dfea5f": "用英语输入提示词并选择模型。",
+  "howTo@aa12cb6b": "点击 Run，排队结束后保存图像。",
+  "tags@18d8b9e7": "无需登录",
+  "tags@1efa0404": "额度未公开",
+  "tags@f69edf4b": "低分辨率",
+  "tags@65bf675a": "开放模型",
+  "source@93680470": "Dezgo 使用说明与 FAQ（官方）",
+  "source@3f96bbf6": "Dezgo 免费图像生成页面（官方）"
+}

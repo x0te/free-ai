@@ -1,0 +1,21 @@
+{
+  "headline@26a05fdb": "Qwen Chat 视频生成 → 无需订阅免费，每天约几个（官方额度未公开，用户报告约 4 个）",
+  "description@b12dfd57": "在阿里巴巴聊天机器人 Qwen Chat 的“Video Generation”菜单中输入文字或图片制作短视频。引擎为同公司的 Wan 视频模型系列。Qwen Chat 没有付费订阅等级，登录后即可免费使用。",
+  "models@c1611637": "Wan 系列（版本未公开）",
+  "quota@163166cf": "免费（官方每日额度未公开）。用户报告称每天约 4 个就达到上限，或连续 6~7 个之后速度变慢的软性限制",
+  "reset@78f3229a": "不明（据报告为每日软性上限）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@ed8dd938": "不明（遵循 Qwen Chat 条款）",
+  "signup@e4809fb3": "邮箱、Google 等",
+  "korea@73dc2116": "可用（以网页为准）",
+  "notes@ee852a4f": "据报告视频长约 5 秒。未写明使用哪个 Wan 版本。最新 Wan 3.0 的完整功能（30 秒、文档输入）请到 Wan 官方网站（create.wan.video）使用。额度报告依据 2025~2026 年的用户文章，可能与现在不同。",
+  "howTo@9c1680ae": "打开 chat.qwen.ai，用邮箱或 Google 登录",
+  "howTo@26787646": "选择输入框下方的“Video Generation”",
+  "howTo@e2d1e956": "描述场景，或上传图片生成视频",
+  "tags@9caae35a": "免费",
+  "tags@1efa0404": "额度未公开",
+  "tags@f722286b": "需要登录",
+  "source@27afc519": "Qwen Chat（Image Generation / Video Generation 菜单）",
+  "source@146ceedc": "Just got FREE access to QWEN AI Video generation!（DEV Community，报告每天上限 4 个）",
+  "source@64962b09": "Qwen AI Video Review 2026（Filmora）— 约 5 秒片段"
+}

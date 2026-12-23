@@ -1,0 +1,22 @@
+{
+  "vendor@cf8749ac": "Metagov（非営利）・Swiss AI Initiative",
+  "headline@d4d56318": "ログインなしでスイスの公開モデルApertus 8Bとチャット、無料登録するとApertus 1.5 70B推論モデル（回数の上限は非公開）",
+  "description@8c7cefea": "スイスのEPFL・ETH Zurich・CSCSが作った公開言語モデルApertusを試せる、非営利のチャットです。ログインなしで8Bモデルを、無料アカウントで70B推論モデルを使えます。重みと学習データまで公開されたモデルなので、自分でダウンロードして動かすこともできます。",
+  "quota@1f385cce": "無料。8Bはログインなし、70Bは無料アカウントで利用。回数の上限は公開された数値なし",
+  "reset@6b431acc": "不明（上限は非公開）",
+  "watermark@f1a3a907": "該当なし",
+  "commercialUse@6aded4e4": "不明（規約上、成果物は利用者の所有だが、サービスは研究・教育用に設計されたと案内）",
+  "signup@f064d139": "8Bはログイン不要、70Bは無料アカウント",
+  "korea@d27e7347": "不明",
+  "notes@d40eb97d": "満18歳以上。公式の紹介ではログインなしのチャットもバージョン1.5の8Bとしているが、2026-12-23に開いてみると、画面には「Apertus 1 8B」と表示された。小さなモデルのため、簡単な計算も間違えることがある。",
+  "howTo@5a5f6f67": "publicai.co/chatを開きます。",
+  "howTo@0f86ba63": "質問を入力すると、Apertus 1.5 8Bが答えます。",
+  "howTo@c9237445": "70Bモデルは、chat.publicai.coで無料アカウントを作り、Thinking Modeをオンにします。",
+  "tags@18d8b9e7": "ログイン不要",
+  "tags@5b29fcb2": "オープンウェイト",
+  "tags@23cc5490": "スイス",
+  "tags@322ffb8b": "非営利",
+  "source@4a4c6a75": "Public AI: Apertus 1.5公開（公式）",
+  "source@36b68aaa": "Public AI 利用規約（公式）",
+  "source@d17e97b3": "Liip: Apertus 1.5を試す6つの方法"
+}

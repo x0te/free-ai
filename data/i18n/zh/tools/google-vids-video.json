@@ -1,0 +1,20 @@
+{
+  "headline@e42448df": "Google 账号 → Omni 2.1 Flash AI 视频每月 4 个，2027 年 1 月 31 日前最多 25 个",
+  "description@6a5c50de": "Google 基于浏览器的视频编辑器。只要有个人 Google 账号，每月就能免费制作最多 4 个 AI 视频；2027 年 1 月 31 日前因活动最多可做 25 个。优点是可指定片段长度、延长场景，并直接衔接编辑工具。",
+  "quota@1a8b8666": "每月 4 个。2027 年 1 月 31 日前因活动最多 25 个（依据 12/16 Google 官方博客。帮助文档写为每月 60 秒，标注不同）",
+  "reset@633522a8": "每月（每月 1 日 0 点 PT，未用部分不结转）",
+  "watermark@2f25eae5": "包含 SynthID（隐形）",
+  "commercialUse@d79d0664": "未写明（适用 Google 条款）",
+  "signup@22f05e16": "Google 账号（可用个人账号）",
+  "korea@60aaad1c": "可用（面向所有提供 Workspace 的国家，AI 虚拟形象支持韩语）",
+  "notes@4c283727": "只能在桌面网页上生成（手机仅可观看）。每个视频的最大长度按 11 月报道为 15 秒，Omni 2.1 Flash 是否有变化未核实。",
+  "howTo@781a02e3": "在电脑浏览器打开 vids.new，用个人 Google 账号登录",
+  "howTo@7015f0de": "选择“Create AI videos（制作 AI 视频）”",
+  "howTo@e1304968": "输入提示词，设定片段长度后生成。",
+  "tags@5dbb598f": "每月刷新",
+  "tags@f722286b": "需要登录",
+  "tags@88400991": "新增",
+  "tags@6240b02a": "仅限桌面",
+  "source@ac4ad290": "Pepper.pl：Google Vids 免费视频 25 个",
+  "promo@53fe7c79": "个人 Google 账号也可免费制作最多 25 个 AI 视频（平时每月 4 个）"
+}

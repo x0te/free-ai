@@ -1,0 +1,21 @@
+{
+  "headline@7000a90b": "ACE-Step 1.5（Hugging Face）：无需登录也免费，可生成最长 10 分钟的歌曲，MIT 许可",
+  "description@1702f954": "开源音乐生成模型 ACE-Step 1.5 的官方免费演示。输入歌词和风格标签即可制作人声歌曲，支持 50 多种语言，生成速度很快，在 GPU 配额内可以尝试多首。4 月新增了更大的 XL（4B）模型，官方网页界面（acemusic.ai）也标明免费。",
+  "quota@f5e036f7": "Hugging Face ZeroGPU 配额：未登录每天 2 分钟 GPU，免费账号每天 5 分钟（模型速度快，可做多首，首数随长度和设置而变）",
+  "reset@501bd4c9": "每日（首次使用 GPU 后 24 小时重置）",
+  "watermark@caeb2d9b": "无（开源模型，未提及水印功能）",
+  "commercialUse@d89980f0": "可以 — MIT 许可（但建议确认成果的原创性并告知使用了 AI）",
+  "signup@6e868ec8": "无需登录（登录可增加配额）",
+  "korea@9614672b": "可用",
+  "notes@8911378e": "可生成 10 秒~10 分钟。用户多时需要排队。本地安装建议显存 4GB（量化）~12GB 以上。README 介绍 acemusic.ai 网页界面“100% 免费”。",
+  "howTo@533fd931": "打开 huggingface.co/spaces/ACE-Music/Ace-Step-v1.5（登录 Hugging Face 可增加配额）",
+  "howTo@6c83d6e6": "输入风格标签（类型、乐器、氛围）、歌词和长度",
+  "howTo@e970c09a": "点击 Generate Music，然后播放并保存生成的音频",
+  "tags@15a0c464": "开源",
+  "tags@18d8b9e7": "无需登录",
+  "tags@d7998a8a": "可商用",
+  "tags@5c8cae84": "人声歌曲",
+  "tags@840ed9fa": "每日刷新",
+  "source@f5419926": "ACE-Step v1.5 Space（官方）",
+  "source@5cb68197": "Spaces ZeroGPU - Hugging Face Docs（用户配额）"
+}

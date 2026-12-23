@@ -1,0 +1,20 @@
+{
+  "headline@12ce605a": "每天 20 次免费生成 → 用 Hunyuan 3D 3.x 每月最多约 600 个 3D 模型",
+  "description@5d94d526": "腾讯 3D 生成模型 Hunyuan 3D 的英文网页版全球平台。输入文字、图片或草图（最多 8 张多视图），即可生成带 PBR 纹理的 3D 资产，并可导出为 OBJ、GLB。2026 年扩展为“HY 3D Studio”，涵盖重拓扑、UV、纹理、骨骼绑定和动画。在托管式顶级 3D 模型中，被认为免费额度最宽裕。",
+  "quota@c089b0de": "个人用户每天最多 20 次免费生成（以腾讯官方公布为准，2026 年 9 月的评测也给出相同数字）",
+  "reset@6b1cfdef": "每日",
+  "watermark@d27e7347": "不明",
+  "commercialUse@afd78629": "不明（需查看网页服务条款。腾讯宣传为“商用品质资产”）",
+  "signup@c3931364": "邮箱注册",
+  "korea@b9fb7f61": "不明（未确认能否访问网页。另外，开源版 Hunyuan3D 2.1 的许可把韩国排除在使用地区之外）",
+  "notes@597eeb97": "正在把功能集中到 3D Studio。实验室中的 3D Smart Topology 和 Sketch to 3D 将下线，改在 3D Studio 的形状生成、重拓扑、纹理菜单中使用。每天 20 次的额度登录后才能看到，这次未能重新核实。支持 OBJ、GLB 输出。企业 API 另行提供。",
+  "howTo@77aace89": "在 hy3d.tencent.ai 用邮箱注册或登录。",
+  "howTo@0473db4d": "在 3D Studio 中输入文字或图片生成模型。",
+  "howTo@f85bc6f7": "按需要调整拓扑和纹理，然后下载为 GLB 或 OBJ。",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@32b7aa70": "文字转 3D",
+  "tags@dfda6373": "图片转 3D",
+  "tags@7f1bc61f": "免费额度宽裕",
+  "source@8af57ac7": "HY 3D Global 功能整合公告（官方页面）"
+}

@@ -1,0 +1,18 @@
+{
+  "headline@27de3efa": "Genspark無料: 毎日100クレジット（無料会員は50%割引）でVeo・Kling・Seedanceなど14以上のモデル — ただしアカウントごとの「生涯の無料上限」を使い切ると毎日の補充が停止",
+  "description@f63d1c5e": "Gensparkはスーパーエージェント型のAIワークスペースで、AI VideoエージェントでVeo 3.1・Seedance 2.x・Kling V3・MiniMax H3・PixVerse V6など14以上のモデルを選んだり、MOAに自動選択させたりできます。公式ページは、無料会員に毎日100クレジットを50%割引価格で付与すると案内しています。韓国のユーザーが多く、韓国語ページがあります。",
+  "quota@dd06f72a": "無料会員は毎日100クレジット（公式:「at a 50% discount」）。ただし無料アカウントには生涯（lifetime）の無料クレジット上限があり、使い切ると毎日の補充が止まる（総量は非公開）。モデルごとの動画単価は非公開で、モデルによって「複数本」程度と案内",
+  "reset@44dec397": "毎日（アカウントの生涯上限に達すると停止）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@ab1a2032": "モデルごとの規約に従う（公式FAQ）",
+  "signup@41dc7c90": "Google・Microsoft・Apple・メールアカウント",
+  "korea@4c16e314": "可（韓国語対応）",
+  "notes@6669c43a": "公式のクレジットガイド:「Free accounts have a lifetime allowance of free credits. Once your account has used its lifetime allowance, the daily free refill stops」。スライド・Deep Researchなどのほかの機能とクレジットを共有。動画は最も高価な作業のため、高価なモデル（Veo 3.1・Seedance 2.5）は100クレジットで1本も難しい場合がある。ページにSoraがまだ表記されているが、2026-09-24のAPI終了により利用不可と推定。",
+  "howTo@4c4f3a1e": "genspark.aiに登録",
+  "howTo@e22b2de7": "AI Video（エージェント）を選び、モデルを直接指定するかMOAで自動選択",
+  "howTo@d8a0c2c5": "プロンプトを入力 → 生成前に表示されるクレジットを確認",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@f722286b": "ログイン必要",
+  "tags@adf47889": "マルチモデル",
+  "tags@78e87a77": "韓国語対応"
+}

@@ -1,0 +1,22 @@
+{
+  "headline@3e8fadeb": "免费账号 → 每天 50 积分：Veo 3.1 Lite 720p 8 秒视频每天 5 个（每月约 150 个），Omni Flash 1.2 720p 8 秒约 2 个",
+  "description@1f0a1ed2": "Google 的 AI 视频制作工作室。用 Veo 3.1 和 Gemini Omni Flash 从文字或图片制作带声音的视频，并提供场景拼接（Scenebuilder）、角色保持和 Flow 智能体功能。没有订阅也会每天发放 50 积分，是能长期免费制作顶级质量视频的代表性服务。",
+  "quota@ae5541ba": "每天 50 积分。每次生成：Veo 3.1 Lite 10 积分（4、6、8 秒相同，720p），Gemini Omni Flash 1.2 最长 10 秒 — 360p 每秒 1 / 720p 每秒 3 积分。→ 可组合为 Lite 8 秒 5 个、Omni Flash 720p 8 秒约 2 个（24 积分）或 360p 8 秒约 6 个。2026-12-05 停用 Veo 3.1 Fast、Quality 和 Omni Flash 1.1，免费版只能用 Lite 和 Omni Flash 1.2",
+  "reset@cf867199": "每日（以当天首次生成时间为准，次日补充 50 积分，未用部分不结转）",
+  "watermark@2f25eae5": "包含 SynthID（隐形）",
+  "commercialUse@217dc4d7": "未写明免费方案专属限制 — 须遵守 Google 生成式 AI 条款和政策（不确定）",
+  "signup@e10b3360": "Google 账号（年满 18 岁，支持的国家）",
+  "korea@3248db4b": "可用（提供韩语帮助文档，韩国有许多免费使用体验）",
+  "notes@ebd00276": "Veo 3.1 Lite 不能延长和编辑视频（仅支持文字和帧输入）。非订阅者在高峰时段（UTC 14~17 点 = 韩国 23 点~02 点）可能无法生成视频（图像和智能体可用）。1080p 放大为订阅者专用，免费版为 720p。积分也会因图像生成和智能体而扣除。建议用英语提示词。Google 可能随时更改积分单价，请在 Flow 设置页面查看。",
+  "howTo@6ed76ad7": "打开 labs.google/fx/tools/flow，用 Google 账号登录（年满 18 岁）",
+  "howTo@025a1863": "新建项目，在视频模型中选择 Veo 3.1 Lite（数量优先）或 Omni Flash 1.2",
+  "howTo@40000737": "长度设为 8 秒，输入提示词后生成 — 剩余积分在页面顶部查看，避开韩国时间晚上 11 点~凌晨 2 点",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@2c072bfe": "含音频",
+  "tags@2b55b787": "高质量",
+  "tags@d826bbc4": "高峰时段受限",
+  "tags@78e87a77": "支持韩语",
+  "source@cfa761f8": "管理 Google Flow 积分 - Google Flow 帮助中心",
+  "source@c792a71d": "Google Flow 免费积分政策变更（Threads @jh_aicafe）"
+}

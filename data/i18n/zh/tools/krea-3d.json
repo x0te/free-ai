@@ -1,0 +1,22 @@
+{
+  "platform@1dd2da86": "Krea（3D 生成 · Enhance 放大）",
+  "headline@2f466816": "每天 100 计算单位 → 每天约 2 个 3D 模型（Hunyuan3D、TRELLIS、Tripo），Enhance 放大每天约 4 张",
+  "description@440320f3": "在以图像和视频生成闻名的 Krea 打开 3D 标签页，就能在一处切换使用 Hunyuan3D、TRELLIS、Tripo 等多种 3D 模型。免费方案每天补满 100 单位，由图像、视频、3D 共用。Enhance（放大工具）不注册也能试用有限次数。",
+  "quota@07505655": "每天 100 计算单位（图像、视频、3D 共用）。按官方价目表，免费额度只做 3D 模型每天约 2 个，只用 Enhancer 放大每天约 4 张。放大使用基础模型，最高 2K",
+  "reset@6b1cfdef": "每日",
+  "watermark@d27e7347": "不明",
+  "commercialUse@1e80de87": "不可以（商业许可包含在 Basic 及以上付费方案中）",
+  "signup@19ee6185": "3D 生成需要注册（无需绑卡）。Enhance 无需登录即可有限使用",
+  "korea@9614672b": "可用",
+  "notes@535e54e1": "免费版的 3D 模型访问标注为“有限（Limited）”，可能只能使用部分模型。免费版图像同时进行 1 个任务。单位用完后需等到次日补充。高级放大（最高 8K 等）需付费",
+  "howTo@49c52b13": "在 krea.ai 注册，然后前往 krea.ai/3d。",
+  "howTo@f99eb84f": "从模型列表中选择 Hunyuan3D-2.1、TRELLIS 或 Tripo，输入图片或文字。",
+  "howTo@cc14b18c": "如果只需要放大，可在 krea.ai/enhancer 免登录上传图片进行增强。",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@4af0e691": "非商用",
+  "tags@adf47889": "多模型",
+  "tags@b35990b2": "图片放大",
+  "source@d13c8241": "Krea Pricing（官方）",
+  "source@0255ca1c": "Krea 3D Generator（官方）"
+}

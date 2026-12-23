@@ -1,0 +1,18 @@
+{
+  "headline@3accc655": "Lovart 免费：每天 30 积分可做 3 个 Seedance 1.5 Pro 480p 5 秒，或 2 个 Hailuo 2.3 768p 6 秒视频",
+  "description@3321dc74": "AI 设计智能体 Lovart 是在同一画布上使用图像和视频模型的聚合平台。免费方案每天补充 30 积分，只开放“有限模型”；按官方价目表，Seedance 1.5 Pro、Hailuo 2.3/02、Wan 2.6、Vidu Q2/Q1 视频包含在免费账号的计算中。由于每日补充，适合持续制作短片段。",
+  "quota@a5cf273f": "每天 30 积分。视频单价（官方）：Seedance 1.5 Pro 480p 5 秒 10 积分（→每天 3 个）、720p 25（→1 个），Hailuo 2.3 768p 6 秒 12（→2 个）、1080p 24（→1 个），Hailuo 02 768p 12（→2 个），Wan 2.6 480p 15（→2 个）、720p 25（→1 个），Vidu Q2 720p 20、1080p 30，Vidu Q1 1080p 28（→各 1 个）",
+  "reset@6b1cfdef": "每日",
+  "watermark@d27e7347": "不明",
+  "commercialUse@43dbf46d": "不明（商业许可标注为付费方案项目）",
+  "signup@58492f52": "用邮箱/Google 账号注册",
+  "korea@091f9f1d": "可用（没有地区限制说明）",
+  "notes@c4d4c451": "同时进行 1 个任务。付费专用：Seedance 2.0、Kling 3.0/2.6/2.5、Veo 3.1、Veo 3（Veo 3.1 Fast 4 秒需 40 积分，免费 30 积分不够）。以智能体方式制作可能多耗一些积分。· 11/1 核查：部分外部文章报告称官方价目表不再标注免费积分 — 注册后需查看账号余额",
+  "howTo@64fa2443": "打开 lovart.ai 并注册",
+  "howTo@4867b1a0": "在画布/Generator 中选择 Seedance 1.5 Pro、Hailuo 2.3 等视频模型",
+  "howTo@aecd8915": "输入提示词（或图片）后生成 — 在每天 30 积分内使用",
+  "tags@840ed9fa": "每日刷新",
+  "tags@f722286b": "需要登录",
+  "tags@adf47889": "多模型",
+  "source@b06eb0aa": "Lovart Pricing（免费 30/d，各模型积分表）"
+}

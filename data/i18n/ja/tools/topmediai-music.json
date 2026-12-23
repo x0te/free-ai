@@ -1,0 +1,19 @@
+{
+  "headline@b9b77d43": "TopMediai無料: 少量のクレジットでv6-miniモデルをお試し（無料の上限の数値は不明確、事実上のデモ）",
+  "description@f1e28abf": "音楽・ボイス・動画ツールをまとめたクレジット制のプラットフォームです。簡単/カスタム/サウンドトラック/リファレンス/シンガーの各モードとAIカバーに対応しますが、無料アカウントは最も低いモデルと低音質の出力に限られます。",
+  "models@188940ca": "TopMediai v6-mini（無料用と表示されたモデル）",
+  "quota@acceb3ec": "無料クレジットは少量 — 公式の数値は非公開（過去のレビューでは1日5クレジット）。現在の生成画面ではv6-miniが2曲で20クレジットのため、無料で作れる曲数は不明確",
+  "reset@f277628d": "毎日（報告）",
+  "watermark@a7f43d34": "あり（無料の出力に透かし、報告）",
+  "commercialUse@157db4ee": "不可（無料の曲は個人の非商用のみ）",
+  "signup@345e4634": "メール・Googleアカウント",
+  "korea@2b9eeaf3": "可（韓国語サイト kr.topmediai.com）",
+  "notes@36db7b5b": "以前の無料モデルV3.5はモデル一覧から消え、v6 Pro（2曲70クレジット）・v6-wild Pro（50）・v6-mini（20）のみ表示。v6-miniの説明は「A free, more efficient version of premium」。曲の長さは30秒〜6分から選択。クレジットは動画・音声ツールと共有。",
+  "howTo@37248a57": "topmediai.comのAI Musicを開いて登録",
+  "howTo@8f7d140b": "EasyまたはCustomモードでプロンプト・歌詞を入力",
+  "howTo@e3273904": "生成後、MP3で試聴/保存",
+  "tags@840ed9fa": "毎日リセット",
+  "tags@1f20153a": "透かしあり",
+  "tags@f722286b": "ログイン必要",
+  "tags@b1beab1e": "デモ程度"
+}

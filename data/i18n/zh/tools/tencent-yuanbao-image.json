@@ -1,0 +1,18 @@
+{
+  "headline@58d5d8be": "Hy Image 3.5 preview → 在腾讯元宝免费生成（最高 2K，次数未公开）",
+  "description@318f9092": "腾讯的 Hunyuan 系列模型更名为“Hy”，并于 2026 年 9 月 21 日发布 Hy Image 3.5 preview。腾讯 AI 助手应用元宝率先采用该模型，用于海报、知识卡片、人物图像和照片编辑。评价认为其中英文小字的表现有所提升。",
+  "quota@c864e9e1": "免费。在元宝（应用、电脑版、网页）的“创作”中直接生成，不收费。每日次数没有官方公布，中国社区和媒体把元宝的免费生成介绍为“长期内置功能”。最高 2K 分辨率",
+  "reset@d27e7347": "不明",
+  "watermark@d27e7347": "不明",
+  "commercialUse@d27e7347": "不明",
+  "signup@9fd7dad0": "只能用微信扫码、中国手机号（+86）或 QQ 登录",
+  "korea@4d78bcd5": "有限（不支持邮箱、Google、+82 登录。需要微信或 QQ 账号，韩国账号能否使用未核实）",
+  "notes@3e4c0008": "Hy Image 3.5 preview 于 2026 年 9 月 22 日正式发布，此前约两个月已在元宝中逐步启用。支持文字转图像、图像转图像和边聊边改。企业 API（Tencent Cloud TokenHub）2K 每张 0.15 元。腾讯的 Miora、WorkRally、OnSolo 自发布日起免费体验 2 周（到 10/6 前后）。海外另有国际版 Hy AI Studio（aistudio.tencent.ai，免费范围未核实）。",
+  "howTo@a7bc59e1": "在 yuanbao.tencent.com 点击“登录”。",
+  "howTo@da9ce2de": "用微信扫描二维码，或用 QQ 登录。",
+  "howTo@1c6e6952": "在“AI 创作”中输入提示词制作图像。",
+  "tags@72f26edc": "中国服务",
+  "tags@f6f0b0ec": "新模型",
+  "tags@f722286b": "需要登录",
+  "source@a6028618": "元宝登录页面（官方）"
+}
