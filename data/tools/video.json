@@ -89,7 +89,7 @@
       "commercialUse": "불명",
       "signup": "CapCut 계정(이메일·Google·TikTok 등)",
       "korea": "가능 (Seedance 2.5는 아시아 포함 지역별 순차 적용, 한국어 프롬프트 지원)",
-      "notes": "Seedance 2.5는 4~30초, 480p/720p. 영상 1개당 크레딧 소모량이 공개 페이지에 없어 실제 개수는 계정에서 확인 필요. 공식 페이지 안내가 엇갈림: 'Seedance 2.5는 구독 계정부터 지역별로 순차 적용'이라고 하면서 '무료 일일 크레딧으로 시작 가능'이라고도 적음. 같은 회사의 Dreamina에서는 크레딧이 있어도 무료 계정이 영상 생성 시 구독 결제창을 만났다는 보고(2026-08)가 있어, 무료로 실제 생성되는지 확인되지 않음. CapCut은 Seedance 제작사(ByteDance) 계열 앱이라 공식 서비스로 분류할 수도 있음."
+      "notes": "Seedance 2.5는 4~30초, 480p/720p. 영상 1개당 크레딧 소모량이 공개 페이지에 없어 실제 개수는 계정에서 확인 필요. 공식 페이지 안내가 엇갈림: 'Seedance 2.5는 구독 계정부터 지역별로 순차 적용'이라고 하면서 '무료 일일 크레딧으로 시작 가능'이라고도 적음. 같은 회사의 Dreamina에서는 크레딧이 있어도 무료 계정이 영상 생성 시 구독 결제창을 만났다는 보고(2026-08)가 있어, 무료로 실제 생성되는지 확인되지 않음. CapCut은 Seedance 제작사(ByteDance) 계열 앱이라 공식 서비스로 분류할 수도 있음. 2026-12-25 공식 요금 페이지 문구에 Free 요금제 칸으로 보이는 곳에 'Seedance 2.5 영상 월 최대 100초(720p)'가 적혀 있으나 어느 요금제의 수치인지 페이지만으로는 확정하기 어려움."
     },
     "howTo": [
       "capcut.com 웹 또는 CapCut PC/모바일 앱 로그인 (200크레딧 지급)",
@@ -105,7 +105,7 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-25",
     "sources": [
       {
         "title": "Seedance 2.5 for Video Editor - CapCut (구독 계정부터 지역별 순차 적용)",
@@ -127,7 +127,7 @@
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-25",
     "flags": {
       "reset": "once",
       "watermark": "unknown",
@@ -358,7 +358,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-25",
     "sources": [
       {
         "title": "Generate more AI videos in Google Vids through January 31 - Google Blog",

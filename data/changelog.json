@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-25",
+    "summary": "공식 출처 점검과 검색으로 12개 항목 재확인. OpenCode 무료 모델 Hy4 → Hy4.1 flash 교체 반영, CapCut 요금 문구 메모. 새 무료 서비스·한도 변경은 확인되지 않음",
+    "items": [
+      {
+        "type": "update",
+        "id": "opencode-code",
+        "text": "OpenCode — 무료 모델 Hy4 flash가 Hy4.1 flash로 교체됨"
+      },
+      {
+        "type": "update",
+        "id": "capcut-video",
+        "text": "CapCut — 공식 요금 페이지의 Free 요금제 Seedance 2.5 월 최대 100초 표기를 메모 (요금제 귀속 불확실, 신뢰도 낮음 유지)"
+      },
+      {
+        "type": "check",
+        "text": "12개 항목 재확인 (Magnific·Mistral Vibe·Mubert·Mureka·MusicGPT·Napkin·NightCafe·Media.io·Google Vids 등) — 그 외 변경 없음. 공식 페이지 확인 불가, 검색 요약 기준: Felo(일일 크레딧 제공은 확인, 수치는 미확인), MiniMax Audio(공식 약관은 무료 일일 크레딧만 명시, 월 1만 크레딧은 제3자 자료)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "summary": "공식 출처 점검 결과와 검색으로 14개 항목 재확인. 새 무료 서비스·한도 변경은 확인되지 않음",
     "items": [
