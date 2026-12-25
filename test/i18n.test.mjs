@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { collectSources, coverage, format, keyOf, listLangs, loadLang, original, publishState } from '../scripts/lib/i18n.mjs';
+import { communityLabel, hotSourceText } from '../scripts/lib/hot-label.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -63,4 +64,13 @@ test('공개한 언어는 화면 문구가 모두 최신이다', () => {
     const { done, total } = coverage(ROOT, l, units).groups.ui;
     assert.equal(done, total, `${l}: 화면 문구 ${total - done}개 (node scripts/i18n.mjs todo ${l} ui)`);
   }
+});
+
+test('화제성 출처 이름은 모두 번역 문구로 바뀐다', () => {
+  assert.deepEqual(hotSourceText(communityLabel(47, 229)), ['hot.countries', { c: 47, n: 229 }]);
+  assert.deepEqual(hotSourceText('해외 등 커뮤니티 16곳'), ['hot.intl', { n: 16 }]);
+  assert.equal(hotSourceText('Hacker News'), null);
+  // 저장된 hot.json 에 모르는 형식의 한국어 이름이 있으면 다른 언어 페이지에 그대로 나온다
+  const { sources } = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hot.json'), 'utf8'));
+  for (const s of sources) assert.ok(hotSourceText(s) || !/[가-힣]/.test(s), s);
 });

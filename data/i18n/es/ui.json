@@ -84,6 +84,7 @@
   "hot.asOf@17daa513": "a {date}",
   "hot.dc@a5c02517": "DC Inside",
   "hot.intl@7148c74d": "{n} {n|comunidad|comunidades} más, sobre todo de fuera de Corea",
+  "hot.countries@38ac45c0": "{n} {n|comunidad|comunidades} de {c} {c|país|países}",
   "home.boardMore@09b696cf": "Ver la lista",
   "home.more@9c8d1ed7": "Ver {n} más de {cat}",
   "home.less@0d2c2495": "Mostrar menos",

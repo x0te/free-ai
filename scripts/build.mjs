@@ -11,6 +11,7 @@ import { endingPage, endNoticeError, endNoticeHtml } from './pages/ending.mjs';
 import { modelKey, modelAnchors, modelsPage } from './models.mjs';
 import { pickPage, pickPanel } from './pick.mjs';
 import { collectSources, listLangs, loadLang, original, publishState } from './lib/i18n.mjs';
+import { hotSourceText } from './lib/hot-label.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.resolve(ROOT, process.env.DIST_DIR || 'dist'); // 테스트는 임시 폴더에 빌드한다
@@ -179,8 +180,8 @@ function renderSite(L) {
 
   const hotBadge = (t) => (t.isHot ? `<span class="hot" title="${th('badge.hot')}">🔥</span>` : '');
   const hotSource = (s) => {
-    const n = s.match(/^해외 등 커뮤니티 (\d+)곳$/)?.[1];
-    return n ? th('hot.intl', { n: Number(n) }) : s === '디시인사이드' ? th('hot.dc') : esc(s);
+    const text = hotSourceText(s);
+    return text ? th(...text) : esc(s);
   };
 
   function logo(t, size = 28) {

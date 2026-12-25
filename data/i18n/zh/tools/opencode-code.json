@@ -1,6 +1,6 @@
 {
   "vendor@a46b6df0": "OpenCode（Anomaly，原 SST）",
-  "headline@8dbcc30b": "OpenCode 免费模型：无需登录和 API 密钥，0 元使用 DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash 等 12 个模型（多为限时，随时更换）",
+  "headline@aef3c383": "OpenCode 免费模型：无需登录和 API 密钥，0 元使用 DeepSeek V4.1 Flash、Hy4.1 flash、MiMo-V2.6-Flash 等 12 个模型（多为限时，随时更换）",
   "description@5df95be1": "星标超过 20 万的开源终端编程智能体，默认内置自家模型网关 OpenCode Zen 的免费模型。没有 API 密钥或未登录时，会只启用价格为 0 元的模型并直接运行，因此无需注册即可使用。免费模型多为庆祝新模型发布的“限时免费”，列表经常变动。",
   "models@2ff5c02d": "Muse Ember 1.1 Free（部分地区）",
   "models@e5723639": "Big Pickle、Tidepool Alpha、Iceman（隐身模型）",
