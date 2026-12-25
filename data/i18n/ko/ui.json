@@ -93,6 +93,7 @@
   "hot.asOf": "{date} 기준",
   "hot.dc": "디시인사이드",
   "hot.intl": "해외 등 커뮤니티 {n}곳",
+  "hot.countries": "{c}개국 커뮤니티 {n}곳",
 
   "home.boardMore": "게시판 보기",
   "home.more": "{cat} {n}개 더 보기",

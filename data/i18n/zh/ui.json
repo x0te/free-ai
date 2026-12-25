@@ -84,6 +84,7 @@
   "hot.asOf@17daa513": "截至 {date}",
   "hot.dc@a5c02517": "DC Inside",
   "hot.intl@7148c74d": "海外等 {n} 个社区",
+  "hot.countries@38ac45c0": "{c} 个国家的 {n} 个社区",
   "home.boardMore@09b696cf": "查看列表",
   "home.more@9c8d1ed7": "再看 {n} 个{cat}服务",
   "home.less@0d2c2495": "收起",

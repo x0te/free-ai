@@ -10,6 +10,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { politeGet, sleep } from './lib/http.mjs';
 import { hotKeys } from './lib/hot-keys.mjs';
+import { communityLabel } from './lib/hot-label.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'data/hot.json');
@@ -112,12 +113,12 @@ for (const key of keys.keys()) {
   if (community) results[key].intl = community.counts[key] || 0;
   else results[key].failed.add('intl');
 }
-const communityLabel = community ? `${community.countries}개국 커뮤니티 ${community.sources}곳` : prev.sources?.find((x) => x.includes('커뮤니티')) || '해외 등 커뮤니티';
+const communityName = community ? communityLabel(community.countries, community.sources) : prev.sources?.find((x) => x.includes('커뮤니티')) || '해외 등 커뮤니티';
 
 const status = [
   `디시인사이드 검색 ${okCount.dc}/${jobs.dc.length}`,
   `Hacker News 검색 ${okCount.hn}/${jobs.hn.length}`,
-  `${communityLabel}: ${community ? `${community.updated} 기준` : communityNote}`,
+  `${communityName}: ${community ? `${community.updated} 기준` : communityNote}`,
 ];
 console.log(status.join('\n'));
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `### 화제성 수집\n\n${status.map((x) => `- ${x}`).join('\n')}\n`);
@@ -143,7 +144,7 @@ const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 const failedCount = Object.values(results).filter((r) => r.failed.size).length;
 fs.writeFileSync(
   OUT,
-  JSON.stringify({ updated: today, windowDays: WINDOW, sources: ['디시인사이드', 'Hacker News', communityLabel], items: Object.fromEntries(Object.entries(items).sort((a, b) => b[1].score - a[1].score)) }, null, 1) + '\n'
+  JSON.stringify({ updated: today, windowDays: WINDOW, sources: ['디시인사이드', 'Hacker News', communityName], items: Object.fromEntries(Object.entries(items).sort((a, b) => b[1].score - a[1].score)) }, null, 1) + '\n'
 );
 const top = Object.entries(items).sort((a, b) => b[1].score - a[1].score).slice(0, 25);
 console.log(`화제성 갱신: ${keys.size}개 (일부 소스 실패 ${failedCount}개 → 이전 값 사용)`);

@@ -84,6 +84,7 @@
   "hot.asOf@17daa513": "as of {date}",
   "hot.dc@a5c02517": "DC Inside",
   "hot.intl@7148c74d": "{n} other {n|community|communities}, mostly international",
+  "hot.countries@38ac45c0": "{n} {n|community|communities} in {c} {c|country|countries}",
   "home.boardMore@09b696cf": "View board",
   "home.more@9c8d1ed7": "Show {n} more in {cat}",
   "home.less@0d2c2495": "Show less",
