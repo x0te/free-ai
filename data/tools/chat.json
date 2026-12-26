@@ -847,33 +847,44 @@
     "models": [
       "Muse (Meta AI 에이전트)"
     ],
-    "headline": "Meta Muse 무료: 주당 1억(100M) 토큰까지 무료인 개인 AI 에이전트 (미국·캐나다 전용, 한국 미출시)",
-    "description": "Meta가 2026-09-08 미국(9-18 캐나다 확대)에서 출시한 개인 AI 에이전트. 사용자마다 클라우드 가상 컴퓨터(Muse Secure VM)를 주고 이메일·캘린더 정리, 예약, 쇼핑·가격 비교, 폼 작성 같은 작업을 대신 수행한다. 출시 3주 만에 340만 다운로드로 미국 앱스토어 1위에 올랐고, 모든 기능이 무료 티어에서도 열려 있으며 차이는 사용량뿐이다.",
+    "headline": "Meta Muse 무료: 개인 AI 에이전트, 핵심 기능 무료(유료는 한도 확대) — 미국·캐나다에 이어 2026-12-10 한국 출시",
+    "description": "Meta가 2026-09-08 미국(9-18 캐나다 확대)에서 출시한 개인 AI 에이전트로, 2026-12-10 한국에서도 출시됐다(웹·iOS·Android). 사용자마다 클라우드 가상 컴퓨터를 주고 이메일·캘린더 정리, 예약, 쇼핑·가격 비교, 폼 작성 같은 작업을 대신 수행한다. 한국 출시 보도는 핵심 기능이 무료이고 더 많은 사용량은 유료 구독(월 2만 9천 원·14만 9천 원)이라고 전한다.",
     "freeTier": {
       "quota": "주당 1억(100M) 토큰 무료 (저커버그 출시 발표 'free to use for up to 100M tokens per week'). 유료 Power $20/월 주 5억, Maximum $100/월 주 30억 토큰(보도). 일부 매체는 '주 100만 입력 토큰'으로 보도했으나 공식 발언과 불일치",
       "reset": "매주",
       "watermark": "불명",
       "commercialUse": "불명",
       "signup": "Meta 계정 (휴대폰 번호 또는 이메일), 만 18세 이상",
-      "korea": "불가 (미국·캐나다 전용, 해외 출시 일정 미정 — VPN·미국 스토어 계정 우회 보고는 약관 위반 소지)",
-      "notes": "접속: muse.ai 웹, iOS·Android·Mac 앱, WhatsApp. 이메일 발송·결제 등은 실행 전 사용자 승인. 가입 후 초대 코드 입력 시 보너스 토큰 지급 보고(Gear Live). 유료 요금 수치는 Meta 공식 요금표가 아닌 보도 기준."
+      "korea": "가능 (2026-12-10 한국 출시, 웹·iOS·Android — 한국 보도 기준)",
+      "notes": "접속: muse.ai 웹, iOS·Android·Mac 앱, WhatsApp. 이메일 발송·결제 등은 실행 전 사용자 승인. 가입 후 초대 코드 입력 시 보너스 토큰 지급 보고(Gear Live). 유료 요금 수치는 Meta 공식 요금표가 아닌 보도 기준. 한국 출시 이후 한국 계정의 무료 한도 수치(주 1억 토큰이 그대로인지)는 공식 확인하지 못함 — 미국 출시 때 발언 기준."
     },
     "howTo": [
-      "(미국·캐나다) muse.ai 접속 또는 Muse 앱 설치",
+      "muse.ai 접속 또는 Muse 앱 설치 (한국 포함)",
       "휴대폰 번호/이메일로 Meta 계정 로그인",
       "목표나 작업을 채팅으로 지시 — 결제·메일 발송은 승인 후 실행"
     ],
     "tags": [
       "에이전트",
       "주간충전",
-      "미국전용",
-      "VPN필요",
-      "이벤트"
+      "이벤트",
+      "한국출시"
     ],
     "confidence": "medium",
     "status": "limited",
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-26",
     "sources": [
+      {
+        "title": "Meta's Muse enters Korea as AI agent race heats up (Korea Times)",
+        "url": "https://www.koreatimes.co.kr/business/tech-science/20261210/metas-muse-enters-korea-as-ai-agent-race-heats-up",
+        "type": "news",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Meta brings Muse AI agent to Korea (Korea JoongAng Daily)",
+        "url": "https://www.koreajoongangdaily.com/business/meta-brings-muse-ai-agent-to-korea/13017637",
+        "type": "news",
+        "date": "2026-12"
+      },
       {
         "title": "Meta Muse pricing 2026: free tier, token limits, paid plans (eesel, 저커버그 발언 인용)",
         "url": "https://www.eesel.ai/blog/meta-muse-agent-pricing",
@@ -924,7 +935,7 @@
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-26",
     "flags": {
       "reset": "weekly",
       "watermark": "na",

@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-26",
+    "summary": "Replit 신규 가입자 무료(Starter) 종료 반영, Meta Muse 한국 출시 반영, Playground 월 프리미엄 6회로 정정. 11개 항목 재확인",
+    "items": [
+      {
+        "type": "ended",
+        "id": "replit-code",
+        "text": "Replit — 2026-11부터 Starter 플랜이 신규 가입자에게 제공되지 않음 (신규는 결제 수단이 필요한 Core 3일 체험만)"
+      },
+      {
+        "type": "update",
+        "id": "meta-muse-chat",
+        "text": "Meta Muse — 2026-12-10 한국 출시, 핵심 기능 무료 (한국 계정 무료 한도 수치는 미확인)"
+      },
+      {
+        "type": "fix",
+        "id": "playground-image",
+        "text": "Playground — 공식 요금표 기준 무료 프리미엄 모델 크레딧 월 3 → 월 6"
+      },
+      {
+        "type": "check",
+        "text": "11개 항목 재확인 (MiniMax Audio·Felo·Perchance·Qwen Chat·Recraft·Rodin·OpenAI.fm 등) — 그 외 변경 없음. 공식 페이지 확인 불가, 검색 요약 기준: Felo(신규 대상 일 200크레딧 한시 제공 보도), MiniMax Audio(월 1만 크레딧은 제3자 자료), Perchance, Qwen Chat. 확인 못 해 그대로 둠: Meta AI·Pollo AI·Meta SAM 3D·Meta Vibes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "summary": "공식 출처 점검과 검색으로 12개 항목 재확인. OpenCode 무료 모델 Hy4 → Hy4.1 flash 교체 반영, CapCut 요금 문구 메모. 새 무료 서비스·한도 변경은 확인되지 않음",
     "items": [

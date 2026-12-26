@@ -845,33 +845,37 @@
     "models": [
       "Replit Agent (Lite build)"
     ],
-    "headline": "무료 Starter → 매일 충전되는 Agent 크레딧(Lite build) + 앱 1개 무료 게시(30일)",
-    "description": "브라우저에서 코딩·실행·배포까지 한 번에 되는 클라우드 개발 환경이며, Replit Agent가 프롬프트로 앱을 만들어 줍니다. 무료 Starter 플랜은 빠른 수정 위주의 Lite build 모드와 내장 데이터베이스, 슬라이드·영상·애니메이션 제작 기능을 제공합니다. 완전 자율형 Full build는 유료 플랜 전용입니다.",
+    "headline": "신규 가입자는 무료 Starter 이용 불가 (2026-11부터 종료) — 기존 Starter 사용자만 Free Mode 유지, 신규는 카드 필요한 Core 3일 체험",
+    "description": "브라우저에서 코딩·실행·배포까지 한 번에 되는 클라우드 개발 환경이며 Replit Agent가 프롬프트로 앱을 만들어 줍니다. 공식 문서에 따르면 2026년 11월부터 Starter 플랜은 신규 가입자에게 제공되지 않고, 가입 후 자격이 되면 Replit Core 3일 무료 체험을 쓸 수 있습니다(요금 FAQ상 결제 수단 필요). 기존 Starter 사용자는 제한된 Free Mode와 월 클라우드 크레딧을 유지합니다.",
     "freeTier": {
-      "quota": "매일 Agent 크레딧 지급(월 상한 있음, 정확한 금액 비공개), 게시 앱 1개(30일 후 자동 내려감)",
-      "reset": "매일 (월 상한)",
+      "quota": "신규 가입자: Starter 없음, Core 3일 체험(결제 수단 필요). 기존 Starter 사용자: 제한된 Free Mode + 월 클라우드 크레딧, 게시 앱 1개",
+      "reset": "신규는 해당 없음 / 기존 Starter는 매월",
       "watermark": "게시 앱에 Made with Replit 배지(추천 링크 포함)",
       "commercialUse": "불명 (명시적 금지 없음)",
       "signup": "이메일, Google 또는 GitHub 계정",
       "korea": "가능",
-      "notes": "무료는 Lite build만 가능, Full build·디자인 변환·외부 커넥터는 Core 이상. 비공개·비밀번호 보호 배포 지원"
+      "notes": "공식 Starter 문서: \"As of November 2026, the Starter plan is no longer available to new builders.\" 신규는 카드 없이 쓸 수 있는 무료 사용이 없어 종료로 표시."
     },
     "howTo": [
-      "replit.com 가입",
-      "홈 입력창에 만들 앱을 설명하고 Agent 실행(Lite build)",
-      "완성 후 Publish로 게시(무료 1개, 30일)"
+      "(기존 Starter 계정만) replit.com 로그인",
+      "Usage에서 Free Mode 사용량 확인"
     ],
     "tags": [
       "앱빌더",
       "클라우드IDE",
-      "매일충전",
-      "배지",
+      "신규종료",
       "로그인필요"
     ],
     "confidence": "medium",
-    "status": "active",
-    "lastVerified": "2026-12-01",
+    "status": "ended",
+    "lastVerified": "2026-12-26",
     "sources": [
+      {
+        "title": "Replit 요금 FAQ — Starter 신규 종료, Core 체험은 결제 수단 필요",
+        "url": "https://docs.replit.com/help/pricing-and-plans",
+        "type": "official",
+        "date": "2026-12"
+      },
       {
         "title": "Starter Plan - Replit Docs",
         "url": "https://docs.replit.com/billing/plans/starter-plan",
@@ -892,9 +896,9 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-29",
+    "updated": "2026-12-26",
     "flags": {
-      "reset": "daily",
+      "reset": "unknown",
       "watermark": "na",
       "login": true,
       "commercial": false

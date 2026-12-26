@@ -1106,7 +1106,7 @@
         "date": "2026-07-03"
       }
     ],
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-26",
     "category": "image",
     "added": "2026-09-29",
     "updated": "2026-09-30",
@@ -1216,10 +1216,10 @@
       "GPT Image 2.5",
       "Seedream"
     ],
-    "headline": "Muse Image·PGv3 → Playground 무료 3시간마다 최대 10장 + 프리미엄 모델 월 3회",
-    "description": "템플릿 기반 그래픽 디자인과 AI 이미지 생성을 합친 서비스. 무료 계정도 자체·기본 모델로 꾸준히 생성할 수 있고, 매달 Nano Banana, GPT Image 2/2.5, Seedream 같은 프리미엄 모델도 몇 번 써볼 수 있다. 무료 플랜도 상업 이용이 허용된다.",
+    "headline": "Muse Image·PGv3 → Playground 무료 3시간마다 최대 10장 + 프리미엄 모델 월 6회",
+    "description": "템플릿 기반 그래픽 디자인과 AI 이미지 생성을 합친 서비스. 무료 계정도 자체·기본 모델로 꾸준히 생성할 수 있고, 매달 Nano Banana, GPT Image 2/2.5, Seedream 같은 프리미엄 모델도 월 6번 써볼 수 있다. 무료 플랜도 상업 이용이 허용된다.",
     "freeTier": {
-      "quota": "3시간마다 최대 10장(롤링, 비교표에는 PGv3 5장으로 표기) + 월 3크레딧(Muse Image, Nano Banana, GPT Image 2/2.5, Seedream 공용, 1장 1크레딧)",
+      "quota": "3시간마다 최대 10장(롤링, 비교표에는 PGv3 5장으로 표기) + 월 6크레딧(Muse Image, Nano Banana, GPT Image 2/2.5, Seedream 공용, 1장 1크레딧)",
       "reset": "3시간 롤링 / 프리미엄 크레딧은 매월",
       "watermark": "불명",
       "commercialUse": "가능 (무료 포함 전 플랜 전 세계 로열티 프리 라이선스)",
@@ -1229,7 +1229,7 @@
     },
     "howTo": [
       "playgroundai.com(구 playground.com)에 가입",
-      "Create에서 모델(Auto/PGv3 또는 월 3회 프리미엄 모델)을 고르고 프롬프트 입력",
+      "Create에서 모델(Auto/PGv3 또는 월 6회 프리미엄 모델)을 고르고 프롬프트 입력",
       "결과를 템플릿·디자인에 활용하거나 저장 (무료는 하루 다운로드 2회)"
     ],
     "tags": [
@@ -1240,7 +1240,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-26",
     "sources": [
       {
         "title": "Playground Pricing",
@@ -1257,7 +1257,7 @@
     ],
     "access": "official",
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2026-12-26",
     "flags": {
       "reset": "monthly",
       "watermark": "unknown",
@@ -1446,7 +1446,7 @@
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2026-12-26",
     "sources": [
       {
         "title": "Free plan - Recraft Docs",
@@ -1791,7 +1791,7 @@
         "date": "2026-09-01"
       }
     ],
-    "lastVerified": "2026-11-29",
+    "lastVerified": "2026-12-26",
     "category": "image",
     "added": "2026-09-29",
     "updated": "2026-09-30",
