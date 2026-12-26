@@ -1,0 +1,1108 @@
+# 출처별 결과 — 2026-12-26 (KST)
+
+Reddit: 앱이 모은 글 사용 (게시판 217/221곳, 2026-12-26 갱신)
+
+## 실패 12개
+
+- CN 雷峰网 [asia]: robots.txt 확인 실패
+- CN 掘金 [asia]: 피드가 아닌 응답
+- KR 루리웹 PC 뉴스 [others]: robots.txt 확인 실패
+- KR 루리웹 핫딜 [others]: robots.txt 확인 실패
+- RU Лайфхакер [others]: 피드가 아닌 응답
+- MX FayerWayer [others]: 글 없음
+- PE Diario Correo Tecnología [others]: 글 없음
+- IR سخت افزار مگ [others]: robots.txt 확인 실패
+- BE mastodon-belgium.be #AI [west]: 연결 실패 (시간 초과)
+- ES Linux Adictos [west]: HTTP 403
+- SE Breakit [west]: 글 없음
+- DK expressional.social #AI [west]: 연결 실패 (시간 초과)
+
+## 일부만 성공 0개
+
+
+## 성공 1084개
+
+- US Product Hunt [base]: 글 69개
+- US DEV Community [base]: 글 46개
+- US Hacker News [base]: 글 20개
+- US GitHub 새 저장소 (free ai) [base]: 글 4개
+- CN V2EX [base]: 글 300개
+- CN 少数派 [base]: 글 10개
+- KR GeekNews [base]: 글 20개
+- JP Zenn [base]: 글 49개
+- JP Qiita [base]: 글 12개
+- JP はてなブックマーク IT [base]: 글 30개
+- RU Habr AI 허브 [base]: 글 40개
+- RU VC.ru [base]: 글 12개
+- TR Webtekno [base]: 글 50개
+- DE heise [base]: 글 60개
+- DE ComputerBase [base]: 글 50개
+- FR Journal du hacker [base]: 글 25개
+- FR Korben [base]: 글 40개
+- ES Genbeta [base]: 글 16개
+- ES Xataka [base]: 글 30개
+- BR TabNews [base]: 글 300개
+- BR Tecnoblog [base]: 글 50개
+- VN Viblo [base]: 글 40개
+- VN Tinh tế [base]: 글 20개
+- ID DEV #indonesia [base]: 글 12개
+- EG عرب هاردوير [base]: 글 15개
+- PL Wykop [base]: 글 50개
+- TH Blognone [base]: 글 10개
+- CN IT之家 [asia]: 글 60개
+- CN 量子位 [asia]: 글 10개
+- CN 爱范儿 [asia]: 글 20개
+- CN 开源中国 OSCHINA [asia]: 글 50개
+- CN Solidot [asia]: 글 20개
+- CN cnBeta [asia]: 글 150개
+- CN 小众软件 [asia]: 글 10개
+- CN 阮一峰的网络日志 [asia]: 글 3개
+- CN 月光博客 [asia]: 글 10개
+- CN Ruby China [asia]: 글 20개
+- CN NodeSeek [asia]: 글 20개
+- CN HelloGitHub [asia]: 글 128개
+- CN 钛媒体 [asia]: 글 18개
+- CN 人人都是产品经理 [asia]: 글 15개
+- CN 什么值得买 [asia]: 글 30개
+- CN 宝玉的分享 [asia]: 글 50개
+- CN 智东西 [asia]: 글 20개
+- CN DEV #chinese [asia]: 글 12개
+- CN 蓝点网 [asia]: 글 20개
+- CN A姐分享 [asia]: 글 12개
+- CN DecoHack [asia]: 글 40개
+- CN V2EX 추가 노드 (gemini·ai·localllm·cursor) [asia]: 글 150개
+- CN 站长之家 [asia]: 글 10개
+- CN Readhub [asia]: 글 20개
+- CN 虎嗅 [asia]: 글 79개
+- CN TesterHome [asia]: 글 20개
+- CN LearnKu [asia]: 글 100개
+- CN 小互 XiaoHu.AI [asia]: 글 845개
+- CN SegmentFault [asia]: 글 50개
+- CN 80aj [asia]: 글 17개
+- JP GIGAZINE [asia]: 글 30개
+- JP ITmedia AI+ [asia]: 글 20개
+- JP ITmedia NEWS [asia]: 글 50개
+- JP 窓の杜 [asia]: 글 60개
+- JP PC Watch [asia]: 글 20개
+- JP INTERNET Watch [asia]: 글 20개
+- JP ケータイ Watch [asia]: 글 30개
+- JP CNET Japan [asia]: 글 30개
+- JP ASCII.jp [asia]: 글 30개
+- JP Publickey [asia]: 글 15개
+- JP AINOW [asia]: 글 10개
+- JP Gizmodo Japan [asia]: 글 20개
+- JP ライフハッカー [asia]: 글 20개
+- JP DevelopersIO [asia]: 글 30개
+- JP はてなブックマーク 검색 (AI·画像·動画·音声 × 無料) [asia]: 글 148개
+- JP はてなブックマーク 新着 テクノロジー [asia]: 글 30개
+- JP note #生成AI [asia]: 글 25개
+- JP WEEL [asia]: 글 10개
+- JP テクノエッジ TechnoEdge [asia]: 글 50개
+- JP MIT Technology Review 日本版 [asia]: 글 10개
+- JP WIRED.jp [asia]: 글 30개
+- JP gihyo.jp [asia]: 글 971개
+- JP マイナビTECH+ [asia]: 글 50개
+- JP Zenn 画像生成 [asia]: 글 20개
+- JP Qiita 画像生成 [asia]: 글 4개
+- JP DEV #japanese [asia]: 글 12개
+- JP Zenn 추가 토픽 (Gemini·ChatGPT·Claude·動画生成) [asia]: 글 78개
+- JP Qiita 추가 태그 (Gemini·ChatGPT·Claude) [asia]: 글 12개
+- JP note 추가 태그 (無料AI·画像生成AI·動画生成AI) [asia]: 글 75개
+- JP SoftAntenna [asia]: 글 12개
+- JP k本的に無料ソフト [asia]: 글 12개
+- JP 3D人 3DNCHU [asia]: 글 8개
+- JP Mogura VR [asia]: 글 10개
+- JP DTMステーション [asia]: 글 10개
+- JP Impress Watch [asia]: 글 20개
+- JP ゲームメーカーズ [asia]: 글 30개
+- TW iThome 臺灣 [asia]: 글 30개
+- TW iT 邦幫忙 [asia]: 글 20개
+- TW T客邦 [asia]: 글 12개
+- TW 電腦王阿達 [asia]: 글 10개
+- TW 電腦玩物 [asia]: 글 15개
+- TW 重灌狂人 [asia]: 글 15개
+- TW 硬是要學 [asia]: 글 40개
+- TW 科技新報 [asia]: 글 40개
+- TW 巴哈姆特 [asia]: 글 30개
+- TW TechOrange 科技報橘 [asia]: 글 20개
+- TW 瘋先生 [asia]: 글 10개
+- TW 綠色工廠 [asia]: 글 25개
+- TW 就是教不落 [asia]: 글 30개
+- TW 果仁 [asia]: 글 20개
+- TW 癮科技 Cool3c [asia]: 글 10개
+- TW 電腦學習園地 PCRookie [asia]: 글 15개
+- TW INSIDE [asia]: 글 10개
+- TW 哇哇3C日誌 [asia]: 글 30개
+- TW 黑暗執行緒 [asia]: 글 10개
+- TW PTT Lifeismoney 板 [asia]: 글 20개
+- TW 免費資源網路社群 [asia]: 글 20개
+- HK unwire.hk [asia]: 글 10개
+- HK PCM [asia]: 글 10개
+- HK New MobileLife [asia]: 글 50개
+- HK Qooah [asia]: 글 10개
+- HK TechRitual [asia]: 글 30개
+- HK UNIKO's Hardware [asia]: 글 9개
+- HK TechApple [asia]: 글 6개
+- VN GenK [asia]: 글 117개
+- VN Quantrimang [asia]: 글 20개
+- VN Sforum CellphoneS [asia]: 글 30개
+- VN Dân trí Công nghệ [asia]: 글 100개
+- VN Thanh Niên Công nghệ [asia]: 글 50개
+- VN Tuổi Trẻ Công nghệ [asia]: 글 50개
+- VN ITviec Blog [asia]: 글 10개
+- VN VnReview [asia]: 글 20개
+- VN Daynhauhoc [asia]: 글 30개
+- VN Anonyviet [asia]: 글 10개
+- VN DEV #vietnam [asia]: 글 12개
+- VN Znews Công nghệ [asia]: 글 19개
+- VN VietTimes [asia]: 글 96개
+- VN VTV Công nghệ [asia]: 글 50개
+- VN VOZ Điểm báo [asia]: 글 20개
+- VN VOZ Phần mềm [asia]: 글 20개
+- VN Quantrimang AI [asia]: 글 20개
+- TH Beartai [asia]: 글 20개
+- TH Techsauce [asia]: 글 10개
+- TH IT24Hrs [asia]: 글 6개
+- TH NotebookSPEC [asia]: 글 25개
+- TH Flashfly [asia]: 글 50개
+- TH AppDisqus [asia]: 글 10개
+- TH Skooldio Blog [asia]: 글 6개
+- TH iMoD [asia]: 글 10개
+- TH DEV #thai [asia]: 글 12개
+- TH Sanook Hitech [asia]: 글 20개
+- TH TechOffside [asia]: 글 20개
+- TH BorntoDev [asia]: 글 10개
+- TH thumbsup [asia]: 글 10개
+- TH Brand Inside [asia]: 글 50개
+- TH DEV #thailand [asia]: 글 12개
+- TH somkiat.cc [asia]: 글 10개
+- ID DailySocial [asia]: 글 20개
+- ID Jagat Review [asia]: 글 10개
+- ID Antara Tekno [asia]: 글 20개
+- ID CNN Indonesia Teknologi [asia]: 글 100개
+- ID CNBC Indonesia Tech [asia]: 글 100개
+- ID Hybrid.co.id [asia]: 글 10개
+- ID WinPoin [asia]: 글 10개
+- ID Murdockcruz [asia]: 글 10개
+- ID Liputan6 Tekno [asia]: 글 50개
+- ID Nesabamedia [asia]: 글 10개
+- ID Telset [asia]: 글 50개
+- ID Gizmologi [asia]: 글 10개
+- ID DiskusiWebHosting [asia]: 글 20개
+- ID Androbuntu [asia]: 글 2462개
+- ID Ads.id [asia]: 글 20개
+- MY Amanz [asia]: 글 30개
+- MY TechNave [asia]: 글 20개
+- MY Malaysian Wireless [asia]: 글 10개
+- MY Digital News Asia [asia]: 글 10개
+- MY KLGadgetGuy [asia]: 글 10개
+- MY Pokde.net [asia]: 글 6개
+- MY Ohsem [asia]: 글 20개
+- MY Malay Mail Tech [asia]: 글 50개
+- MY Harian Metro IT [asia]: 글 10개
+- MY New Straits Times Tech [asia]: 글 50개
+- MY DEV #malaysia [asia]: 글 12개
+- MY SoyaCincau [asia]: 글 20개
+- PH YugaTech [asia]: 글 10개
+- PH NoypiGeeks [asia]: 글 20개
+- PH Unbox PH [asia]: 글 10개
+- PH GadgetMatch [asia]: 글 50개
+- PH PHCorner [asia]: 글 27개
+- PH Rappler Technology [asia]: 글 10개
+- PH Newsbytes.PH [asia]: 글 10개
+- PH Manila Bulletin Tech [asia]: 글 50개
+- PH Back End News [asia]: 글 25개
+- PH Jam Online [asia]: 글 10개
+- PH Gadget Pilipinas [asia]: 글 10개
+- PH DEV #philippines [asia]: 글 12개
+- PH Inquirer Technology [asia]: 글 40개
+- PH Revü Philippines [asia]: 글 20개
+- PH Technobaboy [asia]: 글 10개
+- PH HungryGeeks [asia]: 글 10개
+- PH GIZGUIDE [asia]: 글 25개
+- SG Geek Culture [asia]: 글 15개
+- SG Techgoondu [asia]: 글 20개
+- SG SingPromos [asia]: 글 15개
+- SG The Tech Revolutionist [asia]: 글 50개
+- SG NextRift [asia]: 글 20개
+- SG Frontier Enterprise [asia]: 글 10개
+- SG Engineers.SG [asia]: 글 50개
+- SG HardwareZone Forums EDMW [asia]: 글 20개
+- SG SEA-LION Blog [asia]: 글 10개
+- IN Analytics India Magazine [asia]: 글 50개
+- IN Analytics Vidhya [asia]: 글 10개
+- IN Gadgets 360 [asia]: 글 100개
+- IN TechPP [asia]: 글 10개
+- IN Digital Inspiration (labnol) [asia]: 글 200개
+- IN Inc42 [asia]: 글 24개
+- IN The Hindu Technology [asia]: 글 60개
+- IN Amar Ujala Tech [asia]: 글 40개
+- IN FoneArena [asia]: 글 10개
+- IN TelecomTalk [asia]: 글 20개
+- IN DEV #india [asia]: 글 12개
+- IN Trak.in [asia]: 글 10개
+- IN Hindustan Times Tech [asia]: 글 5개
+- IN Mint AI [asia]: 글 70개
+- IN News18 Tech [asia]: 글 200개
+- IN Economic Times Tech [asia]: 글 50개
+- IN Guiding Tech [asia]: 글 10개
+- IN GrabOn Indulge [asia]: 글 10개
+- IN Navbharat Times Tech [asia]: 글 10개
+- IN News18 Hindi Tech [asia]: 글 200개
+- PK ProPakistani [asia]: 글 10개
+- PK TechJuice [asia]: 글 15개
+- PK Phoneworld [asia]: 글 10개
+- PK Dawn Tech [asia]: 글 30개
+- PK ResearchSnipers [asia]: 글 20개
+- PK TechX Pakistan [asia]: 글 10개
+- PK Express News (اردو) Science [asia]: 글 50개
+- PK Startup Pakistan [asia]: 글 30개
+- PK DEV #pakistan [asia]: 글 12개
+- PK Express Tribune Tech [asia]: 글 28개
+- PK Business Recorder Tech [asia]: 글 30개
+- PK Digital Pakistan [asia]: 글 10개
+- PK ProPakistani Tech [asia]: 글 10개
+- BD Prothom Alo প্রযুক্তি [asia]: 글 87개
+- BD Banglatech24 [asia]: 글 20개
+- BD The Daily Star Tech [asia]: 글 10개
+- BD TBS Tech [asia]: 글 20개
+- BD DEV #bangla [asia]: 글 12개
+- BD Jagonews24 প্রযুক্তি [asia]: 글 100개
+- BD Dhaka Post Tech [asia]: 글 20개
+- BD DEV #bangladesh [asia]: 글 12개
+- KR 디지털투데이 [others]: 글 50개
+- KR 전자신문 [others]: 글 22개
+- KR 전자신문 AI [others]: 글 50개
+- KR 블로터 [others]: 글 50개
+- KR AI타임스 [others]: 글 50개
+- KR 인공지능신문 [others]: 글 50개
+- KR 한국경제 IT [others]: 글 50개
+- KR 플래텀 [others]: 글 30개
+- KR 매일경제 IT [others]: 글 50개
+- KR 서울경제 IT [others]: 글 50개
+- KR 뽐뿌 쿠폰게시판 [others]: 글 15개
+- KR 서핏 [others]: 글 100개
+- KR 파이토치 한국 사용자 모임 [others]: 글 30개
+- KR ZDNet Korea [others]: 글 30개
+- KR 벤처스퀘어 [others]: 글 30개
+- KR AIPOST [others]: 글 50개
+- KR 더에이아이 [others]: 글 50개
+- KR 테크M [others]: 글 50개
+- KR 보안뉴스 [others]: 글 50개
+- KR 다모앙 [others]: 글 20개
+- KR 테크42 [others]: 글 10개
+- KR 디자인나침반 [others]: 글 15개
+- KR DEV #korean [others]: 글 12개
+- KR 틸노트 [others]: 글 100개
+- RU Habr Machine Learning [others]: 글 40개
+- RU Habr Новости [others]: 글 40개
+- RU DTF [others]: 글 12개
+- RU Habr NLP [others]: 글 40개
+- RU iXBT [others]: 글 50개
+- RU Tproger [others]: 글 50개
+- RU 3DNews [others]: 글 57개
+- RU iPhones.ru [others]: 글 20개
+- RU CNews [others]: 글 200개
+- RU Код (журнал Яндекс Практикума) [others]: 글 20개
+- RU Linux.org.ru [others]: 글 30개
+- RU Overclockers.ru [others]: 글 50개
+- RU OpenNET [others]: 글 40개
+- RU SecurityLab [others]: 글 120개
+- RU Hi-News [others]: 글 20개
+- RU Trashbox [others]: 글 30개
+- RU Киберфорум [others]: 글 20개
+- RU Kod.ru [others]: 글 15개
+- RU RB.RU (Russian Business) [others]: 글 20개
+- RU Neurohive [others]: 글 10개
+- RU Ferra [others]: 글 100개
+- RU Cossa [others]: 글 20개
+- RU Shazoo [others]: 글 40개
+- RU AppleInsider.ru [others]: 글 20개
+- RU Hi-Tech Mail [others]: 글 50개
+- RU AndroidInsider.ru [others]: 글 20개
+- RU DEV #russian [others]: 글 12개
+- RU Proglib [others]: 글 35개
+- RU Toolfox [others]: 글 50개
+- UA dev.ua [others]: 글 30개
+- UA HiTech.Expert [others]: 글 10개
+- UA speka [others]: 글 1170개
+- UA Replace.org.ua (форум програмістів) [others]: 글 15개
+- UA DEV #ukrainian [others]: 글 12개
+- UA NV Техно [others]: 글 5개
+- UA hi-Tech.ua [others]: 글 10개
+- UA Межа (mezha.net) [others]: 글 10개
+- UA InternetUA [others]: 글 20개
+- UA Overclockers.ua [others]: 글 50개
+- KZ Digital Business [others]: 글 100개
+- KZ Tengrinews [others]: 글 102개
+- KZ Profit.kz [others]: 글 20개
+- KZ The Tech KZ [others]: 글 50개
+- KZ Bluescreen [others]: 글 10개
+- KZ The Steppe [others]: 글 10개
+- KZ Egemen Qazaqstan [others]: 글 50개
+- KZ Inbusiness.kz [others]: 글 65개
+- KZ Kursiv [others]: 글 100개
+- BR Tudocelular [others]: 글 20개
+- BR Olhar Digital [others]: 글 10개
+- BR Manual do Usuário [others]: 글 15개
+- BR Meio Bit [others]: 글 10개
+- BR DEV #braziliandevs [others]: 글 12개
+- BR iMasters [others]: 글 30개
+- BR Canaltech [others]: 글 50개
+- BR Showmetech [others]: 글 50개
+- BR Adrenaline [others]: 글 40개
+- BR MacMagazine [others]: 글 20개
+- BR Mundo Conectado [others]: 글 10개
+- BR Diolinux [others]: 글 100개
+- BR Núcleo [others]: 글 15개
+- BR SempreUpdate [others]: 글 10개
+- BR Techtudo [others]: 글 100개
+- BR Diolinux Plus [others]: 글 30개
+- BR IA Brasil Notícias [others]: 글 10개
+- BR MIT Tech Review Brasil [others]: 글 10개
+- BR Viva o Linux [others]: 글 25개
+- MX Xataka México [others]: 글 20개
+- MX DPL News [others]: 글 10개
+- MX Expansión Tecnología [others]: 글 33개
+- MX Merca2.0 [others]: 글 300개
+- MX Wired en Español [others]: 글 50개
+- MX Isopixel [others]: 글 12개
+- MX Sopitas.com [others]: 글 10개
+- MX WebAdictos [others]: 글 40개
+- AR Clarín Tecnología [others]: 글 10개
+- AR iProUP [others]: 글 6개
+- AR Perfil Tecnología [others]: 글 50개
+- AR La Nación Tecnología [others]: 글 5개
+- AR TN Tecno [others]: 글 2개
+- AR Infobae Tecno [others]: 글 100개
+- AR Tecnovortex [others]: 글 10개
+- AR Underc0de [others]: 글 5개
+- AR iProfesional Tecnología [others]: 글 18개
+- AR Python Argentina (Discourse) [others]: 글 30개
+- CO Impacto TIC [others]: 글 20개
+- CO La República [others]: 글 60개
+- CO TECHcetera [others]: 글 10개
+- CO Enter.co [others]: 글 30개
+- CO Pulzo Tecnología [others]: 글 418개
+- CO Semana Tecnología [others]: 글 15개
+- CO Colombia.com Tecnología [others]: 글 60개
+- CO Tecnogus [others]: 글 10개
+- CO Social Geek [others]: 글 15개
+- CL Pisapapeles [others]: 글 10개
+- CL La Tercera [others]: 글 100개
+- CL Chócale [others]: 글 10개
+- CL Ohmygeek [others]: 글 20개
+- CL Publimetro Chile [others]: 글 11개
+- CL Trendtic [others]: 글 10개
+- CL Diario Financiero [others]: 글 50개
+- CL Mundo en Línea [others]: 글 10개
+- CL Cooperativa.cl [others]: 글 15개
+- CL La Cuarta [others]: 글 100개
+- PE Gestión Tecnología [others]: 글 1개
+- PE El Comercio Tecnología [others]: 글 15개
+- PE MAG (El Comercio) [others]: 글 100개
+- PE Exitosa Noticias [others]: 글 49개
+- PE IT/USERS [others]: 글 12개
+- TR ShiftDelete [others]: 글 50개
+- TR Teknoblog [others]: 글 10개
+- TR LOG [others]: 글 10개
+- TR Donanım Günlüğü [others]: 글 20개
+- TR DEV #turkish [others]: 글 12개
+- TR Swipeline [others]: 글 881개
+- TR Egirişim [others]: 글 10개
+- TR Hardware Plus [others]: 글 50개
+- TR DonanımHaber [others]: 글 50개
+- TR BThaber [others]: 글 50개
+- TR İndir.com Haber [others]: 글 10개
+- TR Techinside [others]: 글 50개
+- TR PC Hocası [others]: 글 50개
+- TR Megabayt [others]: 글 50개
+- TR DonanımHaber Forum [others]: 글 60개
+- SA عالم التقنية [others]: 글 15개
+- SA عكاظ (Okaz) [others]: 글 50개
+- SA Arab News [others]: 글 50개
+- SA Saudi Shopper [others]: 글 20개
+- AE tbreak [others]: 글 10개
+- AE Middle East AI News [others]: 글 20개
+- AE The National Tech [others]: 글 1개
+- AE سكاي نيوز عربية تكنولوجيا [others]: 글 100개
+- AE Tahawul Tech [others]: 글 14개
+- AE Wamda [others]: 글 20개
+- AE Entrepreneur ME [others]: 글 10개
+- AE IntelligentCIO ME [others]: 글 100개
+- EG المصري اليوم [others]: 글 20개
+- EG مصراوي تكنولوجيا [others]: 글 10개
+- EG Digital Boom [others]: 글 50개
+- EG Egyptian Streets [others]: 글 9개
+- EG FollowICT [others]: 글 10개
+- EG WAYA Media [others]: 글 10개
+- IL Ynet דיגיטל [others]: 글 30개
+- IL אינטרנט ישראל [others]: 글 10개
+- IL Rotter [others]: 글 76개
+- IL Whatsup (פורומים) [others]: 글 15개
+- IL mako דיגיטל [others]: 글 20개
+- IL וואלה טק [others]: 글 30개
+- IL Digital Whisper [others]: 글 267개
+- IR زومیت [others]: 글 300개
+- IR یک پزشک [others]: 글 10개
+- IR هوشیو [others]: 글 10개
+- IR دیجی کالا مگ [others]: 글 70개
+- IR پیوست [others]: 글 10개
+- IR گویا آی تی [others]: 글 30개
+- IR فرادرس [others]: 글 10개
+- IR دیجیاتو [others]: 글 10개
+- IR P30World Forums [others]: 글 10개
+- IR مکتب خونه [others]: 글 10개
+- IR خبرآنلاین [others]: 글 30개
+- IR ایسنا (ISNA) [others]: 글 30개
+- IR برنامه نویس (barnamenevis.org) [others]: 글 20개
+- NG TechCabal [others]: 글 10개
+- NG Technext [others]: 글 10개
+- NG Legit.ng [others]: 글 30개
+- NG Condia [others]: 글 100개
+- NG Naijaknowhow [others]: 글 10개
+- NG TechCity [others]: 글 10개
+- NG Techeconomy [others]: 글 50개
+- NG TechBooky [others]: 글 10개
+- NG Nigeria Communications Week [others]: 글 50개
+- NG DEV #nigeria [others]: 글 12개
+- NG Nairametrics Tech [others]: 글 20개
+- NG Pulse Nigeria [others]: 글 49개
+- KE Tech-ish [others]: 글 40개
+- KE TechTrendsKE [others]: 글 41개
+- KE Tuko [others]: 글 30개
+- KE HapaKenya [others]: 글 12개
+- KE CIO Africa [others]: 글 50개
+- KE Techarena [others]: 글 10개
+- KE DEV #kenya [others]: 글 12개
+- KE TechMoran [others]: 글 15개
+- KE Kenyans.co.ke [others]: 글 20개
+- KE Capital FM [others]: 글 10개
+- KE Pulse Kenya [others]: 글 16개
+- ZA ITWeb [others]: 글 28개
+- ZA Memeburn [others]: 글 10개
+- ZA Ventureburn [others]: 글 10개
+- ZA Stuff South Africa [others]: 글 10개
+- ZA TechCentral [others]: 글 20개
+- ZA Bizcommunity [others]: 글 10개
+- ZA Gadget [others]: 글 30개
+- ZA Disrupt Africa [others]: 글 10개
+- ZA Carbonite 포럼 [others]: 글 29개
+- ZA TechFinancials [others]: 글 100개
+- ZA TechSmart [others]: 글 15개
+- ZA Deep Learning Indaba [others]: 글 10개
+- ZA Daily Maverick [others]: 글 53개
+- ZA IOL Tech [others]: 글 30개
+- MA هسبريس (Hespress) [others]: 글 12개
+- MA Hespress FR [others]: 글 10개
+- MA Challenge [others]: 글 20개
+- MA Le Brief [others]: 글 40개
+- MA Bladi [others]: 글 10개
+- MA Consonews [others]: 글 10개
+- MA Le360 [others]: 글 100개
+- MA DEV #morocco [others]: 글 12개
+- MA العمق المغربي [others]: 글 20개
+- MA Telquel [others]: 글 100개
+- ZZ أراجيك (AraGeek) [others]: 글 50개
+- ZZ DEV #africa [others]: 글 12개
+- ZZ CIO Mag [others]: 글 10개
+- US Hugging Face Forums [west]: 글 30개
+- US OpenAI Developer Community [west]: 글 30개
+- US Google AI Developers Forum [west]: 글 30개
+- US Cursor Community Forum [west]: 글 30개
+- US n8n Community [west]: 글 30개
+- US LessWrong [west]: 글 10개
+- US Slashdot [west]: 글 15개
+- US KVR Audio Forum [west]: 글 15개
+- US Blender Artists [west]: 글 30개
+- US GenAI Stack Exchange [west]: 글 30개
+- US Medium #generative-ai [west]: 글 10개
+- US Medium #ai-tools [west]: 글 10개
+- US Tildes [west]: 글 50개
+- US MetaFilter [west]: 글 11개
+- US ResetEra [west]: 글 40개
+- US AlternativeTo [west]: 글 15개
+- US Aixploria (EN) [west]: 글 10개
+- US BetaList [west]: 글 25개
+- US Giveaway of the Day [west]: 글 10개
+- US TechCrunch AI [west]: 글 20개
+- US The Verge AI [west]: 글 10개
+- US Ars Technica AI [west]: 글 20개
+- US MarkTechPost [west]: 글 10개
+- US 9to5Google [west]: 글 100개
+- US Android Authority [west]: 글 80개
+- US BleepingComputer [west]: 글 15개
+- US MakeUseOf [west]: 글 10개
+- US How-To Geek [west]: 글 10개
+- US ZDNET AI [west]: 글 25개
+- US Decrypt [west]: 글 36개
+- US Simon Willison [west]: 글 30개
+- US TestingCatalog [west]: 글 100개
+- US KDnuggets [west]: 글 10개
+- US No Film School [west]: 글 30개
+- US CineD [west]: 글 20개
+- US gHacks [west]: 글 40개
+- US Engadget [west]: 글 20개
+- US Hugging Face Blog [west]: 글 100개
+- US Google AI Blog [west]: 글 20개
+- US OpenAI News [west]: 글 1490개
+- US GitHub Blog AI [west]: 글 10개
+- US GitHub Changelog [west]: 글 10개
+- US Ben's Bites [west]: 글 20개
+- US The Rundown AI [west]: 글 50개
+- US TLDR AI [west]: 글 20개
+- US The Neuron [west]: 글 20개
+- US Latent Space [west]: 글 20개
+- US Last Week in AI [west]: 글 20개
+- US Interconnects [west]: 글 20개
+- US One Useful Thing [west]: 글 20개
+- US Creative Bloq [west]: 글 25개
+- US Lemmy.World Technology [west]: 글 20개
+- US sh.itjust.works LocalLLaMA [west]: 글 20개
+- US Lemmy.World ChatGPT [west]: 글 20개
+- US Programming.dev AI [west]: 글 20개
+- US Gizmodo [west]: 글 20개
+- US DEV #aitools [west]: 글 12개
+- US Medium #free-ai-tools [west]: 글 9개
+- US Medium #ai-video-generator [west]: 글 10개
+- US Medium #ai-music [west]: 글 10개
+- US ComfyUI Blog [west]: 글 20개
+- US Ollama Blog [west]: 글 64개
+- US Make Community [west]: 글 30개
+- US Level1Techs [west]: 글 30개
+- US Vercel Community [west]: 글 25개
+- US Bubble Forum [west]: 글 30개
+- US MacRumors [west]: 글 20개
+- US FreeCodeCamp [west]: 글 10개
+- US Tom's Guide [west]: 글 50개
+- US PCWorld [west]: 글 20개
+- US Neowin [west]: 글 40개
+- US Windows Central [west]: 글 50개
+- US Lifehacker [west]: 글 100개
+- US Unite.AI [west]: 글 25개
+- US Google Developers Blog [west]: 글 20개
+- US Google Labs [west]: 글 20개
+- US Replicate Blog [west]: 글 125개
+- US Synthtopia [west]: 글 15개
+- US CDM Create Digital Music [west]: 글 10개
+- US Bedroom Producers Blog [west]: 글 16개
+- US Digital Trends [west]: 글 30개
+- US AI Supremacy [west]: 글 20개
+- US Mindstream [west]: 글 20개
+- US Creators' AI [west]: 글 20개
+- US Hacker News Show HN (AI) [west]: 글 56개
+- US sigmoid.social #AI [west]: 글 40개
+- US fosstodon.org #AI [west]: 글 40개
+- GB TechRadar [west]: 글 50개
+- GB T3 [west]: 글 50개
+- GB MusicRadar [west]: 글 50개
+- GB MusicTech [west]: 글 10개
+- GB BBC Technology [west]: 글 21개
+- GB Guardian AI [west]: 글 20개
+- GB ITPro [west]: 글 50개
+- GB Digital Camera World [west]: 글 50개
+- GB feddit.uk local [west]: 글 20개
+- GB Stuff.tv [west]: 글 50개
+- GB Pocket-lint [west]: 글 10개
+- GB Exponential View [west]: 글 20개
+- GB mastodonapp.uk #AI [west]: 글 40개
+- GB mastodon.scot #AI [west]: 글 40개
+- CA RedFlagDeals [west]: 글 15개
+- CA MobileSyrup [west]: 글 20개
+- CA BetaKit [west]: 글 10개
+- CA iPhone in Canada [west]: 글 10개
+- CA lemmy.ca (전체) [west]: 글 20개
+- AU OzBargain [west]: 글 30개
+- AU OzBargain Freebies [west]: 글 30개
+- AU OzBargain tag AI [west]: 글 10개
+- AU OzBargain ChatGPT [west]: 글 10개
+- AU iTnews [west]: 글 20개
+- AU EFTM [west]: 글 35개
+- AU Startup Daily [west]: 글 10개
+- AU SmartCompany [west]: 글 10개
+- AU CyberShack [west]: 글 24개
+- AU Techguide [west]: 글 20개
+- AU aus.social #AI [west]: 글 40개
+- NZ Cheapies NZ [west]: 글 30개
+- NZ Cheapies Freebies [west]: 글 30개
+- NZ TechDay NZ [west]: 글 10개
+- NZ lemmy.nz local [west]: 글 20개
+- NZ Cheapies software [west]: 글 30개
+- NZ AI Forum New Zealand [west]: 글 9개
+- NZ NZ Entrepreneur [west]: 글 10개
+- NZ mastodon.nz #AI [west]: 글 40개
+- IE Silicon Republic [west]: 글 20개
+- IE Irish Tech News [west]: 글 100개
+- IE TechCentral.ie [west]: 글 40개
+- IE Goosed.ie [west]: 글 10개
+- IE RTE Technology [west]: 글 50개
+- IE Business Plus [west]: 글 10개
+- IE mastodon.ie #AI [west]: 글 40개
+- DE ComputerBase Forum [west]: 글 40개
+- DE Hardwareluxx Forum [west]: 글 20개
+- DE Administrator.de [west]: 글 30개
+- DE MacTechNews [west]: 글 10개
+- DE tutorials.de [west]: 글 5개
+- DE recording.de [west]: 글 20개
+- DE Golem KI [west]: 글 38개
+- DE Golem [west]: 글 40개
+- DE t3n KI [west]: 글 20개
+- DE Caschys Blog [west]: 글 20개
+- DE Netzwelt [west]: 글 20개
+- DE WinFuture [west]: 글 100개
+- DE MonsterDealz [west]: 글 25개
+- DE BASIC thinking [west]: 글 10개
+- DE GoogleWatchBlog [west]: 글 15개
+- DE heise KI [west]: 글 100개
+- DE Digital Production [west]: 글 20개
+- DE feddit.org de_EDV [west]: 글 20개
+- DE feddit.org (전체) [west]: 글 20개
+- DE mobiFlip [west]: 글 20개
+- DE Dr. Web [west]: 글 50개
+- DE PC-WELT [west]: 글 20개
+- DE Amazona.de [west]: 글 15개
+- DE ifun.de [west]: 글 25개
+- DE slashCAM [west]: 글 15개
+- DE mastodon.social #KI [west]: 글 40개
+- AT DER STANDARD Web [west]: 글 51개
+- AT Trending Topics [west]: 글 30개
+- AT brutkasten [west]: 글 10개
+- AT ORF help [west]: 글 20개
+- AT Leadersnet [west]: 글 10개
+- AT Computerwelt [west]: 글 15개
+- AT Die Presse Tech [west]: 글 30개
+- AT graz.social #KI [west]: 글 40개
+- AT wien.rocks #KI [west]: 글 40개
+- CH Preispirat [west]: 글 30개
+- CH Clickomania [west]: 글 20개
+- CH Swiss IT Magazine [west]: 글 25개
+- CH MacPrime [west]: 글 50개
+- CH Digitec Magazin [west]: 글 47개
+- CH RTS Sciences-Tech [west]: 글 25개
+- CH Le Temps [west]: 글 21개
+- CH tooting.ch #KI [west]: 글 40개
+- CH tooting.ch #IA [west]: 글 40개
+- CH swiss.social #KI [west]: 글 40개
+- FR LinuxFr [west]: 글 15개
+- FR LinuxFr IA [west]: 글 15개
+- FR LinuxFr liens [west]: 글 15개
+- FR Zeste de Savoir [west]: 글 21개
+- FR Developpez.com Intelligence Artificielle [west]: 글 20개
+- FR CommentCaMarche [west]: 글 60개
+- FR AudioFanzine [west]: 글 50개
+- FR Next [west]: 글 50개
+- FR Numerama [west]: 글 15개
+- FR Frandroid [west]: 글 15개
+- FR Clubic [west]: 글 50개
+- FR 01net [west]: 글 30개
+- FR Les Numériques [west]: 글 40개
+- FR ActuIA [west]: 글 15개
+- FR Presse-citron [west]: 글 30개
+- FR Journal du Geek [west]: 글 30개
+- FR Abondance [west]: 글 20개
+- FR IT-Connect [west]: 글 15개
+- FR Aixploria FR [west]: 글 10개
+- FR jlai.lu Technologie [west]: 글 20개
+- FR jlai.lu local [west]: 글 20개
+- FR Sebsauvage [west]: 글 50개
+- FR Tom's Guide FR [west]: 글 50개
+- FR Tom's Hardware FR [west]: 글 10개
+- FR Le Journal du Net [west]: 글 60개
+- FR Phonandroid [west]: 글 15개
+- FR Human Coders News [west]: 글 20개
+- FR Framablog [west]: 글 20개
+- FR piaille.fr #IA [west]: 글 40개
+- FR mamot.fr #IA [west]: 글 40개
+- FR mastodon.social #IAgenerative [west]: 글 40개
+- BE ITdaily [west]: 글 15개
+- BE Clickx [west]: 글 15개
+- BE Techzine Europe [west]: 글 10개
+- NL Gathering of Tweakers [west]: 글 100개
+- NL Security.NL [west]: 글 50개
+- NL Android Planet [west]: 글 50개
+- NL Dutchcowboys [west]: 글 219개
+- NL Numrush [west]: 글 10개
+- NL AG Connect [west]: 글 150개
+- NL Techzine [west]: 글 10개
+- NL The Next Web [west]: 글 10개
+- NL feddit.nl [west]: 글 20개
+- NL iCulture [west]: 글 20개
+- NL DroidApp [west]: 글 20개
+- NL Androidworld [west]: 글 50개
+- NL Tweakers [west]: 글 40개
+- NL mastodon.nl #AI [west]: 글 40개
+- ES ElOtroLado [west]: 글 25개
+- ES Menéame [west]: 글 50개
+- ES WWWhat's new [west]: 글 10개
+- ES Hipertextual [west]: 글 15개
+- ES ADSLZone [west]: 글 15개
+- ES Microsiervos [west]: 글 15개
+- ES Computer Hoy [west]: 글 49개
+- ES El Chapuzas Informático [west]: 글 20개
+- ES Softzone [west]: 글 15개
+- ES HardZone [west]: 글 15개
+- ES Gràffica [west]: 글 10개
+- ES El Androide Libre [west]: 글 30개
+- ES Applesfera [west]: 글 20개
+- ES Marketing4eCommerce [west]: 글 90개
+- ES Educación 3.0 [west]: 글 10개
+- ES masto.es #IA [west]: 글 40개
+- ES mastodon.social #InteligenciaArtificial [west]: 글 40개
+- IT Hardware Upgrade [west]: 글 50개
+- IT Tom's Hardware Italia [west]: 글 20개
+- IT HTML.it [west]: 글 10개
+- IT HDblog [west]: 글 20개
+- IT Punto Informatico [west]: 글 20개
+- IT AI4Business [west]: 글 10개
+- IT Aranzulla [west]: 글 25개
+- IT Navigaweb [west]: 글 25개
+- IT SmartWorld [west]: 글 20개
+- IT TuttoAndroid [west]: 글 12개
+- IT IlSoftware [west]: 글 10개
+- IT feddit.it local [west]: 글 20개
+- IT Digitalic [west]: 글 30개
+- IT Maestro Roberto (에듀테크 도구) [west]: 글 10개
+- IT Il Post Tecnologia [west]: 글 10개
+- IT Libero Tecnologia [west]: 글 10개
+- IT mastodon.uno #IA [west]: 글 40개
+- IT mastodon.social #intelligenzaartificiale [west]: 글 40개
+- PT TugaTech [west]: 글 50개
+- PT Pplware [west]: 글 12개
+- PT 4gnews [west]: 글 40개
+- PT Leak [west]: 글 30개
+- PT SAPO Tek [west]: 글 24개
+- PT Mais Tecnologia [west]: 글 10개
+- PT Shifter [west]: 글 10개
+- PT Wintech [west]: 글 10개
+- PT TecheNet [west]: 글 45개
+- PT Future Behind [west]: 글 10개
+- PL PurePC [west]: 글 20개
+- PL dobreprogramy [west]: 글 15개
+- PL Łowcy Gier [west]: 글 30개
+- PL Spider's Web [west]: 글 50개
+- PL AntyWeb [west]: 글 100개
+- PL Niebezpiecznik [west]: 글 15개
+- PL Tabletowo [west]: 글 30개
+- PL Instalki.pl [west]: 글 10개
+- PL Android.com.pl [west]: 글 30개
+- PL Benchmark.pl [west]: 글 15개
+- PL Grafmag [west]: 글 10개
+- PL szmer.info [west]: 글 20개
+- PL Forum Benchmark.pl [west]: 글 25개
+- PL iMagazine [west]: 글 20개
+- PL CHIP.pl [west]: 글 50개
+- PL Telepolis [west]: 글 50개
+- PL Komputer Świat [west]: 글 20개
+- PL 101010.pl #AI [west]: 글 40개
+- PL mastodon.social #SztucznaInteligencja [west]: 글 40개
+- CZ Root.cz [west]: 글 10개
+- CZ Root.cz zprávičky [west]: 글 25개
+- CZ Živě.cz [west]: 글 35개
+- CZ Lupa.cz [west]: 글 20개
+- CZ CzechCrunch [west]: 글 10개
+- CZ Svět Androida [west]: 글 20개
+- CZ Cnews [west]: 글 10개
+- CZ Diit [west]: 글 15개
+- CZ Smartmania [west]: 글 15개
+- CZ Mobilenet [west]: 글 30개
+- CZ mastodonczech.cz #AI [west]: 글 40개
+- CZ mastodon.social #umelainteligence [west]: 글 40개
+- SE Flashback [west]: 글 13개
+- SE SweClockers [west]: 글 50개
+- SE SweClockers Forum [west]: 글 50개
+- SE Swedroid [west]: 글 15개
+- SE Feber [west]: 글 30개
+- SE PC för Alla [west]: 글 20개
+- SE M3 [west]: 글 20개
+- SE Teknikveckan [west]: 글 25개
+- SE mastodonsweden.se #AI [west]: 글 40개
+- NO Tek.no [west]: 글 100개
+- NO ITavisen [west]: 글 21개
+- NO Digi.no [west]: 글 208개
+- NO Teknisk Ukeblad [west]: 글 229개
+- NO snabelen.no #KI [west]: 글 40개
+- DK Computerworld DK [west]: 글 30개
+- DK Version2 [west]: 글 50개
+- DK recordere [west]: 글 40개
+- DK MereMobil [west]: 글 20개
+- DK Datatid TechLife [west]: 글 200개
+- DK Komputer for alle [west]: 글 10개
+- DK feddit.dk [west]: 글 20개
+- DK DR Viden [west]: 글 20개
+- DK TechSavvy [west]: 글 10개
+- DK Newz.dk [west]: 글 10개
+- DK helvede.net #AI [west]: 글 40개
+- FI AfterDawn [west]: 글 15개
+- FI io-tech Forum [west]: 글 50개
+- FI io-tech [west]: 글 30개
+- FI Mobiili.fi [west]: 글 20개
+- FI Yle Teknologia [west]: 글 20개
+- FI Tekniikan Maailma [west]: 글 30개
+- FI Muropaketti [west]: 글 100개
+- FI mementomori.social #tekoäly [west]: 글 40개
+- FI mastodon.social #tekoäly [west]: 글 40개
+- IS Vísir [west]: 글 64개
+- IS mbl.is [west]: 글 20개
+- RO Lab501 [west]: 글 20개
+- RO Go4IT [west]: 글 10개
+- RO Start-up.ro [west]: 글 20개
+- RO Playtech [west]: 글 25개
+- RO Zona IT [west]: 글 50개
+- RO Arena IT [west]: 글 15개
+- RO HotNews [west]: 글 20개
+- RO Gadget.ro [west]: 글 10개
+- RO Techcafe [west]: 글 20개
+- RO GSMLand [west]: 글 20개
+- RO mastodon.social #inteligentaartificiala [west]: 글 40개
+- HU HUP [west]: 글 15개
+- HU Prohardver [west]: 글 20개
+- HU IT café [west]: 글 20개
+- HU LOGOUT [west]: 글 20개
+- HU Mobilarena [west]: 글 20개
+- HU HWSW [west]: 글 22개
+- HU GS Plus (옛 PC World HU) [west]: 글 25개
+- HU Telex Tech [west]: 글 50개
+- HU Rakéta [west]: 글 50개
+- HU Bitport [west]: 글 10개
+- HU Android Portál [west]: 글 10개
+- HU 24.hu [west]: 글 10개
+- HU HVG Tech [west]: 글 60개
+- HU Index Tech [west]: 글 30개
+- HU mastodon.social #mestersegesintelligencia [west]: 글 40개
+- GR TheLab.gr [west]: 글 100개
+- GR myphone.gr [west]: 글 10개
+- GR Techgear [west]: 글 50개
+- GR Unboxholics [west]: 글 50개
+- GR PCsteps [west]: 글 15개
+- GR SecNews [west]: 글 10개
+- GR Techmaniacs [west]: 글 12개
+- GR CNN Greece Tech [west]: 글 10개
+- GR Techit.gr [west]: 글 10개
+- GR Startupper [west]: 글 10개
+- ZZ GitHub mnfst/awesome-free-llm-apis [west]: 글 30개
+- ZZ GitHub ripienaar/free-for-dev [west]: 글 30개
+- ZZ GitHub amardeeplakshkar/awesome-free-llm-apis [west]: 글 30개
+- ZZ GitHub aipics/free-ai-quotas [west]: 글 4개
+- ZZ GitHub ai-collection/ai-collection [west]: 글 30개
+- ZZ mastodon.social #FreeAI [west]: 글 40개
+- US r/singularity [base]: 글 0개
+- US r/StableDiffusion [base]: 글 11개
+- US r/aivideo [base]: 글 2개
+- US r/SunoAI [base]: 글 2개
+- US r/GeminiAI [base]: 글 7개
+- US r/ChatGPT [base]: 글 19개
+- US r/ClaudeAI [base]: 글 44개
+- US r/LocalLLaMA [base]: 글 3개
+- US r/aiArt [base]: 글 1개
+- US r/ArtificialInteligence [base]: 글 3개
+- US r/SideProject [base]: 글 37개
+- US r/OpenAI [base]: 글 6개
+- US r/Bard [base]: 글 1개
+- US r/midjourney [base]: 글 0개
+- US r/perplexity_ai [base]: 글 1개
+- US r/DeepSeek [base]: 글 9개
+- US r/grok [base]: 글 2개
+- US r/Qwen_AI [base]: 글 1개
+- US r/comfyui [base]: 글 7개
+- US r/FluxAI [base]: 글 0개
+- US r/udiomusic [base]: 글 0개
+- US r/ElevenLabs [base]: 글 0개
+- US r/KlingAI_Videos [base]: 글 2개
+- US r/runwayml [base]: 글 0개
+- US r/HiggsfieldAI [base]: 글 1개
+- US r/AI_Agents [base]: 글 7개
+- US r/aitools [base]: 글 0개
+- US r/ChatGPTCoding [base]: 글 0개
+- US r/cursor [base]: 글 2개
+- US r/vibecoding [base]: 글 30개
+- US r/generativeAI [base]: 글 8개
+- US r/AIAssisted [base]: 글 4개
+- US r/freebies [base]: 글 0개
+- US r/FREE [base]: 글 0개
+- US r/eFreebies [base]: 글 0개
+- IN r/IndiaTech [base]: 글 2개
+- IN r/developersIndia [base]: 글 4개
+- IN r/indianstartups [base]: 글 0개
+- BR r/brdev [base]: 글 0개
+- ID r/indotech [base]: 글 0개
+- CN r/China [asia]: 글 0개
+- JP r/japan [asia]: 글 0개
+- TW r/taiwan [asia]: 글 0개
+- VN r/vietnam [asia]: 글 0개
+- TH r/thailand [asia]: 글 0개
+- ID r/indonesia [asia]: 글 0개
+- MY r/malaysia [asia]: 글 0개
+- PH r/philippines [asia]: 글 0개
+- SG r/singapore [asia]: 글 0개
+- IN r/india [asia]: 글 0개
+- IN r/indiandevs [asia]: 글 0개
+- PK r/pakistan [asia]: 글 0개
+- BD r/bangladesh [asia]: 글 0개
+- KR r/hanguk [others]: 글 0개
+- KR r/Mogong [others]: 글 0개
+- KR r/korea [others]: 글 0개
+- RU r/Pikabu [others]: 글 0개
+- RU r/KafkaFPS [others]: 글 0개
+- RU r/tjournal_refugees [others]: 글 0개
+- UA r/ukraina [others]: 글 0개
+- KZ r/Kazakhstan [others]: 글 0개
+- BR r/brasil [others]: 글 0개
+- BR r/InternetBrasil [others]: 글 0개
+- MX r/mexico [others]: 글 1개
+- MX r/taquerosprogramadores [others]: 글 0개
+- AR r/argentina [others]: 글 0개
+- AR r/devsarg [others]: 글 1개
+- CO r/Colombia [others]: 글 0개
+- CL r/chile [others]: 글 0개
+- CL r/chileIT [others]: 글 0개
+- PE r/PERU [others]: 글 0개
+- TR r/Turkey [others]: 글 0개
+- TR r/KGBTR [others]: 글 0개
+- TR r/CodingTR [others]: 글 0개
+- SA r/saudiarabia [others]: 글 0개
+- AE r/dubai [others]: 글 0개
+- AE r/UAE [others]: 글 0개
+- EG r/Egypt [others]: 글 0개
+- IL r/Israel [others]: 글 0개
+- IL r/ani_bm [others]: 글 0개
+- IR r/iran [others]: 글 0개
+- IR r/NewIran [others]: 글 0개
+- NG r/Nigeria [others]: 글 0개
+- KE r/Kenya [others]: 글 0개
+- KE r/nairobi [others]: 글 0개
+- ZA r/southafrica [others]: 글 0개
+- ZA r/PersonalFinanceZA [others]: 글 0개
+- MA r/Morocco [others]: 글 0개
+- US r/ChatGPTPromptGenius [west]: 글 1개
+- US r/AI_Tools_Land [west]: 글 1개
+- US r/AIToolsPromptWorkflow [west]: 글 1개
+- US r/GenAI4all [west]: 글 0개
+- US r/aivideos [west]: 글 0개
+- US r/artificial [west]: 글 0개
+- US r/PromptEngineering [west]: 글 4개
+- US r/ChatGPTPro [west]: 글 1개
+- US r/GoogleGeminiAI [west]: 글 2개
+- US r/Anthropic [west]: 글 4개
+- US r/ClaudeCode [west]: 글 17개
+- US r/MistralAI [west]: 글 0개
+- US r/LocalLLM [west]: 글 6개
+- US r/ollama [west]: 글 4개
+- US r/LLMDevs [west]: 글 2개
+- US r/VeoAI [west]: 글 0개
+- US r/VEO3 [west]: 글 0개
+- US r/notebooklm [west]: 글 1개
+- US r/SoraAi [west]: 글 0개
+- US r/ideogramai [west]: 글 0개
+- US r/dalle2 [west]: 글 0개
+- US r/leonardoai [west]: 글 0개
+- US r/weirddalle [west]: 글 0개
+- US r/starryai [west]: 글 0개
+- US r/deepdream [west]: 글 0개
+- US r/sdforall [west]: 글 0개
+- US r/perchance [west]: 글 0개
+- US r/AI_Music [west]: 글 5개
+- US r/TextToSpeech [west]: 글 0개
+- US r/AudioAI [west]: 글 0개
+- US r/speechtech [west]: 글 0개
+- US r/riffusion [west]: 글 0개
+- US r/lovable [west]: 글 0개
+- US r/boltnewbuilders [west]: 글 0개
+- US r/v0_ [west]: 글 0개
+- US r/replit [west]: 글 0개
+- US r/GithubCopilot [west]: 글 0개
+- US r/windsurf [west]: 글 0개
+- US r/Codeium [west]: 글 0개
+- US r/codex [west]: 글 3개
+- US r/opencode [west]: 글 8개
+- US r/Trae_ai [west]: 글 0개
+- US r/kilocode [west]: 글 0개
+- US r/kiroIDE [west]: 글 0개
+- US r/CLine [west]: 글 0개
+- US r/Base44 [west]: 글 0개
+- US r/microsaas [west]: 글 2개
+- US r/AItoolsCatalog [west]: 글 0개
+- US r/AIPromptProgramming [west]: 글 0개
+- US r/sora [west]: 글 0개
+- US r/civitai [west]: 글 0개
+- US r/AdobeFirefly [west]: 글 0개
+- US r/NightCafe [west]: 글 0개
+- US r/nocode [west]: 글 1개
+- US r/coolgithubprojects [west]: 글 7개
+- US r/indiehackers [west]: 글 0개
+- US r/webdev [west]: 글 0개
+- US r/selfhosted [west]: 글 0개
+- US r/opensource [west]: 글 0개
+- US r/blender [west]: 글 0개
+- US r/aiHub [west]: 글 0개
+- US r/aigamedev [west]: 글 24개
+- US r/SillyTavernAI [west]: 글 3개
+- US r/MediaSynthesis [west]: 글 0개
+- US r/AIGeneratedArt [west]: 글 0개
+- US r/capcut [west]: 글 0개
+- US r/machinelearningnews [west]: 글 0개
+- US r/learnmachinelearning [west]: 글 2개
+- US r/HuggingFace [west]: 글 1개
+- US r/chrome_extensions [west]: 글 7개
+- US r/iosapps [west]: 글 2개
+- US r/androidapps [west]: 글 0개
+- US r/software [west]: 글 5개
+- US r/apphookup [west]: 글 0개
+- US r/content_marketing [west]: 글 0개
+- US r/Entrepreneur [west]: 글 0개
+- US r/NewTubers [west]: 글 0개
+- US r/VideoEditing [west]: 글 0개
+- GB r/beermoneyuk [west]: 글 2개
+- GB r/freebiesUK [west]: 글 0개
+- GB r/ukdeals [west]: 글 0개
+- CA r/canadadeals [west]: 글 0개
+- AU r/OzBargain [west]: 글 0개
+- NZ r/newzealand [west]: 글 0개
+- IE r/ireland [west]: 글 0개
+- DE r/de_EDV [west]: 글 0개
+- DE r/KI_Welt [west]: 글 0개
+- DE r/informatik [west]: 글 0개
+- DE r/ChatGPT_DE [west]: 글 0개
+- DE r/Selbststaendig [west]: 글 0개
+- AT r/Austria [west]: 글 0개
+- AT r/wien [west]: 글 0개
+- CH r/Switzerland [west]: 글 0개
+- CH r/askswitzerland [west]: 글 0개
+- CH r/schweiz [west]: 글 0개
+- FR r/actutech [west]: 글 1개
+- FR r/ChatGPT_FR [west]: 글 0개
+- FR r/developpeurs [west]: 글 0개
+- FR r/programmation [west]: 글 0개
+- FR r/AskFrance [west]: 글 0개
+- FR r/france [west]: 글 0개
+- BE r/belgium [west]: 글 0개
+- NL r/thenetherlands [west]: 글 0개
+- NL r/Nederlands [west]: 글 0개
+- ES r/InteligenciArtificial [west]: 글 1개
+- ES r/programacion [west]: 글 0개
+- ES r/es [west]: 글 0개
+- ES r/askspain [west]: 글 0개
+- IT r/ItalyInformatica [west]: 글 0개
+- IT r/IA_Italia [west]: 글 0개
+- IT r/italy [west]: 글 0개
+- IT r/ItaliaStartups [west]: 글 0개
+- PT r/portugal [west]: 글 0개
+- PT r/devpt [west]: 글 0개
+- PL r/Polska [west]: 글 0개
+- CZ r/czech [west]: 글 0개
+- SE r/sweden [west]: 글 0개
+- SE r/Privatekonomi [west]: 글 0개
+- NO r/norge [west]: 글 0개
+- NO r/norway [west]: 글 0개
+- DK r/Denmark [west]: 글 0개
+- FI r/Finland [west]: 글 0개
+- FI r/Suomi [west]: 글 0개
+- IS r/Iceland [west]: 글 0개
+- IS r/borgartunsbrask [west]: 글 0개
+- RO r/programare [west]: 글 0개
+- RO r/Romania [west]: 글 0개
+- RO r/CasualRO [west]: 글 0개
+- HU r/askhungary [west]: 글 0개
+- HU r/hungary [west]: 글 0개
+- HU r/programmingHungary [west]: 글 1개
+- GR r/greece [west]: 글 0개
+- SK r/Slovakia [west]: 글 0개
