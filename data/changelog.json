@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-27",
+    "summary": "변동 없음 — 14개 항목 재확인, Google Vids 25개 이벤트(2027-01-31까지) 유효 확인",
+    "items": [
+      {
+        "type": "check",
+        "text": "14개 항목 재확인 (공식 페이지 접속 불가, 검색 요약 기준: Meta AI·Meta Vibes·Pollo AI·Treblo·Tripo·Genspark·Qwen Chat·SeaArt·Trae·TTSMaker·Google Vids·OpenCode)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "summary": "Replit 신규 가입자 무료(Starter) 종료 반영, Meta Muse 한국 출시 반영, Playground 월 프리미엄 6회로 정정. 11개 항목 재확인",
     "items": [
