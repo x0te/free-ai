@@ -1,0 +1,22 @@
+{
+  "vendor@d1682bd7": "Exploitant non communiqué (pas un service officiel de Google)",
+  "headline@7976f286": "15 crédits une seule fois à la connexion Google → 3 images Nano Banana 3 en 1K (puis 1 crédit par jour de pointage)",
+  "description@940dda0c": "Un site qui crée des images à partir d’un texte ou retouche les photos importées. Il porte le nom d’un modèle de Google, mais ce n’est pas un service officiel de Google : c’est un site tiers qui indique relayer Nano Banana 3 par une API externe. Ni les conditions ni la page de présentation ne nomment de société ou de responsable.",
+  "quota@a18287e0": "15 crédits à la première connexion (une seule fois) + 1 crédit par pointage quotidien (davantage le 3e et le 7e jour d’affilée, quantité non publiée). Par image : 5 crédits en 1K, 6 en 2K, 12 en 4K, 35 en 8K, plus 1 crédit par image de référence → retoucher 1 photo en 1K coûte 6 crédits, soit 2 retouches",
+  "reset@c7ed9432": "Une fois à l’inscription (+ 1 crédit par pointage quotidien)",
+  "watermark@67f7d163": "SynthID (invisible) uniquement (officiel : aucun filigrane visible ajouté)",
+  "commercialUse@e68625a9": "Autorisé (conditions : usage commercial permis)",
+  "signup@b7fdf3b1": "Compte Google, 18 ans ou plus",
+  "korea@b72471a2": "Inconnu (il existe une page en coréen et le site s’ouvre depuis la Corée)",
+  "notes@313f2416": "Rien n’indique qu’une carte soit nécessaire pour les crédits gratuits (les écrans après connexion n’ont pas été vérifiés). Les crédits peuvent être retirés si vous créez plusieurs comptes pour en obtenir plus. Les crédits sont rendus si la génération échoue. Ce site ne propose ni fichiers de calques ni export SVG. Ensuite, $9.90 les 100 crédits ou à partir de $29.90 par mois.",
+  "howTo@3bfdaf87": "Connectez-vous à nanobanana-3.io avec un compte Google pour recevoir 15 crédits.",
+  "howTo@5c684118": "Décrivez l’image voulue, ou importez la photo à retoucher dans Edit a photo.",
+  "howTo@791360ff": "Laissez la résolution sur 1K, vérifiez les crédits affichés sur Generate, puis cliquez.",
+  "tags@becc78b7": "une fois à l’inscription",
+  "tags@660ceb47": "pointage quotidien",
+  "tags@2ee38691": "retouche photo",
+  "source@a24fc8a3": "nanobanana-3.io (tarifs et FAQ)",
+  "source@1c03e4a9": "Conditions d’utilisation de nanobanana-3.io",
+  "source@0e0625d2": "Politique de confidentialité de nanobanana-3.io",
+  "source@9c8b8287": "Blog Google : annonce de Nano Banana 3"
+}

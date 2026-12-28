@@ -1,0 +1,21 @@
+{
+  "url": "https://nanobanana-3.io/#pricing",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "click": "@Sign In|로그인"
+        }
+      ],
+      "settle": 6000
+    },
+    {
+      "acts": [
+        {
+          "login": true
+        }
+      ]
+    }
+  ]
+}

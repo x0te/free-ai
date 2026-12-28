@@ -1,0 +1,22 @@
+{
+  "vendor@d1682bd7": "Operator not disclosed (not an official Google service)",
+  "headline@7976f286": "15 credits once on Google login → 3 Nano Banana 3 images at 1K (then 1 credit a day for checking in)",
+  "description@940dda0c": "A site that makes images from text or edits photos you upload. It uses the name of a Google model but is not an official Google service. It is a third-party site that says it relays Nano Banana 3 through an outside API. The terms and About page name no company or person behind it.",
+  "quota@a18287e0": "15 credits on first login (one time only) + 1 credit for each daily check-in (more on day 3 and day 7 of a streak, amount not published). Per image: 5 credits at 1K, 6 at 2K, 12 at 4K, 35 at 8K, plus 1 credit per reference image → editing 1 photo at 1K costs 6 credits, so 2 edits",
+  "reset@c7ed9432": "Once at sign-up (+ 1 credit per daily check-in)",
+  "watermark@67f7d163": "SynthID (invisible) only (official: no visible watermark added)",
+  "commercialUse@e68625a9": "Allowed (terms: commercial use permitted)",
+  "signup@b7fdf3b1": "Google account, age 18 or older",
+  "korea@b72471a2": "Unknown (has a Korean page, and the site opens from Korea)",
+  "notes@313f2416": "Nothing on the site says a card is needed for the free credits (the screens after login were not checked). Credits may be removed if you create several accounts to collect more. Failed generations are refunded in credits. This site does not support layer files or SVG export. After that, $9.90 for 100 credits or from $29.90 a month.",
+  "howTo@3bfdaf87": "Log in at nanobanana-3.io with a Google account to get 15 credits.",
+  "howTo@5c684118": "Describe the image you want, or upload a photo to fix under Edit a photo.",
+  "howTo@791360ff": "Keep the resolution at 1K, check the credits shown on Generate, then click it.",
+  "tags@becc78b7": "once at sign-up",
+  "tags@660ceb47": "daily check-in",
+  "tags@2ee38691": "photo editing",
+  "source@a24fc8a3": "nanobanana-3.io (pricing and FAQ)",
+  "source@1c03e4a9": "nanobanana-3.io terms of service",
+  "source@0e0625d2": "nanobanana-3.io privacy policy",
+  "source@9c8b8287": "Google blog: Nano Banana 3 announcement"
+}

@@ -1,0 +1,22 @@
+{
+  "vendor@d1682bd7": "Operador no publicado (no es un servicio oficial de Google)",
+  "headline@7976f286": "15 créditos una sola vez al iniciar sesión con Google → 3 imágenes 1K con Nano Banana 3 (después, 1 crédito al día por check-in)",
+  "description@940dda0c": "Un sitio que crea imágenes a partir de texto o retoca las fotos que subes. Usa el nombre de un modelo de Google, pero no es un servicio oficial de Google, sino un sitio de terceros que indica que actúa de intermediario de Nano Banana 3 mediante una API externa. Ni los términos ni la página de presentación nombran a la empresa o persona responsable.",
+  "quota@a18287e0": "15 créditos en el primer inicio de sesión (una sola vez) + 1 crédito por check-in diario (más el 3.er y el 7.º día seguidos, cantidad no publicada). Por imagen: 5 créditos en 1K, 6 en 2K, 12 en 4K y 35 en 8K, más 1 crédito por cada imagen de referencia → retocar 1 foto en 1K cuesta 6 créditos, es decir, 2 veces",
+  "reset@c7ed9432": "Una vez al registrarse (+ 1 crédito por check-in diario)",
+  "watermark@67f7d163": "Solo SynthID (invisible) (oficial: no añade marca de agua visible)",
+  "commercialUse@e68625a9": "Permitido (términos: se admite el uso comercial)",
+  "signup@b7fdf3b1": "Cuenta de Google, 18 años o más",
+  "korea@b72471a2": "Sin confirmar (tiene página en coreano y el sitio se abre desde Corea)",
+  "notes@313f2416": "El sitio no indica que haga falta tarjeta para los créditos gratis (no se comprobaron las pantallas tras iniciar sesión). Pueden retirarte los créditos si creas varias cuentas para conseguir más. Si la generación falla, se devuelven los créditos. Este sitio no ofrece archivos de capas ni exportación a SVG. Después, $9.90 por 100 créditos o desde $29.90 al mes.",
+  "howTo@3bfdaf87": "Inicia sesión en nanobanana-3.io con una cuenta de Google y recibe 15 créditos.",
+  "howTo@5c684118": "Describe la imagen que quieres o sube la foto que vas a retocar en Edit a photo.",
+  "howTo@791360ff": "Deja la resolución en 1K, comprueba los créditos que muestra Generate y púlsalo.",
+  "tags@becc78b7": "Una vez al registrarse",
+  "tags@660ceb47": "Check-in diario",
+  "tags@2ee38691": "Edición de fotos",
+  "source@a24fc8a3": "nanobanana-3.io (precios y preguntas frecuentes)",
+  "source@1c03e4a9": "Términos de uso de nanobanana-3.io",
+  "source@0e0625d2": "Política de privacidad de nanobanana-3.io",
+  "source@9c8b8287": "Blog de Google: anuncio de Nano Banana 3"
+}

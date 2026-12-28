@@ -4119,5 +4119,76 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "id": "nanobanana-3-io-image",
+    "category": "image",
+    "platform": "nanobanana-3.io",
+    "vendor": "운영 주체 미공개 (Google 공식 아님)",
+    "access": "wrapper",
+    "url": "https://nanobanana-3.io/",
+    "logo": "nanobanana-3-io",
+    "logoDomain": "nanobanana-3.io",
+    "models": [
+      "Nano Banana 3"
+    ],
+    "headline": "Google 로그인 시 1회 15크레딧 → Nano Banana 3 1K 이미지 3장 (이후 출석 하루 1크레딧)",
+    "description": "글로 이미지를 만들거나 올린 사진을 고치는 사이트입니다. 이름에 Google의 모델 이름을 쓰지만 Google 공식 서비스가 아니라, Nano Banana 3를 외부 API로 중계한다고 밝힌 제3자 사이트입니다. 약관과 소개 페이지에 운영 회사나 운영자 이름이 없습니다.",
+    "freeTier": {
+      "quota": "첫 로그인 시 15크레딧 (한 번뿐) + 매일 출석 1크레딧(연속 3일째·7일째는 더 줌, 양은 미공개). 1장에 1K 5크레딧, 2K 6크레딧, 4K 12크레딧, 8K 35크레딧이고 참고 이미지 1장마다 1크레딧 추가 → 사진 1장을 1K로 고치면 6크레딧이라 2번",
+      "reset": "가입 시 1회 (+ 매일 출석 1크레딧)",
+      "watermark": "SynthID(비가시)만 (공식: 보이는 워터마크를 넣지 않음)",
+      "commercialUse": "가능 (약관: 상업 목적 허용)",
+      "signup": "Google 계정, 만 18세 이상",
+      "korea": "불명 (한국어 페이지가 있고 사이트는 한국에서 열림)",
+      "notes": "무료 크레딧에 카드가 필요하다는 안내는 없다(로그인 뒤 화면은 확인하지 못함). 무료 크레딧을 더 받으려고 계정을 여러 개 만들면 회수될 수 있다. 생성에 실패하면 크레딧을 돌려준다. 레이어 파일과 SVG 내보내기는 이 사이트에서 지원하지 않는다. 이후 100크레딧 $9.90 또는 월 $29.90부터."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "invisible",
+      "login": true,
+      "commercial": true
+    },
+    "howTo": [
+      "nanobanana-3.io에서 Google 계정으로 로그인해 15크레딧을 받습니다.",
+      "만들 이미지를 글로 적거나 Edit a photo에서 고칠 사진을 올립니다.",
+      "해상도를 1K로 두고 Generate에 표시된 크레딧을 확인한 뒤 누릅니다."
+    ],
+    "tags": [
+      "가입시1회",
+      "출석체크",
+      "사진편집"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "sources": [
+      {
+        "title": "nanobanana-3.io (요금·FAQ)",
+        "url": "https://nanobanana-3.io/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "nanobanana-3.io 이용약관",
+        "url": "https://nanobanana-3.io/terms-of-service",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "nanobanana-3.io 개인정보처리방침",
+        "url": "https://nanobanana-3.io/privacy-policy",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Google 블로그: Nano Banana 3 발표",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
