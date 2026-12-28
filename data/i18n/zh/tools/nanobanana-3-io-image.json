@@ -1,0 +1,22 @@
+{
+  "vendor@d1682bd7": "运营方未公开（非 Google 官方）",
+  "headline@7976f286": "Google 登录时一次性 15 积分 → Nano Banana 3 1K 图片 3 张（之后每日签到 1 积分）",
+  "description@940dda0c": "用文字生成图片或修改上传照片的网站。名称使用了 Google 的模型名，但并非 Google 官方服务，而是自称通过外部 API 中转 Nano Banana 3 的第三方网站。条款和介绍页面都没有写明运营公司或运营者姓名。",
+  "quota@a18287e0": "首次登录 15 积分（仅一次）+ 每日签到 1 积分（连续第 3 天和第 7 天更多，数量未公开）。每张图片 1K 为 5 积分、2K 为 6 积分、4K 为 12 积分、8K 为 35 积分，每张参考图另加 1 积分 → 以 1K 修改 1 张照片需 6 积分，可用 2 次",
+  "reset@c7ed9432": "注册时一次（+ 每日签到 1 积分）",
+  "watermark@67f7d163": "仅 SynthID（不可见）（官方：不添加可见水印）",
+  "commercialUse@e68625a9": "可以（条款：允许商业用途）",
+  "signup@b7fdf3b1": "Google 账号，年满 18 岁",
+  "korea@b72471a2": "不明（有韩语页面，网站在韩国可以打开）",
+  "notes@313f2416": "网站没有提到领取免费积分需要银行卡（登录后的页面未确认）。为多领免费积分而注册多个账号，积分可能被收回。生成失败会退还积分。本网站不支持图层文件和 SVG 导出。之后 100 积分 $9.90，或每月 $29.90 起。",
+  "howTo@3bfdaf87": "在 nanobanana-3.io 用 Google 账号登录，领取 15 积分。",
+  "howTo@5c684118": "用文字描述想要的图片，或在 Edit a photo 中上传要修改的照片。",
+  "howTo@791360ff": "分辨率保持 1K，确认 Generate 上显示的积分后点击。",
+  "tags@becc78b7": "注册时一次",
+  "tags@660ceb47": "签到",
+  "tags@2ee38691": "照片编辑",
+  "source@a24fc8a3": "nanobanana-3.io（价格与常见问题）",
+  "source@1c03e4a9": "nanobanana-3.io 使用条款",
+  "source@0e0625d2": "nanobanana-3.io 隐私政策",
+  "source@9c8b8287": "Google 博客：Nano Banana 3 发布"
+}

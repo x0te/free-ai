@@ -9,5 +9,6 @@
   {"number": 8, "service": "Voiceslab", "verdict": "added", "promotional": true, "date": "2026-12-23", "through": "2026-12-12T02:23:02Z", "reason": "월 3,000자 무료. fish.audio 를 이용하고 운영 주체가 없다고 적음"},
   {"number": 9, "service": "Adun", "verdict": "added", "promotional": true, "date": "2026-12-23", "through": "2026-12-21T23:13:54Z", "reason": "가입 시 1회 메시지 4개 무료, 카드 불필요"},
   {"number": 10, "service": "T-Shirt Design AI", "verdict": "added", "promotional": true, "date": "2026-12-23", "through": "2026-12-22T00:28:32Z", "reason": "가입 시 1회 도안 1개 무료, 카드 불필요. 모델 중계 사이트라고 적음"},
-  {"number": 11, "service": "Portrait to Skin", "verdict": "added", "promotional": false, "date": "2026-12-23", "through": "2026-12-22T01:30:41Z", "reason": "가입 없이 무료. 생성형 AI 가 아니라 얼굴 인식 편집기라고 적음"}
+  {"number": 11, "service": "Portrait to Skin", "verdict": "added", "promotional": false, "date": "2026-12-23", "through": "2026-12-22T01:30:41Z", "reason": "가입 없이 무료. 생성형 AI 가 아니라 얼굴 인식 편집기라고 적음"},
+  {"number": 38, "service": "nanobanana-3.io", "verdict": "added", "promotional": true, "date": "2026-12-28", "through": "2026-12-26T00:34:08Z", "reason": "첫 로그인 시 1회 15크레딧(1K 3장) 무료. Google 공식이 아닌 중계 사이트이고 운영 주체가 없다고 적음"}
 ]

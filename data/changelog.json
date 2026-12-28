@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-28",
+    "summary": "사이트 제보로 nanobanana-3.io 추가 (Google 공식이 아닌 중계 사이트)",
+    "items": [
+      {
+        "type": "new",
+        "id": "nanobanana-3-io-image",
+        "text": "nanobanana-3.io — Google 로그인 시 1회 15크레딧 → Nano Banana 3 1K 이미지 3장. Google 공식이 아닌 중계 사이트"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "summary": "변동 없음 — 14개 항목 재확인, Google Vids 25개 이벤트(2027-01-31까지) 유효 확인",
     "items": [
