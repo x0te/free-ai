@@ -1,0 +1,23 @@
+{
+  "vendor@8711db59": "Food Nutrition Label Maker（個人開発、名前は非公開）",
+  "headline@5ab1a6fb": "AIのレシピ読み取りはGoogleログインで1人1回無料 → 米国式の栄養成分表示、手入力とPDF・PNG保存は登録なしで無料",
+  "description@2e3293f7": "レシピや成分の数値から、米国FDA形式の栄養成分表示を作るツールです。AIは貼り付けたレシピから材料と量を読み取るだけで、栄養の数値は米国農務省（USDA）のデータを使ってツールが計算します。画像や文章を新しく作る生成サービスではありません。",
+  "models@243536dd": "詳細なモデルは非公開（Gemini、再確認時はClaude）",
+  "quota@30ec0846": "AIのレシピ読み取りは1人1回。手入力、材料検索、7種類の様式とPDF・SVG・PNG保存は登録なしで無料",
+  "reset@f94165fa": "AIは1人1回（手入力は回数制限の案内なし）",
+  "watermark@89e7d246": "なし（公式）",
+  "commercialUse@d37f89c5": "可能（規約：販売する製品に使ってもよい）",
+  "signup@fcc0f48b": "AIの無料1回はGoogleアカウント、手入力はログイン不要",
+  "korea@7d6e2ec8": "不明（サイトは韓国から開ける）",
+  "notes@e89d1ab6": "メールのコードでもログインできるが、無料の1回はGoogleログインにのみ付く。VPNやデータセンターからの接続には付かない。以後のAIは10回$9.99から。米国FDAの様式のみ対応で、韓国の食品表示用ではない。AIが材料や量を読み違えることがあるため、自分で確認するよう案内している。レシピの文章はfal.aiを経由してモデル会社へ送られる。規約には会社ではなく個人開発者が運営するとだけあり、名前はない。",
+  "howTo@ff9ca3a1": "foodnutritionlabelmaker.orgで「Paste any recipe: AI reads it」を押し、Googleアカウントでログインします。",
+  "howTo@70eb19be": "レシピを貼り付け、AIが読み取った材料と量が正しいか確認します。無料は1回だけです。",
+  "howTo@a2f2e2a6": "様式を選び、PDF、SVG、PNGで受け取ります。数値を手入力する場合はログイン不要です。",
+  "tags@eaa06352": "AI 1回無料",
+  "tags@ab4ea9d0": "栄養成分表示",
+  "tags@6f0ef0b5": "レシピ",
+  "tags@c70ebcad": "カード不要",
+  "source@6509ea20": "Food Nutrition Label Maker 利用規約",
+  "source@c3aaf7f8": "Food Nutrition Label Maker 紹介",
+  "source@d47f92ea": "Food Nutrition Label Maker プライバシーポリシー"
+}

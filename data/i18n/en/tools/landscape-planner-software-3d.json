@@ -1,0 +1,23 @@
+{
+  "vendor@0252e9e1": "Landscape Planner Software (individual developer, name not disclosed)",
+  "headline@71f924f6": "AI layout free once per person with Google login → describe a yard and get a first 2D/3D design; drawing by hand and saving are free without sign-up",
+  "description@ba53440b": "A landscape design tool that draws your yard to real dimensions and lets you walk through it in 3D. Describe the yard you want and the AI decides what goes where, then the tool draws it as a plan you can edit. It is not an AI that generates new images or 3D models.",
+  "models@3df1739a": "Model not disclosed (Anthropic and OpenAI)",
+  "quota@2df85316": "AI request once per person (and once per network). Drawing by hand, spacing checks, the 3D view and saving as PDF, PNG, SVG, CSV or JSON are free without sign-up",
+  "reset@dd389be3": "AI: once per person (no stated limit on drawing by hand)",
+  "watermark@89e7d246": "None (official)",
+  "commercialUse@49a2a3f9": "Allowed (terms: may be used for commercial planning)",
+  "signup@36dbbf99": "Google account for the AI; no login needed to draw by hand",
+  "korea@7d6e2ec8": "Unknown (the site opens from Korea)",
+  "notes@2f1616e4": "Each new layout or each typed change counts as 1 use. The free use is not given over a VPN or data center connection, and there is also a daily limit across the whole site (amount not disclosed). After that, AI costs $19.99 for 10 or $39.99 for 25. Plant data and climate zones are US-based. It does not replace a survey or professional design. Text you give the AI is sent to the model company through fal.ai. The terms say only that an individual developer, not a company, runs the site; no name is given.",
+  "howTo@5c200586": "In the text box at landscapeplannersoftware.com, write the yard size and what you want in it, then click Lay it out.",
+  "howTo@e5eaba72": "Log in with a Google account and the AI makes a first layout. It is free only once.",
+  "howTo@01ede3e3": "Drag pieces to adjust them, check in 3D, then save from Download. You do not need to log in if you only draw by hand.",
+  "tags@eaa06352": "AI free once",
+  "tags@18d60193": "landscape design",
+  "tags@0ca92e7b": "yard",
+  "tags@c70ebcad": "no card needed",
+  "source@69352800": "Landscape Planner Software Terms of Use",
+  "source@97443cc6": "About Landscape Planner Software",
+  "source@f9004856": "Landscape Planner Software Privacy Policy"
+}

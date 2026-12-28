@@ -1,0 +1,23 @@
+{
+  "vendor@0252e9e1": "Landscape Planner Software (développeur individuel, nom non communiqué)",
+  "headline@71f924f6": "Aménagement par IA gratuit 1 fois par personne avec connexion Google → première ébauche de jardin en 2D et 3D à partir d’un texte ; dessin manuel et export gratuits sans inscription",
+  "description@ba53440b": "Outil d’aménagement paysager qui dessine votre jardin à ses dimensions réelles et permet de le parcourir en 3D. Décrivez le jardin souhaité : l’IA décide quoi placer et où, puis l’outil en fait un plan modifiable. Ce n’est pas une IA qui génère de nouvelles images ou de nouveaux modèles 3D.",
+  "models@3df1739a": "Modèle non communiqué (Anthropic et OpenAI)",
+  "quota@2df85316": "Requête IA : 1 fois par personne (et 1 fois par réseau). Dessin manuel, contrôle des espacements, vue 3D et export PDF, PNG, SVG, CSV ou JSON gratuits sans inscription",
+  "reset@dd389be3": "IA : 1 fois par personne (aucune limite indiquée pour le dessin manuel)",
+  "watermark@89e7d246": "Aucun (officiel)",
+  "commercialUse@49a2a3f9": "Autorisé (conditions : utilisable pour des projets commerciaux)",
+  "signup@36dbbf99": "Compte Google pour l’IA ; dessin manuel sans connexion",
+  "korea@7d6e2ec8": "Inconnu (le site s’ouvre depuis la Corée)",
+  "notes@2f1616e4": "Chaque nouvel aménagement ou chaque modification par texte compte pour 1 utilisation. L’utilisation gratuite n’est pas accordée via un VPN ou un centre de données, et il existe aussi une limite quotidienne pour l’ensemble du site (quantité non communiquée). Ensuite, l’IA coûte $19.99 pour 10 utilisations ou $39.99 pour 25. Les données sur les plantes et les zones climatiques sont celles des États-Unis. L’outil ne remplace ni un relevé de géomètre ni une étude professionnelle. Le texte donné à l’IA est envoyé à la société du modèle via fal.ai. Les conditions indiquent seulement qu’un développeur individuel, et non une société, exploite le site ; aucun nom n’est donné.",
+  "howTo@5c200586": "Dans le champ de texte de landscapeplannersoftware.com, indiquez la taille du jardin et ce que vous voulez y mettre, puis cliquez sur Lay it out.",
+  "howTo@e5eaba72": "Connectez-vous avec un compte Google et l’IA crée une première ébauche. C’est gratuit une seule fois.",
+  "howTo@01ede3e3": "Faites glisser les éléments pour les ajuster, vérifiez en 3D, puis enregistrez depuis Download. Pour dessiner uniquement à la main, aucune connexion n’est nécessaire.",
+  "tags@eaa06352": "IA gratuite 1 fois",
+  "tags@18d60193": "aménagement paysager",
+  "tags@0ca92e7b": "jardin",
+  "tags@c70ebcad": "sans carte bancaire",
+  "source@69352800": "Conditions d’utilisation de Landscape Planner Software",
+  "source@97443cc6": "À propos de Landscape Planner Software",
+  "source@f9004856": "Politique de confidentialité de Landscape Planner Software"
+}

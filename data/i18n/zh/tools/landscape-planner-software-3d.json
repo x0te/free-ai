@@ -1,0 +1,23 @@
+{
+  "vendor@0252e9e1": "Landscape Planner Software（个人开发，未公开姓名）",
+  "headline@71f924f6": "AI 布局在 Google 登录后每人免费 1 次 → 用文字生成庭院 2D、3D 设计初稿，手动绘制和保存无需注册即可免费使用",
+  "description@ba53440b": "按实际尺寸绘制庭院并可在 3D 中浏览的景观设计工具。用文字写下想要的庭院，AI 决定放什么、放在哪里，再由工具画成可修改的平面图。它不是生成全新图片或 3D 模型的 AI。",
+  "models@3df1739a": "模型名未公开（Anthropic、OpenAI）",
+  "quota@2df85316": "AI 请求每人 1 次（每个网络也限 1 次）。手动绘制、间距检查、3D 查看以及保存 PDF、PNG、SVG、CSV、JSON 无需注册即可免费使用",
+  "reset@dd389be3": "AI 每人 1 次（手动绘制没有次数限制说明）",
+  "watermark@89e7d246": "无（官方）",
+  "commercialUse@49a2a3f9": "可以（条款：可用于商业设计）",
+  "signup@36dbbf99": "AI 需要 Google 账号，手动绘制无需登录",
+  "korea@7d6e2ec8": "不明（网站在韩国可以打开）",
+  "notes@2f1616e4": "每生成 1 次新布局或用文字修改 1 次，各算 1 次。通过 VPN 或数据中心网络访问时不提供免费的 1 次，全站还有每日上限（数量未公开）。之后 AI 为 10 次 $19.99 或 25 次 $39.99。植物资料和气候分区以美国为准。不能代替测量或专业设计。写给 AI 的文字会经 fal.ai 发送给模型公司。条款只写明由个人开发者而非公司运营，没有姓名。",
+  "howTo@5c200586": "在 landscapeplannersoftware.com 的输入框中写下庭院尺寸和想放的东西，然后点击 Lay it out。",
+  "howTo@e5eaba72": "用 Google 账号登录后，AI 会生成布局初稿。免费仅限一次。",
+  "howTo@01ede3e3": "拖动各部件进行修改，在 3D 中确认后从 Download 保存。只手动绘制时无需登录。",
+  "tags@eaa06352": "AI 免费 1 次",
+  "tags@18d60193": "景观设计",
+  "tags@0ca92e7b": "庭院",
+  "tags@c70ebcad": "无需绑卡",
+  "source@69352800": "Landscape Planner Software 使用条款",
+  "source@97443cc6": "Landscape Planner Software 介绍",
+  "source@f9004856": "Landscape Planner Software 隐私政策"
+}

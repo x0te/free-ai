@@ -1,0 +1,23 @@
+{
+  "vendor@8711db59": "Food Nutrition Label Maker（个人开发，未公开姓名）",
+  "headline@5ab1a6fb": "AI 读取食谱在 Google 登录后每人免费 1 次 → 美式营养成分表，手动输入和保存 PDF、PNG 无需注册即可免费使用",
+  "description@2e3293f7": "用食谱或营养数值制作美国 FDA 格式营养成分表的工具。AI 只负责从粘贴的食谱中读出食材和用量，营养数值由工具根据美国农业部（USDA）数据计算。它不是生成新图片或文字的服务。",
+  "models@243536dd": "具体模型未公开（Gemini，复查时使用 Claude）",
+  "quota@30ec0846": "AI 读取食谱每人 1 次。手动输入、食材搜索、7 种格式以及保存 PDF、SVG、PNG 无需注册即可免费使用",
+  "reset@f94165fa": "AI 每人 1 次（手动输入没有次数限制说明）",
+  "watermark@89e7d246": "无（官方）",
+  "commercialUse@d37f89c5": "可以（条款：可用于销售的产品）",
+  "signup@fcc0f48b": "免费的 1 次 AI 需要 Google 账号，手动输入无需登录",
+  "korea@7d6e2ec8": "不明（网站在韩国可以打开）",
+  "notes@e89d1ab6": "也可以用邮箱验证码登录，但免费的 1 次只提供给 Google 登录。通过 VPN 或数据中心网络访问时不提供。之后 AI 为 10 次 $9.99 起。只支持美国 FDA 格式，不适用于韩国食品标签。网站提示 AI 可能读错食材或用量，需要自行核对。食谱文字会经 fal.ai 发送给模型公司。条款只写明由个人开发者而非公司运营，没有姓名。",
+  "howTo@ff9ca3a1": "在 foodnutritionlabelmaker.org 点击 Paste any recipe: AI reads it，并用 Google 账号登录。",
+  "howTo@70eb19be": "粘贴食谱，核对 AI 读出的食材和用量是否正确。免费仅限一次。",
+  "howTo@a2f2e2a6": "选择格式，下载 PDF、SVG 或 PNG。手动输入数值时无需登录。",
+  "tags@eaa06352": "AI 免费 1 次",
+  "tags@ab4ea9d0": "营养成分表",
+  "tags@6f0ef0b5": "食谱",
+  "tags@c70ebcad": "无需绑卡",
+  "source@6509ea20": "Food Nutrition Label Maker 使用条款",
+  "source@c3aaf7f8": "Food Nutrition Label Maker 介绍",
+  "source@d47f92ea": "Food Nutrition Label Maker 隐私政策"
+}

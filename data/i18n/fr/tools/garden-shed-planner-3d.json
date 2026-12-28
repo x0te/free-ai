@@ -1,0 +1,23 @@
+{
+  "vendor@97c32a8d": "Garden Shed Planner (développeur individuel, nom non communiqué)",
+  "headline@c82bb7f8": "Réglage par IA gratuit 1 fois par personne avec connexion Google → abri de jardin en 3D à partir d’un texte ; conception manuelle et liste de matériaux gratuites sans inscription",
+  "description@2fa5a9b1": "Outil de conception qui calcule la vue 3D, la liste de bois et la liste de découpe d’un abri de jardin selon la taille, le toit et les portes choisis. L’IA se contente de lire votre description et de régler les paramètres ; les dimensions et les quantités sont calculées par l’outil lui-même. Ce n’est pas une IA qui génère de nouveaux modèles 3D.",
+  "models@3edbcbc9": "Modèle non communiqué (Google ou Anthropic)",
+  "quota@3a8ca022": "Réglage par IA (Describe your shed) : 1 fois par personne. Conception manuelle, vue 3D, listes de matériaux et de découpe et leur téléchargement gratuits sans inscription",
+  "reset@f3c9240f": "IA : 1 fois par personne (aucune limite indiquée pour la conception manuelle)",
+  "watermark@d27e7347": "Inconnu",
+  "commercialUse@5d1eadd9": "Autorisé (conditions : utilisable pour un travail rémunéré)",
+  "signup@0f2bc17e": "Compte Google pour l’IA ; conception manuelle sans connexion",
+  "korea@7d6e2ec8": "Inconnu (le site s’ouvre depuis la Corée)",
+  "notes@38be577e": "Pour utiliser davantage l’IA : 10 utilisations à $4.99 ou 30 à $9.99. Les plans de construction en PDF sont payants, $19.99 par abri. Seuls les abris rectangulaires simples sont pris en charge et, comme l’outil suit les dimensions de bois et les tables américaines, le site conseille de ne s’en servir que pour l’implantation hors des États-Unis. La conception n’est pas vérifiée par un professionnel. Le texte donné à l’IA est envoyé à la société du modèle via fal.ai. Les conditions indiquent seulement qu’un développeur individuel, et non une société, exploite le site ; aucun nom n’est donné.",
+  "howTo@60fa930c": "Sur gardenshedplanner.org, cliquez sur Describe your shed et connectez-vous avec un compte Google.",
+  "howTo@afc03cfd": "Décrivez en une seule fois la taille, le toit, les portes et les couleurs, et laissez l’IA faire les réglages. C’est gratuit une seule fois.",
+  "howTo@c9d99822": "Vérifiez en 3D, corrigez à la main et récupérez les listes avec Materials CSV, entre autres. Pour une conception uniquement manuelle, aucune connexion n’est nécessaire.",
+  "tags@eaa06352": "IA gratuite 1 fois",
+  "tags@b6b036d2": "conception d’abri",
+  "tags@bf68222f": "liste de matériaux",
+  "tags@c70ebcad": "sans carte bancaire",
+  "source@bd6200fb": "Conditions d’utilisation de Garden Shed Planner",
+  "source@a4d2c338": "À propos de Garden Shed Planner",
+  "source@dbb6c7f2": "Politique de confidentialité de Garden Shed Planner"
+}

@@ -1,0 +1,23 @@
+{
+  "vendor@8711db59": "Food Nutrition Label Maker (individual developer, name not disclosed)",
+  "headline@5ab1a6fb": "AI recipe reading free once per person with Google login → US-style nutrition label; typing values by hand and saving PDF or PNG are free without sign-up",
+  "description@2e3293f7": "A tool that makes nutrition labels in the US FDA format from a recipe or from nutrient values. The AI only reads the ingredients and amounts from a recipe you paste; the tool calculates the nutrition values from US Department of Agriculture (USDA) data. It is not a service that generates new images or text.",
+  "models@243536dd": "Exact models not disclosed (Gemini, with Claude for a second check)",
+  "quota@30ec0846": "AI recipe reading once per person. Typing by hand, ingredient search, 7 formats and saving as PDF, SVG or PNG are free without sign-up",
+  "reset@f94165fa": "AI: once per person (no stated limit on typing by hand)",
+  "watermark@89e7d246": "None (official)",
+  "commercialUse@d37f89c5": "Allowed (terms: may be used on products you sell)",
+  "signup@fcc0f48b": "Google account for the one free AI use; no login needed to type by hand",
+  "korea@7d6e2ec8": "Unknown (the site opens from Korea)",
+  "notes@e89d1ab6": "You can also log in with an email code, but the one free use is given only with Google login. It is not given over a VPN or data center connection. After that, AI packs start at $9.99 for 10. Only the US FDA format is supported, so it is not for Korean food labeling. The site warns that the AI can misread ingredients or amounts and tells you to check them yourself. Recipe text is sent to the model company through fal.ai. The terms say only that an individual developer, not a company, runs the site; no name is given.",
+  "howTo@ff9ca3a1": "At foodnutritionlabelmaker.org, click Paste any recipe: AI reads it and log in with a Google account.",
+  "howTo@70eb19be": "Paste your recipe and check that the ingredients and amounts the AI read are right. It is free only once.",
+  "howTo@a2f2e2a6": "Choose a format and download it as PDF, SVG or PNG. You do not need to log in if you type the values by hand.",
+  "tags@eaa06352": "AI free once",
+  "tags@ab4ea9d0": "nutrition label",
+  "tags@6f0ef0b5": "recipe",
+  "tags@c70ebcad": "no card needed",
+  "source@6509ea20": "Food Nutrition Label Maker Terms of Use",
+  "source@c3aaf7f8": "About Food Nutrition Label Maker",
+  "source@d47f92ea": "Food Nutrition Label Maker Privacy Policy"
+}

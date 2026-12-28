@@ -1,0 +1,38 @@
+{
+  "url": "https://landscapeplannersoftware.com/",
+  "end": "login",
+  "shots": [
+    {
+      "on": "m",
+      "acts": [
+        {
+          "click": "button:has-text(\"describe your yard to AI\")",
+          "text": "'describe your yard to AI'를 누르세요."
+        }
+      ],
+      "settle": 2000
+    },
+    {
+      "acts": [
+        {
+          "fill": "textarea[placeholder^=\"The yard's size\"]",
+          "value": "60 x 50 ft yard with a patio and one shade tree",
+          "text": "마당 크기와 넣고 싶은 것을 글로 적으세요. 화면의 글은 예시입니다."
+        },
+        {
+          "click": "button:has-text(\"Lay it out\")",
+          "text": "'Lay it out'을 누르세요."
+        }
+      ],
+      "settle": 2500
+    },
+    {
+      "acts": [
+        {
+          "mark": "a:has-text(\"Continue with Google\")",
+          "text": "Google 계정으로 로그인하세요. AI는 1인 1회 무료입니다."
+        }
+      ]
+    }
+  ]
+}
