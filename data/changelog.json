@@ -1,12 +1,21 @@
 [
   {
     "date": "2026-12-28",
-    "summary": "사이트 제보로 nanobanana-3.io 추가 (Google 공식이 아닌 중계 사이트)",
+    "summary": "nanobanana-3.io 추가, AI Studios 가입 크레딧 12개로 정정, 17개 항목 재확인 (제보 확인 대기: 40·41·42번)",
     "items": [
       {
         "type": "new",
         "id": "nanobanana-3-io-image",
         "text": "nanobanana-3.io — Google 로그인 시 1회 15크레딧 → Nano Banana 3 1K 이미지 3장. Google 공식이 아닌 중계 사이트"
+      },
+      {
+        "type": "fix",
+        "id": "ai-studios-video",
+        "text": "AI Studios — 공식 요금 페이지 기준 가입 시 1회 크레딧 16개→12개, 무료 내보내기 워터마크 있음으로 정정"
+      },
+      {
+        "type": "check",
+        "text": "17개 항목 재확인 (Google Vids 25개 이벤트·OpenCode·Media.io 이벤트 유효). 제보 확인 대기: 40번, 41번, 42번 (접속 불가로 공식 페이지 미확인)"
       }
     ]
   },

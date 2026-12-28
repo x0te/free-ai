@@ -37,7 +37,7 @@
     ],
     "confidence": "medium",
     "status": "active",
-    "lastVerified": "2026-12-03",
+    "lastVerified": "2026-12-28",
     "sources": [
       {
         "title": "Adobe Firefly 요금제 (Not ready to buy a plan? … free daily generations … Nano Banana and Luma Ray3.14)",
@@ -358,7 +358,7 @@
     ],
     "confidence": "high",
     "status": "active",
-    "lastVerified": "2026-12-27",
+    "lastVerified": "2026-12-28",
     "sources": [
       {
         "title": "Generate more AI videos in Google Vids through January 31 - Google Blog",
@@ -1678,7 +1678,7 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-12-03",
+    "lastVerified": "2026-12-28",
     "sources": [
       {
         "title": "Pixelbin AI Video Generator",
@@ -2278,7 +2278,7 @@
     "status": "active",
     "added": "2026-09-30",
     "updated": "2026-09-30",
-    "lastVerified": "2026-12-03",
+    "lastVerified": "2026-12-28",
     "sources": [
       {
         "title": "Viggle Pricing (Free: 5 free videos/day, 1 at a time, watermark, 7-day storage)",
@@ -2553,20 +2553,20 @@
       "AI 아바타 영상 (스톡 아바타 40종 이상)",
       "생성형 영상 모델 (Veo·Sora 등, 무료는 일부 모델만)"
     ],
-    "headline": "AI Studios(딥브레인AI): 무료 계정 → AI 아바타 영상 월 3개(각 최대 1분, 720p) + 가입 시 생성형 크레딧 16개 1회",
-    "description": "국내 기업 딥브레인AI가 운영하는 AI 아바타 영상 제작 서비스입니다. 대본을 넣으면 AI 아바타가 읽어 주는 설명·교육·홍보 영상을 만들고, AI 더빙과 Veo·Sora 같은 생성형 영상 모델도 같은 편집기에서 씁니다. 무료 플랜은 매달 아바타 영상 3개와 처음 한 번 주는 생성형 크레딧 16개로 구성됩니다.",
+    "headline": "AI Studios(딥브레인AI): 무료 계정 → AI 아바타 영상 월 3개(각 최대 1분, 720p, 워터마크) + 가입 시 생성형 크레딧 12개 1회",
+    "description": "국내 기업 딥브레인AI가 운영하는 AI 아바타 영상 제작 서비스입니다. 대본을 넣으면 AI 아바타가 읽어 주는 설명·교육·홍보 영상을 만들고, AI 더빙과 Veo·Sora 같은 생성형 영상 모델도 같은 편집기에서 씁니다. 무료 플랜은 매달 아바타 영상 3개와 처음 한 번 주는 생성형 크레딧 12개로 구성됩니다.",
     "freeTier": {
-      "quota": "매월 AI 영상 3개 (각 최대 1분, 720p 내보내기), AI 더빙 3회, 커스텀 아바타 1개, 우선 처리 영상 월 1개. 생성형 크레딧 16개는 1회만 지급 (Veo·Sora 등 외부 생성형 모델용, 무료는 'Limited generative models', 모델별 차감량 비공개)",
-      "reset": "매월 (아바타 영상) + 가입 시 1회 (생성형 크레딧 16개)",
-      "watermark": "있음으로 안내하는 곳 있음 (공식 도움말 기준, 요금 페이지에는 표기 없음)",
+      "quota": "매월 AI 영상 3개 (각 최대 1분, 720p 내보내기), AI 더빙 3회, 커스텀 아바타 1개, 우선 처리 영상 월 1개. 생성형 크레딧 12개는 1회만 지급 (Veo·Sora 등 외부 생성형 모델용, 무료는 'Limited generative models', 모델별 차감량 비공개)",
+      "reset": "매월 (아바타 영상) + 가입 시 1회 (생성형 크레딧 12개)",
+      "watermark": "있음 (공식 요금 페이지·도움말: 무료 내보내기에 워터마크)",
       "commercialUse": "불명 (요금표에 '상업 이용 권리' 항목이 있으나 무료 플랜 적용 여부 확인 안 됨)",
       "signup": "계정 가입",
       "korea": "가능 (국내 기업, 한국어 서비스)",
-      "notes": "요금 변경 추적 사이트에 따르면 2026년 7~8월 무료 플랜이 영상 길이 1분, AI 더빙 3회로 줄었음. 유료 Personal은 월 $24부터(영상 무제한·최대 30분, 월 60 생성형 크레딧). 공식 도움말(2026-11-30 확인 표기)은 가입 시 12크레딧·무료 내보내기 워터마크로 안내해 요금 페이지(16크레딧)와 상충 — 수치 확인 필요."
+      "notes": "요금 변경 추적 사이트에 따르면 2026년 7~8월 무료 플랜이 영상 길이 1분, AI 더빙 3회로 줄었음. 유료 Personal은 월 $24부터. 2026-12-28 요금 페이지는 가입 시 12 one-time credits로 표기(이전 16크레딧에서 정정)."
     },
     "flags": {
       "reset": "monthly",
-      "watermark": "unknown",
+      "watermark": "visible",
       "login": true,
       "commercial": null
     },
@@ -2585,14 +2585,14 @@
     "confidence": "medium",
     "status": "active",
     "added": "2026-10-15",
-    "updated": "2026-12-04",
-    "lastVerified": "2026-12-04",
+    "updated": "2026-12-28",
+    "lastVerified": "2026-12-28",
     "sources": [
       {
-        "title": "AI Studios Pricing — Free: up to 3 AI videos, videos up to 1 minute, 720p, 16 one-time generative credits",
+        "title": "AI Studios Pricing — Free: 3 AI videos/month, up to 1 minute, 720p, 12 one-time credits",
         "url": "https://www.aistudios.com/pricing",
         "type": "official",
-        "date": "2026-10"
+        "date": "2026-12"
       },
       {
         "title": "PricingSaaS — DeepBrain AI 요금 변경 기록 (2026-08-03 무료 플랜 1분 영상·AI 더빙 3회로 제한)",
