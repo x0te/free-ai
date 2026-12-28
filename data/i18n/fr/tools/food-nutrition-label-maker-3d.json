@@ -1,0 +1,23 @@
+{
+  "vendor@8711db59": "Food Nutrition Label Maker (développeur individuel, nom non communiqué)",
+  "headline@5ab1a6fb": "Lecture de recette par IA gratuite 1 fois par personne avec connexion Google → étiquette nutritionnelle à l’américaine ; saisie manuelle et export PDF ou PNG gratuits sans inscription",
+  "description@2e3293f7": "Outil qui crée des étiquettes nutritionnelles au format de la FDA américaine à partir d’une recette ou de valeurs nutritionnelles. L’IA se contente de lire les ingrédients et les quantités dans la recette collée ; l’outil calcule les valeurs à partir des données du ministère américain de l’Agriculture (USDA). Ce n’est pas un service qui génère des images ou des textes.",
+  "models@243536dd": "Modèles exacts non communiqués (Gemini, et Claude pour une seconde vérification)",
+  "quota@30ec0846": "Lecture de recette par IA : 1 fois par personne. Saisie manuelle, recherche d’ingrédients, 7 formats et export PDF, SVG ou PNG gratuits sans inscription",
+  "reset@f94165fa": "IA : 1 fois par personne (aucune limite indiquée pour la saisie manuelle)",
+  "watermark@89e7d246": "Aucun (officiel)",
+  "commercialUse@d37f89c5": "Autorisé (conditions : utilisable sur des produits vendus)",
+  "signup@fcc0f48b": "Compte Google pour l’unique utilisation gratuite de l’IA ; saisie manuelle sans connexion",
+  "korea@7d6e2ec8": "Inconnu (le site s’ouvre depuis la Corée)",
+  "notes@e89d1ab6": "On peut aussi se connecter avec un code reçu par e-mail, mais l’utilisation gratuite n’est accordée qu’avec la connexion Google. Elle n’est pas accordée via un VPN ou un centre de données. Ensuite, l’IA coûte à partir de $9.99 pour 10 utilisations. Seul le format de la FDA américaine est pris en charge ; l’outil ne convient pas à l’étiquetage alimentaire coréen. Le site prévient que l’IA peut mal lire un ingrédient ou une quantité et demande de vérifier soi-même. Le texte de la recette est envoyé à la société du modèle via fal.ai. Les conditions indiquent seulement qu’un développeur individuel, et non une société, exploite le site ; aucun nom n’est donné.",
+  "howTo@ff9ca3a1": "Sur foodnutritionlabelmaker.org, cliquez sur Paste any recipe: AI reads it et connectez-vous avec un compte Google.",
+  "howTo@70eb19be": "Collez la recette et vérifiez que les ingrédients et les quantités lus par l’IA sont corrects. C’est gratuit une seule fois.",
+  "howTo@a2f2e2a6": "Choisissez un format et téléchargez-le en PDF, SVG ou PNG. Pour saisir les valeurs à la main, aucune connexion n’est nécessaire.",
+  "tags@eaa06352": "IA gratuite 1 fois",
+  "tags@ab4ea9d0": "étiquette nutritionnelle",
+  "tags@6f0ef0b5": "recette",
+  "tags@c70ebcad": "sans carte bancaire",
+  "source@6509ea20": "Conditions d’utilisation de Food Nutrition Label Maker",
+  "source@c3aaf7f8": "À propos de Food Nutrition Label Maker",
+  "source@d47f92ea": "Politique de confidentialité de Food Nutrition Label Maker"
+}

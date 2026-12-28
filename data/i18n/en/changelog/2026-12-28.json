@@ -1,6 +1,9 @@
 {
-  "summary@dd2db24e": "Added nanobanana-3.io, corrected AI Studios sign-up credits to 12, re-verified 17 items (reports awaiting check: #40, #41, #42)",
+  "summary@ae900a64": "Added nanobanana-3.io and 3 reported design and labeling tools (AI free once per person), corrected AI Studios sign-up credits to 12, re-verified 17 items",
   "item@9fc03f08": "nanobanana-3.io — 15 credits once on Google login → 3 Nano Banana 3 images at 1K. A relay site, not an official Google service",
+  "item@af05d817": "Garden Shed Planner — describe a shed and get a 3D design; the AI is free once per person with Google login. Designing by hand is free without sign-up",
+  "item@70fb3bdd": "Food Nutrition Label Maker — make US-style nutrition labels; AI recipe reading is free once per person with Google login. Typing by hand is free without sign-up",
+  "item@f744905e": "Landscape Planner Software — describe a yard and get a first design; the AI is free once per person with Google login. Drawing by hand is free without sign-up",
   "item@bb934a63": "AI Studios — per the official pricing page, one-time sign-up credits corrected from 16 to 12; free exports carry a watermark",
-  "item@8ca93ce9": "Re-verified 17 items (Google Vids 25-video event, OpenCode and Media.io promos still valid). Reports awaiting check: #40, #41, #42 (official pages could not be reached)"
+  "item@39ecbd42": "Re-verified 17 items (Google Vids 25-video event, OpenCode and Media.io promos still valid)."
 }

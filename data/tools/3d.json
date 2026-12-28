@@ -1467,5 +1467,221 @@
         "date": "2026-09"
       }
     ]
+  },
+  {
+    "id": "garden-shed-planner-3d",
+    "category": "3d",
+    "platform": "Garden Shed Planner",
+    "vendor": "Garden Shed Planner (개인 개발, 이름 미공개)",
+    "access": "wrapper",
+    "url": "https://gardenshedplanner.org/",
+    "logo": "gardenshedplanner",
+    "logoDomain": "gardenshedplanner.org",
+    "models": [
+      "모델명 비공개 (Google 또는 Anthropic)"
+    ],
+    "headline": "AI 설정은 Google 로그인 시 1인 1회 무료 → 글로 창고 3D 설계, 직접 설계와 자재 목록은 가입 없이 무료",
+    "description": "정원 창고의 크기, 지붕, 문을 정하면 3D 모습과 목재 자재 목록, 재단 목록을 계산해 주는 설계 도구입니다. AI는 글로 적은 설명을 읽어 설정값을 맞추는 일만 하고, 치수와 수량은 도구가 직접 계산합니다. 3D 모델을 새로 생성하는 AI는 아닙니다.",
+    "freeTier": {
+      "quota": "AI로 설정하기(Describe your shed)는 1인 1회. 직접 설계, 3D 보기, 자재·재단 목록과 내려받기는 가입 없이 무료",
+      "reset": "AI는 1인 1회 (직접 설계는 횟수 제한 안내 없음)",
+      "watermark": "불명",
+      "commercialUse": "가능 (약관: 유료 작업에 써도 됨)",
+      "signup": "AI는 Google 계정, 직접 설계는 로그인 불필요",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "AI를 더 쓰려면 10회 $4.99 또는 30회 $9.99. 시공 도면 PDF는 창고 1개당 $19.99로 유료다. 단순한 직사각형 창고만 되고 미국 목재 규격과 기준표를 써서, 미국 밖에서는 배치 참고용으로만 쓰라고 안내한다. 전문가가 검토한 설계가 아니다. AI에 적은 글은 fal.ai를 거쳐 모델 회사로 전송된다. 약관에 회사가 아닌 개인 개발자가 운영한다고만 적혀 있고 이름은 없다."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "unknown",
+      "login": true,
+      "commercial": true
+    },
+    "howTo": [
+      "gardenshedplanner.org에서 Describe your shed를 누르고 Google 계정으로 로그인합니다.",
+      "크기, 지붕, 문, 색을 한 번에 적어 AI가 설정하게 합니다. 무료는 한 번뿐입니다.",
+      "3D로 확인하며 직접 고치고 Materials CSV 등으로 목록을 받습니다. 직접 설계만 할 때는 로그인하지 않아도 됩니다."
+    ],
+    "tags": [
+      "AI 1회무료",
+      "창고설계",
+      "자재목록",
+      "카드불필요"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "sources": [
+      {
+        "title": "Garden Shed Planner (FAQ)",
+        "url": "https://gardenshedplanner.org/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Garden Shed Planner 이용약관",
+        "url": "https://gardenshedplanner.org/terms",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Garden Shed Planner 소개",
+        "url": "https://gardenshedplanner.org/about",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Garden Shed Planner 개인정보처리방침",
+        "url": "https://gardenshedplanner.org/privacy",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "food-nutrition-label-maker-3d",
+    "category": "3d",
+    "platform": "Food Nutrition Label Maker",
+    "vendor": "Food Nutrition Label Maker (개인 개발, 이름 미공개)",
+    "access": "wrapper",
+    "url": "https://foodnutritionlabelmaker.org/",
+    "logo": "foodnutritionlabelmaker",
+    "logoDomain": "foodnutritionlabelmaker.org",
+    "models": [
+      "세부 모델 비공개 (Gemini, 재확인 시 Claude)"
+    ],
+    "headline": "AI 레시피 읽기는 Google 로그인 시 1인 1회 무료 → 미국식 영양성분표, 직접 입력과 PDF·PNG 저장은 가입 없이 무료",
+    "description": "레시피나 성분 수치로 미국 FDA 형식의 영양성분표를 만드는 도구입니다. AI는 붙여 넣은 레시피에서 재료와 양을 읽어 내는 일만 하고, 영양 수치는 미국 농무부(USDA) 자료로 도구가 계산합니다. 그림이나 글을 새로 만드는 생성 서비스는 아닙니다.",
+    "freeTier": {
+      "quota": "AI 레시피 읽기는 1인 1회. 직접 입력, 재료 검색, 7가지 양식과 PDF·SVG·PNG 저장은 가입 없이 무료",
+      "reset": "AI는 1인 1회 (직접 입력은 횟수 제한 안내 없음)",
+      "watermark": "없음 (공식)",
+      "commercialUse": "가능 (약관: 판매하는 제품에 써도 됨)",
+      "signup": "AI 무료 1회는 Google 계정, 직접 입력은 로그인 불필요",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "이메일 코드로도 로그인할 수 있지만 무료 1회는 Google 로그인에만 준다. VPN이나 데이터센터 접속에는 주지 않는다. 이후 AI는 10회 $9.99부터. 미국 FDA 양식만 지원하므로 한국 식품 표시용이 아니다. AI가 재료나 양을 잘못 읽을 수 있어 직접 확인하라고 안내한다. 레시피 글은 fal.ai를 거쳐 모델 회사로 전송된다. 약관에 회사가 아닌 개인 개발자가 운영한다고만 적혀 있고 이름은 없다."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "none",
+      "login": true,
+      "commercial": true
+    },
+    "howTo": [
+      "foodnutritionlabelmaker.org에서 Paste any recipe: AI reads it를 누르고 Google 계정으로 로그인합니다.",
+      "레시피를 붙여 넣고 AI가 읽은 재료와 양이 맞는지 확인합니다. 무료는 한 번뿐입니다.",
+      "양식을 고르고 PDF, SVG, PNG로 받습니다. 수치를 직접 입력할 때는 로그인하지 않아도 됩니다."
+    ],
+    "tags": [
+      "AI 1회무료",
+      "영양성분표",
+      "레시피",
+      "카드불필요"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "sources": [
+      {
+        "title": "Food Nutrition Label Maker (FAQ)",
+        "url": "https://foodnutritionlabelmaker.org/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Food Nutrition Label Maker 이용약관",
+        "url": "https://foodnutritionlabelmaker.org/terms",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Food Nutrition Label Maker 소개",
+        "url": "https://foodnutritionlabelmaker.org/about",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Food Nutrition Label Maker 개인정보처리방침",
+        "url": "https://foodnutritionlabelmaker.org/privacy",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "landscape-planner-software-3d",
+    "category": "3d",
+    "platform": "Landscape Planner Software",
+    "vendor": "Landscape Planner Software (개인 개발, 이름 미공개)",
+    "access": "wrapper",
+    "url": "https://landscapeplannersoftware.com/",
+    "logo": "landscapeplannersoftware",
+    "logoDomain": "landscapeplannersoftware.com",
+    "models": [
+      "모델명 비공개 (Anthropic·OpenAI)"
+    ],
+    "headline": "AI 배치는 Google 로그인 시 1인 1회 무료 → 글로 마당 2D·3D 설계 초안, 직접 그리기와 저장은 가입 없이 무료",
+    "description": "마당을 실제 치수로 그리고 3D로 둘러보는 조경 설계 도구입니다. 글로 원하는 마당을 적으면 AI가 무엇을 어디에 둘지 정하고, 도구가 이를 고칠 수 있는 도면으로 그립니다. 그림이나 3D 모델을 새로 생성하는 AI는 아닙니다.",
+    "freeTier": {
+      "quota": "AI 요청은 1인 1회(네트워크당으로도 1회). 직접 그리기, 간격 검사, 3D 보기와 PDF·PNG·SVG·CSV·JSON 저장은 가입 없이 무료",
+      "reset": "AI는 1인 1회 (직접 그리기는 횟수 제한 안내 없음)",
+      "watermark": "없음 (공식)",
+      "commercialUse": "가능 (약관: 상업용 설계에 써도 됨)",
+      "signup": "AI는 Google 계정, 직접 그리기는 로그인 불필요",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "새 배치 1번이나 글로 고치기 1번이 각각 1회다. VPN이나 데이터센터 접속에는 무료 1회를 주지 않고, 사이트 전체의 하루 한도도 있다(양은 미공개). 이후 AI는 10회 $19.99 또는 25회 $39.99. 식물 자료와 기후 구역은 미국 기준이다. 측량이나 전문 설계를 대신하지 않는다. AI에 적은 글은 fal.ai를 거쳐 모델 회사로 전송된다. 약관에 회사가 아닌 개인 개발자가 운영한다고만 적혀 있고 이름은 없다."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "none",
+      "login": true,
+      "commercial": true
+    },
+    "howTo": [
+      "landscapeplannersoftware.com의 입력창에 마당 크기와 넣고 싶은 것을 적고 Lay it out을 누릅니다.",
+      "Google 계정으로 로그인하면 AI가 배치 초안을 만듭니다. 무료는 한 번뿐입니다.",
+      "조각을 끌어 고치고 3D로 확인한 뒤 Download에서 저장합니다. 직접 그리기만 할 때는 로그인하지 않아도 됩니다."
+    ],
+    "tags": [
+      "AI 1회무료",
+      "조경설계",
+      "마당",
+      "카드불필요"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-28",
+    "updated": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "sources": [
+      {
+        "title": "Landscape Planner Software (FAQ)",
+        "url": "https://landscapeplannersoftware.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Landscape Planner Software 이용약관",
+        "url": "https://landscapeplannersoftware.com/terms",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Landscape Planner Software 소개",
+        "url": "https://landscapeplannersoftware.com/about",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Landscape Planner Software 개인정보처리방침",
+        "url": "https://landscapeplannersoftware.com/privacy",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]

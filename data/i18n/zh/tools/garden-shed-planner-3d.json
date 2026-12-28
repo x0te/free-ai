@@ -1,0 +1,23 @@
+{
+  "vendor@97c32a8d": "Garden Shed Planner（个人开发，未公开姓名）",
+  "headline@c82bb7f8": "AI 设置在 Google 登录后每人免费 1 次 → 用文字设计 3D 棚屋，手动设计和材料清单无需注册即可免费使用",
+  "description@2fa5a9b1": "选定花园棚屋的尺寸、屋顶和门后，自动计算 3D 外观、木材材料清单和切割清单的设计工具。AI 只负责读取文字描述并调整设置，尺寸和数量由工具自身计算。它不是生成全新 3D 模型的 AI。",
+  "models@3edbcbc9": "模型名未公开（Google 或 Anthropic）",
+  "quota@3a8ca022": "AI 设置（Describe your shed）每人 1 次。手动设计、3D 查看、材料与切割清单及其下载无需注册即可免费使用",
+  "reset@f3c9240f": "AI 每人 1 次（手动设计没有次数限制说明）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@5d1eadd9": "可以（条款：可用于有偿工作）",
+  "signup@0f2bc17e": "AI 需要 Google 账号，手动设计无需登录",
+  "korea@7d6e2ec8": "不明（网站在韩国可以打开）",
+  "notes@38be577e": "继续使用 AI 需购买 10 次 $4.99 或 30 次 $9.99。施工图纸 PDF 收费，每个棚屋 $19.99。只支持简单的长方形棚屋，并采用美国木材规格和标准表，因此网站说明在美国以外仅供布局参考。设计未经专业人士审核。写给 AI 的文字会经 fal.ai 发送给模型公司。条款只写明由个人开发者而非公司运营，没有姓名。",
+  "howTo@60fa930c": "在 gardenshedplanner.org 点击 Describe your shed，并用 Google 账号登录。",
+  "howTo@afc03cfd": "把尺寸、屋顶、门和颜色一次写全，让 AI 进行设置。免费仅限一次。",
+  "howTo@c9d99822": "在 3D 中查看并手动修改，再通过 Materials CSV 等按钮下载清单。只做手动设计时无需登录。",
+  "tags@eaa06352": "AI 免费 1 次",
+  "tags@b6b036d2": "棚屋设计",
+  "tags@bf68222f": "材料清单",
+  "tags@c70ebcad": "无需绑卡",
+  "source@bd6200fb": "Garden Shed Planner 使用条款",
+  "source@a4d2c338": "Garden Shed Planner 介绍",
+  "source@dbb6c7f2": "Garden Shed Planner 隐私政策"
+}

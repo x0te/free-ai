@@ -1,0 +1,23 @@
+{
+  "url": "https://foodnutritionlabelmaker.org/",
+  "end": "login",
+  "shots": [
+    {
+      "acts": [
+        {
+          "click": "button:has-text(\"Paste any recipe\")",
+          "text": "'Paste any recipe: AI reads it'를 누르세요. 직접 입력할 때는 로그인하지 않아도 됩니다."
+        }
+      ],
+      "settle": 2500
+    },
+    {
+      "acts": [
+        {
+          "mark": "a:has-text(\"Continue with Google\")",
+          "text": "Google 계정으로 로그인하세요. 이메일 코드 로그인에는 무료 AI 1회가 없습니다."
+        }
+      ]
+    }
+  ]
+}

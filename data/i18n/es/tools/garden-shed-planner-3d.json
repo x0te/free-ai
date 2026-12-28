@@ -1,0 +1,23 @@
+{
+  "vendor@97c32a8d": "Garden Shed Planner (desarrollador particular, nombre no revelado)",
+  "headline@c82bb7f8": "Ajuste con IA gratis 1 vez por persona con Google → diseña un cobertizo en 3D a partir de un texto; el diseño manual y la lista de materiales son gratis sin registro",
+  "description@2fa5a9b1": "Herramienta de diseño que calcula la vista 3D, la lista de madera y la lista de cortes de un cobertizo de jardín según el tamaño, el tejado y las puertas que elijas. La IA solo lee tu descripción y ajusta los parámetros; las medidas y cantidades las calcula la propia herramienta. No es una IA que genere modelos 3D nuevos.",
+  "models@3edbcbc9": "Modelo no revelado (Google o Anthropic)",
+  "quota@3a8ca022": "Ajuste con IA (Describe your shed): 1 vez por persona. El diseño manual, la vista 3D, las listas de materiales y de cortes y sus descargas son gratis sin registro",
+  "reset@f3c9240f": "IA: 1 vez por persona (sin límite indicado para el diseño manual)",
+  "watermark@d27e7347": "Sin confirmar",
+  "commercialUse@5d1eadd9": "Permitido (condiciones: se puede usar en trabajos remunerados)",
+  "signup@0f2bc17e": "Cuenta de Google para la IA; el diseño manual no requiere iniciar sesión",
+  "korea@7d6e2ec8": "Sin confirmar (el sitio se abre desde Corea)",
+  "notes@38be577e": "Para usar más la IA: 10 usos por $4.99 o 30 por $9.99. Los planos de construcción en PDF son de pago, $19.99 por cobertizo. Solo admite cobertizos rectangulares sencillos y, como usa medidas de madera y tablas estadounidenses, el sitio indica que fuera de EE. UU. sirve solo para la distribución. El diseño no está revisado por un profesional. El texto que das a la IA se envía a la empresa del modelo a través de fal.ai. Las condiciones solo dicen que lo gestiona un desarrollador particular, no una empresa, y no dan ningún nombre.",
+  "howTo@60fa930c": "En gardenshedplanner.org, pulsa Describe your shed e inicia sesión con una cuenta de Google.",
+  "howTo@afc03cfd": "Escribe de una sola vez el tamaño, el tejado, las puertas y los colores, y deja que la IA haga los ajustes. Es gratis una sola vez.",
+  "howTo@c9d99822": "Compruébalo en 3D, corrígelo a mano y descarga las listas con Materials CSV y otros botones. Si solo diseñas a mano, no hace falta iniciar sesión.",
+  "tags@eaa06352": "IA gratis 1 vez",
+  "tags@b6b036d2": "Diseño de cobertizos",
+  "tags@bf68222f": "Lista de materiales",
+  "tags@c70ebcad": "Sin tarjeta",
+  "source@bd6200fb": "Condiciones de uso de Garden Shed Planner",
+  "source@a4d2c338": "Acerca de Garden Shed Planner",
+  "source@dbb6c7f2": "Política de privacidad de Garden Shed Planner"
+}

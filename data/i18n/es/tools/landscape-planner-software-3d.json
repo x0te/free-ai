@@ -1,0 +1,23 @@
+{
+  "vendor@0252e9e1": "Landscape Planner Software (desarrollador particular, nombre no revelado)",
+  "headline@71f924f6": "Distribución con IA gratis 1 vez por persona con Google → primer diseño de tu patio en 2D y 3D a partir de un texto; dibujar a mano y guardar es gratis sin registro",
+  "description@ba53440b": "Herramienta de paisajismo que dibuja tu patio con medidas reales y permite recorrerlo en 3D. Describe el patio que quieres: la IA decide qué poner y dónde, y la herramienta lo dibuja como un plano editable. No es una IA que genere imágenes ni modelos 3D nuevos.",
+  "models@3df1739a": "Modelo no revelado (Anthropic y OpenAI)",
+  "quota@2df85316": "Petición a la IA: 1 vez por persona (y 1 vez por red). Dibujar a mano, comprobar distancias, la vista 3D y guardar en PDF, PNG, SVG, CSV o JSON son gratis sin registro",
+  "reset@dd389be3": "IA: 1 vez por persona (sin límite indicado para dibujar a mano)",
+  "watermark@89e7d246": "Sin marca de agua (oficial)",
+  "commercialUse@49a2a3f9": "Permitido (condiciones: se puede usar para diseños comerciales)",
+  "signup@36dbbf99": "Cuenta de Google para la IA; dibujar a mano no requiere iniciar sesión",
+  "korea@7d6e2ec8": "Sin confirmar (el sitio se abre desde Corea)",
+  "notes@2f1616e4": "Cada distribución nueva o cada cambio por texto cuenta como 1 uso. El uso gratis no se da al conectarse por VPN o desde un centro de datos, y además hay un límite diario para todo el sitio (cantidad no revelada). Después, la IA cuesta $19.99 por 10 usos o $39.99 por 25. Los datos de plantas y las zonas climáticas son de EE. UU. No sustituye a un levantamiento topográfico ni a un diseño profesional. El texto que das a la IA se envía a la empresa del modelo a través de fal.ai. Las condiciones solo dicen que lo gestiona un desarrollador particular, no una empresa, y no dan ningún nombre.",
+  "howTo@5c200586": "En el cuadro de texto de landscapeplannersoftware.com, escribe el tamaño del patio y lo que quieres poner, y pulsa Lay it out.",
+  "howTo@e5eaba72": "Inicia sesión con una cuenta de Google y la IA creará una primera distribución. Es gratis una sola vez.",
+  "howTo@01ede3e3": "Arrastra las piezas para ajustarlas, compruébalo en 3D y guarda desde Download. Si solo dibujas a mano, no hace falta iniciar sesión.",
+  "tags@eaa06352": "IA gratis 1 vez",
+  "tags@18d60193": "Paisajismo",
+  "tags@0ca92e7b": "Patio",
+  "tags@c70ebcad": "Sin tarjeta",
+  "source@69352800": "Condiciones de uso de Landscape Planner Software",
+  "source@97443cc6": "Acerca de Landscape Planner Software",
+  "source@f9004856": "Política de privacidad de Landscape Planner Software"
+}

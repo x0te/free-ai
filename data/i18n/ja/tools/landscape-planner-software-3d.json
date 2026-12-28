@@ -1,0 +1,23 @@
+{
+  "vendor@0252e9e1": "Landscape Planner Software（個人開発、名前は非公開）",
+  "headline@71f924f6": "AI配置はGoogleログインで1人1回無料 → 文章から庭の2D・3D設計の下書き、手動の作図と保存は登録なしで無料",
+  "description@ba53440b": "庭を実際の寸法で描き、3Dで見て回れる造園設計ツールです。望む庭を文章で書くと、AIが何をどこに置くかを決め、ツールがそれを編集できる図面として描きます。画像や3Dモデルを新しく生成するAIではありません。",
+  "models@3df1739a": "モデル名非公開（Anthropic・OpenAI）",
+  "quota@2df85316": "AIリクエストは1人1回（ネットワークごとにも1回）。手動の作図、間隔のチェック、3D表示とPDF・PNG・SVG・CSV・JSON保存は登録なしで無料",
+  "reset@dd389be3": "AIは1人1回（手動の作図は回数制限の案内なし）",
+  "watermark@89e7d246": "なし（公式）",
+  "commercialUse@49a2a3f9": "可能（規約：商用の設計に使ってもよい）",
+  "signup@36dbbf99": "AIはGoogleアカウント、手動の作図はログイン不要",
+  "korea@7d6e2ec8": "不明（サイトは韓国から開ける）",
+  "notes@2f1616e4": "新しい配置1回、または文章での修正1回がそれぞれ1回と数えられる。VPNやデータセンターからの接続には無料の1回が付かず、サイト全体の1日の上限もある（量は非公開）。以後のAIは10回$19.99または25回$39.99。植物データと気候区分は米国基準。測量や専門の設計の代わりにはならない。AIに書いた文章はfal.aiを経由してモデル会社へ送られる。規約には会社ではなく個人開発者が運営するとだけあり、名前はない。",
+  "howTo@5c200586": "landscapeplannersoftware.comの入力欄に庭の大きさと置きたいものを書き、「Lay it out」を押します。",
+  "howTo@e5eaba72": "Googleアカウントでログインすると、AIが配置の下書きを作ります。無料は1回だけです。",
+  "howTo@01ede3e3": "パーツをドラッグして直し、3Dで確認してからDownloadで保存します。手動の作図だけならログインは不要です。",
+  "tags@eaa06352": "AI 1回無料",
+  "tags@18d60193": "造園設計",
+  "tags@0ca92e7b": "庭",
+  "tags@c70ebcad": "カード不要",
+  "source@69352800": "Landscape Planner Software 利用規約",
+  "source@97443cc6": "Landscape Planner Software 紹介",
+  "source@f9004856": "Landscape Planner Software プライバシーポリシー"
+}

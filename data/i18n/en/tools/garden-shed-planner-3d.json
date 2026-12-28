@@ -1,0 +1,23 @@
+{
+  "vendor@97c32a8d": "Garden Shed Planner (individual developer, name not disclosed)",
+  "headline@c82bb7f8": "AI setup free once per person with Google login → describe a shed and get a 3D design; designing by hand and the materials list are free without sign-up",
+  "description@2fa5a9b1": "A design tool that turns the size, roof and doors you choose for a garden shed into a 3D view, a lumber materials list and a cut list. The AI only reads your written description and sets the controls; the tool itself calculates every dimension and quantity. It is not an AI that generates new 3D models.",
+  "models@3edbcbc9": "Model not disclosed (Google or Anthropic)",
+  "quota@3a8ca022": "AI setup (Describe your shed) once per person. Designing by hand, the 3D view, the materials and cut lists and their downloads are free without sign-up",
+  "reset@f3c9240f": "AI: once per person (no stated limit on designing by hand)",
+  "watermark@d27e7347": "Unknown",
+  "commercialUse@5d1eadd9": "Allowed (terms: may be used on paid work)",
+  "signup@0f2bc17e": "Google account for the AI; no login needed to design by hand",
+  "korea@7d6e2ec8": "Unknown (the site opens from Korea)",
+  "notes@38be577e": "More AI uses cost $4.99 for 10 or $9.99 for 30. The building plans PDF is paid, at $19.99 per shed. Only simple rectangular sheds are supported, and because it uses American lumber sizes and code tables, the site says to use it for layout only outside the US. The designs are not reviewed by an engineer. Text you give the AI is sent to the model company through fal.ai. The terms say only that an individual developer, not a company, runs the site; no name is given.",
+  "howTo@60fa930c": "At gardenshedplanner.org, click Describe your shed and log in with a Google account.",
+  "howTo@afc03cfd": "Write the size, roof, doors and colors in one go and let the AI set them. It is free only once.",
+  "howTo@c9d99822": "Check the 3D view, adjust by hand, and download the lists with Materials CSV and similar buttons. You do not need to log in if you only design by hand.",
+  "tags@eaa06352": "AI free once",
+  "tags@b6b036d2": "shed design",
+  "tags@bf68222f": "materials list",
+  "tags@c70ebcad": "no card needed",
+  "source@bd6200fb": "Garden Shed Planner Terms of Use",
+  "source@a4d2c338": "About Garden Shed Planner",
+  "source@dbb6c7f2": "Garden Shed Planner Privacy Policy"
+}

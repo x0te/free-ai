@@ -1,0 +1,23 @@
+{
+  "vendor@97c32a8d": "Garden Shed Planner（個人開発、名前は非公開）",
+  "headline@c82bb7f8": "AI設定はGoogleログインで1人1回無料 → 文章から物置を3D設計、手動の設計と資材リストは登録なしで無料",
+  "description@2fa5a9b1": "庭の物置の大きさ、屋根、ドアを決めると、3Dの姿と木材の資材リスト、カットリストを計算する設計ツールです。AIは文章の説明を読んで設定値を合わせるだけで、寸法と数量はツール自体が計算します。3Dモデルを新しく生成するAIではありません。",
+  "models@3edbcbc9": "モデル名非公開（GoogleまたはAnthropic）",
+  "quota@3a8ca022": "AIによる設定（Describe your shed）は1人1回。手動の設計、3D表示、資材・カットリストとそのダウンロードは登録なしで無料",
+  "reset@f3c9240f": "AIは1人1回（手動の設計は回数制限の案内なし）",
+  "watermark@d27e7347": "不明",
+  "commercialUse@5d1eadd9": "可能（規約：有償の仕事に使ってもよい）",
+  "signup@0f2bc17e": "AIはGoogleアカウント、手動の設計はログイン不要",
+  "korea@7d6e2ec8": "不明（サイトは韓国から開ける）",
+  "notes@38be577e": "AIの追加は10回$4.99または30回$9.99。施工図面PDFは物置1棟につき$19.99の有料。単純な長方形の物置のみで、米国の木材規格と基準表を使うため、米国外では配置の参考にとどめるよう案内している。専門家が確認した設計ではない。AIに書いた文章はfal.aiを経由してモデル会社へ送られる。規約には会社ではなく個人開発者が運営するとだけあり、名前はない。",
+  "howTo@60fa930c": "gardenshedplanner.orgで「Describe your shed」を押し、Googleアカウントでログインします。",
+  "howTo@afc03cfd": "大きさ、屋根、ドア、色を一度にまとめて書き、AIに設定させます。無料は1回だけです。",
+  "howTo@c9d99822": "3Dで確認しながら手動で直し、Materials CSVなどでリストを受け取ります。手動の設計だけならログインは不要です。",
+  "tags@eaa06352": "AI 1回無料",
+  "tags@b6b036d2": "物置設計",
+  "tags@bf68222f": "資材リスト",
+  "tags@c70ebcad": "カード不要",
+  "source@bd6200fb": "Garden Shed Planner 利用規約",
+  "source@a4d2c338": "Garden Shed Planner 紹介",
+  "source@dbb6c7f2": "Garden Shed Planner プライバシーポリシー"
+}

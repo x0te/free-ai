@@ -1,12 +1,27 @@
 [
   {
     "date": "2026-12-28",
-    "summary": "nanobanana-3.io 추가, AI Studios 가입 크레딧 12개로 정정, 17개 항목 재확인 (제보 확인 대기: 40·41·42번)",
+    "summary": "nanobanana-3.io와 제보받은 설계·표시 도구 3개(AI는 1인 1회 무료) 추가, AI Studios 가입 크레딧 12개로 정정, 17개 항목 재확인",
     "items": [
       {
         "type": "new",
         "id": "nanobanana-3-io-image",
         "text": "nanobanana-3.io — Google 로그인 시 1회 15크레딧 → Nano Banana 3 1K 이미지 3장. Google 공식이 아닌 중계 사이트"
+      },
+      {
+        "type": "new",
+        "id": "garden-shed-planner-3d",
+        "text": "Garden Shed Planner — 글로 창고 3D 설계, AI는 Google 로그인 시 1인 1회 무료. 직접 설계는 가입 없이 무료"
+      },
+      {
+        "type": "new",
+        "id": "food-nutrition-label-maker-3d",
+        "text": "Food Nutrition Label Maker — 미국식 영양성분표 만들기, AI 레시피 읽기는 Google 로그인 시 1인 1회 무료. 직접 입력은 가입 없이 무료"
+      },
+      {
+        "type": "new",
+        "id": "landscape-planner-software-3d",
+        "text": "Landscape Planner Software — 글로 마당 설계 초안, AI는 Google 로그인 시 1인 1회 무료. 직접 그리기는 가입 없이 무료"
       },
       {
         "type": "fix",
@@ -15,7 +30,7 @@
       },
       {
         "type": "check",
-        "text": "17개 항목 재확인 (Google Vids 25개 이벤트·OpenCode·Media.io 이벤트 유효). 제보 확인 대기: 40번, 41번, 42번 (접속 불가로 공식 페이지 미확인)"
+        "text": "17개 항목 재확인 (Google Vids 25개 이벤트·OpenCode·Media.io 이벤트 유효)."
       }
     ]
   },
