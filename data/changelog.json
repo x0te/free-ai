@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-29",
+    "summary": "11개 항목 재확인 (바뀐 무료 조건 없음)",
+    "items": [
+      {
+        "type": "check",
+        "text": "11개 항목 재확인 — Cartesia·ChatGPT·Cohere·Vrew(영상·음성)·Coverr·Creatify·DeeVid·Google Vids(25개 행사 1/31까지)·Media.io·OpenCode. Atoms·Bolt·WaveSpeed·Base44·반디캠·BandLab·YuE2·YouTube Shorts는 공식 페이지에서 수치를 확인하지 못해 그대로 둠"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "summary": "nanobanana-3.io와 제보받은 설계·표시 도구 3개(AI는 1인 1회 무료) 추가, AI Studios 가입 크레딧 12개로 정정, 17개 항목 재확인",
     "items": [
