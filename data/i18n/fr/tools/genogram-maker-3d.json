@@ -1,0 +1,22 @@
+{
+  "vendor@7a185f8e": "Genogram Maker (développeur individuel, nom non communiqué)",
+  "headline@00ff3c2a": "Brouillon par IA gratuit 1 fois par personne avec connexion Google → génogramme à partir d’un texte ; dessin à la main et export PDF, PNG ou SVG gratuits sans inscription",
+  "description@6f7d2290": "Outil qui dessine avec les symboles standards des génogrammes (schémas des relations familiales) et des écocartes, utilisés dans les cours et la pratique du travail social, des soins infirmiers et du conseil. À partir d’une description de la famille, l’IA repère les personnes et les relations et crée un brouillon modifiable ; l’outil gère la mise en page automatiquement. Ce n’est pas une IA qui génère de nouvelles images.",
+  "quota@df6c5784": "Brouillon par IA (Describe a family) : 1 fois par personne. Dessin à la main, écocartes, 28 exemples, copies anonymisées et export PNG, PDF ou SVG gratuits sans inscription",
+  "reset@dd389be3": "IA : 1 fois par personne (aucune limite indiquée pour le dessin manuel)",
+  "watermark@da2e8545": "Une petite mention 'Made with Genogram Maker' figure par défaut dans un coin ; elle se désactive gratuitement dans la fenêtre de téléchargement",
+  "commercialUse@ecb2d3c6": "Inconnu (conditions : les résultats appartiennent à l’utilisateur et peuvent servir dans des devoirs, rapports, présentations et publications ; l’usage commercial n’est pas mentionné à part)",
+  "signup@5d89ac17": "Compte Google pour l’unique utilisation gratuite de l’IA ; dessin à la main sans connexion",
+  "korea@7d6e2ec8": "Inconnu (le site s’ouvre depuis la Corée)",
+  "notes@c40849a9": "On peut aussi se connecter avec un code reçu par e-mail, mais l’utilisation gratuite n’est accordée qu’avec la connexion Google. Elle est limitée à 1 fois par boîte mail, navigateur et réseau ; sur un réseau partagé, comme celui d’une école ou d’une entreprise, elle peut donc déjà avoir été utilisée. Elle n’est pas accordée via un VPN ou un centre de données, et les brouillons gratuits de tout le site peuvent s’arrêter pour la journée. Ensuite, l’IA coûte à partir de $9.99 pour 10 utilisations. La saisie est limitée à 4 000 caractères. Le site prévient que l’IA peut mal lire une personne ou une relation et demande de vérifier soi-même. Le texte fourni à l’IA est envoyé à la société du modèle via fal.ai ; pour de vrais patients ou personnes suivies, mieux vaut donc écrire des rôles que des noms réels. Les schémas dessinés sont enregistrés uniquement dans le navigateur. Les conditions indiquent seulement qu’un développeur individuel, et non une société, exploite le site ; aucun nom n’est donné.",
+  "howTo@cb0285e0": "Sur genogram-maker.org, cliquez sur Describe a family (AI draft sur téléphone) et connectez-vous avec un compte Google.",
+  "howTo@6b300905": "Décrivez par écrit la famille, les années de naissance et de mariage et les relations pour créer un brouillon par IA. C’est gratuit une seule fois.",
+  "howTo@6b3298fa": "Corrigez les erreurs, puis enregistrez en PNG, PDF ou SVG depuis Download. Pour seulement dessiner à la main, aucune connexion n’est nécessaire.",
+  "tags@eaa06352": "IA gratuite 1 fois",
+  "tags@99c57c92": "schéma familial",
+  "tags@1be4b03d": "génogramme",
+  "tags@c70ebcad": "sans carte bancaire",
+  "source@49be83cf": "Conditions d’utilisation de Genogram Maker",
+  "source@79f03e03": "À propos de Genogram Maker",
+  "source@842208b9": "Politique de confidentialité de Genogram Maker"
+}

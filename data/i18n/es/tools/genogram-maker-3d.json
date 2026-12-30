@@ -1,0 +1,22 @@
+{
+  "vendor@7a185f8e": "Genogram Maker (desarrollador particular, nombre no revelado)",
+  "headline@00ff3c2a": "Borrador con IA gratis 1 vez por persona con Google → genograma a partir de un texto; dibujar a mano y guardar en PDF, PNG o SVG es gratis sin registro",
+  "description@6f7d2290": "Herramienta que dibuja con símbolos estándar genogramas (diagramas de relaciones familiares) y ecomapas, usados en clases y en la práctica de trabajo social, enfermería y orientación. Si describes una familia por escrito, la IA identifica a las personas y sus relaciones y crea un borrador que puedes editar; la herramienta ajusta la disposición automáticamente. No es una IA que genere imágenes nuevas.",
+  "quota@df6c5784": "Borrador con IA (Describe a family): 1 vez por persona. Dibujar a mano, ecomapas, 28 ejemplos, copias anónimas y guardar en PNG, PDF o SVG son gratis sin registro",
+  "reset@dd389be3": "IA: 1 vez por persona (sin límite indicado para dibujar a mano)",
+  "watermark@da2e8545": "De forma predeterminada aparece en una esquina un pequeño texto 'Made with Genogram Maker'; se puede desactivar gratis en la ventana de descarga",
+  "commercialUse@ecb2d3c6": "Sin confirmar (condiciones: los resultados son del usuario y se pueden usar en trabajos, informes, presentaciones y publicaciones; el uso comercial no se menciona aparte)",
+  "signup@5d89ac17": "Cuenta de Google para el único uso gratis de la IA; dibujar a mano no requiere iniciar sesión",
+  "korea@7d6e2ec8": "Sin confirmar (el sitio se abre desde Corea)",
+  "notes@c40849a9": "También se puede iniciar sesión con un código por correo, pero el uso gratis solo se da con Google. Es 1 vez por buzón de correo, navegador y red, así que en una red compartida, como la de una escuela o empresa, puede que ya se haya usado. No se da al conectarse por VPN o desde un centro de datos, y los borradores gratis de todo el sitio pueden detenerse ese día. Después, la IA cuesta desde $9.99 por 10 usos. El texto admite hasta 4,000 caracteres. El sitio avisa de que la IA puede interpretar mal a personas o relaciones y pide comprobarlo. El texto que se da a la IA se envía a la empresa del modelo a través de fal.ai, así que para pacientes o clientes reales conviene escribir roles en lugar de nombres reales. Los diagramas se guardan solo en el navegador. Las condiciones solo dicen que lo gestiona un desarrollador particular, no una empresa, y no dan ningún nombre.",
+  "howTo@cb0285e0": "En genogram-maker.org, pulsa Describe a family (AI draft en el móvil) e inicia sesión con una cuenta de Google.",
+  "howTo@6b300905": "Describe por escrito la familia, los años de nacimiento y matrimonio y las relaciones para crear un borrador con IA. Es gratis una sola vez.",
+  "howTo@6b3298fa": "Corrige los errores y guarda en PNG, PDF o SVG desde Download. Si solo dibujas a mano, no hace falta iniciar sesión.",
+  "tags@eaa06352": "IA gratis 1 vez",
+  "tags@99c57c92": "Diagrama familiar",
+  "tags@1be4b03d": "Genograma",
+  "tags@c70ebcad": "Sin tarjeta",
+  "source@49be83cf": "Condiciones de uso de Genogram Maker",
+  "source@79f03e03": "Acerca de Genogram Maker",
+  "source@842208b9": "Política de privacidad de Genogram Maker"
+}

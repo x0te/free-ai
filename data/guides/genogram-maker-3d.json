@@ -1,0 +1,34 @@
+{
+  "url": "https://genogram-maker.org/",
+  "end": "login",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        {
+          "click": "button.btn-ai",
+          "text": "'Describe a family'를 누르세요. 직접 그릴 때는 로그인하지 않아도 됩니다."
+        }
+      ],
+      "settle": 2500
+    },
+    {
+      "on": "m",
+      "acts": [
+        {
+          "click": "button.btn-ai",
+          "text": "'AI draft'를 누르세요. 직접 그릴 때는 로그인하지 않아도 됩니다."
+        }
+      ],
+      "settle": 2500
+    },
+    {
+      "acts": [
+        {
+          "mark": "a:has-text(\"Continue with Google\")",
+          "text": "Google 계정으로 로그인하세요. 이메일 코드 로그인에는 무료 AI 1회가 없습니다."
+        }
+      ]
+    }
+  ]
+}

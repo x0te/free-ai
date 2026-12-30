@@ -1,11 +1,16 @@
 [
   {
     "date": "2026-12-30",
-    "summary": "6개 항목 재확인 (바뀐 무료 조건 없음)",
+    "summary": "제보받은 Genogram Maker(AI 초안 1인 1회 무료) 추가, 6개 항목 재확인",
     "items": [
       {
+        "type": "new",
+        "id": "genogram-maker-3d",
+        "text": "Genogram Maker — 글로 가계도(제노그램) 초안, AI는 Google 로그인 시 1인 1회 무료. 직접 그리기는 가입 없이 무료"
+      },
+      {
         "type": "check",
-        "text": "6개 항목 재확인 — WaveSpeed·Bolt·Emergent·Google Vids(25개 행사 1/31까지)·OpenCode·Media.io. Atoms·Base44·EaseMate·Genra(매일 로그인 보너스)·Canva·Moescape·Wan·Z.ai·BandLab·YuE2·YouTube Shorts는 공식 페이지에서 수치를 확인하지 못해 그대로 둠. 제보 확인 대기: 44번"
+        "text": "6개 항목 재확인 — WaveSpeed·Bolt·Emergent·Google Vids(25개 행사 1/31까지)·OpenCode·Media.io. Atoms·Base44·EaseMate·Genra(매일 로그인 보너스)·Canva·Moescape·Wan·Z.ai·BandLab·YuE2·YouTube Shorts는 공식 페이지에서 수치를 확인하지 못해 그대로 둠"
       }
     ]
   },
