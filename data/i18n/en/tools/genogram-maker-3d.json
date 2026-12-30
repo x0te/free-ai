@@ -1,0 +1,22 @@
+{
+  "vendor@7a185f8e": "Genogram Maker (individual developer, name not disclosed)",
+  "headline@00ff3c2a": "AI draft free once per person with Google login → describe a family in text and get a genogram; drawing by hand and saving as PDF, PNG or SVG are free without sign-up",
+  "description@6f7d2290": "A tool that draws genograms (family relationship diagrams) and ecomaps with standard symbols, used in social work, nursing and counseling courses and practice. If you describe a family in text, the AI reads the people and relationships and makes a draft you can edit; the tool handles the layout automatically. It is not an AI that generates new pictures.",
+  "quota@df6c5784": "AI draft (Describe a family) once per person. Drawing by hand, ecomaps, 28 examples, anonymized copies and saving as PNG, PDF or SVG are free without sign-up",
+  "reset@dd389be3": "AI: once per person (no stated limit on drawing by hand)",
+  "watermark@da2e8545": "A small 'Made with Genogram Maker' line appears in the corner by default; it can be turned off for free in the download window",
+  "commercialUse@ecb2d3c6": "Unknown (terms: results belong to the user and may be used in assignments, reports, presentations and publications; commercial use is not mentioned separately)",
+  "signup@5d89ac17": "Google account for the one free AI use; no login needed to draw by hand",
+  "korea@7d6e2ec8": "Unknown (the site opens from Korea)",
+  "notes@c40849a9": "You can also log in with an email code, but the one free use is given only with Google login. It is limited to once per email inbox, browser and network, so on a shared network such as a school or office it may already have been used. It is not given over a VPN or data center connection, and free drafts across the whole site may stop for the day. After that, AI packs start at $9.99 for 10. Input is limited to 4,000 characters. The site warns that the AI can misread people or relationships and tells you to check them yourself. Text given to the AI is sent to the model company through fal.ai, so for real clients or patients it is better to write roles instead of real names. Charts you draw are saved only in your browser. The terms say only that an individual developer, not a company, runs the site; no name is given.",
+  "howTo@cb0285e0": "At genogram-maker.org, click Describe a family (AI draft on a phone) and log in with a Google account.",
+  "howTo@6b300905": "Describe the family members, birth and marriage years, and relationships in text to make an AI draft. It is free only once.",
+  "howTo@6b3298fa": "Fix any mistakes and save as PNG, PDF or SVG from Download. You do not need to log in if you only draw by hand.",
+  "tags@eaa06352": "AI free once",
+  "tags@99c57c92": "family diagram",
+  "tags@1be4b03d": "genogram",
+  "tags@c70ebcad": "no card needed",
+  "source@49be83cf": "Genogram Maker Terms of Use",
+  "source@79f03e03": "About Genogram Maker",
+  "source@842208b9": "Genogram Maker Privacy Policy"
+}

@@ -1683,5 +1683,78 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "id": "genogram-maker-3d",
+    "category": "3d",
+    "platform": "Genogram Maker",
+    "vendor": "Genogram Maker (개인 개발, 이름 미공개)",
+    "access": "wrapper",
+    "url": "https://genogram-maker.org/",
+    "logo": "genogrammaker",
+    "logoDomain": "genogram-maker.org",
+    "models": [
+      "Claude Sonnet 5.5",
+      "Gemini 3.1 Flash-Lite"
+    ],
+    "headline": "AI 초안은 Google 로그인 시 1인 1회 무료 → 글로 가계도(제노그램) 작성, 직접 그리기와 PDF·PNG·SVG 저장은 가입 없이 무료",
+    "description": "사회복지, 간호, 상담 수업과 실무에서 쓰는 가족 관계도(제노그램)와 생태도(에코맵)를 표준 기호로 그리는 도구입니다. 가족 이야기를 글로 적으면 AI가 인물과 관계를 읽어 고칠 수 있는 초안을 만들고, 배치는 도구가 자동으로 맞춥니다. 그림을 새로 생성하는 AI는 아닙니다.",
+    "freeTier": {
+      "quota": "AI 초안(Describe a family)은 1인 1회. 직접 그리기, 생태도, 예시 28개, 익명 사본과 PNG·PDF·SVG 저장은 가입 없이 무료",
+      "reset": "AI는 1인 1회 (직접 그리기는 횟수 제한 안내 없음)",
+      "watermark": "기본으로 구석에 작은 'Made with Genogram Maker' 문구가 들어가며, 저장 창에서 무료로 끌 수 있음",
+      "commercialUse": "불명 (약관: 결과물은 사용자 소유, 과제·보고서·발표·출판에 사용 가능. 상업 이용은 따로 적혀 있지 않음)",
+      "signup": "AI 무료 1회는 Google 계정, 직접 그리기는 로그인 불필요",
+      "korea": "불명 (사이트는 한국에서 열림)",
+      "notes": "이메일 코드로도 로그인할 수 있지만 무료 1회는 Google 로그인에만 준다. 메일함, 브라우저, 네트워크마다 1회라서 학교나 회사처럼 함께 쓰는 네트워크에서는 이미 쓰였을 수 있다. VPN이나 데이터센터 접속에는 주지 않고, 사이트 전체의 무료 초안이 그날 멈출 수도 있다. 이후 AI는 10회 $9.99부터. 입력은 4,000자까지다. AI가 사람이나 관계를 잘못 읽을 수 있어 직접 확인하라고 안내한다. AI에 적은 글은 fal.ai를 거쳐 모델 회사로 전송되므로 실제 내담자나 환자는 실명 대신 역할로 적는 것이 좋다. 그린 도표는 브라우저에만 저장된다. 약관에 회사가 아닌 개인 개발자가 운영한다고만 적혀 있고 이름은 없다."
+    },
+    "flags": {
+      "reset": "once",
+      "watermark": "none",
+      "login": true,
+      "commercial": null
+    },
+    "howTo": [
+      "genogram-maker.org에서 Describe a family(휴대폰은 AI draft)를 누르고 Google 계정으로 로그인합니다.",
+      "가족 구성, 출생·결혼 연도, 관계를 글로 적어 AI 초안을 만듭니다. 무료는 한 번뿐입니다.",
+      "틀린 곳을 고치고 Download에서 PNG, PDF, SVG로 받습니다. 직접 그리기만 할 때는 로그인하지 않아도 됩니다."
+    ],
+    "tags": [
+      "AI 1회무료",
+      "가계도",
+      "제노그램",
+      "카드불필요"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "sources": [
+      {
+        "title": "Genogram Maker (FAQ)",
+        "url": "https://genogram-maker.org/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Genogram Maker 이용약관",
+        "url": "https://genogram-maker.org/terms",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Genogram Maker 소개",
+        "url": "https://genogram-maker.org/about",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Genogram Maker 개인정보처리방침",
+        "url": "https://genogram-maker.org/privacy",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]

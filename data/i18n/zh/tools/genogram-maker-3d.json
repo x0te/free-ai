@@ -1,0 +1,22 @@
+{
+  "vendor@7a185f8e": "Genogram Maker（个人开发，未公开姓名）",
+  "headline@00ff3c2a": "AI 草稿在 Google 登录后每人免费 1 次 → 用文字生成家系图（genogram），手动绘制和保存 PDF、PNG、SVG 无需注册即可免费使用",
+  "description@6f7d2290": "用标准符号绘制家庭关系图（genogram）和生态图（ecomap）的工具，用于社会工作、护理和心理咨询的课程与实务。用文字描述家庭后，AI 会读出人物和关系并生成可修改的草稿，排版由工具自动完成。它不是生成新图片的 AI。",
+  "quota@df6c5784": "AI 草稿（Describe a family）每人 1 次。手动绘制、生态图、28 个示例、匿名副本以及保存 PNG、PDF、SVG 无需注册即可免费使用",
+  "reset@dd389be3": "AI 每人 1 次（手动绘制没有次数限制说明）",
+  "watermark@da2e8545": "默认在角落加入一行小字 'Made with Genogram Maker'，可在下载窗口免费关闭",
+  "commercialUse@ecb2d3c6": "不明（条款：成果归用户所有，可用于作业、报告、演示和出版。未另外提及商业使用）",
+  "signup@5d89ac17": "免费的 1 次 AI 需要 Google 账号，手动绘制无需登录",
+  "korea@7d6e2ec8": "不明（网站在韩国可以打开）",
+  "notes@c40849a9": "也可以用邮箱验证码登录，但免费的 1 次只提供给 Google 登录。每个邮箱、浏览器和网络各限 1 次，因此在学校或公司等共用网络中可能已被用掉。通过 VPN 或数据中心网络访问时不提供，全站的免费草稿也可能在当天暂停。之后 AI 为 10 次 $9.99 起。输入最多 4,000 字符。网站提示 AI 可能读错人物或关系，需要自行核对。输入给 AI 的文字会经 fal.ai 发送给模型公司，因此涉及真实来访者或患者时，最好写角色而不是真实姓名。绘制的图只保存在浏览器中。条款只写明由个人开发者而非公司运营，没有姓名。",
+  "howTo@cb0285e0": "在 genogram-maker.org 点击 Describe a family（手机上为 AI draft），并用 Google 账号登录。",
+  "howTo@6b300905": "用文字写出家庭成员、出生和结婚年份以及关系，生成 AI 草稿。免费仅限一次。",
+  "howTo@6b3298fa": "修改有误的地方，在 Download 中保存为 PNG、PDF 或 SVG。只手动绘制时无需登录。",
+  "tags@eaa06352": "AI 免费 1 次",
+  "tags@99c57c92": "家系图",
+  "tags@1be4b03d": "genogram",
+  "tags@c70ebcad": "无需绑卡",
+  "source@49be83cf": "Genogram Maker 使用条款",
+  "source@79f03e03": "Genogram Maker 介绍",
+  "source@842208b9": "Genogram Maker 隐私政策"
+}
