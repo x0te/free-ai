@@ -1,0 +1,15 @@
+{
+  "url": "https://ai.gearwa.com/guides/installer-and-privacy/",
+  "end": "install",
+  "shots": [
+    {
+      "on": "d",
+      "acts": [
+        {
+          "mark": "@무료 내려받기",
+          "text": "이 페이지에서 설치 파일 확인 값(SHA-256)을 본 뒤 '무료 내려받기'를 누르고, 홈페이지에서 Windows용이나 macOS용을 받으세요. Windows 설치 파일은 아직 서명이 없어 경고 창이 뜹니다."
+        }
+      ]
+    }
+  ]
+}

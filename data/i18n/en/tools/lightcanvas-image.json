@@ -1,0 +1,23 @@
+{
+  "vendor@848d2353": "LightCanvas (operator not disclosed)",
+  "headline@c2820080": "Free without login → generate 896×896 images with Ming-Image 0.2 and save them as PNG with no watermark",
+  "description@ae66fff6": "A web tool that turns a scene described in text into an image. Korean prompts work, and you can choose a style and aspect ratio or make PNGs with a transparent background. It runs open models on its own computers and is not an official service of the companies that made the models. The site shows ads.",
+  "quota@f97dc3b9": "Text to image is free (no stated limit on the number of images). Photo transformation is 3 per day. The API is 10 images per day after email verification or Google login",
+  "reset@83d95342": "No stated limit for text to image; photo transformation and API reset daily (0:00 UTC = 9 a.m. in Korea)",
+  "watermark@d58fa73a": "None",
+  "commercialUse@bc1bcc74": "Yes (terms: if you hold the necessary rights, images may be used for product pages, ads, game assets and so on)",
+  "signup@fc63f70c": "No login needed (email or Google account only for the API)",
+  "korea@9614672b": "Yes",
+  "notes@799a5047": "Free sizes are 896×896 square, 1280×720 landscape and 720×1280 portrait. 1K, 2K and priority processing are paid (US$3.49 for 1,000 points, no auto-renewal). You may have to queue when it is busy. Prompts are limited to 600 characters. Images are deleted after 24 hours for guests and 7 days for free accounts, so download them right away. On 2026-12-31 we made one image without logging in and got a PNG with no watermark in about 9 seconds. The terms and about pages do not name a company or operator. According to the privacy page, visitors' full IP addresses are kept for 14 days, and blocked prompts or images may be kept for review for up to 72 hours.",
+  "howTo@887cf594": "Open lightcanvasai.com/ko/ and describe the scene you want in the image description box.",
+  "howTo@1ded0aa2": "Choose the model (Ming), style and aspect ratio, keep \"무료\" (Free) selected, and click \"무료로 생성\" (Generate for free).",
+  "howTo@b7652004": "When it is done, save it with \"PNG 다운로드\" (Download PNG).",
+  "tags@18d8b9e7": "no login",
+  "tags@8103e666": "no watermark",
+  "tags@6aef4cbd": "transparent background",
+  "tags@d7998a8a": "commercial use",
+  "source@240e49c2": "LightCanvas AI pricing and free limits",
+  "source@08cb88e9": "LightCanvas AI Terms of Use",
+  "source@3af2c134": "About LightCanvas AI",
+  "source@94f34a56": "LightCanvas AI privacy information"
+}

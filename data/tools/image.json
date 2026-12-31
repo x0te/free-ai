@@ -4190,5 +4190,160 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "id": "gearwa-image",
+    "category": "image",
+    "platform": "Gearwa AI (기어와 AI)",
+    "vendor": "커프 스튜디오 (기어와)",
+    "access": "wrapper",
+    "url": "https://ai.gearwa.com/",
+    "logo": "gearwa",
+    "logoDomain": "ai.gearwa.com",
+    "models": [
+      "Z-Image-Turbo",
+      "FLUX.2 klein 4B",
+      "Qwen-Image 2512",
+      "Qwen-Image-Edit 2511"
+    ],
+    "headline": "가입 없이 무제한 → 내 PC에서 이미지 생성·편집 (설치형, NVIDIA는 그래픽 메모리 4GB부터)",
+    "description": "공개된 이미지 모델을 내려받아 내 컴퓨터에서 그림을 만들고 고치는 Windows·맥용 앱입니다. 화면이 한국어이고 한국어 프롬프트를 쓸 수 있습니다. 그래픽카드가 없어도 만들 수 있지만 한 장에 몇 분이 걸립니다. 모델을 만든 회사의 앱은 아닙니다.",
+    "freeTier": {
+      "quota": "내 PC에 받은 모델로 만들면 장수 제한 없음. 모델을 받는 동안 쓰는 무료 체험은 처음 쓰는 PC마다 3번(한 번에 그림 5장)",
+      "reset": "무제한 (내 컴퓨터에서 실행)",
+      "watermark": "불명 (약관: 생성물 파일에 AI로 만들었다는 표시를 넣을 수 있음)",
+      "commercialUse": "가능 (Z-Image-Turbo·FLUX.2 klein 4B·Qwen-Image는 Apache 2.0 모델)",
+      "signup": "로그인 불필요",
+      "korea": "가능",
+      "notes": "PC 메모리 16GB 이상을 권장하고 모델마다 약 9~29GB를 내려받는다. Qwen-Image-Edit 2511은 그래픽 메모리 12GB와 PC 메모리 32GB가 필요하다. 업체가 잰 1344×768 한 장 시간은 GTX 1650 4GB에서 약 1분 46초, RTX 5060에서 9초다. 그래픽카드 없이 Core i5-13500으로는 768×768 한 장에 6분 36초가 걸렸다고 한다. Windows 설치 파일에는 아직 게시자 서명이 없어 설치할 때 파란 경고 창(SmartScreen)이 뜬다. 공식 홈페이지에서만 받고, 안내 페이지의 SHA-256 값과 같은지 확인한 뒤 실행하는 것이 안전하다. 맥 앱은 애플 공증을 받았다고 안내한다. 소스는 공개하지 않는다. 내 PC에서 만들면 프롬프트와 결과물은 PC에만 남지만, 오류·사용 기록 전송은 처음부터 켜져 있고 설치 후 7일 동안 글과 그림을 가린 화면 녹화가 세 번까지 들어간다(설정에서 끌 수 있음). 무료 체험과 공유 컴퓨팅은 서버로 보내며 다른 사용자의 PC가 만들 수도 있다. 사양과 시간은 공식 안내 기준이며 직접 설치해 보지는 않았다."
+    },
+    "flags": {
+      "reset": "unlimited",
+      "watermark": "unknown",
+      "login": false,
+      "commercial": true
+    },
+    "howTo": [
+      "PC에서 ai.gearwa.com을 열어 Windows용이나 macOS용을 내려받습니다.",
+      "Windows에서는 안내 페이지의 SHA-256 값과 비교한 뒤 설치합니다. 서명이 없어 경고 창이 뜹니다.",
+      "그림에서 Z-Image-Turbo를 고르고, 만들 그림을 한국어로 적어 만듭니다."
+    ],
+    "tags": [
+      "로그인불필요",
+      "무제한",
+      "설치형",
+      "프라이버시",
+      "데스크톱전용"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-31",
+    "updated": "2026-12-31",
+    "lastVerified": "2026-12-31",
+    "sources": [
+      {
+        "title": "Gearwa AI 공식 홈페이지",
+        "url": "https://ai.gearwa.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 설치 파일 확인과 개인정보 안내",
+        "url": "https://ai.gearwa.com/guides/installer-and-privacy/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 이용약관",
+        "url": "https://ai.gearwa.com/legal/local-terms.html",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 4GB 그래픽카드 그림 안내",
+        "url": "https://ai.gearwa.com/guides/4gb-ai-image/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 안내 (GitHub)",
+        "url": "https://github.com/gearwa/gearwa-local-ai",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
+  },
+  {
+    "id": "lightcanvas-image",
+    "category": "image",
+    "platform": "LightCanvas AI",
+    "vendor": "LightCanvas (운영 주체 미공개)",
+    "access": "wrapper",
+    "url": "https://lightcanvasai.com/ko/",
+    "logo": "lightcanvas",
+    "logoDomain": "lightcanvasai.com",
+    "models": [
+      "Ming-Image 0.2 Design",
+      "Z-Image Turbo"
+    ],
+    "headline": "로그인 없이 무료 → Ming-Image 0.2로 896×896 이미지 생성, 워터마크 없는 PNG 저장",
+    "description": "글로 적은 장면을 이미지로 만드는 웹 도구입니다. 한국어 프롬프트를 쓸 수 있고, 스타일과 화면 비율을 고르거나 투명 배경 PNG를 만들 수 있습니다. 공개 모델을 자체 컴퓨터에서 돌리는 곳이며 모델을 만든 회사의 공식 서비스는 아닙니다. 화면에 광고가 나옵니다.",
+    "freeTier": {
+      "quota": "글로 이미지 만들기는 무료(장수 제한 안내 없음). 사진 변환은 하루 3장. API는 이메일 인증이나 Google 로그인 후 하루 10장",
+      "reset": "글로 이미지 만들기는 제한 안내 없음, 사진 변환과 API는 매일 (UTC 0시 = 한국 오전 9시)",
+      "watermark": "없음",
+      "commercialUse": "가능 (약관: 필요한 권리가 있으면 상품 소개, 광고, 게임 소재 등에 사용 가능)",
+      "signup": "로그인 불필요 (API만 이메일 또는 Google 계정)",
+      "korea": "가능",
+      "notes": "무료 크기는 정사각형 896×896, 가로 1280×720, 세로 720×1280이다. 1K·2K와 우선 처리는 유료(1,000포인트 US$3.49, 자동 갱신 없음). 이용자가 많으면 대기한다. 프롬프트는 600자까지다. 비회원 이미지는 24시간, 무료 계정은 7일 뒤 지워지므로 바로 내려받는다. 2026-12-31에 로그인하지 않고 한 장을 만들어 약 9초 만에 워터마크 없는 PNG를 받았다. 약관과 소개 페이지에 회사 이름이나 운영자가 적혀 있지 않다. 개인정보 안내에 따르면 방문자의 전체 IP 주소를 14일 동안 보관하고, 차단된 프롬프트나 이미지는 검토용으로 최대 72시간 보관할 수 있다."
+    },
+    "flags": {
+      "reset": "unknown",
+      "watermark": "none",
+      "login": false,
+      "commercial": true
+    },
+    "howTo": [
+      "lightcanvasai.com/ko/를 열고 이미지 설명 칸에 만들 장면을 적습니다.",
+      "모델(Ming), 스타일, 화면 비율을 고르고 무료가 선택된 채 \"무료로 생성\"을 누릅니다.",
+      "완성되면 \"PNG 다운로드\"로 저장합니다."
+    ],
+    "tags": [
+      "로그인불필요",
+      "워터마크없음",
+      "투명배경",
+      "상업이용가능"
+    ],
+    "confidence": "high",
+    "status": "active",
+    "added": "2026-12-31",
+    "updated": "2026-12-31",
+    "lastVerified": "2026-12-31",
+    "sources": [
+      {
+        "title": "LightCanvas AI 요금과 무료 한도",
+        "url": "https://lightcanvasai.com/ko/pricing/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "LightCanvas AI 이용약관",
+        "url": "https://lightcanvasai.com/ko/terms/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "LightCanvas AI 소개",
+        "url": "https://lightcanvasai.com/ko/about/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "LightCanvas AI 개인정보 안내",
+        "url": "https://lightcanvasai.com/ko/privacy/",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]
