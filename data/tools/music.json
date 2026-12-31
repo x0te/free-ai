@@ -2090,5 +2090,86 @@
     "added": "2026-12-23",
     "updated": "2026-12-23",
     "lastVerified": "2026-12-23"
+  },
+  {
+    "id": "gearwa-music",
+    "category": "music",
+    "platform": "Gearwa AI (기어와 AI)",
+    "vendor": "커프 스튜디오 (기어와)",
+    "access": "wrapper",
+    "url": "https://ai.gearwa.com/",
+    "logo": "gearwa",
+    "logoDomain": "ai.gearwa.com",
+    "models": [
+      "ACE-Step 1.5 Turbo",
+      "ACE-Step 1.5 XL Turbo",
+      "MiniMax-Music3"
+    ],
+    "headline": "가입 없이 무제한 → 내 PC에서 가사 있는 노래와 연주곡 (설치형, 최대 4~5분, 그래픽카드 없어도 가능)",
+    "description": "공개된 음악 모델을 내려받아 내 컴퓨터에서 노래와 연주곡을 만드는 Windows·맥용 앱입니다. 분위기와 가사를 적으면 노래가 나오고 한국어 가사도 됩니다. 모델을 만든 회사의 앱은 아닙니다.",
+    "freeTier": {
+      "quota": "내 PC에 받은 모델로 만들면 곡 수 제한 없음. 모델을 받는 동안 쓰는 무료 체험은 처음 쓰는 PC마다 3번(한 번에 음악 3곡)",
+      "reset": "무제한 (내 컴퓨터에서 실행)",
+      "watermark": "불명 (약관: 생성물 파일에 AI로 만들었다는 표시를 넣을 수 있음)",
+      "commercialUse": "가능 (ACE-Step 1.5는 MIT 모델. MiniMax-Music3도 허용하지만 연 매출 2,000만 달러를 넘으면 허가 필요)",
+      "signup": "로그인 불필요",
+      "korea": "가능",
+      "notes": "ACE-Step 1.5 Turbo 빠른 판은 3.4GB를 받고 10초~4분, MiniMax-Music3는 12GB를 받고 NVIDIA 6GB 이상에서 10초~5분까지 만든다. 업체가 잰 30초 곡 시간은 GTX 1650 4GB에서 21초, 그래픽카드 없는 인텔 내장 그래픽 PC에서 2분 11초다. ACE-Step은 한국어 가사 발음이 뭉개진 곳이 있었다고 한다. Windows 설치 파일에는 아직 게시자 서명이 없어 설치할 때 파란 경고 창(SmartScreen)이 뜬다. 공식 홈페이지에서만 받고, 안내 페이지의 SHA-256 값과 같은지 확인한 뒤 실행하는 것이 안전하다. 맥 앱은 애플 공증을 받았다고 안내한다. 소스는 공개하지 않는다. 내 PC에서 만들면 프롬프트와 결과물은 PC에만 남지만, 오류·사용 기록 전송은 처음부터 켜져 있고 설치 후 7일 동안 글과 그림을 가린 화면 녹화가 세 번까지 들어간다(설정에서 끌 수 있음). 무료 체험과 공유 컴퓨팅은 서버로 보내며 다른 사용자의 PC가 만들 수도 있다. 사양과 시간은 공식 안내 기준이며 직접 설치해 보지는 않았다."
+    },
+    "flags": {
+      "reset": "unlimited",
+      "watermark": "unknown",
+      "login": false,
+      "commercial": true
+    },
+    "howTo": [
+      "PC에서 ai.gearwa.com을 열어 Windows용이나 macOS용을 내려받습니다.",
+      "Windows에서는 안내 페이지의 SHA-256 값과 비교한 뒤 설치합니다. 서명이 없어 경고 창이 뜹니다.",
+      "음악에서 ACE-Step 1.5 Turbo(빠른 판)를 고르고, 분위기와 가사를 적어 만듭니다. 가사를 비우면 연주곡이 나옵니다."
+    ],
+    "tags": [
+      "로그인불필요",
+      "무제한",
+      "설치형",
+      "프라이버시",
+      "데스크톱전용"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-31",
+    "updated": "2026-12-31",
+    "lastVerified": "2026-12-31",
+    "sources": [
+      {
+        "title": "Gearwa AI 공식 홈페이지",
+        "url": "https://ai.gearwa.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 설치 파일 확인과 개인정보 안내",
+        "url": "https://ai.gearwa.com/guides/installer-and-privacy/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 이용약관",
+        "url": "https://ai.gearwa.com/legal/local-terms.html",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 노래 만들기 안내",
+        "url": "https://ai.gearwa.com/guides/free-ai-song/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 안내 (GitHub)",
+        "url": "https://github.com/gearwa/gearwa-local-ai",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]

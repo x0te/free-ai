@@ -14,5 +14,7 @@
   {"number": 40, "service": "Garden Shed Planner", "verdict": "added", "promotional": true, "date": "2026-12-28", "through": "2026-12-28T12:48:10Z", "reason": "AI 설정은 Google 로그인 시 1인 1회 무료(제보의 가입 없이 AI 무료는 사실과 다름). 직접 설계는 가입 없이 무료"},
   {"number": 41, "service": "Food Nutrition Label Maker", "verdict": "added", "promotional": true, "date": "2026-12-28", "through": "2026-12-28T12:54:59Z", "reason": "AI 레시피 읽기는 Google 로그인에만 1인 1회 무료(제보의 이메일 코드 로그인은 무료 횟수 없음). 직접 입력은 가입 없이 무료"},
   {"number": 42, "service": "Landscape Planner Software", "verdict": "added", "promotional": true, "date": "2026-12-28", "through": "2026-12-28T13:01:17Z", "reason": "AI 배치는 Google 로그인 시 1인 1회 무료. 직접 그리기와 저장은 가입 없이 무료"},
-  {"number": 44, "service": "Genogram Maker", "verdict": "added", "promotional": true, "date": "2026-12-30", "through": "2026-12-28T20:48:06Z", "reason": "AI 초안은 Google 로그인 시 1인 1회 무료, 직접 그리기와 저장은 가입 없이 무료. 저장 파일에 작은 문구가 기본으로 들어가고 끌 수 있다고 적음"}
+  {"number": 44, "service": "Genogram Maker", "verdict": "added", "promotional": true, "date": "2026-12-30", "through": "2026-12-28T20:48:06Z", "reason": "AI 초안은 Google 로그인 시 1인 1회 무료, 직접 그리기와 저장은 가입 없이 무료. 저장 파일에 작은 문구가 기본으로 들어가고 끌 수 있다고 적음"},
+  {"number": 46, "service": "Gearwa AI", "verdict": "added", "promotional": true, "date": "2026-12-31", "through": "2026-12-30T23:35:46Z", "reason": "내 PC에서 돌리는 앱이라 가입 없이 무제한 무료. Windows 설치 파일에 서명이 없고 소스 비공개라고 적음. 직접 설치해 보지는 않음"},
+  {"number": 47, "service": "LightCanvas AI", "verdict": "added", "promotional": true, "date": "2026-12-31", "through": "2026-12-31T04:18:41Z", "reason": "로그인 없이 무료 생성과 워터마크 없는 PNG 저장을 직접 확인. 운영 주체가 없다고 적음"}
 ]

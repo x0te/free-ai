@@ -1,4 +1,8 @@
 {
-  "summary@3a7d13d3": "11件を再確認(無料条件の変更なし)",
+  "summary@d3ecfd58": "情報提供のあった Gearwa AI（自分の PC で無制限）と LightCanvas AI（ログイン不要で無料）を追加、11 項目を再確認",
+  "item@6ba1c1a7": "LightCanvas AI — ログイン不要・無料で画像生成、透かしなしの PNG で保存。写真変換は 1 日 3 枚",
+  "item@df701714": "Gearwa AI 動画 — 自分の PC のグラフィックボードで登録なし・無制限。Windows のインストーラーはまだ署名なし",
+  "item@42fccf25": "Gearwa AI 画像 — 自分の PC で登録なし・無制限、VRAM 4GB から",
+  "item@eb73b1e8": "Gearwa AI 音楽 — 自分の PC で登録なしに歌とインスト曲を無制限、グラフィックボードなしでも可",
   "item@b9721d60": "11件を再確認 — ElevenLabs(音声・音楽・効果音)・EaseMate・Genra・Google Vids(25本キャンペーンは1/31まで)・Media.io・OpenCode・LTX Studio(動画・画像、無料は登録時に1回800クレジットのまま)・Base44。Atoms・Wan・Z.ai・Canva・Moescape・BandLab・YuE2・YouTube Shortsは公式ページで数値を確認できず、そのままにしました"
 }

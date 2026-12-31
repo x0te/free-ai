@@ -1778,5 +1778,7 @@
   "gardenshedplanner": { "ko": [], "en": ["gardenshedplanner.org"] },
   "foodnutritionlabelmaker": { "ko": [], "en": ["foodnutritionlabelmaker.org"] },
   "landscapeplannersoftware": { "ko": [], "en": ["landscapeplannersoftware.com"] },
-  "genogrammaker": { "ko": [], "en": ["genogram-maker.org"] }
+  "genogrammaker": { "ko": [], "en": ["genogram-maker.org"] },
+  "gearwa": { "ko": ["기어와 AI"], "en": ["ai.gearwa.com"] },
+  "lightcanvas": { "ko": [], "en": ["lightcanvasai.com"] }
 }

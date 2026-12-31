@@ -1,0 +1,20 @@
+{
+  "url": "https://lightcanvasai.com/ko/",
+  "end": "done",
+  "shots": [
+    {
+      "acts": [
+        {
+          "fill": "#generator textarea",
+          "value": "귤을 머리에 얹은 아기 고양이, 에나멜 배지",
+          "clear": true,
+          "text": "만들 이미지를 글로 적으세요."
+        },
+        {
+          "mark": "#generate",
+          "text": "'무료로 생성'을 누르세요. 로그인하지 않아도 됩니다."
+        }
+      ]
+    }
+  ]
+}

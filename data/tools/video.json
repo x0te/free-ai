@@ -3359,5 +3359,88 @@
         "date": "2026-12"
       }
     ]
+  },
+  {
+    "id": "gearwa-video",
+    "category": "video",
+    "platform": "Gearwa AI (기어와 AI)",
+    "vendor": "커프 스튜디오 (기어와)",
+    "access": "wrapper",
+    "url": "https://ai.gearwa.com/",
+    "logo": "gearwa",
+    "logoDomain": "ai.gearwa.com",
+    "models": [
+      "Wan 2.2",
+      "Wan 2.1",
+      "LTX-2.5",
+      "LTX-2.3",
+      "MiniMax H3"
+    ],
+    "headline": "가입 없이 무제한 → 내 PC 그래픽카드로 2~10초 영상 (설치형, NVIDIA는 그래픽 메모리 6GB부터)",
+    "description": "공개된 AI 모델을 내려받아 내 컴퓨터에서 영상을 만드는 Windows·맥용 앱입니다. 화면이 한국어이고 한국어 프롬프트를 쓸 수 있습니다. 모델을 만든 회사의 앱은 아니며 여러 회사의 공개 모델을 골라 씁니다. 그림과 음악도 같은 앱에서 만듭니다.",
+    "freeTier": {
+      "quota": "내 PC에 받은 모델로 만들면 횟수 제한 없음. 모델을 받는 동안 쓰는 무료 체험은 처음 쓰는 PC마다 3번(한 번에 영상 1편, 그림 5장, 음악 3곡 중 하나)",
+      "reset": "무제한 (내 컴퓨터에서 실행)",
+      "watermark": "불명 (약관: 생성물 파일에 AI로 만들었다는 표시를 넣을 수 있음)",
+      "commercialUse": "모델마다 다름 (Wan 2.2·2.1은 가능, LTX-2.5·2.3은 연 매출 1,000만 달러 미만이면 가능, MiniMax H3는 허가 내용에 따름)",
+      "signup": "로그인 불필요",
+      "korea": "가능 (MiniMax H3는 한국에서 쓰려면 MiniMax의 허가 필요)",
+      "notes": "NVIDIA(드라이버 580 이상), AMD RX 5000 이후, 인텔 Arc, 애플 칩 맥(메모리 16GB 이상)에서 된다. PC 메모리는 16GB 이상, LTX와 MiniMax H3, Wan 14B는 32GB가 필요하다. 생성 도구 2.4GB(AMD는 5.3GB)와 모델 약 9~40GB를 내려받는다. 업체가 잰 5초 영상 시간은 RTX 5060에서 Wan 2.2 5B 480p가 3분 30초, RTX 5090에서 소리 있는 LTX-2.5 720p가 37초다. MiniMax H3는 앱이 추천하는 모델이지만 라이선스가 한국·미국·영국·EU를 제외하므로 허가가 없으면 Wan이나 LTX를 고른다. 공유 컴퓨팅은 유료 크레딧(100크레딧 3,000원부터)이고 로컬 생성에는 필요 없다. Windows 설치 파일에는 아직 게시자 서명이 없어 설치할 때 파란 경고 창(SmartScreen)이 뜬다. 공식 홈페이지에서만 받고, 안내 페이지의 SHA-256 값과 같은지 확인한 뒤 실행하는 것이 안전하다. 맥 앱은 애플 공증을 받았다고 안내한다. 소스는 공개하지 않는다. 내 PC에서 만들면 프롬프트와 결과물은 PC에만 남지만, 오류·사용 기록 전송은 처음부터 켜져 있고 설치 후 7일 동안 글과 그림을 가린 화면 녹화가 세 번까지 들어간다(설정에서 끌 수 있음). 무료 체험과 공유 컴퓨팅은 서버로 보내며 다른 사용자의 PC가 만들 수도 있다. 사양과 시간은 공식 안내 기준이며 직접 설치해 보지는 않았다."
+    },
+    "flags": {
+      "reset": "unlimited",
+      "watermark": "unknown",
+      "login": false,
+      "commercial": null
+    },
+    "howTo": [
+      "PC에서 ai.gearwa.com을 열어 Windows용이나 macOS용을 내려받습니다.",
+      "Windows에서는 안내 페이지의 SHA-256 값과 비교한 뒤 설치합니다. 서명이 없어 경고 창이 뜹니다.",
+      "영상에서 Wan 2.2처럼 내 그래픽카드에 맞는 모델을 고르고, 한국어로 장면을 적어 만듭니다."
+    ],
+    "tags": [
+      "로그인불필요",
+      "무제한",
+      "설치형",
+      "프라이버시",
+      "데스크톱전용"
+    ],
+    "confidence": "medium",
+    "status": "active",
+    "added": "2026-12-31",
+    "updated": "2026-12-31",
+    "lastVerified": "2026-12-31",
+    "sources": [
+      {
+        "title": "Gearwa AI 공식 홈페이지",
+        "url": "https://ai.gearwa.com/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 설치 파일 확인과 개인정보 안내",
+        "url": "https://ai.gearwa.com/guides/installer-and-privacy/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 이용약관",
+        "url": "https://ai.gearwa.com/legal/local-terms.html",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 영상 모델 라이선스 비교",
+        "url": "https://ai.gearwa.com/guides/ai-video-model-license/",
+        "type": "official",
+        "date": "2026-12"
+      },
+      {
+        "title": "Gearwa AI 그래픽카드별 영상 속도",
+        "url": "https://ai.gearwa.com/guides/ai-video-gpu-speed/",
+        "type": "official",
+        "date": "2026-12"
+      }
+    ]
   }
 ]

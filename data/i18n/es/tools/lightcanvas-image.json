@@ -1,0 +1,23 @@
+{
+  "vendor@848d2353": "LightCanvas (operador no revelado)",
+  "headline@c2820080": "Gratis sin iniciar sesión → imágenes de 896×896 con Ming-Image 0.2, guardadas en PNG sin marca de agua",
+  "description@ae66fff6": "Herramienta web que convierte en imagen una escena descrita por escrito. Admite prompts en coreano y permite elegir estilo y proporción o crear PNG con fondo transparente. Ejecuta modelos abiertos en sus propios ordenadores y no es un servicio oficial de las empresas que los crearon. Muestra anuncios.",
+  "quota@f97dc3b9": "Texto a imagen gratis (no se indica límite de imágenes). Transformación de fotos: 3 al día. API: 10 imágenes al día tras verificar el correo o iniciar sesión con Google",
+  "reset@83d95342": "Sin límite indicado para texto a imagen; la transformación de fotos y la API se renuevan cada día (0:00 UTC = 9:00 en Corea)",
+  "watermark@d58fa73a": "No",
+  "commercialUse@bc1bcc74": "Sí (condiciones: si tienes los derechos necesarios, se puede usar en fichas de producto, anuncios, recursos de juegos, etc.)",
+  "signup@fc63f70c": "Sin iniciar sesión (correo o cuenta de Google solo para la API)",
+  "korea@9614672b": "Sí",
+  "notes@799a5047": "Los tamaños gratuitos son 896×896 cuadrado, 1280×720 horizontal y 720×1280 vertical. 1K, 2K y el procesamiento prioritario son de pago (1.000 puntos por 3,49 USD, sin renovación automática). Puede haber cola si hay muchos usuarios. Los prompts admiten hasta 600 caracteres. Las imágenes se borran a las 24 horas para visitantes y a los 7 días para cuentas gratuitas, así que descárgalas enseguida. El 2026-12-31 creamos una imagen sin iniciar sesión y obtuvimos en unos 9 segundos un PNG sin marca de agua. Las condiciones y la página de presentación no mencionan empresa ni operador. Según la página de privacidad, se guarda la dirección IP completa de los visitantes durante 14 días, y los prompts o imágenes bloqueados pueden conservarse hasta 72 horas para su revisión.",
+  "howTo@887cf594": "Abre lightcanvasai.com/ko/ y describe la escena que quieres en el campo de descripción.",
+  "howTo@1ded0aa2": "Elige el modelo (Ming), el estilo y la proporción, deja seleccionado «무료» (Gratis) y pulsa «무료로 생성» (Generar gratis).",
+  "howTo@b7652004": "Cuando termine, guárdala con «PNG 다운로드» (Descargar PNG).",
+  "tags@18d8b9e7": "Sin iniciar sesión",
+  "tags@8103e666": "Sin marca de agua",
+  "tags@6aef4cbd": "Fondo transparente",
+  "tags@d7998a8a": "Uso comercial permitido",
+  "source@240e49c2": "LightCanvas AI: precios y límites gratuitos",
+  "source@08cb88e9": "Condiciones de uso de LightCanvas AI",
+  "source@3af2c134": "Acerca de LightCanvas AI",
+  "source@94f34a56": "LightCanvas AI: información de privacidad"
+}

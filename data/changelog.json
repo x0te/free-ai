@@ -1,8 +1,28 @@
 [
   {
     "date": "2026-12-31",
-    "summary": "11개 항목 재확인 (바뀐 무료 조건 없음)",
+    "summary": "제보받은 Gearwa AI(내 PC에서 무제한)와 LightCanvas AI(로그인 없이 무료) 추가, 11개 항목 재확인",
     "items": [
+      {
+        "type": "new",
+        "id": "lightcanvas-image",
+        "text": "LightCanvas AI — 로그인 없이 무료로 이미지 생성, 워터마크 없는 PNG 저장. 사진 변환은 하루 3장"
+      },
+      {
+        "type": "new",
+        "id": "gearwa-video",
+        "text": "Gearwa AI 영상 — 내 PC 그래픽카드로 가입 없이 무제한. Windows 설치 파일은 아직 서명이 없음"
+      },
+      {
+        "type": "new",
+        "id": "gearwa-image",
+        "text": "Gearwa AI 이미지 — 내 PC에서 가입 없이 무제한, 그래픽 메모리 4GB부터"
+      },
+      {
+        "type": "new",
+        "id": "gearwa-music",
+        "text": "Gearwa AI 음악 — 내 PC에서 가입 없이 노래와 연주곡 무제한, 그래픽카드 없어도 가능"
+      },
       {
         "type": "check",
         "text": "11개 항목 재확인 — ElevenLabs(음성·음악·효과음)·EaseMate·Genra·Google Vids(25개 행사 1/31까지)·Media.io·OpenCode·LTX Studio(영상·이미지, 무료는 가입 시 800크레딧 1회 그대로)·Base44. Atoms·Wan·Z.ai·Canva·Moescape·BandLab·YuE2·YouTube Shorts는 공식 페이지에서 수치를 확인하지 못해 그대로 둠"

@@ -1,0 +1,23 @@
+{
+  "vendor@848d2353": "LightCanvas (exploitant non divulgué)",
+  "headline@c2820080": "Gratuit sans connexion → images 896×896 avec Ming-Image 0.2, enregistrées en PNG sans filigrane",
+  "description@ae66fff6": "Outil web qui transforme en image une scène décrite par écrit. Les prompts en coréen fonctionnent ; vous pouvez choisir un style et un format ou créer des PNG à fond transparent. Le site fait tourner des modèles ouverts sur ses propres ordinateurs et n'est pas un service officiel des sociétés qui les ont créés. Des publicités s'affichent.",
+  "quota@f97dc3b9": "Texte vers image gratuit (aucune limite d'images indiquée). Transformation de photo : 3 par jour. API : 10 images par jour après vérification de l'e-mail ou connexion Google",
+  "reset@83d95342": "Aucune limite indiquée pour le texte vers image ; transformation de photo et API réinitialisées chaque jour (0 h UTC = 9 h en Corée)",
+  "watermark@d58fa73a": "Aucun",
+  "commercialUse@bc1bcc74": "Oui (conditions : si vous disposez des droits nécessaires, utilisable pour des fiches produit, des publicités, des éléments de jeu, etc.)",
+  "signup@fc63f70c": "Sans connexion (e-mail ou compte Google uniquement pour l'API)",
+  "korea@9614672b": "Oui",
+  "notes@799a5047": "Tailles gratuites : carré 896×896, paysage 1280×720, portrait 720×1280. Le 1K, le 2K et le traitement prioritaire sont payants (1 000 points à 3,49 $US, sans renouvellement automatique). Attente possible en cas d'affluence. Prompts limités à 600 caractères. Les images sont supprimées après 24 heures pour les visiteurs et 7 jours pour les comptes gratuits : téléchargez-les tout de suite. Le 2026-12-31, nous avons créé une image sans nous connecter et obtenu en environ 9 secondes un PNG sans filigrane. Les conditions et la page de présentation ne mentionnent ni société ni exploitant. Selon la page de confidentialité, l'adresse IP complète des visiteurs est conservée 14 jours, et les prompts ou images bloqués peuvent être conservés jusqu'à 72 heures pour vérification.",
+  "howTo@887cf594": "Ouvrez lightcanvasai.com/ko/ et décrivez la scène voulue dans le champ de description.",
+  "howTo@1ded0aa2": "Choisissez le modèle (Ming), le style et le format, laissez « 무료 » (Gratuit) sélectionné, puis cliquez sur « 무료로 생성 » (Générer gratuitement).",
+  "howTo@b7652004": "Une fois l'image prête, enregistrez-la avec « PNG 다운로드 » (Télécharger le PNG).",
+  "tags@18d8b9e7": "sans connexion",
+  "tags@8103e666": "sans filigrane",
+  "tags@6aef4cbd": "fond transparent",
+  "tags@d7998a8a": "usage commercial autorisé",
+  "source@240e49c2": "LightCanvas AI : tarifs et limites gratuites",
+  "source@08cb88e9": "Conditions d'utilisation de LightCanvas AI",
+  "source@3af2c134": "Présentation de LightCanvas AI",
+  "source@94f34a56": "LightCanvas AI : informations de confidentialité"
+}
