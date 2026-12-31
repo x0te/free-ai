@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-31",
+    "summary": "11개 항목 재확인 (바뀐 무료 조건 없음)",
+    "items": [
+      {
+        "type": "check",
+        "text": "11개 항목 재확인 — ElevenLabs(음성·음악·효과음)·EaseMate·Genra·Google Vids(25개 행사 1/31까지)·Media.io·OpenCode·LTX Studio(영상·이미지, 무료는 가입 시 800크레딧 1회 그대로)·Base44. Atoms·Wan·Z.ai·Canva·Moescape·BandLab·YuE2·YouTube Shorts는 공식 페이지에서 수치를 확인하지 못해 그대로 둠"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "summary": "제보받은 Genogram Maker(AI 초안 1인 1회 무료) 추가, 6개 항목 재확인",
     "items": [
