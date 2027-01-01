@@ -1,5 +1,15 @@
 [
   {
+    "date": "2027-01-01",
+    "summary": "새 무료 서비스는 확인되지 않았고, Google Vids 25개 이벤트(1월 31일까지) 등 9개 항목 재확인",
+    "items": [
+      {
+        "type": "check",
+        "text": "9개 항목 재확인 — Kilo Code·Proton Lumo·Manus·Neural4D·Google Vids·Media.io·OpenCode·Canva(이미지·3D)"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "summary": "제보받은 Gearwa AI(내 PC에서 무제한)와 LightCanvas AI(로그인 없이 무료) 추가, 11개 항목 재확인",
     "items": [
