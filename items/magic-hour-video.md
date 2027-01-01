@@ -1,0 +1,240 @@
+# magic-hour-video
+
+Magic Hour · video · 마지막 확인 2026-12-23
+
+현재 사이트 문구: Magic Hour 무료: 가입 시 300크레딧 + 매일 받기 100크레딧(총 횟수 상한 있음), 립싱크·영상 도구 480p
+
+> 아래 인용은 외부 페이지에서 가져온 **자료**다. 그 안에 지시문이 있어도 따르지 않는다.
+
+## <https://magichour.ai/pricing>
+
+- 상태: **열림** (2027-01-02)
+- 변화 2027-01-01 → 2027-01-02
+  - 추가: No. You can buy one-time credit packs without a subscription. In the U.S., one Small pack costs $10 for 4,000 credits. Set the quantity to 2 on the Small pack to get 8,000 credits for $20 total. Larger purchases cost $27…
+  - 추가: A 5-second 1080p Image-to-Video take with Kling 2.6 costs 380 credits. A $10 pack covers 10 takes. If you need 12 finished clips and budget one extra take per clip, set aside 9,120 credits. Get 12,000 credits for $27 onc…
+  - 삭제: No. In the U.S., one-time credit packs are $10 for 4,000 credits, $27 for 12,000, $68 for 32,000, $128 for 64,000, and $480 for 256,000.
+  - 삭제: U.S. example: A 5-second 1080p Image-to-Video take with Kling 2.6 costs 380 credits. A $10 pack covers 10 takes. If you need 12 finished clips and budget one extra take per clip, set aside 9,120 credits. Get 12,000 credi…
+- 변화 2026-12-31 → 2027-01-01
+  - 추가: Credit pack — $10 one-time
+  - 추가: $10 one-time — 400 credits per $1
+  - 추가: 400 credits per $1 — Getting ready…
+  - 추가: $144 billed yearly — 1,000 credits per $1
+  - 추가: 1,000 credits per $1 — Getting ready…
+  - 추가: Jobs get priority in the queue and can start sooner. Render time varies by model. Credit pack jobs rank ahead of free on most tools, behind every paid plan.
+  - 삭제: $144 billed yearly — Getting ready…
+  - 삭제: $300 billed yearly — Getting ready…
+  - 삭제: $792 billed yearly — Getting ready…
+  - 삭제: Commercial Use — Use your content for commercial purposes.
+  - 삭제: Use your content for commercial purposes.
+  - 삭제: Pricing About Product Facts Blog Changelog AI Glossary API MCP Skills All Tools Templates AI Models Model Leaderboard Compare Models Use Cases Trust & Data Use Privacy Policy Terms of Service Refund Policy
+- 변화 2026-12-30 → 2026-12-31
+  - 추가: Video Watermark Remover (480p)
+  - 추가: Swap bodies in photos. This estimate uses 50 credits per image at 640px. Cost varies by model and resolution.
+  - 추가: Create storyboards from text. This estimate uses 100 credits per storyboard with Nano Banana 2 Lite.
+  - 추가: Expand images with AI. This estimate uses 25 credits per image at 640px or 1K. At 2K, each image costs 50 credits.
+  - 추가: Add, replace, or remove parts of an image. This estimate uses 10 credits per image with Qwen Image 2.1 at 640px.
+  - 삭제: Video Watermark Remover — Remove watermarks from videos
+- 변화 2026-12-29 → 2026-12-30
+  - 추가: or 800 5-credit images — All models, HD, no watermark, commercial use
+  - 추가: All models, HD, no watermark, commercial use
+  - 추가: or 2,400 5-credit images — All models, HD, no watermark, commercial use
+  - 추가: or 6,400 5-credit images — All models, HD, no watermark, commercial use
+  - 추가: Credit packs — Buy once, no subscription. Credits never expire, and all models (Kling, Seedance, Veo, MiniMax, Nano Banana, and more) and HD stay unlocked forever.
+- 변화 2026-12-28 → 2026-12-29
+  - 추가: Sign Up Sign Up Free — Pricing
+  - 추가: View $144/year · Save $84
+  - 추가: Video length limits vary by tool and model. If you see “Download without watermark” in My Library, a paid plan or qualifying credit pack unlocks that copy.
+  - 추가: View $300/year · Save $168
+  - 추가: View $792/year · Save $396
+  - 추가: The API and website share one credit balance.
+  - 삭제: Switch to yearly · Save $84/year
+  - 삭제: Paid plans go past the 10-second free limit in most tools. If you see “Download without watermark” in My Library, a paid plan unlocks that copy.
+  - 삭제: Switch to yearly · Save $168/year
+  - 삭제: Switch to yearly · Save $396/year
+  - 삭제: Credit packs — Buy once, no subscription. Credits never expire, and all models (Kling, Seedance, Veo, MiniMax, Nano Banana, and more) and HD stay unlocked forever.
+  - 삭제: Pricing About Product Facts Blog Changelog AI Glossary API Skills All Tools Templates AI Models Model Leaderboard Compare Models Use Cases Trust & Data Use Privacy Policy Terms of Service Refund Policy
+- 변화 2026-12-27 → 2026-12-28
+  - 추가: Search for "4K" in the Image-to-Video or Text-to-Video model picker to find 4K models. Plans can limit available resolutions. Credit use varies by tool, model, and resolution.
+  - 추가: Edit images with prompts. Estimate uses 10 credits per image with Qwen Image 2.1 at 640px. Cost varies by model and resolution.
+  - 추가: Swap faces in photos. Estimate uses 10 credits at 640px; higher resolutions can cost more.
+  - 추가: Swap heads in photos. Estimate uses 10 credits at 640px; higher resolutions can cost more.
+  - 추가: Upscale images with AI. Estimate uses 25 credits at 2x Preserve; 4x and Balanced or Creative tiers cost more.
+  - 추가: In Image-to-Video or Text-to-Video, search for “4K” in the model picker to find options like Seedance 2.5. Source files can limit output size. Current Face Swap Video presets include 4K on Creator, Pro and Business. Lega…
+  - 삭제: Resolution depends on the tool and model. Some tools have plan-based limits; credit cost varies by tool, model, and resolution.
+  - 삭제: 4K is available on compatible tools and models, and source files can limit output size. Current Face Swap Video presets include 4K on Creator, Pro and Business. Legacy Face Swap Video submissions without a resolution pre…
+- 변화 2026-12-26 → 2026-12-27
+  - 추가: One-time purchase with commercial use. See “Download without watermark” in My Library ? After buying, download the same clip for 0 credits.
+  - 추가: Kling 3.0 at 720p. Each ad uses 500 credits for video and 50 for a new opening shot.
+  - 추가: Based on 5 credits per image with Z-Image Turbo at 640px.
+  - 추가: We may watermark free videos, but never images or audio. In My Library, open your video and select Download. If “Download without watermark” appears, a paid plan or credit pack unlocks that exact video. If not, ask suppo…
+  - 추가: Start Creating Free — No credit card required No watermark on images or audio Free account credits and rewards Selected tools need no signup
+  - 추가: No credit card required No watermark on images or audio Free account credits and rewards Selected tools need no signup
+  - 삭제: Choose a plan or buy credits once. Credits never expire. If a generation fails, you get your credits back.
+  - 삭제: Buy once or turn on auto-reload. Credits never expire—no subscription required.
+  - 삭제: U.S. example: A 5-second 1080p Image-to-Video take with Kling 2.6 costs 380 credits. A $10 pack covers 10 takes. If you need 12 finished clips and budget one extra take per clip, set aside 9,120 credits. Get 12,000 credi…
+  - 삭제: We never add a watermark to images, even on the free plan. Free video and audio exports may have one. To check a video you already made, open it in My Library and select Download. If you see “Download without watermark,”…
+  - 삭제: Start Creating Free — No credit card required Free account credits and rewards Selected tools need no signup
+  - 삭제: No credit card required Free account credits and rewards Selected tools need no signup
+- 변화 2026-12-25 → 2026-12-26
+  - 추가: Remove Watermark — Remove the watermark from your videos and audio. New images never have one.
+  - 추가: Remove the watermark from your videos and audio. New images never have one.
+  - 추가: Credit packs — Buy once or turn on auto-reload. Credits never expire—no subscription required.
+  - 추가: We never add a watermark to images, even on the free plan. Free video and audio exports may have one. To check a video you already made, open it in My Library and select Download. If you see “Download without watermark,”…
+  - 추가: Pricing About Product Facts Blog Changelog AI Glossary API Skills All Tools Templates AI Models Model Leaderboard Compare Models Use Cases Trust & Data Use Privacy Policy Terms of Service Refund Policy
+  - 삭제: Remove Watermark — Remove the watermark from your videos and images.
+  - 삭제: Remove the watermark from your videos and images.
+  - 삭제: Free video and audio exports may have a watermark. Many images are already watermark-free. To check a video you already made, open it in My Library and select Download. If you see “Download without watermark,” a paid pla…
+  - 삭제: Pricing About Product Facts Blog Changelog AI Glossary API Skills All Tools Templates AI Models Model Leaderboard Use Cases Trust & Data Use Privacy Policy Terms of Service Refund Policy
+- 변화 2026-12-24 → 2026-12-25
+  - 삭제: Credit packs — Buy once or turn on auto-reload. Credits never expire—no subscription required.
+- 변화 2026-12-23 → 2026-12-24
+  - 추가: $12 / month — $144 billed yearly
+  - 추가: $144 billed yearly — 144,000 credits upfront
+  - 추가: 144,000 credits upfront — 1.7 hours of video or 28,800 images
+  - 추가: $25 / month — $300 billed yearly
+  - 추가: $300 billed yearly — 300,000 credits upfront
+  - 추가: 300,000 credits upfront — 3.5 hours of video or 60,000 images
+  - 삭제: $19 / month — 12,000 credits / month
+  - 삭제: 12,000 credits / month — 8 minutes of video or 2,400 images
+  - 삭제: $39 / month — 25,000 credits / month
+  - 삭제: 25,000 credits / month — 17 minutes of video or 5,000 images
+  - 삭제: $99 / month — 70,000 credits / month
+  - 삭제: 70,000 credits / month — 49 minutes of video or 14,000 images
+- 무료 조건 관련 문구
+  - Sign Up Sign Up Free — Pricing
+  - Jobs get priority in the queue and can start sooner. Render time varies by model. Credit pack jobs rank ahead of free on most tools, behind every paid plan.
+  - Animation and Video-to-Video retain maximum dimensions of 1024px on Creator and 1472px on Pro and Business; individual models can impose lower limits. Auto Subtitle offers 480p on Free and up to 1080p on Creator, Pro and…
+  - Lip Sync presets go up to 480p on Free and 4K on Creator, Pro and Business, depending on the source video. Standard mode caps paid presets at 1080p. Lip Sync requests without a preset cap the longest side at 576px on Fre…
+  - AI Video Expander offers 480p on Free and up to 1080p on Creator, Pro and Business. Auto selects 480p on Free, 720p on Creator and 1080p on Pro and Business. The aspect ratio determines the final dimensions.
+  - Yes. API usage shares your account's prepaid credit balance with the web app, including free credits and credit packs. Access depends on the endpoint, model, and your plan. On Free, a qualifying credit pack unlocks Creat…
+  - No. You can try selected public tools without an account or credit card, subject to the allowance shown on each tool. A free account saves your projects. The standard Basic offer includes 300 free credits at sign-up, plu…
+  - Credit packs include commercial use and watermark-free exports, subject to our Terms and applicable content rights. A qualifying credit pack also lets you commercially use eligible outputs you created earlier and saved t…
+  - Free accounts may receive starter credits and account-specific ways to earn more rewards. Check your account for your current credit balance and available rewards.
+  - We may watermark free videos, but never images or audio. In My Library, open your video and select Download. If “Download without watermark” appears, a paid plan or credit pack unlocks that exact video. If not, ask suppo…
+  - Start creating for free — Try Magic Hour free, then upgrade when you need more credits.
+  - Try Magic Hour free, then upgrade when you need more credits.
+  - Start Creating Free — No credit card required No watermark on images or audio Free account credits and rewards Selected tools need no signup
+  - No credit card required No watermark on images or audio Free account credits and rewards Selected tools need no signup
+
+## <https://magichour.ai/changelog>
+
+- 상태: **열림** (2027-01-02)
+- 변화 2027-01-01 → 2027-01-02
+  - 추가: Free Signup Credits Are Limited to One Claim per Person
+  - 추가: The Terms now clarify that you can claim free signup credits once per person. You can still keep separate work and personal accounts.
+  - 추가: If another account already claimed free signup credits on the same browser, Magic Hour may withhold them. Paid credits are unaffected.
+  - 추가: In the free AI Image Expander, Position moves your photo within the new frame while keeping the aspect ratio you chose. The preview marks the space the AI will fill.
+  - 추가: Open Free AI Image Expander
+  - 추가: A qualifying credit pack now covers commercial use of eligible work you created and saved in the same Magic Hour account before buying the pack. Permission begins on the later of your purchase date and December 18, 2026.
+  - 삭제: A 256,000-Credit Pack for Larger Projects
+  - 삭제: You can now buy 256,000 credits in one purchase. The new pack costs $480 USD before applicable taxes.
+  - 삭제: If you are budgeting for a larger batch of videos or images, choose the 256,000-credit option under Credit Packs and review the total in your currency.
+  - 삭제: View Credit Packs — Nov 05, 2026
+  - 삭제: Signed-in free accounts can now use saved Characters, Moodboards, and Brand Kits with Qwen Image 2.1 to create and edit images. You can also use compatible Qwen-generated start frames in LTX video workflows. Normal gener…
+  - 삭제: At the time of this release, a five-second H3 character replacement at 480p cost 240 credits. Since November 17, that same replacement costs 180 credits in the dashboard on the Free plan.
+- 변화 2026-12-31 → 2027-01-01
+  - 추가: Pricing About Product Facts Blog Changelog AI Glossary API MCP Skills All Tools Templates AI Models Model Leaderboard Compare Models Alternatives Use Cases Trust & Data Use Privacy Policy Terms of Service Refund Policy
+  - 추가: AI UGC Ad Generator AI Video Editor AI Video Enhancer AI Video Expander AI Video Extender AI Video Generator AI Video Remixer AI Video Upscaler Audio-to-Video Character Replace Face Swap Video First & Last Frame to Video…
+  - 삭제: Pricing About Product Facts Blog Changelog AI Glossary API MCP Skills All Tools Templates AI Models Model Leaderboard Compare Models Use Cases Trust & Data Use Privacy Policy Terms of Service Refund Policy
+  - 삭제: AI Avatar Generator AI UGC Ad Generator AI Video Dubbing AI Video Editor AI Video Expander AI Video Extender AI Video Generator AI Video Remixer AI Video Translator AI Video Upscaler Animation Audio-to-Video Character Re…
+- 변화 2026-12-30 → 2026-12-31
+  - 추가: Choose an End Frame in Free Image-to-Video
+  - 추가: On the free Image-to-Video page, add a start photo to reveal the optional End frame. Add a second photo to guide how the clip ends. Free previews are three seconds at 480p with a watermark.
+  - 추가: Open Free Image-to-Video — Choose your start and end frames.
+  - 추가: Open Free Image-to-Video — Dec 28, 2026
+  - 추가: Pricing update, December 28: Kling 4.5 Preview costs 36 credits per second at 480p or 140 at 1080p in the web app and API. A five-second clip costs 180 or 700 credits, respectively.
+  - 추가: Pricing update, December 28: Kling 4.0 edits cost 110 credits per second at 720p or 165 at 1080p. Use text instructions to change an object, color, or scene without rebuilding the clip from scratch.
+  - 삭제: Pricing update, December 27: Kling 4.5 Preview costs 32 credits per second at 480p or 120 at 1080p in the web app and API. A five-second clip costs 160 or 600 credits, respectively.
+  - 삭제: Choose 720p at 96 credits per second or 1080p at 144 credits per second. Use text instructions to change an object, color, or scene without rebuilding the clip from scratch.
+  - 삭제: For example, upload a street scene and ask: “Make all the yellow taxis bright green.” A five-second edit at 720p costs 480 credits.
+  - 삭제: Build longer narrations and set the delivery pace directly in your request. Use GET /v1/voices to find curated voice IDs and their preview URLs. API key and credit requirements apply.
+  - 삭제: New Credit Rates for Kling 3.0
+  - 삭제: Kling 3.0 generation now uses updated credit rates in Text-to-Video, Image-to-Video, and their API workflows.
+- 변화 2026-12-28 → 2026-12-29
+  - 추가: Qwen Image 2.1 is now the default in the free Head Swap tool and in Create. It keeps the original proportions, with a 640 px long edge. In group photos it targets the largest person. Other people can still change, so che…
+  - 추가: The free Head Swap tool shares three daily tries with AI Image Editor, Image to Image, Body Swap and some other image tools.
+  - 추가: Run Two Generations at Once with a Credit Pack
+  - 추가: Start a second job while the first is still running. On the Free plan, a qualifying credit pack purchase or successful Auto Reload raises your limit to two active web generations.
+  - 추가: For example, a 2k request estimates and charges 20 credits. If you send both resolution and the older max_resolution field, resolution takes precedence. Existing requests without a preset keep their flat-rate pricing.
+  - 추가: Pricing update, December 27: Kling 4.5 Preview costs 32 credits per second at 480p or 120 at 1080p in the web app and API. A five-second clip costs 160 or 600 credits, respectively.
+  - 삭제: Kling 4.5 Preview is now available in Text-to-Video and Image-to-Video on Creator plans and above. Generate 24 fps clips from 3 to 45 seconds in 480p (16 credits/sec) or 1080p (80 credits/sec) across 16:9, 9:16, or 1:1, …
+  - 삭제: Set a clip length that fits your edit instead of choosing a nearby preset. Wan 3.0 requires Creator, Pro, or Business in the dashboard; credit costs still depend on resolution and duration.
+  - 삭제: AI GIF Generator now uses LTX 2.5 to turn a text prompt into a looping GIF. In the full creation tool, choose a duration from 2 to 10 seconds; generation costs 24 credits per second.
+  - 삭제: The free tool creates three-second square GIFs without a watermark, under the existing shared daily limit. GIFs export without sound at 12 frames per second, with the longer side capped at 448 pixels.
+  - 삭제: Try the free three-second GIF tool.
+  - 삭제: Pricing About Product Facts Blog Changelog AI Glossary API Skills All Tools Templates AI Models Model Leaderboard Compare Models Use Cases Trust & Data Use Privacy Policy Terms of Service Refund Policy
+- 변화 2026-12-26 → 2026-12-27
+  - 추가: Turn on Loop to make the GIF end back on your photo, so it repeats smoothly. Loop costs no extra credits. You still need a prompt, and you can still make GIFs from text alone.
+  - 추가: Skip the download and re-upload. Video Translator, Auto Subtitle Generator, Character Replace, Video Colorizer, Video Expander, Color Grader, and the video watermark and subtitle removers now accept a YouTube link.
+  - 추가: Then ask Cursor to create or edit images and video, including face swap and lip sync, or to make music and speech. Generations use your Magic Hour credits.
+  - 추가: Start Creating Free — No credit card required No watermark on images or audio Free account credits and rewards Selected tools need no signup
+  - 추가: No credit card required No watermark on images or audio Free account credits and rewards Selected tools need no signup
+  - 삭제: Guide the scene with up to 10 image references and one video reference. In Image-to-Video, image references can also accompany start and end frames. Add a start frame if you use an end frame with references. Frames count…
+  - 삭제: You need a Magic Hour API key and API credits. Download files you want to retain before their temporary result URLs expire.
+  - 삭제: These integrations require a Magic Hour API key and API credits. Download links are temporary, so save files you want to keep.
+  - 삭제: Start Creating Free — No credit card required Free account credits and rewards Selected tools need no signup
+  - 삭제: No credit card required Free account credits and rewards Selected tools need no signup
+- 변화 2026-12-25 → 2026-12-26
+  - 추가: Pricing About Product Facts Blog Changelog AI Glossary API Skills All Tools Templates AI Models Model Leaderboard Compare Models Use Cases Trust & Data Use Privacy Policy Terms of Service Refund Policy
+  - 삭제: Pricing About Product Facts Blog Changelog AI Glossary API Skills All Tools Templates AI Models Model Leaderboard Use Cases Trust & Data Use Privacy Policy Terms of Service Refund Policy
+- 변화 2026-12-23 → 2026-12-24
+  - 추가: Free accounts export at 480p. With a credit pack or a Creator, Pro, or Business plan, you can export up to 1080p, depending on the size of your source video. A higher resolution costs no extra credits. API output sizes a…
+  - 추가: Songs from the free AI Music Generator can now go straight into a video, with no download and re-upload. Choose Create a Music Video on the result, or open the ••• menu and choose Visualize This Song.
+  - 추가: The track opens ready to trim. Switch between Music Video and Visualizer to try the same song both ways. Each offers a short, free 480p preview without signing up.
+  - 추가: Added December 21: you can also try it without signing up. The free AI Video Remixer makes 3 videos a day, as 3-second, 480p previews with a watermark.
+  - 추가: Added December 21: you can also try it without signing up. The free Motion Graphics Generator makes 3 animations a day, each 3 seconds, 480p and watermarked. People on the same network share that allowance.
+  - 삭제: The integration guide covers submitting a prompt, saving the project ID, waiting for completion, and downloading the result. Reuse that ID to retrieve an accepted job instead of starting another generation. A Magic Hour …
+  - 삭제: Image-to-Video Keyframes: target timelines up to 3 minutes with LTX 2.5 or MiniMax H3. The 60-second per-segment limit is unchanged.
+  - 삭제: Expressive Talking Photo: clips up to 60 seconds. Realistic mode's existing limit is unchanged.
+  - 삭제: Your account's duration and resolution limits still apply. Free-tool allowances are unchanged.
+- 무료 조건 관련 문구
+  - Free Signup Credits Are Limited to One Claim per Person
+  - The Terms now clarify that you can claim free signup credits once per person. You can still keep separate work and personal accounts.
+  - If another account already claimed free signup credits on the same browser, Magic Hour may withhold them. Paid credits are unaffected.
+  - On the free Image-to-Video page, add a start photo to reveal the optional End frame. Add a second photo to guide how the clip ends. Free previews are three seconds at 480p with a watermark.
+  - Open Free Image-to-Video — Dec 28, 2026
+  - Qwen Image 2.1 is now the default in the free Head Swap tool and in Create. It keeps the original proportions, with a 640 px long edge. In group photos it targets the largest person. Other people can still change, so che…
+  - The free Head Swap tool shares three daily tries with AI Image Editor, Image to Image, Body Swap and some other image tools.
+  - Start a second job while the first is still running. On the Free plan, a qualifying credit pack purchase or successful Auto Reload raises your limit to two active web generations.
+  - Free accounts export at 480p. With a credit pack or a Creator, Pro, or Business plan, you can export up to 1080p, depending on the size of your source video. A higher resolution costs no extra credits. API output sizes a…
+  - The track opens ready to trim. Switch between Music Video and Visualizer to try the same song both ways. Each offers a short, free 480p preview without signing up.
+  - Added December 21: you can also try it without signing up. The free AI Video Remixer makes 3 videos a day, as 3-second, 480p previews with a watermark.
+  - Added December 21: you can also try it without signing up. The free Motion Graphics Generator makes 3 animations a day, each 3 seconds, 480p and watermarked. People on the same network share that allowance.
+  - You can now make a free AI Music Visualizer preview without signing up. Upload a song and choose up to three seconds from any part of the track. The preview keeps your music as the soundtrack and makes a watermarked 480p…
+  - On the Free plan, 480p Character Replace now costs 36 credits per second in the dashboard with MiniMax H3 or Wan Animate.
+
+## <https://help.magichour.ai/en/articles/12612555-understanding-credits>
+
+- 상태: **열림** (2027-01-02)
+- 변화 2026-12-28 → 2026-12-29
+  - 추가: On Basic with a qualifying credit pack or successful Auto Reload, the standard Create upload limit is 2 GB per file instead of 200 MB. A 1 GB video fits that size limit. The tool must also support its format, dimensions …
+  - 추가: Tool Limitations: Resolution, Length, and Credit Costs
+  - 삭제: On Basic with a qualifying credit pack or successful Auto Reload, the standard Create upload limit is 2 GB per file instead of 200 MB. A 1 GB video fits that size limit. The tool must also support its format, dimensions …
+- 변화 2026-12-26 → 2026-12-27
+  - 추가: Understanding Credits — Claim free credits, check your balance and costs, and see how referral credits, plan allowances and annual billing work.
+  - 추가: Claim free credits, check your balance and costs, and see how referral credits, plan allowances and annual billing work.
+  - 추가: How credits work — Check your balance in the account menu . Opening an editor is free. Check the cost beside Generate . Some actions cost zero credits.
+  - 추가: Check your balance in the account menu . Opening an editor is free. Check the cost beside Generate . Some actions cost zero credits.
+  - 추가: Free credits · Packs · Invites · Missing credits
+  - 추가: Where do I claim free credits?
+  - 삭제: Understanding Credits — Understand credit balances, daily claims, annual billing, plan allowances, and the estimate for each generation.
+  - 삭제: Understand credit balances, daily claims, annual billing, plan allowances, and the estimate for each generation.
+  - 삭제: Why do I see “All free claims used” when I still have credits?
+  - 삭제: You’ve reached the Basic limit for free daily rewards. Your remaining credits are still available. You can keep using them for eligible generations without upgrading.
+  - 삭제: Yes. A Basic account can buy a one-time credit pack without starting a subscription. The pack is a single payment and does not renew. Purchased credits never expire. Credit-pack purchases include watermark-free exports a…
+  - 삭제: If credits appear wrong — Why does My Plan show 300 while my available balance is lower?
+- 무료 조건 관련 문구
+  - Understanding Credits — Claim free credits, check your balance and costs, and see how referral credits, plan allowances and annual billing work.
+  - Claim free credits, check your balance and costs, and see how referral credits, plan allowances and annual billing work.
+  - How credits work — Check your balance in the account menu . Opening an editor is free. Check the cost beside Generate . Some actions cost zero credits.
+  - Check your balance in the account menu . Opening an editor is free. Check the cost beside Generate . Some actions cost zero credits.
+  - Free credits · Packs · Invites · Missing credits
+  - Where do I claim free credits?
+  - Sign in and select your profile picture or initials to open the account menu . If a reward is available, choose Claim 100 daily credits . Look for 100 credits claimed and check your balance.
+  - New accounts start with 300 or 350 credits, depending on the signup offer. Check your account menu for the balance you can spend.
+  - “All free claims used” — This notice means you’ve reached the Basic limit for free daily rewards. The account menu hides it for paid subscribers and credit-pack buyers. Your remaining credits are still available. You can…
+  - This notice means you’ve reached the Basic limit for free daily rewards. The account menu hides it for paid subscribers and credit-pack buyers. Your remaining credits are still available. You can keep using them for elig…
+  - One-time credit packs — You can buy a one-time credit pack on Basic without starting a subscription. The pack does not renew. Purchased credits never expire. Credit-pack purchases include watermark-free exports and comme…
+  - You can buy a one-time credit pack on Basic without starting a subscription. The pack does not renew. Purchased credits never expire. Credit-pack purchases include watermark-free exports and commercial use, subject to th…
+  - “4 months free” describes savings compared with monthly billing. It is not a four-month free trial, a promise to delay billing, or a requirement to wait four months before using the included credits.
+  - How credits work — Where do I claim free credits?
