@@ -1080,13 +1080,13 @@
       "Musicful V1.0 (무료)",
       "Musicful V3.0 (1회 무료 체험 표시)"
     ],
-    "headline": "Musicful 무료: 매일 소량 크레딧으로 V1.0 모델 곡 생성 + 최신 V3.0 1회 체험 (다운로드 불가, 감상용)",
+    "headline": "Musicful 신규 계정 무료 체험: 한 번에 2곡 생성·감상 (다운로드는 구독 필요, 체험곡은 비상업)",
     "description": "텍스트·가사·허밍으로 곡을 만드는 AI 음악 사이트로 100여 개 스타일과 뮤직비디오 생성을 지원한다. 유료 V3.0은 한국어 가사도 수노·뮤레카에 견줄 만하다는 국내 커뮤니티 평이 있지만, 무료로는 구형 V1.0만 쓸 수 있다.",
     "freeTier": {
-      "quota": "매일 소량의 무료 크레딧 (정확한 수치 비공개). 생성 화면에서 최신 V3.0에 '1 Free' 표시(1회 무료 체험으로 보임)",
-      "reset": "매일",
+      "quota": "공식 FAQ(2027-01 확인): 자격이 되는 신규 사용자는 한 세션에 2곡 무료 생성. 이전에 보고된 '매일 소량 크레딧'·V3.0 1회 체험 표기는 공식 페이지에서 사라짐",
+      "reset": "가입 시 1회 (체험, 기존 '매일 충전' 보고는 확인되지 않음)",
       "watermark": "있음 (보고)",
-      "commercialUse": "불가 (무료 곡 상업 이용 금지 — 공식 FAQ의 '상업 이용 가능'은 다운로드 가능한 유료 곡 기준으로 보임)",
+      "commercialUse": "불가 (체험곡은 비상업 한정 — 공식 FAQ)",
       "signup": "이메일·Google 계정, 카드 불필요",
       "korea": "가능 (한국어 가사 지원)",
       "notes": "무료는 다운로드 불가(보고). 모델 목록: V3.0·V2.0·V1.5X·V1.5·V1.0, 체험 외 상위 모델은 유료. Growth Center의 'Earn Free Credits'로 추가 크레딧 획득 가능. 저가 Basic 구독도 상업 이용 불가·생성곡 7일 후 삭제(커뮤니티 보고). 모델 출처(자체/타사)는 비공개."
@@ -1104,7 +1104,7 @@
     ],
     "confidence": "low",
     "status": "active",
-    "lastVerified": "2026-12-22",
+    "lastVerified": "2027-01-02",
     "sources": [
       {
         "title": "Musicful AI Music Generator (Choose Model: V3.0 1 Free …)",
@@ -1131,9 +1131,9 @@
       }
     ],
     "added": "2026-09-29",
-    "updated": "2026-09-30",
+    "updated": "2027-01-02",
     "flags": {
-      "reset": "daily",
+      "reset": "once",
       "watermark": "visible",
       "login": true,
       "commercial": false
@@ -1673,7 +1673,7 @@
     "status": "limited",
     "added": "2026-10-15",
     "updated": "2026-12-07",
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2027-01-02",
     "sources": [
       {
         "title": "Loudly Pricing — Free $0/month, No credit card required, 0.5 minutes song previews, 1 download per day, Non-commercial use",

@@ -1,9 +1,9 @@
 {
   "platform@e3af0c23": "Ondoku (音読さん)",
-  "headline@264e1b86": "Ondoku: TTS de 1000 caracteres al mes sin registro / 5000 al mes con registro gratuito, descarga en MP3 — uso comercial si citas la fuente",
+  "headline@c52b81a4": "Ondoku: 300 caracteres/mes sin registrarse / 5.000 caracteres/mes con cuenta gratuita, TTS, descarga MP3 — uso comercial permitido citando la fuente",
   "description@e071ca86": "Servicio web de TTS muy usado en Japón, con voces en unos 80 idiomas, incluido el coreano, y descarga directa en MP3. También lee el texto de las imágenes y tiene extensión para Chrome. Según los términos, las cuentas gratuitas pueden publicar y usar los audios si indican el nombre del servicio y el enlace.",
   "models@95aa6b53": "Síntesis de voz de Ondoku (voces neuronales multilingües, motor no publicado)",
-  "quota@b5e3ae9a": "1000 caracteres al mes sin iniciar sesión, 5000 al mes con registro gratuito",
+  "quota@7a0ad33a": "300 caracteres/mes sin iniciar sesión (reducido desde 1.000 a finales de 2026-12), 5.000 caracteres/mes con cuenta gratuita",
   "reset@330c7ed1": "Mensual (la cuenta gratuita se reinicia cada 30 días desde el registro)",
   "watermark@d58fa73a": "No",
   "commercialUse@e3cb43fd": "Sí (con condiciones): al publicar o distribuir, la cuenta gratuita debe indicar el nombre «Ondoku» y el enlace al sitio. Algunos usos, como programas de radio/TV o contenidos de audio para distribución, solo se permiten en el plan Business",

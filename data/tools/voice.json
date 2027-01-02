@@ -1196,7 +1196,7 @@
       "commercialUse": "가능 — 공식 FAQ: 상업·비상업 프로젝트(유튜브·앱·이러닝 등) 사용 가능, 출처 표기 불필요",
       "signup": "로그인 불필요",
       "korea": "가능 (한국어 음성 Seoyeon 제공)",
-      "notes": "더 많이 쓰려면 24시간 프리미엄 등 유료 패키지. AI 음성은 언어 자동 감지 방식. 광고가 붙는 사이트."
+      "notes": "더 많이 쓰려면 24시간 프리미엄 등 유료 패키지. AI 음성은 언어 자동 감지 방식. 광고가 붙는 사이트. 공식 공지: 기존 AI 음성 일부(Alloy·Ash·Ballad·Coral·Echo·Fable·Nova·Onyx·Sage·Shimmer·Verse)는 2027-01-05 종료 예정, 새 음성(Kore 등)으로 교체 권장."
     },
     "flags": {
       "reset": "daily",
@@ -1219,8 +1219,8 @@
     "confidence": "high",
     "status": "active",
     "added": "2026-10-15",
-    "updated": "2026-10-15",
-    "lastVerified": "2026-12-09",
+    "updated": "2027-01-02",
+    "lastVerified": "2027-01-02",
     "sources": [
       {
         "title": "ttsMP3 FAQ — free with daily character limits, commercial use allowed, no credit required",
@@ -1253,10 +1253,10 @@
     "models": [
       "Ondoku 음성 합성 (다국어 신경망 음성, 엔진 비공개)"
     ],
-    "headline": "음독상(Ondoku): 가입 없이 월 1,000자 / 무료 가입 시 월 5,000자 TTS, MP3 다운로드 — 출처 표기하면 상업 이용 가능",
+    "headline": "음독상(Ondoku): 가입 없이 월 300자 / 무료 가입 시 월 5,000자 TTS, MP3 다운로드 — 출처 표기하면 상업 이용 가능",
     "description": "일본에서 많이 쓰는 웹 TTS 서비스로, 한국어를 포함한 80여 개 언어 음성을 지원하고 결과를 바로 MP3로 받을 수 있습니다. 이미지 속 글자를 읽어 주는 기능과 Chrome 확장도 있습니다. 무료 계정도 이용약관상 서비스명·링크를 표기하면 생성 음성을 공개·활용할 수 있습니다.",
     "freeTier": {
-      "quota": "로그인 없이 월 1,000자, 무료 회원 가입 시 월 5,000자",
+      "quota": "로그인 없이 월 300자(2026-12 말 1,000자에서 축소), 무료 회원 가입 시 월 5,000자",
       "reset": "매월 (무료 계정은 가입일로부터 30일 주기로 초기화)",
       "watermark": "없음",
       "commercialUse": "가능 (조건부) — 무료 계정은 공개·배포 시 '음독상' 이름과 사이트 링크를 표기해야 함. 방송 프로그램·유통용 음성 콘텐츠 등 일부 용도는 비즈니스 플랜만 가능",
@@ -1284,11 +1284,11 @@
     "confidence": "high",
     "status": "active",
     "added": "2026-10-15",
-    "updated": "2026-10-15",
-    "lastVerified": "2026-12-08",
+    "updated": "2027-01-02",
+    "lastVerified": "2027-01-02",
     "sources": [
       {
-        "title": "音読さん 料金 (FAQ: 誰でも1,000字/月、無料登録で5,000字/月、無料アカウントは登録から30日後にリセット)",
+        "title": "音読さん 料金 (FAQ: 誰でも300字/月、無料登録で5,000字/月、無料アカウントは登録から30日後にリセット)",
         "url": "https://ondoku3.com/ja/pricing/",
         "type": "official",
         "date": "2026-10"
